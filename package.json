@@ -5,11 +5,13 @@
   "description": "Plataforma de noticias digitales: geopolítica, México, economía, seguridad y tecnología.",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/registrar-noticias.mjs",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "registrar-noticias": "node scripts/registrar-noticias.mjs"
   },
   "engines": {
     "node": ">=20"

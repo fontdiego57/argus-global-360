@@ -26,46 +26,53 @@ Repositorio: `fontdiego57/argus-global-360` (rama `main`, fuente oficial del có
 
 1. **Preparar.** `add_repo` de `fontdiego57/argus-global-360` (acceso push) y clonar; `npm ci`.
 2. **Leer `docs/ENFASIS.md`.** Los temas activos tienen prioridad: cobertura más amplia y, si procede, `featured: true`.
-3. **Ver qué ya existe** para no duplicar: `grep -rho 'slug: "[^"]*"' src/data | sort`.
-4. **Actualizar lo que esté "en desarrollo".** Busque `developing: true` y bloques `[EN DESARROLLO]`. Si ya hay
-   confirmación en 2 fuentes, edite esa nota en su archivo: sustituya el bloque, agregue `[HECHO]`, ponga
-   `developing: false`, agregue las fuentes nuevas y `updatedAt` con la hora actual. No cambie su `slug` ni su orden.
+3. **Ver qué ya existe** para no duplicar: `grep -rho 'slug: "[^"]*"' src/data | sort` y
+   `grep -ho '"slug": "[^"]*"' content/noticias/*.json | sort`.
+4. **Actualizar lo que esté "en desarrollo".** Busque `"developing": true` y bloques `[EN DESARROLLO]` en
+   `content/noticias/*.json` (y `developing: true` en `src/data`). Si ya hay confirmación en 2 fuentes, edite esa
+   nota: sustituya el bloque, agregue `[HECHO]`, ponga `developing` en `false`, agregue las fuentes nuevas y
+   `updatedAt` con la hora actual. No cambie su `slug` ni su orden.
 5. **Investigar** con WebSearch (modo "standard"; "extended" solo si hace falta) las noticias de las últimas
    ~12 horas. Objetivo por corrida: **4 a 8 notas nuevas** que cubran, según lo que haya: México (política,
    economía, seguridad), EE. UU.–México y comercio, geopolítica (Medio Oriente, Rusia–Ucrania, China),
    economía global y bancos centrales, oro/plata/petróleo/mercados, tecnología. Mejor menos notas que una nota floja.
-6. **Escribir** las notas en `src/data/daily/AAAA-MM-DD.ts` (día del centro de México):
-   ```ts
-   import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
-   const day: NewsSeed[] = [
-     { at: "2026-12-18T13:05:00Z", slug: "…", kind: "noticia", title: "…", subtitle: "…",
-       category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["…"],
-       summary: ["…", "…"], body: `[HECHO] … según X y Y.\n\n[ANÁLISIS] …`,
-       context: "…", whyItMatters: "…", consequences: "…", mexicoImpact: "…",
-       sources: [src("Medio — Título", "https://…"), src("Medio 2 — Título", "https://…")],
-       authorName: DESK, authorRole: "Economía" },
-   ];
-   export default day;
+6. **Escribir** las notas como DATOS en `content/noticias/AAAA-MM-DD.json` (día del centro de México).
+   Es un arreglo JSON; cada nota:
+   ```json
+   { "at": "2026-12-18T13:05:00Z", "slug": "…", "kind": "noticia", "title": "…", "subtitle": "…",
+     "category": "economia", "regions": ["mexico"], "countries": ["MEX"], "tags": ["…"],
+     "summary": ["…", "…"], "body": "[HECHO] … según X y Y.\n\n[ANÁLISIS] …",
+     "context": "…", "whyItMatters": "…", "consequences": "…", "mexicoImpact": "…",
+     "mapEvent": { "lat": 19.43, "lng": -99.13, "kind": "evento", "label": "…" },
+     "heroImage": { "foto": "zocalo", "pie": "Zócalo de la CDMX. Foto de archivo, no del acontecimiento." },
+     "sources": [{ "name": "Medio — Título", "url": "https://…" }, { "name": "Medio 2 — Título", "url": "https://…", "type": "oficial" }],
+     "authorName": "Redacción Argus Global 360", "authorRole": "Economía" }
    ```
-   Si el archivo del día ya existe, **agregue al final** del arreglo (el id depende de la posición).
-   Si es nuevo, regístrelo en `src/data/daily/index.ts`: `import d20261218 from "./2026-12-18";` y
-   `["2026-12-18", d20261218],` al final de `DAYS`. Extensión: 250–450 palabras por nota, con contexto,
-   cifras, cronología y qué sigue, igual que las notas ampliadas existentes.
-   Categorías válidas: ver `src/config/categories.ts`. `kind`: noticia | analisis | breve | explicador.
-7. **Verificar:** `npx tsc --noEmit -p .`, `npx vitest run` (las pruebas exigen 2+ fuentes distintas por nota,
-   slugs únicos y `eventDate` ≤ publicación) y `npm run build`. Si algo falla, corríjalo o quite la nota.
-8. **Guardar en GitHub:** commit en `main` con un mensaje que liste las notas, y
+   - Si el archivo del día ya existe, **agregue al final** del arreglo (el id depende de la posición). Si no existe,
+     créelo; **no hay que registrarlo** en ningún otro archivo.
+   - Saltos de línea del cuerpo como `\n` dentro de la cadena JSON. Notas de mercados: el cuerpo termina con
+     `Este contenido es informativo y no constituye asesoría de inversión.`
+   - `heroImage.foto`: solo claves de `PHOTOS` en `src/data/news.ts`. `mapEvent.kind`: conflicto | tension |
+     diplomacia | evento | economia. `type` de fuente (opcional): oficial | primaria | agencia | medio | academica | datos.
+   - Extensión: 250–450 palabras por nota, con contexto, cifras, cronología y qué sigue.
+     Categorías válidas: ver `src/config/categories.ts`. `kind`: noticia | analisis | breve | explicador.
+   - **No modifique código** (`src/`, `package.json`, etc.): esta tarea solo escribe en `content/noticias/`.
+7. **Verificar:** `npx vitest run tests/noticias-datos.test.ts tests/seed.test.ts` (exigen JSON válido, 2+ fuentes
+   distintas por nota, slugs únicos y `eventDate` ≤ publicación). Si algo falla, corríjalo o quite la nota.
+   No hace falta `npm run build`.
+8. **Guardar en GitHub:** commit en `main` que solo toque `content/noticias/`, con un mensaje que liste las notas, y
    `git -c push.negotiate=true push origin main` (reintentar hasta 4 veces con espera creciente si es error de red).
-9. **Publicar:** Netlify debe desplegar solo con cada push a `main` (repositorio vinculado). Espera 5 minutos y verifica en vivo que las notas nuevas respondan 200. Si no aparecen y tienes la herramienta `deploy-site` del conector Netlify, úsala con el site id de arriba. Si no aparecen y no tienes esa herramienta, dilo claramente en el informe: el sitio en vivo no se actualizó.
-   Copie el código a una carpeta temporal excluyendo `node_modules`, `.next`, `.data`, `*.tsbuildinfo`, y ejecute ahí
-   el comando `npx` que devuelve la herramienta, anteponiendo
-   `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`.
-10. **Comprobar en vivo:** portada y cada `/noticia/<slug>` nuevo responden 200.
+9. **NO publicar el sitio.** No use `deploy-site` ni ningún otro despliegue: cada publicación a producción cuesta
+   15 créditos de Netlify (plan gratuito, 300 al mes; al agotarse, el sitio se pausa). La página lee
+   `content/noticias/` de GitHub al momento; las notas aparecen solas en unos minutos.
+10. **Comprobar en vivo** unos 5–10 minutos después del push: cada `/noticia/<slug>` nuevo responde 200
+    (puede tardar un poco por la caché). Si después de 15 minutos no aparece, dígalo en el informe; no despliegue.
 11. **Reporte final** (último mensaje de la sesión), breve y en español: notas publicadas (título + enlace),
     notas actualizadas, y lo que se descartó por no tener 2 fuentes.
 
 ## Lo que la tarea NO hace
 
-- No cambia diseño, marca, configuración de Netlify ni variables de entorno.
+- No cambia diseño, marca, código, configuración de Netlify ni variables de entorno.
+- No despliega el sitio (ni con `deploy-site` ni de ninguna otra forma).
 - No borra notas publicadas. Una corrección se hace editando la nota y explicándolo en el cuerpo.
 - No publica en Instagram ni redes.

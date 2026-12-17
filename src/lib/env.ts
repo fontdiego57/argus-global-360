@@ -40,6 +40,13 @@ export function integrationStatus(): IntegrationStatus[] {
       env: ["SUPABASE_SERVICE_ROLE_KEY"],
     },
     {
+      key: "news", name: "Noticias diarias desde GitHub", state: "activa",
+      detail: has("ARGUS_GITHUB_TOKEN")
+        ? "Las notas de content/noticias/*.json se leen de GitHub al momento (con llave de solo lectura): aparecen sin volver a publicar el sitio."
+        : "Las notas de content/noticias/*.json se leen de GitHub al momento (repositorio público): aparecen sin volver a publicar el sitio. Si el repositorio vuelve a ser privado, agregue ARGUS_GITHUB_TOKEN (llave de solo lectura) o las notas nuevas solo saldrán al publicar.",
+      env: ["ARGUS_GITHUB_TOKEN", "ARGUS_NEWS_REPO (opcional)", "ARGUS_NEWS_BRANCH (opcional)"],
+    },
+    {
       key: "fx", name: "Tipos de cambio (Banxico FIX · respaldo BCE)", state: has("BANXICO_TOKEN") ? "sin_verificar" : "requiere_credenciales",
       detail: "USD/MXN: FIX oficial de Banxico (token gratuito del SIE en banxico.org.mx). Sin token, se usa la referencia diaria del BCE (vía Frankfurter, cruce vía EUR), rotulada como tal. EUR/USD: BCE.", env: ["BANXICO_TOKEN"],
     },
