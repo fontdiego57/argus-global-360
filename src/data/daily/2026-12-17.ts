@@ -163,6 +163,97 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Internacional",
   },
+  // ───────────── ENERGÍA ─────────────
+  {
+    at: "2026-12-17T17:12:00Z", slug: "petroleo-rebota-ataques-buques-ormuz-basora", kind: "noticia",
+    title: "El petróleo rebota cerca de 2% tras nuevos ataques a buques tanque en Ormuz y cerca de Basora",
+    subtitle: "El Brent volvió a la zona de 87 a 89 dólares por barril después de tocar mínimos de cuatro meses a inicios de semana.",
+    category: "energia", regions: ["medio-oriente"], countries: ["IRN", "IRQ", "OMN", "MEX"], tags: ["petróleo", "Brent", "Ormuz", "Basora", "buques tanque"],
+    summary: [
+      "El Brent subía alrededor de 2% el jueves y cotizaba entre 87 y 89 dólares por barril, según la hora.",
+      "Varios buques tanque fueron alcanzados por proyectiles en el estrecho de Ormuz y cerca del puerto iraquí de Basora.",
+      "Nadie se ha atribuido los ataques; las cifras de barcos afectados difieren entre fuentes.",
+    ],
+    body: `[HECHO] Los precios del petróleo subieron alrededor de 2% este jueves 17 de diciembre. El Brent, referencia internacional, cotizaba en torno a 87.75 dólares por barril en la mañana europea y cerca de 88.9 dólares a media jornada, según reportes de Reuters y de FXEmpire.
+
+[HECHO] El repunte siguió a una serie de ataques contra buques tanque en el estrecho de Ormuz y en las inmediaciones del puerto iraquí de Basora, en el norte del golfo Pérsico, reportados entre el 15 y el 17 de diciembre por medios especializados en transporte marítimo y agencias de la región.
+
+## Lo que se sabe de los ataques
+
+[HECHO] Varias embarcaciones fueron alcanzadas por proyectiles de origen no identificado; al menos una se incendió. Hasta el momento ningún grupo se ha atribuido los ataques.
+
+[EN DESARROLLO] Las fuentes no coinciden en el número de buques afectados ni en el saldo de daños y tripulantes heridos, por lo que Argus Global 360 no da una cifra única.
+
+## De mínimos de cuatro meses al rebote
+
+[HECHO] El rebote ocurre después de que el Brent cayera a mínimos de cuatro meses a inicios de semana: el 15 de diciembre cotizaba alrededor de 85 dólares por barril, de acuerdo con Fortune y Bloomberg Government, presionado por la expectativa de exceso de oferta en 2027.
+
+[ANÁLISIS] El mercado se mueve entre dos fuerzas: un pronóstico de sobreoferta para el próximo año, que empuja los precios a la baja, y el riesgo físico de interrupciones en Ormuz, por donde pasa cerca de una quinta parte del petróleo que se consume en el mundo. Cada nuevo ataque reactiva la prima de riesgo.
+
+${INVEST}`,
+    context: "Desde la guerra de 2026 en torno a Irán se mantiene bajo amenaza el tránsito por Ormuz; los ataques a buques han provocado alzas puntuales del crudo a lo largo del año.",
+    whyItMatters: "Ormuz es el principal cuello de botella del petróleo mundial; cualquier interrupción se traslada a precios de gasolinas y a la inflación.",
+    consequences: "Mayor volatilidad del crudo, seguros marítimos más caros y presión sobre la inflación global.",
+    mexicoImpact: "Un crudo más caro mejora los ingresos petroleros, pero encarece las importaciones de gasolinas y el costo de mantener los precios de combustibles estables.",
+    mapEvent: { lat: 26.5667, lng: 56.25, kind: "tension", label: "Estrecho de Ormuz" },
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia, no del incidente."),
+    sources: [
+      src("Sunday Guardian (con Reuters) — Brent crude nears $88 after fresh tanker attacks in the Strait of Hormuz", "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370"),
+      src("FXEmpire — Oil prices rise as Gulf shipping risks disrupt supply routes", "https://fxempire.com/forecasts/article/oil-prices-rise-as-gulf-shipping-risks-disrupt-supply-routes-1653243"),
+      src("Seatrade Maritime — Flurry of attacks may mark record day in Middle East conflict", "https://seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"),
+      src("SANA — Tankers hit by unidentified projectiles in Strait of Hormuz and near Iraq's Basra", "https://sana.sy/en/middle-east/2369315/"),
+      src("HNGN — Tanker attacks spread across Gulf as Iran threatens US warships", "https://www.hngn.com/articles/274151/20261217/tanker-attacks-spread-across-gulf-iran-threatens-us-warships.htm"),
+      src("Fortune — Price of oil, 15 de diciembre de 2026", "https://fortune.com/article/price-of-oil-12-15-2026/"),
+      src("Bloomberg Government — Oil near four-month low as glut outlook outweighs Hormuz risks", "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+
+  // ───────────── ORO ─────────────
+  {
+    at: "2026-12-17T17:13:00Z", eventDate: "2026-12-15T00:00:00Z", slug: "banco-australia-vende-36-toneladas-oro", kind: "noticia",
+    title: "El banco central de Australia vendió 36 toneladas de oro, casi la mitad de sus reservas del metal",
+    subtitle: "Es su primera venta desde 1997. Obtuvo unos 7,200 millones de dólares australianos a un precio promedio de 4,140 dólares por onza; el oro cotiza hoy cerca de 3,680.",
+    category: "metales-preciosos", regions: ["china-asia-pacifico"], countries: ["AUS", "MEX"], tags: ["oro", "bancos centrales", "reservas", "Australia"],
+    summary: [
+      "El Banco de la Reserva de Australia (RBA) vendió cerca de 36 toneladas de oro entre finales de septiembre e inicios de diciembre.",
+      "Recibió alrededor de 7,200 millones de dólares australianos, a un precio promedio cercano a 4,140 dólares por onza.",
+      "El RBA dijo que la venta responde a la gestión de riesgos de su portafolio y no a una apuesta sobre el precio del oro.",
+    ],
+    body: `[HECHO] El Banco de la Reserva de Australia (RBA) vendió alrededor de 36 toneladas de oro, un poco menos de la mitad de sus tenencias del metal, según reveló el subgobernador adjunto Christopher Kent en un discurso el 15 de diciembre, recogido por CNBC, Al Jazeera y Mining.com.
+
+[HECHO] La operación le generó cerca de 7,200 millones de dólares australianos, que el banco mantuvo en divisas extranjeras. El precio promedio de venta fue de unos 4,140 dólares estadounidenses por onza. Las ventas comenzaron a finales de septiembre y las entregas concluyeron a inicios de diciembre.
+
+[HECHO] Es la primera venta de oro del RBA desde 1997, cuando se deshizo de 167 toneladas.
+
+## Por qué vendió
+
+[HECHO] El banco central explicó que la decisión responde a criterios de liquidez y diversificación de sus reservas, y que no refleja una opinión sobre el precio actual del oro ni sobre su dirección futura. El RBA adoptará una nueva referencia de asignación de 10% de su portafolio no cubierto para el metal.
+
+## El precio hoy
+
+[HECHO] El oro al contado subía este jueves entre 0.5% y 0.8%, según la hora, y rondaba los 3,680 dólares por onza, de acuerdo con Estrategias de Inversión y Rumbo Minero. El nivel está más de 10% por debajo del precio promedio que obtuvo el RBA.
+
+[ANÁLISIS] La venta va a contracorriente de la tendencia de los últimos años, en que los bancos centrales —sobre todo de economías emergentes— fueron compradores netos de oro. No implica por sí sola un cambio en esa tendencia, pero muestra que algunos bancos centrales aprovecharon los máximos de 2026 para reducir posiciones que habían crecido en valor.
+
+${INVEST}`,
+    context: "El oro alcanzó máximos históricos en 2026 y luego retrocedió con las alzas de tasas de la Reserva Federal y de otros bancos centrales.",
+    whyItMatters: "Las compras y ventas de los bancos centrales son uno de los factores que más mueven la demanda de oro.",
+    consequences: "Si otros bancos centrales siguen el ejemplo, la demanda oficial de oro podría moderarse en 2027.",
+    mexicoImpact: "México es uno de los principales productores de oro y plata; el precio internacional incide en los ingresos de la minería y en el precio en pesos para ahorradores.",
+    mapEvent: { lat: -33.8688, lng: 151.2093, kind: "economia", label: "Banco de la Reserva de Australia, Sídney" },
+    heroImage: photo("oro2", "Lingote de oro de 400 onzas troy. Foto de archivo, no de las reservas del RBA."),
+    sources: [
+      src("Reserve Bank of Australia — Managing Australia's Official Reserve Assets (discurso de Christopher Kent)", "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html", "oficial"),
+      src("CNBC — Reserve Bank of Australia sells nearly half its gold", "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"),
+      src("Al Jazeera — Why has Australia sold half of its gold reserves?", "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves"),
+      src("Mining.com — Australia's central bank sold about 36 tons of gold, just under half of holdings", "https://www.mining.com/web/australias-central-bank-sold-about-36-tons-of-gold-just-under-half-of-holdings/"),
+      src("South China Morning Post — Australia's central bank sells nearly half its gold reserves in first sale since 1997", "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997"),
+      src("Estrategias de Inversión — Bolsa hoy en directo, 17 de diciembre de 2026", "https://estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/17-12-2026"),
+      src("Rumbo Minero — Australia: Banco Central vende 36 toneladas de oro", "https://www.rumbominero.com/otros-paises/australia-banco-central-vende-36-toneladas-de-oro-por-us-4-650-millones/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
 ];
 
 export default day;
