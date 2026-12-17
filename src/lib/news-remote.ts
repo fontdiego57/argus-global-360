@@ -12,6 +12,7 @@
  */
 import "server-only";
 import { bundledDays, type RawDays } from "@/data/daily";
+import { hasBlobsContext } from "./db/blobs-client";
 
 const TTL_MS = 120_000;
 const TIMEOUT_MS = 3500;
@@ -26,7 +27,10 @@ const g = globalThis as unknown as {
 };
 
 const env = (k: string) => (process.env[k] ?? "").trim();
-export const remoteNewsEnabled = () => env("ARGUS_NEWS_REMOTE") !== "0" && (env("NETLIFY") === "true" || env("ARGUS_NEWS_REMOTE") === "1");
+export const remoteNewsEnabled = () =>
+  env("ARGUS_NEWS_REMOTE") !== "0" && (env("ARGUS_NEWS_REMOTE") === "1" || env("NETLIFY") === "true" || hasBlobsContext());
+const newsRepo = () => env("ARGUS_NEWS_REPO") || "fontdiego57/argus-global-360";
+const newsBranch = () => env("ARGUS_NEWS_BRANCH") || (process.env.ARGUS_BUILD_BRANCH ?? "").trim() || "main";
 
 const isoDay = (d: Date) => d.toISOString().slice(0, 10);
 const addDays = (day: string, n: number) => isoDay(new Date(Date.parse(`${day}T12:00:00Z`) + n * 86_400_000));
@@ -47,8 +51,8 @@ export function daysToFetch(bundled: string[], now = new Date()): string[] {
 async function fetchDay(day: string): Promise<DayCache> {
   const cache = (g.__agNewsDay ||= new Map());
   const prev = cache.get(day);
-  const repo = env("ARGUS_NEWS_REPO") || "fontdiego57/argus-global-360";
-  const branch = env("ARGUS_NEWS_BRANCH") || (process.env.ARGUS_BUILD_BRANCH ?? "").trim() || "main";
+  const repo = newsRepo();
+  const branch = newsBranch();
   const token = env("ARGUS_GITHUB_TOKEN");
   const headers: Record<string, string> = { "User-Agent": "argus-global-360" };
   if (token) headers.Authorization = `Bearer ${token}`;
@@ -116,4 +120,19 @@ export async function currentNewsDays(): Promise<RawDays> {
       });
   }
   return g.__agNewsPending;
+}
+
+/** Estado para diagnóstico (sin secretos): de dónde se leen las noticias y qué días se encontraron. */
+export async function newsStatus() {
+  const days = await currentNewsDays();
+  const cache = g.__agNewsDay ?? new Map<string, DayCache>();
+  return {
+    remote: remoteNewsEnabled(),
+    repo: newsRepo(),
+    branch: newsBranch(),
+    withToken: !!env("ARGUS_GITHUB_TOKEN"),
+    checkedAt: g.__agNews ? new Date(g.__agNews.at).toISOString() : null,
+    days: [...days.keys()].sort(),
+    fromGitHub: [...cache.entries()].filter(([, v]) => v.data !== undefined).map(([d]) => d).sort(),
+  };
 }
