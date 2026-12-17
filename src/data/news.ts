@@ -668,8 +668,10 @@ function expand<T extends Pick<Article, "slug" | "body" | "sources">>(s: T): T {
 }
 
 /** Construye artículos publicados a partir de semillas con fecha fija. */
-export function buildFrom(seeds: NewsSeed[], prefix: string): Article[] {
-  return seeds.map((s, i) => {
+export function buildFrom(seeds: (NewsSeed | null)[], prefix: string): Article[] {
+  // Una semilla nula (nota descartada) conserva su lugar: el id depende de la posición.
+  return seeds.flatMap((s, i) => {
+    if (!s) return [];
     const { at, ...base } = s;
     const rest = expand(base);
     return {

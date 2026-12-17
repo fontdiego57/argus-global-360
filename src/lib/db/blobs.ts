@@ -15,6 +15,7 @@ import type { Repository } from "./repo";
 import type { Article, Category, ContentDraft, MediaAsset, Revision, SiteSettings, Subscriber, User } from "../types";
 import { filterArticles } from "./filter";
 import { buildSeedArticles } from "@/data/seed";
+import { currentNewsDays } from "../news-remote";
 import { DEFAULT_CATEGORIES } from "@/config/categories";
 import { DEFAULT_SETTINGS } from "@/config/site";
 
@@ -54,9 +55,14 @@ export function withTimeout<T>(p: Promise<T>, ms = 4000): Promise<T> {
 const g = globalThis as unknown as {
   __agBlobs?: { state: State; at: number };
   __agViews?: { rows: Views["rows"]; pending: Map<string, number>; at: number; flushed: number };
-  __agSeed?: Article[];
+  __agSeed?: { days: unknown; articles: Article[] };
 };
-const seeds = () => (g.__agSeed ||= buildSeedArticles());
+/** Notas sembradas: las del código más las diarias leídas de GitHub (se reconstruyen solo si cambian). */
+async function seeds(): Promise<Article[]> {
+  const days = await currentNewsDays();
+  if (g.__agSeed?.days !== days) g.__agSeed = { days, articles: buildSeedArticles(days) };
+  return g.__agSeed.articles;
+}
 
 async function readState(): Promise<{ state: State; etag?: string }> {
   const r = await store().getJSON<Partial<State>>(STATE);
@@ -131,13 +137,13 @@ async function flushViews(force = false) {
   }
 }
 
-function merged(s: State, viewRows: Views["rows"], pending: Map<string, number>): Article[] {
+function merged(seedList: Article[], s: State, viewRows: Views["rows"], pending: Map<string, number>): Article[] {
   const del = new Set(s.deleted);
   const over = new Map(s.overlay.map((a) => [a.id, a]));
   const totals = new Map<string, number>();
   for (const r of viewRows) totals.set(r.articleId, (totals.get(r.articleId) || 0) + r.count);
   for (const [k, n] of pending) { const id = k.split("|")[0]; totals.set(id, (totals.get(id) || 0) + n); }
-  const base = seeds().map((a) => over.get(a.id) ?? a);
+  const base = seedList.map((a) => over.get(a.id) ?? a);
   const ids = new Set(base.map((a) => a.id));
   return [...base, ...s.overlay.filter((a) => !ids.has(a.id))]
     .filter((a) => !del.has(a.id))
@@ -145,8 +151,8 @@ function merged(s: State, viewRows: Views["rows"], pending: Map<string, number>)
 }
 
 async function articles(): Promise<Article[]> {
-  const [s, v] = await Promise.all([state(), views()]);
-  return merged(s, v.rows, v.pending);
+  const [list, s, v] = await Promise.all([seeds(), state(), views()]);
+  return merged(list, s, v.rows, v.pending);
 }
 
 const upsert = <T extends { id: string }>(list: T[], x: T) => {
@@ -168,8 +174,9 @@ export const blobsRepo: Repository = {
     return clone((await articles()).find((a) => a.slug === slug) ?? null);
   },
   async saveArticle(a) {
+    const list = await seeds();
     await mutate((s) => {
-      const all = merged(s, [], new Map());
+      const all = merged(list, s, [], new Map());
       if (all.some((x) => x.slug === a.slug && x.id !== a.id)) throw new Error("Ya existe una nota con esa URL (slug).");
       upsert(s.overlay, a);
       s.deleted = s.deleted.filter((id) => id !== a.id);
@@ -177,9 +184,10 @@ export const blobsRepo: Repository = {
     return clone(a);
   },
   async deleteArticle(id) {
+    const list = await seeds();
     await mutate((s) => {
       s.overlay = s.overlay.filter((a) => a.id !== id);
-      if (seeds().some((a) => a.id === id) && !s.deleted.includes(id)) s.deleted.push(id);
+      if (list.some((a) => a.id === id) && !s.deleted.includes(id)) s.deleted.push(id);
       delete s.revisions[id];
     });
   },

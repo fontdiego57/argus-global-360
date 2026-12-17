@@ -40,6 +40,13 @@ export function integrationStatus(): IntegrationStatus[] {
       env: ["SUPABASE_SERVICE_ROLE_KEY"],
     },
     {
+      key: "news", name: "Noticias diarias desde GitHub", state: has("ARGUS_GITHUB_TOKEN") ? "activa" : "requiere_credenciales",
+      detail: has("ARGUS_GITHUB_TOKEN")
+        ? "Las notas de content/noticias/*.json se leen de GitHub al momento: aparecen sin volver a publicar el sitio."
+        : "Sin llave, las notas diarias nuevas solo aparecen al publicar el sitio. Cree una llave de GitHub de solo lectura (Contents: Read-only) para el repositorio y guárdela en Netlify como ARGUS_GITHUB_TOKEN.",
+      env: ["ARGUS_GITHUB_TOKEN", "ARGUS_NEWS_REPO (opcional)", "ARGUS_NEWS_BRANCH (opcional)"],
+    },
+    {
       key: "fx", name: "Tipos de cambio (Banxico FIX · respaldo BCE)", state: has("BANXICO_TOKEN") ? "sin_verificar" : "requiere_credenciales",
       detail: "USD/MXN: FIX oficial de Banxico (token gratuito del SIE en banxico.org.mx). Sin token, se usa la referencia diaria del BCE (vía Frankfurter, cruce vía EUR), rotulada como tal. EUR/USD: BCE.", env: ["BANXICO_TOKEN"],
     },
