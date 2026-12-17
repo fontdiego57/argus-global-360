@@ -25,7 +25,7 @@ export async function fetchGdelt(query: { id: string; q: string }): Promise<Draf
   const url =
     "https://api.gdeltproject.org/api/v2/doc/doc?" +
     new URLSearchParams({ query: query.q, mode: "artlist", format: "json", maxrecords: "75", timespan: "12h", sort: "datedesc" }).toString();
-  const data = await fetchJson<{ articles?: Art[] }>(url, { timeoutMs: 8000 });
+  const data = await fetchJson<{ articles?: Art[] }>(url, { timeoutMs: 12000 });
   const out: DraftEvent[] = [];
   for (const a of data.articles ?? []) {
     const link = safeUrl(a.url);

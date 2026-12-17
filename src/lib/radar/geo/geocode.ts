@@ -57,11 +57,20 @@ type Entry = { key: string; lat: number; lon: number; precision: Precision; labe
 
 function buildIndex(): Entry[] {
   const out: Entry[] = [];
+  const countryKeys = new Map<string, { exact: boolean; e: Entry }>();
   for (const c of COUNTRIES) {
     const names = new Set([...c.names, c.es, c.en].map(normalize));
     for (const a of ALIASES[c.iso] ?? []) names.add(normalize(a));
-    for (const n of names) if (n.length >= 3) out.push({ key: n, lat: c.lat, lon: c.lon, precision: "pais", label: c.es, iso: c.iso, weight: 1 });
+    for (const n of names) {
+      if (n.length < 3) continue;
+      const exact = n === normalize(c.es) || n === normalize(c.en);
+      const prev = countryKeys.get(n);
+      // Si dos territorios comparten un nombre (p. ej. "Australia"), gana el que se llama exactamente así.
+      if (prev && !(exact && !prev.exact)) continue;
+      countryKeys.set(n, { exact, e: { key: n, lat: c.lat, lon: c.lon, precision: "pais", label: c.es, iso: c.iso, weight: 1 } });
+    }
   }
+  for (const { e } of countryKeys.values()) out.push(e);
   for (const s of G.mxStates) {
     for (const n of new Set(s.names.map(normalize))) {
       // "Mexico" a secas se interpreta como país.

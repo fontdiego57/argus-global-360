@@ -76,7 +76,7 @@ export function articlesToEvents(list: Article[], now = Date.now()): RadarEvent[
       origin: "argus" as const,
       sources: [
         { name: "Argus Global 360", url, kind: "argus" as const },
-        ...(a.sources ?? []).slice(0, 8).map((s) => ({ name: s.name, url: s.url, kind: s.type === "oficial" ? ("oficial" as const) : s.type === "datos" ? ("datos" as const) : ("medio" as const) })),
+        ...(a.sources ?? []).slice(0, 5).map((s) => ({ name: s.name, url: s.url, kind: s.type === "oficial" ? ("oficial" as const) : s.type === "datos" ? ("datos" as const) : ("medio" as const) })),
       ],
       url,
       lang: "es",

@@ -26,15 +26,15 @@ export async function fetchGdacs(): Promise<DraftEvent[]> {
     const lat = Number(xmlTag(item, "geo:lat"));
     const lon = Number(xmlTag(item, "geo:long"));
     if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-    // Los sismos verdes ya los cubre USGS con más detalle.
-    if (type === "EQ" && alert === "green") continue;
+    // Alertas verdes (impacto bajo) solo para ciclones y volcanes; sismos verdes ya los cubre USGS.
+    if (alert === "green" && type !== "TC" && type !== "VO") continue;
     const iscurrent = (xmlTag(item, "gdacs:iscurrent") ?? "true").toLowerCase();
     if (iscurrent === "false") continue;
     const title = plainText(xmlTag(item, "title"), 200);
     const desc = plainText(xmlTag(item, "description"), 320);
     const countryText = plainText(xmlTag(item, "gdacs:country"), 120);
     const country = countryFromText(countryText || title);
-    const link = safeUrl(xmlTag(item, "link")) ?? "https://www.gdacs.org/";
+    const link = safeUrl(plainText(xmlTag(item, "link"), 500)) ?? "https://www.gdacs.org/";
     const from = xmlTag(item, "gdacs:fromdate") ?? xmlTag(item, "pubDate");
     const updated = xmlTag(item, "gdacs:datemodified") ?? xmlTag(item, "pubDate") ?? from;
     const id = xmlTag(item, "gdacs:eventid") ?? title;

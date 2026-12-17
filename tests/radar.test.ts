@@ -7,7 +7,7 @@ import { fetchGdelt, GDELT_QUERIES } from "@/lib/radar/sources/gdelt";
 import { buildView } from "@/lib/radar/ingest";
 import { plainText, safeUrl } from "@/lib/radar/text";
 import { articlesToEvents } from "@/lib/radar/argusEvents";
-import { publicQuery } from "@/lib/articles";
+import type { Article } from "@/lib/types";
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -75,13 +75,23 @@ describe("fuentes y fusión", () => {
 });
 
 describe("notas de Argus en el Radar", () => {
-  it("convierte notas publicadas con ubicación y enlace propio", async () => {
-    const { items } = await publicQuery({ limit: 300 });
-    const ev = articlesToEvents(items);
-    expect(ev.length).toBeGreaterThan(0);
-    for (const e of ev) {
-      expect(e.url).toContain("/noticia/");
-      expect(Number.isFinite(e.lat) && Number.isFinite(e.lon)).toBe(true);
-    }
+  it("usa mapEvent, o el país de la nota, y enlaza a la nota propia", () => {
+    const base = { kind: "noticia", subtitle: "", summary: [], body: "", context: "", whyItMatters: "", consequences: "", mexicoImpact: "", regions: [], tags: [], authorName: "", authorRole: "", status: "publicada", breaking: false, featured: false, developing: false, heroImage: null, gallery: [], videos: [], sources: [], corrections: [], aiGenerated: false, isDemo: false, views: 0, createdAt: "2026-12-17T10:00:00Z", updatedAt: "2026-12-17T10:00:00Z", publishedAt: "2026-12-17T10:00:00Z", scheduledAt: null } as unknown as Article;
+    const ev = articlesToEvents([
+      { ...base, id: "1", slug: "ormuz", title: "Ataques a buques en Ormuz", category: "energia", countries: ["IRN"], mapEvent: { lat: 26.5, lng: 56.2, kind: "conflicto", label: "Estrecho de Ormuz" } },
+      { ...base, id: "2", slug: "banxico", title: "Banxico mantiene su tasa", category: "economia", countries: ["MEX"], mapEvent: null },
+      { ...base, id: "3", slug: "sin-lugar", title: "Explicador general", category: "economia", countries: [], mapEvent: null },
+    ]);
+    expect(ev.map((e) => e.id)).toEqual(["argus-ormuz", "argus-banxico"]);
+    expect(ev[0].place).toBe("Estrecho de Ormuz");
+    expect(ev[1].countryIso).toBe("MX");
+    for (const e of ev) expect(e.url).toContain("/noticia/");
+  });
+});
+
+describe("nombres compartidos", () => {
+  it("Australia es Australia", () => {
+    expect(geocodeText("Bushfire in Australia")?.countryIso).toBe("AU");
+    expect(geocodeText("Bushfire in Australia")?.place).toBe("Australia");
   });
 });

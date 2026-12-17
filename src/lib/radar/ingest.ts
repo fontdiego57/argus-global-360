@@ -61,6 +61,12 @@ export async function runIngest(opts: { force?: boolean } = {}): Promise<IngestR
       st.url = s.url;
       st.lastAttempt = new Date(t0).toISOString();
       if (r.status === "fulfilled") {
+        // Fuentes que entregan la lista vigente completa: lo que dejó de aparecer dentro de su ventana se retira.
+        if (s.id !== "gdelt" && r.value.length) {
+          const fresh = new Set(r.value.map((e) => e.id));
+          const from = Math.min(...r.value.map((e) => Date.parse(e.occurredAt)));
+          for (const [id, e] of raw) if (e.origin === s.id && !fresh.has(id) && Date.parse(e.occurredAt) >= from) raw.delete(id);
+        }
         for (const e of r.value) raw.set(e.id, e);
         st.ok = true;
         st.count = r.value.length;
@@ -119,6 +125,7 @@ export function buildView(rawList: DraftEvent[], t0 = now()): RadarEvent[] {
   for (const e of hazards.sort((a, b) => (a.origin === "usgs" ? -1 : 1) - (b.origin === "usgs" ? -1 : 1))) {
     const twin = merged.find(
       (m) =>
+        m.origin !== e.origin &&
         m.subcategory === e.subcategory &&
         Math.abs(Date.parse(m.occurredAt) - Date.parse(e.occurredAt)) < 6 * 3.6e6 &&
         haversineKm(m.lat, m.lon, e.lat, e.lon) < 150,
