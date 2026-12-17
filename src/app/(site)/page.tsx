@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { yearTitle } from "@/lib/format";
+import LeadRotator from "@/components/site/LeadRotator";
 import ArticleCard from "@/components/site/ArticleCard";
 import { Kicker } from "@/components/site/Badges";
 import AdSlot from "@/components/site/AdSlot";
@@ -33,19 +34,20 @@ export default async function Home() {
     return out;
   };
   const featured = all.filter((a) => a.featured);
-  // Nota principal rotativa: entre las destacadas y de última hora de las últimas 24 h (completando con las más
-  // recientes) se alterna cada 30 minutos, para que la portada no se quede todo el día con la misma.
+  // Nota principal rotativa: destacadas y de última hora de las últimas 24 h (completando con las más recientes);
+  // en la página cambia sola cada 30 segundos (LeadRotator), sin recargar.
   const pubT = (a: Article) => Date.parse(a.publishedAt || a.createdAt) || 0;
   const now = Date.now();
   const fresh = all.filter((a) => now - pubT(a) <= 86_400_000).sort((a, b) => pubT(b) - pubT(a));
-  const rotation = [...fresh.filter((a) => a.featured || a.breaking), ...fresh].filter((a, i, arr) => arr.findIndex((b) => b.id === a.id) === i).slice(0, 4);
-  const leadPool = rotation.length >= 2 ? [rotation[Math.floor(now / 1_800_000) % rotation.length]] : featured.length ? featured : all;
-  const [lead] = take(leadPool, 1);
+  const leads = take(
+    [...fresh.filter((a) => a.featured || a.breaking), ...fresh, ...featured, ...all].filter((a, i, arr) => arr.findIndex((b) => b.id === a.id) === i),
+    6,
+  );
   const secondary = take([...featured, ...all], 2);
   const rail = take(all, 5);
   const latest = all.slice(0, 12);
   const analysis = all.filter((a) => a.kind === "analisis" || a.kind === "explicador").slice(0, 3);
-  const mexico = all.filter((a) => a.regions.includes("mexico") || a.category === "politica-mexicana" || a.category === "mexico").filter((a) => a.id !== lead.id).slice(0, 4);
+  const mexico = all.filter((a) => a.regions.includes("mexico") || a.category === "politica-mexicana" || a.category === "mexico").filter((a) => !leads.some((l) => l.id === a.id)).slice(0, 4);
   const withVideo = all.filter((a) => a.videos.length).slice(0, 3);
   // Sin lecturas suficientes no se inventa un ranking: se muestra una selección editorial, rotulada como tal.
   const picks = read.real ? read.items : [...all.filter((a) => a.featured || a.kind === "analisis" || a.kind === "explicador"), ...all].filter((a, i, arr) => arr.findIndex((b) => b.id === a.id) === i).slice(0, 5);
@@ -67,7 +69,9 @@ export default async function Home() {
         {/* Portada: nota principal + secundarias */}
         <section className="grid gap-8 lg:grid-cols-12" aria-label="Noticias principales">
           <div className="lg:col-span-8 lg:border-r lg:border-line lg:pr-8">
-            <ArticleCard a={lead} variant="lead" priority />
+            <LeadRotator titles={leads.map((a) => a.title)}>
+              {leads.map((a, k) => <ArticleCard key={a.id} a={a} variant="lead" priority={k === 0} />)}
+            </LeadRotator>
           </div>
           <div className="space-y-6 lg:col-span-4">
             {secondary.map((a) => <div key={a.id} className="border-b border-line pb-6"><ArticleCard a={a} variant="compact" /></div>)}

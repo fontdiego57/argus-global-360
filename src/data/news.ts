@@ -12,6 +12,8 @@
  */
 import type { Article, MediaAsset, Source } from "@/lib/types";
 import { EXPANSIONS } from "./expansions";
+import { FOTO_POR_NOTA } from "./fotos-notas";
+import { FOTOS_LOCALES } from "./fotos-locales";
 
 export const VERIFIED_AT = "2026-12-17T06:40:00.000Z";
 export const DESK = "Redacción Argus Global 360";
@@ -59,6 +61,38 @@ export function photo(key: PhotoKey, caption: string): MediaAsset {
     source: "Wikimedia Commons",
     sourceUrl: commonsPage(p.file),
     license: p.license,
+    isAIGenerated: false,
+    createdAt: VERIFIED_AT,
+  };
+}
+
+/** Foto de Commons elegida para una nota concreta (se guarda el enlace, no el archivo). */
+export type CommonsPhoto = { archivo: string; url: string; autor: string; licencia: string; alt: string; pie: string };
+
+/** Licencias libres aceptadas (las que permiten publicar con crédito, sin pagar). */
+export const FREE_LICENSE = /^(CC0( 1\.0)?( \(dominio público\))?|Dominio público|Public domain|PD[- ][A-Za-z0-9 .-]+|CC BY(-SA)? [1-4]\.0( [A-Za-z]{2,3})?)$/i;
+const COMMONS_FILE = /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(thumb\/)?[0-9a-f]\/[0-9a-f]{2}\//;
+
+/** Valida una foto de Commons; devuelve null si algo no cumple (licencia, host, textos). */
+export function commonsPhoto(c: Partial<Record<keyof CommonsPhoto, unknown>>, id?: string): MediaAsset | null {
+  const t = (v: unknown, max: number) => (typeof v === "string" && v.trim() ? v.replace(/<[^>]*>/g, "").trim().slice(0, max) : "");
+  const archivo = t(c.archivo, 240).replace(/^File:/i, "");
+  const url = typeof c.url === "string" ? c.url : "";
+  const licencia = t(c.licencia, 60);
+  const autor = t(c.autor, 120);
+  const alt = t(c.alt, 300);
+  const pie = t(c.pie, 400);
+  if (!archivo || !COMMONS_FILE.test(url) || /["'<>\s]/.test(url) || !FREE_LICENSE.test(licencia) || !autor || !alt || !pie) return null;
+  return {
+    id: id || `foto-c-${archivo.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60)}`,
+    url,
+    kind: "image",
+    alt,
+    caption: pie,
+    credit: autor,
+    source: "Wikimedia Commons",
+    sourceUrl: commonsPage(archivo),
+    license: licencia,
     isAIGenerated: false,
     createdAt: VERIFIED_AT,
   };
@@ -674,6 +708,10 @@ export function buildFrom(seeds: (NewsSeed | null)[], prefix: string): Article[]
     if (!s) return [];
     const { at, ...base } = s;
     const rest = expand(base);
+    const propia = FOTO_POR_NOTA[s.slug];
+    // Copia guardada en el sitio (public/fotos/notas): carga rápido y no depende de Commons en cada visita.
+    const c = propia ? commonsPhoto(propia) : null;
+    if (c) rest.heroImage = FOTOS_LOCALES.has(s.slug) ? { ...c, url: `/fotos/notas/${s.slug}.jpg` } : c;
     return {
       id: `${prefix}-${String(i + 1).padStart(2, "0")}`,
       kind: "noticia",

@@ -154,6 +154,9 @@ export default function RadarApp() {
   const [toast, setToast] = useState<string | null>(null);
   const [showSources, setShowSources] = useState(false);
   const [mobilePanel, setMobilePanel] = useState<"none" | "left" | "right">("none");
+  // Celular: los botones van en un menú y la línea de tiempo empieza plegada, para que el mapa sea lo principal.
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [tlOpen, setTlOpen] = useState(false);
 
   // Preferencias guardadas y evento compartido por URL.
   useEffect(() => {
@@ -636,7 +639,7 @@ export default function RadarApp() {
   const rightOpen = !hideAll && prefs.right;
 
   return (
-    <div className={s.root} data-lowpower={prefs.lowPower ? "1" : "0"}>
+    <div className={s.root} data-lowpower={prefs.lowPower ? "1" : "0"} data-tl={tlOpen ? "1" : "0"}>
       <header className={s.top}>
         <a href="/" className={s.back} aria-label="Volver a Argus Global 360">Argus Global 360</a>
         <div className={s.brand}>
@@ -670,7 +673,10 @@ export default function RadarApp() {
             </span>
           ))}
         </div>
-        <div className={s.tools}>
+        <button className={`${s.mobileOnly} ${s.menuBtn}`} aria-expanded={menuOpen} aria-controls="radar-menu" onClick={() => setMenuOpen(!menuOpen)}>
+          {menuOpen ? "Cerrar" : "Menú"}
+        </button>
+        <div id="radar-menu" className={`${s.tools} ${menuOpen ? s.toolsOpen : ""}`} onClick={(e) => { if ((e.target as HTMLElement).tagName === "BUTTON") setMenuOpen(false); }}>
           <button aria-pressed={prefs.globe} onClick={() => update("globe", !prefs.globe)} disabled={prefs.lowPower} title="Alternar globo 3D o mapa plano">
             {prefs.globe && !prefs.lowPower ? "3D" : "2D"}
           </button>
@@ -1054,7 +1060,11 @@ export default function RadarApp() {
       {!selected && selectedId && snap && <div className={s.toast}>El acontecimiento compartido ya no está disponible en el periodo actual.</div>}
 
       {!hideAll && (
-        <footer className={s.timeline} aria-label="Línea temporal">
+        <footer className={`${s.timeline} ${tlOpen ? s.tlOpen : ""}`} aria-label="Línea temporal">
+          <button className={`${s.mobileOnly} ${s.tlToggle}`} aria-expanded={tlOpen} onClick={() => setTlOpen(!tlOpen)}>
+            <span>Periodo: <b>{prefs.range === "custom" ? "fechas" : RANGES.find((r) => r.id === prefs.range)?.label}</b> · {filtered.length} sucesos</span>
+            <span aria-hidden="true">{tlOpen ? "▾" : "▴"}</span>
+          </button>
           <div className={s.ranges}>
             {RANGES.map((r) => (
               <button key={r.id} aria-pressed={prefs.range === r.id} onClick={() => { update("range", r.id); setCursor(null); setPlaying(false); }}>

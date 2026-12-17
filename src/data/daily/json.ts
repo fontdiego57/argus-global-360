@@ -5,12 +5,15 @@
  * desde el repositorio al momento (src/lib/news-remote.ts), sin volver a publicar el sitio.
  * Cada archivo es un arreglo de notas. Formato de una nota (los campos son los de NewsSeed):
  *   sources:   [{ "name": "Medio — Título", "url": "https://…", "type": "oficial" }]  (type opcional; por omisión "medio")
- *   heroImage: { "foto": "ormuz", "pie": "…" }   (solo claves de PHOTOS en src/data/news.ts)
+ *   heroImage: foto PROPIA de la nota, de Wikimedia Commons con licencia libre:
+ *              { "archivo": "Nombre en Commons.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/…",
+ *                "autor": "…", "licencia": "CC BY-SA 4.0", "alt": "…", "pie": "… Foto de archivo." }
+ *              (también se acepta { "foto": "<clave de PHOTOS>", "pie": "…" }, pero no repetir fotos)
  * Lo que no cumpla el formato se descarta (y se registra en el log), nunca rompe la página.
  */
 import type { Article, MapEvent, Source, SourceType } from "@/lib/types";
 import { DEFAULT_CATEGORIES } from "@/config/categories";
-import { DESK, PHOTOS, photo, VERIFIED_AT, type NewsSeed, type PhotoKey } from "../news";
+import { commonsPhoto, DESK, PHOTOS, photo, VERIFIED_AT, type NewsSeed, type PhotoKey } from "../news";
 
 const CATS = new Set(DEFAULT_CATEGORIES.map((c) => c.slug));
 const KINDS = new Set(["noticia", "analisis", "breve", "explicador", "opinion"]);
@@ -96,5 +99,10 @@ function parseOne(r: unknown, key: string): NewsSeed | string {
   }
   const h = o.heroImage as Record<string, unknown> | undefined;
   if (h && typeof h.foto === "string" && h.foto in PHOTOS && str(h.pie, 400)) seed.heroImage = photo(h.foto as PhotoKey, str(h.pie, 400)!);
+  else if (h && typeof h.url === "string") {
+    const c = commonsPhoto(h);
+    if (c) seed.heroImage = c;
+    else console.error(`[noticias] foto descartada en ${seed.slug} (enlace, licencia o crédito no válidos)`);
+  }
   return seed;
 }

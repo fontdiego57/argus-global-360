@@ -16,9 +16,12 @@ Repositorio: `fontdiego57/argus-global-360` (rama `main`, fuente oficial del có
 4. Bloques: `[HECHO]` para lo confirmado; `[DECLARACIÓN: quién]` para citas (también con 2 fuentes);
    `[EN DESARROLLO]` para lo no confirmado; `[ANÁLISIS]` para la interpretación propia, separada de los hechos.
 5. Notas de mercados (`trading`, `metales-preciosos`, `energia` con precios) terminan con `${INVEST}`.
-6. Fotos: solo las de `PHOTOS` en `src/data/news.ts` (licencia ya verificada) y **solo si corresponden** al tema,
-   con pie que diga que es foto de archivo/referencia. Nunca imágenes generadas por IA. Si no hay foto adecuada,
-   no se pone `heroImage`; un `mapEvent` con lat/lng genera un mapa de ubicación de dominio público.
+6. Fotos: **cada nota lleva su PROPIA foto**, relacionada con lo que dice (lugar, institución, persona o tema),
+   y **ninguna foto se repite** entre notas (pedido de Diego). Solo de Wikimedia Commons con licencia libre
+   (CC0, dominio público, CC BY o CC BY-SA), con autor y licencia en el crédito. Búsquela con
+   `node scripts/buscar-foto.mjs "lugar o tema"`: ya filtra licencias libres y descarta las usadas. Pie honesto:
+   "Foto de archivo" (no es del suceso). Nunca imágenes generadas por IA ni de medios con derechos.
+   Solo si de verdad no hay ninguna libre y adecuada, se omite `heroImage` y el `mapEvent` genera un mapa.
 7. Redacción propia en español de México, con perspectiva mexicana (`mexicoImpact`). Sin copiar párrafos.
 8. Fecha: `at` = momento real de publicación (UTC, ahora). `eventDate` = fecha del hecho si es anterior. No antedatar.
 
@@ -44,7 +47,8 @@ Repositorio: `fontdiego57/argus-global-360` (rama `main`, fuente oficial del có
      "summary": ["…", "…"], "body": "[HECHO] … según X y Y.\n\n[ANÁLISIS] …",
      "context": "…", "whyItMatters": "…", "consequences": "…", "mexicoImpact": "…",
      "mapEvent": { "lat": 19.43, "lng": -99.13, "kind": "evento", "label": "…" },
-     "heroImage": { "foto": "zocalo", "pie": "Zócalo de la CDMX. Foto de archivo, no del acontecimiento." },
+     "heroImage": { "archivo": "Nombre en Commons.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/…/1280px-….jpg",
+                    "autor": "…", "licencia": "CC BY-SA 4.0", "alt": "Qué se ve en la foto", "pie": "… Foto de archivo." },
      "sources": [{ "name": "Medio — Título", "url": "https://…" }, { "name": "Medio 2 — Título", "url": "https://…", "type": "oficial" }],
      "authorName": "Redacción Argus Global 360", "authorRole": "Economía" }
    ```
@@ -52,7 +56,7 @@ Repositorio: `fontdiego57/argus-global-360` (rama `main`, fuente oficial del có
      créelo; **no hay que registrarlo** en ningún otro archivo.
    - Saltos de línea del cuerpo como `\n` dentro de la cadena JSON. Notas de mercados: el cuerpo termina con
      `Este contenido es informativo y no constituye asesoría de inversión.`
-   - `heroImage.foto`: solo claves de `PHOTOS` en `src/data/news.ts`. `mapEvent.kind`: conflicto | tension |
+   - `heroImage`: copie el bloque que imprime `scripts/buscar-foto.mjs` y escriba `alt` y `pie` propios. `mapEvent.kind`: conflicto | tension |
      diplomacia | evento | economia. `type` de fuente (opcional): oficial | primaria | agencia | medio | academica | datos.
    - Extensión: 250–450 palabras por nota, con contexto, cifras, cronología y qué sigue.
      Categorías válidas: ver `src/config/categories.ts`. `kind`: noticia | analisis | breve | explicador.
