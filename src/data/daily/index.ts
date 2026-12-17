@@ -8,9 +8,11 @@
  */
 import type { Article } from "@/lib/types";
 import { buildFrom, type NewsSeed } from "../news";
+import d20261217 from "./2026-12-17";
 
 // ── Registro de días (el más reciente al final) ──
 const DAYS: [string, NewsSeed[]][] = [
+  ["2026-12-17", d20261217],
 ];
 
 export function buildDailyArticles(): Article[] {
