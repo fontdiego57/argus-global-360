@@ -70,3 +70,8 @@ describe("tipo de suceso", () => {
     expect(detectEventType("Banxico deja su tasa sin cambios")).toBeUndefined();
   });
 });
+describe("tipo de suceso: ataque genérico", () => {
+  it("un ataque no se etiqueta como investigación", () => {
+    expect(detectEventType("Dos cascos azules mueren en un ataque israelí contra una posición de la ONU; la ONU pide una investigación")?.id).toBe("ataque");
+  });
+});

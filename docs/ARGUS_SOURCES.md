@@ -31,3 +31,9 @@ Nota: el contenedor de desarrollo no puede consultar estas fuentes directamente 
 | France 24 en español | RSS público https://www.france24.com/es/rss | Solo titulares de conflictos/geopolítica/defensa/marítimo con enlace | 30 min |
 | Natural Earth (admin 0, 1:110m) | Dominio público | Polígonos de países, población y PIB estimados | Estático |
 | Capas editoriales (zonas, bases, puertos, rutas) | Elaboración propia con fuentes abiertas (CFR Global Conflict Tracker, Crisis Group, Noticias ONU) | Contexto; ubicaciones aproximadas | Revisión mensual |
+
+## Agregadas en v1.2
+| Fuente | URL | Uso | Notas |
+|---|---|---|---|
+| InSight Crime (es) | https://insightcrime.org/es/feed/ | Titular, resumen breve del feed y enlace | Cada 2 h; se omiten perfiles. |
+| Infobae México | https://www.infobae.com/arc/outboundfeeds/rss/category/mexico/ | Titular, resumen breve del feed y enlace | Cada 30 min; solo notas con tipo de suceso de seguridad. Nunca se guarda el texto completo. |

@@ -1090,7 +1090,7 @@ export default function RadarApp() {
             })}
           </div>
           <p className={s.attrib}>
-            Datos: USGS, GDACS, NASA EONET, GDELT, Noticias ONU, France 24 y notas de Argus. Países: Natural Earth. Capas de zonas, bases, puertos y rutas: elaboración de Argus con fuentes abiertas, ubicaciones aproximadas. Mapa: OpenFreeMap, OpenMapTiles, OpenStreetMap. La información automática puede contener errores; las notas de Argus pasan por revisión editorial.
+            Datos: USGS, GDACS, NASA EONET, GDELT, Noticias ONU, France 24, InSight Crime, Infobae México y notas de Argus. Países: Natural Earth. Capas de zonas, bases, puertos y rutas: elaboración de Argus con fuentes abiertas, ubicaciones aproximadas. Mapa: OpenFreeMap, OpenMapTiles, OpenStreetMap. La información automática puede contener errores; las notas de Argus pasan por revisión editorial.
           </p>
         </footer>
       )}

@@ -128,7 +128,7 @@
 }
 .notice {
   position: absolute;
-  top: 12px;
+  top: 44px;
   left: 50%;
   transform: translateX(-50%);
   background: #3b1d1d;
