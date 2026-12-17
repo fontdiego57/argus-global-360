@@ -5,12 +5,15 @@ mientras estén en "Activos". Para quitar uno, muévalo a "Archivados".
 
 ## Activos
 
-- **Guerra, inseguridad, narco e investigaciones** (pedido de Diego, 17 dic 2026). En cada corrida, **al menos la
-  mitad** de las notas nuevas deben ser de estos temas, siempre que haya hechos con 2+ fuentes:
-  - Guerras y conflictos armados: Medio Oriente (Irán, Israel, Gaza, Líbano, Yemen, Mar Rojo/Ormuz), Rusia–Ucrania,
-    Sudán, Sahel, Congo, Myanmar, Haití, etc.
-  - Inseguridad y crimen organizado en México: cárteles y sus disputas, homicidios y masacres, desapariciones,
-    detenciones y capturas, decomisos, operativos de Defensa/Semar/Guardia Nacional, extradiciones.
+- **Guerra, inseguridad, narco e investigaciones, a nivel global** (pedido de Diego, 17 dic 2026).
+  **Son notas ADICIONALES**: no sustituyen ni reducen la cobertura normal (México, economía, mercados, oro y plata,
+  geopolítica, tecnología, etc.), que sigue igual. En cada corrida, además de las 4 a 8 notas normales, agregue
+  **3 a 5 notas más** de estos temas, siempre que haya hechos con 2+ fuentes:
+  - Guerras y conflictos armados en todo el mundo: Medio Oriente (Irán, Israel, Gaza, Líbano, Yemen, Mar Rojo/Ormuz),
+    Rusia–Ucrania, Sudán, Sahel, Congo, Myanmar, Haití, etc.
+  - Inseguridad y crimen organizado en México y en el mundo (Latinoamérica, EE. UU., Europa, Asia): cárteles y
+    pandillas, narcotráfico, homicidios y masacres, desapariciones, detenciones y capturas, decomisos, operativos,
+    extradiciones.
   - Investigaciones: FGR, fiscalías estatales, UIF, ASF, Departamento de Justicia y Tesoro de EE. UU. (acusaciones,
     sanciones OFAC), CPI/CIJ y las investigaciones periodísticas publicadas por medios reconocidos.
   - Categorías: `seguridad`, `defensa`, `mexico`/`politica-mexicana` o la región que corresponda.
