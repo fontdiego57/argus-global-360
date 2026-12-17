@@ -19,8 +19,8 @@ export async function generateMetadata(): Promise<Metadata> {
     description: "Medio digital independiente con perspectiva mexicana: geopolítica, actualidad internacional, política, economía, seguridad y tecnología.",
     applicationName: s.siteName,
     alternates: { canonical: "/", types: { "application/rss+xml": `${SITE_URL}/feed.xml` } },
-    openGraph: { type: "website", locale: "es_MX", siteName: s.siteName },
-    twitter: { card: "summary_large_image" },
+    openGraph: { type: "website", locale: "es_MX", siteName: s.siteName, images: [{ url: "/og", width: 1200, height: 630, alt: s.siteName }] },
+    twitter: { card: "summary_large_image", images: ["/og"] },
     robots: { index: true, follow: true, "max-image-preview": "large" },
   };
 }

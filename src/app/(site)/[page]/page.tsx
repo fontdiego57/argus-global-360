@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { PAGES } from "@/data/pages";
 import { getSettings } from "@/lib/settings";
 
+export const dynamicParams = false;
 export const generateStaticParams = () => PAGES.map((p) => ({ page: p.slug }));
 
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
