@@ -56,7 +56,7 @@ Repositorio: `fontdiego57/argus-global-360` (rama `main`, fuente oficial del có
    slugs únicos y `eventDate` ≤ publicación) y `npm run build`. Si algo falla, corríjalo o quite la nota.
 8. **Guardar en GitHub:** commit en `main` con un mensaje que liste las notas, y
    `git -c push.negotiate=true push origin main` (reintentar hasta 4 veces con espera creciente si es error de red).
-9. **Publicar:** Netlify está vinculado al repositorio: cada push a `main` dispara el despliegue solo. No hace falta el conector de Netlify. Espera unos 3–5 minutos después del push antes de verificar en vivo.
+9. **Publicar:** Netlify debe desplegar solo con cada push a `main` (repositorio vinculado). Espera 5 minutos y verifica en vivo que las notas nuevas respondan 200. Si no aparecen y tienes la herramienta `deploy-site` del conector Netlify, úsala con el site id de arriba. Si no aparecen y no tienes esa herramienta, dilo claramente en el informe: el sitio en vivo no se actualizó.
    Copie el código a una carpeta temporal excluyendo `node_modules`, `.next`, `.data`, `*.tsbuildinfo`, y ejecute ahí
    el comando `npx` que devuelve la herramienta, anteponiendo
    `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`.
