@@ -9,7 +9,9 @@ import type { DraftEvent } from "./index";
 export const GDELT_QUERIES: { id: string; q: string }[] = [
   { id: "conflictos-en", q: '(war OR airstrike OR missile OR ceasefire OR "peace talks" OR militants OR shelling OR "drone attack") sourcelang:english' },
   { id: "mexico-es", q: '(cártel OR "crimen organizado" OR detenido OR decomiso OR "Guardia Nacional" OR Sheinbaum OR aranceles OR "T-MEC") sourcecountry:mexico sourcelang:spanish' },
+  { id: "conflictos-es", q: '(bombardeo OR ofensiva OR "ataque con drones" OR misiles OR insurgentes OR milicias OR combates OR "fuerzas armadas") sourcelang:spanish' },
   { id: "economia-en", q: '(tariffs OR "central bank" OR "interest rates" OR OPEC OR "oil prices" OR "gold prices" OR sanctions OR inflation) sourcelang:english' },
+  { id: "conflictos-zonas-en", q: '(Ukraine OR Gaza OR Sudan OR Yemen OR Sahel OR Myanmar OR Congo OR Haiti OR Hormuz OR Somalia) (attack OR fighting OR strike OR killed OR offensive) sourcelang:english' },
   { id: "geopolitica-es", q: '(guerra OR ataque OR "alto el fuego" OR sanciones OR cumbre OR elecciones OR "golpe de estado") sourcelang:spanish' },
   { id: "desastres-salud-tec-en", q: '(outbreak OR epidemic OR cyberattack OR semiconductors OR hurricane OR flood OR "Strait of Hormuz" OR "Red Sea" OR "Panama Canal") sourcelang:english' },
 ];

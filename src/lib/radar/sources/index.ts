@@ -4,6 +4,7 @@ import { fetchUsgs } from "./usgs";
 import { fetchGdacs } from "./gdacs";
 import { fetchEonet } from "./eonet";
 import { fetchGdelt, GDELT_QUERIES } from "./gdelt";
+import { fetchRss, RSS_FEEDS } from "./rss";
 
 /** Evento sin relevancia calculada todavía. */
 export type DraftEvent = Omit<RadarEvent, "relevance">;
@@ -28,4 +29,6 @@ export const SOURCES: SourceDef[] = [
     everyMin: 30,
     run: ({ rotation }) => fetchGdelt(GDELT_QUERIES[rotation % GDELT_QUERIES.length]),
   },
+  { id: "onu", name: "Noticias ONU — Paz y seguridad (RSS)", url: "https://news.un.org/es/news/topic/peace-and-security", everyMin: 60, run: () => fetchRss(RSS_FEEDS.onu) },
+  { id: "f24", name: "France 24 en español (RSS)", url: "https://www.france24.com/es/", everyMin: 30, run: () => fetchRss(RSS_FEEDS.f24) },
 ];

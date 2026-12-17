@@ -27,6 +27,7 @@ export function plainText(input: unknown, max = 400): string {
   s = s.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
   s = s.replace(/<[^>]+>/g, " ");
   s = s.replace(/&(amp|lt|gt|quot|apos|nbsp|#39);/g, (m) => ENTITIES[m] ?? m);
+  s = s.replace(/&(lt|gt|quot|apos|nbsp|#39);/g, (m) => ENTITIES[m] ?? m); // entidades escapadas dos veces (&amp;nbsp;)
   s = s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
   s = s.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "");
   s = s.replace(/\s+/g, " ").trim();

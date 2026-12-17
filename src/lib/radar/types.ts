@@ -27,7 +27,7 @@ export type Verification =
 /** Precisión de la ubicación. Todo lo que no sea "exacta" se muestra como aproximado. */
 export type Precision = "exacta" | "ciudad" | "estado" | "pais";
 
-export type OriginId = "usgs" | "gdacs" | "eonet" | "gdelt" | "argus";
+export type OriginId = "usgs" | "gdacs" | "eonet" | "gdelt" | "onu" | "f24" | "argus";
 
 export interface RadarSourceRef {
   name: string;

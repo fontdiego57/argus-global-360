@@ -23,3 +23,11 @@ Estado en vivo: panel izquierdo de /radar → "Ver estado de fuentes" (último �
 | Conflict Radar 360 | conflictradar360.com | — | Conflictos | Sin API, RSS ni términos públicos localizables | — | — | — | No integrable; acceso directo manual + propuesta de colaboración |
 
 Nota: el contenedor de desarrollo no puede consultar estas fuentes directamente (red restringida); los conectores se probaron con datos de ejemplo con la estructura documentada y se validarán en la versión de prueba de Netlify.
+
+## Agregadas en v1.1
+| Fuente | Acceso | Uso | Frecuencia |
+|---|---|---|---|
+| Noticias ONU — Paz y seguridad | RSS público https://news.un.org/feed/subscribe/es/news/topic/peace-and-security/feed/rss.xml | Titular, resumen breve del feed y enlace | 60 min |
+| France 24 en español | RSS público https://www.france24.com/es/rss | Solo titulares de conflictos/geopolítica/defensa/marítimo con enlace | 30 min |
+| Natural Earth (admin 0, 1:110m) | Dominio público | Polígonos de países, población y PIB estimados | Estático |
+| Capas editoriales (zonas, bases, puertos, rutas) | Elaboración propia con fuentes abiertas (CFR Global Conflict Tracker, Crisis Group, Noticias ONU) | Contexto; ubicaciones aproximadas | Revisión mensual |

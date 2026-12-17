@@ -543,3 +543,40 @@
     white-space: normal;
   }
 }
+
+/* Capas de referencia */
+.layer_zonas {
+  background: rgba(239, 68, 68, 0.25);
+  border: 1px dashed #ef4444;
+}
+.layer_bases {
+  background: #e5e7eb;
+  border: 2px solid #475569;
+}
+.layer_estrechos {
+  background: #a78bfa;
+}
+.layer_puertos {
+  background: #22d3ee;
+}
+.layer_rutas,
+.layer_petroleo {
+  height: 3px !important;
+  border-radius: 2px !important;
+  background: #38bdf8;
+}
+.layer_petroleo {
+  background: #f59e0b;
+}
+.sources .linkBtn {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #93c5fd;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.sources .linkBtn:hover {
+  text-decoration: underline;
+}

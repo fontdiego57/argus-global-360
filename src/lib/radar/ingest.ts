@@ -62,7 +62,7 @@ export async function runIngest(opts: { force?: boolean } = {}): Promise<IngestR
       st.lastAttempt = new Date(t0).toISOString();
       if (r.status === "fulfilled") {
         // Fuentes que entregan la lista vigente completa: lo que dejó de aparecer dentro de su ventana se retira.
-        if (s.id !== "gdelt" && r.value.length) {
+        if (s.id !== "gdelt" && s.id !== "onu" && s.id !== "f24" && r.value.length) {
           const fresh = new Set(r.value.map((e) => e.id));
           const from = Math.min(...r.value.map((e) => Date.parse(e.occurredAt)));
           for (const [id, e] of raw) if (e.origin === s.id && !fresh.has(id) && Date.parse(e.occurredAt) >= from) raw.delete(id);
@@ -118,7 +118,7 @@ export async function runIngest(opts: { force?: boolean } = {}): Promise<IngestR
 /** Fusiona duplicados y agrupa notas sobre un mismo acontecimiento. */
 export function buildView(rawList: DraftEvent[], t0 = now()): RadarEvent[] {
   const hazards = rawList.filter((e) => e.origin === "usgs" || e.origin === "gdacs" || e.origin === "eonet");
-  const news = rawList.filter((e) => e.origin === "gdelt" || e.origin === "argus");
+  const news = rawList.filter((e) => !(e.origin === "usgs" || e.origin === "gdacs" || e.origin === "eonet"));
 
   // 1) Desastres: un sismo GDACS naranja/rojo cerca de uno de USGS es el mismo evento.
   const merged: DraftEvent[] = [];

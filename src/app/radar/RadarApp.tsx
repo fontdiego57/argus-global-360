@@ -1,12 +1,16 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { Map as MLMap, GeoJSONSource, MapMouseEvent } from "maplibre-gl";
+import type { Map as MLMap, GeoJSONSource, MapMouseEvent, FilterSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import s from "./radar.module.css";
 import { CATEGORIES, SEVERITIES, VERIFICATIONS, categoryById, relevanceLabel, severityById, verificationById } from "@/lib/radar/categories";
 import { MX_STATES_LIGHT } from "@/lib/radar/mxStates";
 import type { CategoryId, OriginId, RadarEvent, RadarSnapshot, Severity, Verification } from "@/lib/radar/types";
+import { CONFLICT_REFS, CONFLICT_ZONES, CONFLICTS_REVIEWED_AT, INTENSITY_COLORS, circlePolygon, type ConflictZone } from "@/lib/radar/layers/conflicts";
+import { BASES, CHOKEPOINTS, PORTS, type StrategicPlace } from "@/lib/radar/layers/strategic";
+import { SEA_ROUTES } from "@/lib/radar/layers/routes";
+import { haversineKm } from "@/lib/radar/text";
 
 type RangeId = "1h" | "6h" | "12h" | "24h" | "48h" | "7d" | "30d" | "custom";
 const RANGES: { id: RangeId; label: string; hours: number }[] = [
@@ -24,7 +28,31 @@ const ORIGINS: { id: OriginId; label: string }[] = [
   { id: "gdacs", label: "GDACS (alertas)" },
   { id: "eonet", label: "NASA EONET" },
   { id: "gdelt", label: "Medios vía GDELT" },
+  { id: "onu", label: "Noticias ONU" },
+  { id: "f24", label: "France 24" },
 ];
+type LayerId = "zonas" | "bases" | "estrechos" | "puertos" | "rutas";
+const LAYERS: { id: LayerId; label: string; help: string }[] = [
+  { id: "zonas", label: "Zonas de conflicto", help: "Áreas aproximadas de conflictos activos (no son líneas de frente)" },
+  { id: "bases", label: "Bases militares", help: "Bases conocidas por información pública; no muestra despliegues en tiempo real" },
+  { id: "estrechos", label: "Estrechos y canales", help: "Pasos marítimos estratégicos" },
+  { id: "puertos", label: "Puertos principales", help: "Grandes puertos de contenedores y petróleo" },
+  { id: "rutas", label: "Rutas marítimas", help: "Trazado aproximado de rutas comerciales y petroleras" },
+];
+const PLACES: StrategicPlace[] = [...CHOKEPOINTS, ...BASES, ...PORTS];
+const PLACE_LABEL: Record<StrategicPlace["kind"], string> = { estrecho: "Estrecho o canal", base: "Base militar", puerto: "Puerto" };
+const CONFLICT_CATS: CategoryId[] = ["conflictos", "geopolitica", "defensa", "maritimo"];
+interface CountryProps { iso: string; name: string; capital?: string; pop?: number; popYear?: number; gdp?: number; gdpYear?: number; continent?: string; subregion?: string }
+type Info = { kind: "zone"; zone: ConflictZone } | { kind: "place"; place: StrategicPlace } | { kind: "country"; country: CountryProps };
+function flag(iso: string) {
+  return /^[A-Z]{2}$/.test(iso) ? String.fromCodePoint(...[...iso].map((c) => 0x1f1a5 + c.charCodeAt(0))) : "";
+}
+function fmtNum(n: number) {
+  return new Intl.NumberFormat("es-MX").format(Math.round(n));
+}
+function fmtGdp(md: number) {
+  return md >= 1_000_000 ? `${(md / 1_000_000).toLocaleString("es-MX", { maximumFractionDigits: 1 })} billones de dólares` : `${fmtNum(md / 1000)} mil millones de dólares`;
+}
 const CLOCKS = [
   { label: "CDMX", tz: "America/Mexico_City" },
   { label: "Washington", tz: "America/New_York" },
@@ -46,6 +74,7 @@ interface Prefs {
   heat: boolean;
   left: boolean;
   right: boolean;
+  layers: LayerId[];
 }
 const DEFAULT_PREFS: Prefs = {
   cats: CATEGORIES.map((c) => c.id),
@@ -58,6 +87,7 @@ const DEFAULT_PREFS: Prefs = {
   heat: false,
   left: true,
   right: true,
+  layers: ["zonas", "bases", "estrechos", "rutas"],
 };
 
 function apiRange(r: RangeId, customFrom?: string): "24h" | "7d" | "30d" {
@@ -99,7 +129,16 @@ export default function RadarApp() {
   const [query, setQuery] = useState("");
   const [onlyMx, setOnlyMx] = useState(false);
   const [mxState, setMxState] = useState("");
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedId, setSelectedIdRaw] = useState<string | null>(null);
+  const [info, setInfoRaw] = useState<Info | null>(null);
+  const setSelectedId = useCallback((id: string | null) => {
+    setSelectedIdRaw(id);
+    if (id) setInfoRaw(null);
+  }, []);
+  const setInfo = useCallback((x: Info | null) => {
+    setInfoRaw(x);
+    if (x) setSelectedIdRaw(null);
+  }, []);
   const [hideAll, setHideAll] = useState(false);
   const [now, setNow] = useState(() => Date.now());
   const [customFrom, setCustomFrom] = useState("");
@@ -126,7 +165,7 @@ export default function RadarApp() {
   }, [prefs, prefsLoaded]);
 
   const update = useCallback(<K extends keyof Prefs>(k: K, v: Prefs[K]) => setPrefs((p) => ({ ...p, [k]: v })), []);
-  const toggleIn = useCallback(<T extends string>(k: "cats" | "sevs" | "verifs" | "origins", v: T) => {
+  const toggleIn = useCallback(<T extends string>(k: "cats" | "sevs" | "verifs" | "origins" | "layers", v: T) => {
     setPrefs((p) => {
       const list = p[k] as string[];
       return { ...p, [k]: list.includes(v) ? list.filter((x) => x !== v) : [...list, v] };
@@ -211,6 +250,70 @@ export default function RadarApp() {
           try {
             if (prefs.globe && !prefs.lowPower) map.setProjection({ type: "globe" });
           } catch {}
+          // Capas de referencia (debajo de los acontecimientos).
+          map.addSource("countries", { type: "geojson", data: "/radar/countries.geojson" });
+          map.addLayer({ id: "countries-hit", type: "fill", source: "countries", paint: { "fill-color": "#000000", "fill-opacity": 0.01 } });
+          map.addLayer({ id: "country-selected", type: "line", source: "countries", filter: ["==", ["get", "name"], ""], paint: { "line-color": "#60a5fa", "line-width": 2 } });
+          map.addSource("zones", {
+            type: "geojson",
+            data: {
+              type: "FeatureCollection",
+              features: CONFLICT_ZONES.map((z) => ({
+                type: "Feature" as const,
+                geometry: { type: "Polygon" as const, coordinates: [circlePolygon(z.lat, z.lon, z.radiusKm)] },
+                properties: { id: z.id, color: INTENSITY_COLORS[z.intensity], r: z.radiusKm },
+              })),
+            },
+          });
+          map.addSource("zone-labels", {
+            type: "geojson",
+            data: { type: "FeatureCollection", features: CONFLICT_ZONES.map((z) => ({ type: "Feature" as const, geometry: { type: "Point" as const, coordinates: [z.lon, z.lat] }, properties: { id: z.id, name: z.name } })) },
+          });
+          map.addLayer({ id: "zones-fill", type: "fill", source: "zones", paint: { "fill-color": ["get", "color"], "fill-opacity": 0.16 } });
+          map.addLayer({ id: "zones-line", type: "line", source: "zones", paint: { "line-color": ["get", "color"], "line-width": 1.2, "line-opacity": 0.75, "line-dasharray": [2, 2] } });
+          map.addLayer({
+            id: "zones-label",
+            type: "symbol",
+            source: "zone-labels",
+            minzoom: 2.5,
+            layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 11, "text-max-width": 9 },
+            paint: { "text-color": "#fecaca", "text-halo-color": "#0b1220", "text-halo-width": 1.2 },
+          });
+          map.addSource("routes", {
+            type: "geojson",
+            data: { type: "FeatureCollection", features: SEA_ROUTES.map((r) => ({ type: "Feature" as const, geometry: { type: "LineString" as const, coordinates: r.coords }, properties: { id: r.id, kind: r.kind } })) },
+          });
+          map.addLayer({
+            id: "routes",
+            type: "line",
+            source: "routes",
+            layout: { "line-join": "round", "line-cap": "round" },
+            paint: { "line-color": ["match", ["get", "kind"], "petroleo", "#f59e0b", "#38bdf8"], "line-width": 1.6, "line-opacity": 0.55 },
+          });
+          map.addSource("places", {
+            type: "geojson",
+            data: { type: "FeatureCollection", features: PLACES.map((p) => ({ type: "Feature" as const, geometry: { type: "Point" as const, coordinates: [p.lon, p.lat] }, properties: { id: p.id, kind: p.kind, name: p.name } })) },
+          });
+          map.addLayer({
+            id: "places",
+            type: "circle",
+            source: "places",
+            paint: {
+              "circle-color": ["match", ["get", "kind"], "estrecho", "#a78bfa", "base", "#e5e7eb", "#22d3ee"],
+              "circle-radius": ["match", ["get", "kind"], "estrecho", 5, "base", 4, 3.5],
+              "circle-stroke-color": ["match", ["get", "kind"], "base", "#475569", "#0b1220"],
+              "circle-stroke-width": ["match", ["get", "kind"], "base", 2, 1],
+              "circle-opacity": 0.9,
+            },
+          });
+          map.addLayer({
+            id: "places-label",
+            type: "symbol",
+            source: "places",
+            minzoom: 3.5,
+            layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 10, "text-offset": [0, 1.1], "text-anchor": "top", "text-max-width": 8 },
+            paint: { "text-color": "#cbd5e1", "text-halo-color": "#0b1220", "text-halo-width": 1 },
+          });
           map.addSource("events", { type: "geojson", data: { type: "FeatureCollection", features: [] }, cluster: true, clusterRadius: 42, clusterMaxZoom: 7 });
           map.addSource("events-heat", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
           map.addLayer({
@@ -276,7 +379,28 @@ export default function RadarApp() {
             const zoom = await src.getClusterExpansionZoom(f.properties.cluster_id as number);
             map.easeTo({ center: (f.geometry as { coordinates: [number, number] }).coordinates, zoom });
           });
-          for (const l of ["points", "clusters"]) {
+          // Clic fuera de los acontecimientos: lugar, zona o país (en ese orden).
+          map.on("click", (ev: MapMouseEvent) => {
+            const has = (id: string) => !!map.getLayer(id) && map.getLayoutProperty(id, "visibility") !== "none";
+            const layers = ["points", "clusters", "places", "zones-fill", "countries-hit"].filter(has);
+            const feats = map.queryRenderedFeatures(ev.point, { layers });
+            if (!feats.length) return;
+            const by = (l: string) => feats.filter((f) => f.layer.id === l);
+            if (by("points").length || by("clusters").length) return;
+            const place = by("places")[0];
+            if (place) {
+              const p = PLACES.find((x) => x.id === place.properties?.id);
+              if (p) return setInfo({ kind: "place", place: p });
+            }
+            const zones = by("zones-fill").sort((a, b) => Number(a.properties?.r) - Number(b.properties?.r));
+            if (zones[0]) {
+              const z = CONFLICT_ZONES.find((x) => x.id === zones[0].properties?.id);
+              if (z) return setInfo({ kind: "zone", zone: z });
+            }
+            const c = by("countries-hit")[0];
+            if (c?.properties) setInfo({ kind: "country", country: c.properties as CountryProps });
+          });
+          for (const l of ["points", "clusters", "places", "zones-fill"]) {
             map.on("mouseenter", l, () => (map.getCanvas().style.cursor = "pointer"));
             map.on("mouseleave", l, () => (map.getCanvas().style.cursor = ""));
           }
@@ -314,6 +438,47 @@ export default function RadarApp() {
       map.setProjection({ type: prefs.globe && !prefs.lowPower ? "globe" : "mercator" });
     } catch {}
   }, [prefs.heat, prefs.globe, prefs.lowPower, mapReady]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+    const vis = (on: boolean) => (on ? "visible" : "none");
+    const L = prefs.layers;
+    for (const id of ["zones-fill", "zones-line", "zones-label"]) map.setLayoutProperty(id, "visibility", vis(L.includes("zonas")));
+    map.setLayoutProperty("routes", "visibility", vis(L.includes("rutas")));
+    const kinds = [L.includes("estrechos") && "estrecho", L.includes("bases") && "base", L.includes("puertos") && "puerto"].filter(Boolean) as string[];
+    const f = ["in", ["get", "kind"], ["literal", kinds]] as unknown as FilterSpecification;
+    map.setFilter("places", f);
+    map.setFilter("places-label", f);
+  }, [prefs.layers, mapReady]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+    map.setFilter("country-selected", ["==", ["get", "name"], info?.kind === "country" ? info.country.name : ""]);
+  }, [info, mapReady]);
+
+  // Noticias relacionadas para las fichas de zona, país y lugar (todo el periodo cargado).
+  const related = useMemo(() => {
+    if (!snap || !info) return [] as RadarEvent[];
+    const evs = snap.events;
+    let out: RadarEvent[];
+    if (info.kind === "zone") {
+      const z = info.zone;
+      out = evs.filter(
+        (e) =>
+          (haversineKm(e.lat, e.lon, z.lat, z.lon) <= z.radiusKm * 1.15 && e.category !== "economia") ||
+          (!!e.countryIso && z.countries.includes(e.countryIso) && CONFLICT_CATS.includes(e.category)),
+      );
+    } else if (info.kind === "country") {
+      const c = info.country;
+      out = evs.filter((e) => (c.iso ? e.countryIso === c.iso : e.country === c.name));
+    } else {
+      const p = info.place;
+      out = evs.filter((e) => haversineKm(e.lat, e.lon, p.lat, p.lon) <= (p.kind === "estrecho" ? 350 : 150));
+    }
+    return out.sort((a, b) => Date.parse(b.occurredAt) - Date.parse(a.occurredAt));
+  }, [snap, info]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -500,6 +665,17 @@ export default function RadarApp() {
             </div>
           </section>
           <section>
+            <h3>Capas del mapa</h3>
+            {LAYERS.map((l) => (
+              <label key={l.id} className={s.check} title={l.help}>
+                <input type="checkbox" checked={prefs.layers.includes(l.id)} onChange={() => toggleIn("layers", l.id)} />
+                <i className={s[`layer_${l.id}`]} />
+                {l.label}
+              </label>
+            ))}
+            <p className={s.help}>Toca una zona, una base, un puerto o cualquier país para ver su ficha.</p>
+          </section>
+          <section>
             <h3>México</h3>
             <label className={s.check}>
               <input type="checkbox" checked={onlyMx} onChange={() => setOnlyMx(!onlyMx)} /> Solo México
@@ -567,6 +743,11 @@ export default function RadarApp() {
               <li><i style={{ background: categoryById.energia.color }} /> Energía y metales (informativo)</li>
               <li><i className={s.approxDot} /> Borde claro: ubicación aproximada</li>
               <li><i className={s.clusterDot} /> Grupo de acontecimientos cercanos</li>
+              <li><i className={s.layer_zonas} /> Zona de conflicto (rojo: alta, naranja: media, amarillo: baja intensidad)</li>
+              <li><i className={s.layer_bases} /> Base militar</li>
+              <li><i className={s.layer_estrechos} /> Estrecho o canal estratégico</li>
+              <li><i className={s.layer_puertos} /> Puerto principal</li>
+              <li><i className={s.layer_rutas} /> Ruta de contenedores · <i className={s.layer_petroleo} /> ruta petrolera</li>
             </ul>
             <p className={s.help}>
               Tamaño del punto: índice de relevancia editorial (orientativo, no es una medición científica). Fronteras y nombres según OpenStreetMap; no implican posición de Argus sobre territorios en disputa.
@@ -647,6 +828,111 @@ export default function RadarApp() {
           </div>
         </article>
       )}
+      {!selected && info && (
+        <article className={s.card} aria-label="Ficha">
+          <button className={s.cardClose} onClick={() => setInfo(null)} aria-label="Cerrar ficha">Cerrar</button>
+          {info.kind === "zone" && (
+            <>
+              <div className={s.badges}>
+                <span style={{ borderColor: INTENSITY_COLORS[info.zone.intensity] }}>Zona de conflicto · intensidad {info.zone.intensity}</span>
+                <span>{info.zone.region}</span>
+              </div>
+              <h2>{info.zone.name}</h2>
+              <dl className={s.facts}>
+                <dt>Partes</dt>
+                <dd>{info.zone.parties}</dd>
+                <dt>Desde</dt>
+                <dd>{info.zone.since}</dd>
+                <dt>Situación general</dt>
+                <dd>{info.zone.status}</dd>
+              </dl>
+              <p className={s.help}>
+                Ficha de contexto revisada el {new Date(CONFLICTS_REVIEWED_AT + "T12:00:00Z").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" })} con fuentes abiertas. El área es aproximada y no representa líneas de frente. Lo más reciente está en las noticias de abajo.
+              </p>
+            </>
+          )}
+          {info.kind === "country" && (
+            <>
+              <div className={s.badges}>
+                <span>País</span>
+                {info.country.continent && <span>{info.country.continent}</span>}
+                {CONFLICT_ZONES.filter((z) => z.countries.includes(info.country.iso)).map((z) => (
+                  <span key={z.id} style={{ borderColor: INTENSITY_COLORS[z.intensity] }}>{z.name}</span>
+                ))}
+              </div>
+              <h2>{flag(info.country.iso)} {info.country.name}</h2>
+              <dl className={s.facts}>
+                {info.country.capital && (<><dt>Capital</dt><dd>{info.country.capital}</dd></>)}
+                {!!info.country.pop && (<><dt>Población estimada</dt><dd>{fmtNum(info.country.pop)} habitantes ({info.country.popYear})</dd></>)}
+                {!!info.country.gdp && (<><dt>Producto interno bruto</dt><dd>{fmtGdp(info.country.gdp)} ({info.country.gdpYear})</dd></>)}
+                <dt>Actividad en el Radar</dt>
+                <dd>
+                  {related.length === 0 ? "Sin acontecimientos registrados en el periodo" : `${related.length} acontecimiento${related.length === 1 ? "" : "s"} · actividad ${related.length >= 10 ? "alta" : related.length >= 4 ? "media" : "baja"}`}
+                  {related.length > 0 && (
+                    <em className={s.approx}>
+                      {" "}· {Object.entries(related.reduce<Record<string, number>>((a, e) => ((a[e.category] = (a[e.category] ?? 0) + 1), a), {}))
+                        .sort((a, b) => b[1] - a[1])
+                        .slice(0, 3)
+                        .map(([c, n]) => `${categoryById[c as CategoryId].label} ${n}`)
+                        .join(", ")}
+                    </em>
+                  )}
+                </dd>
+              </dl>
+              <p className={s.help}>
+                Datos básicos: Natural Earth (población y PIB del año indicado). La actividad cuenta los acontecimientos que el Radar registró en el periodo cargado; no es un índice de riesgo.
+              </p>
+            </>
+          )}
+          {info.kind === "place" && (
+            <>
+              <div className={s.badges}>
+                <span>{PLACE_LABEL[info.place.kind]}</span>
+                {info.place.who && <span>{info.place.who}</span>}
+              </div>
+              <h2>{info.place.name}</h2>
+              <p className={s.summary}>{info.place.note}</p>
+              <p className={s.help}>Ubicación aproximada según información pública. Capa de referencia; no muestra movimientos en tiempo real.</p>
+            </>
+          )}
+          <h3>
+            {info.kind === "zone" ? "Últimas noticias en la zona" : info.kind === "country" ? "Últimos acontecimientos" : "Noticias cercanas"} ({related.length})
+          </h3>
+          {related.length === 0 ? (
+            <p className={s.help}>No hay acontecimientos registrados en el periodo cargado. Prueba con un periodo más largo (7 o 30 días).</p>
+          ) : (
+            <ul className={s.sources}>
+              {related.slice(0, 8).map((e) => (
+                <li key={e.id}>
+                  <button className={s.linkBtn} onClick={() => setSelectedId(e.id)}>{e.title}</button> <small>{ago(e.occurredAt, now)}</small>
+                </li>
+              ))}
+            </ul>
+          )}
+          {info.kind === "zone" && (
+            <>
+              <h3>Para saber más</h3>
+              <ul className={s.sources}>
+                {CONFLICT_REFS.map((r) => (
+                  <li key={r.url}><a href={r.url} target="_blank" rel="noopener noreferrer">{r.name}</a></li>
+                ))}
+              </ul>
+            </>
+          )}
+          <div className={s.cardActions}>
+            <button
+              onClick={() => {
+                const map = mapRef.current;
+                const c = info.kind === "zone" ? info.zone : info.kind === "place" ? info.place : null;
+                if (map && c) map.flyTo({ center: [c.lon, c.lat], zoom: info.kind === "zone" ? Math.max(3, 7 - Math.log2(info.zone.radiusKm / 50)) : 6 });
+                if (info.kind === "country") { setQuery(info.country.name); setMobilePanel("right"); }
+              }}
+            >
+              {info.kind === "country" ? "Ver en la lista" : "Acercar en el mapa"}
+            </button>
+          </div>
+        </article>
+      )}
       {!selected && selectedId && snap && <div className={s.toast}>El acontecimiento compartido ya no está disponible en el periodo actual.</div>}
 
       {!hideAll && (
@@ -686,7 +972,7 @@ export default function RadarApp() {
             })}
           </div>
           <p className={s.attrib}>
-            Datos: USGS, GDACS, NASA EONET, GDELT y notas de Argus. Mapa: OpenFreeMap, OpenMapTiles, OpenStreetMap. La información automática puede contener errores; las notas de Argus pasan por revisión editorial.
+            Datos: USGS, GDACS, NASA EONET, GDELT, Noticias ONU, France 24 y notas de Argus. Países: Natural Earth. Capas de zonas, bases, puertos y rutas: elaboración de Argus con fuentes abiertas, ubicaciones aproximadas. Mapa: OpenFreeMap, OpenMapTiles, OpenStreetMap. La información automática puede contener errores; las notas de Argus pasan por revisión editorial.
           </p>
         </footer>
       )}
