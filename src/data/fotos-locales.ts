@@ -13,6 +13,7 @@ export const FOTOS_LOCALES = new Set<string>([
   "2026-revision-t-mec-sin-extension-revisiones-anuales",
   "analisis-semana-bancos-centrales-fed-banxico-boj",
   "ataque-drones-kiev-embajada-alemana-opera-nacional",
+  "banco-australia-vende-36-toneladas-oro",
   "bce-sube-tasas-275-tercera-alza-2026-boe-pausa",
   "bitcoin-cae-debajo-44-mil-dolares-fortaleza-dolar",
   "china-superavit-comercial-record-noviembre-2026",
@@ -28,11 +29,16 @@ export const FOTOS_LOCALES = new Set<string>([
   "mexico-brasil-canada-alianza-g20-doral",
   "oms-ebola-rdc-podria-empeorar-diciembre",
   "petroleo-ataques-buques-golfo-minimos-cuatro-meses",
+  "petroleo-rebota-ataques-buques-ormuz-basora",
   "ppi-noviembre-subyacente-caliente-fed-alza",
   "reforma-seguros-gastos-medicos-aprobada-congreso",
   "remesas-octubre-2026-superan-6-mil-millones",
+  "rusia-ucrania-mayor-canje-prisioneros-guerra-bielorrusia",
   "schumer-se-retira-ocasio-cortez-senado-2028",
   "sheinbaum-comida-chatarra-universidades-unam-itam",
+  "sheinbaum-pide-austeridad-ministros-scjn-tarjetas-alimentos",
+  "sheinbaum-relevo-jonathan-heath-banxico-candidatas-candidatos",
   "trenes-pasajeros-avance-mexico-queretaro-43-queretaro-irapuato-33",
-  "trump-amenaza-vetar-ndaa-limites-iran"
+  "trump-amenaza-vetar-ndaa-limites-iran",
+  "wall-street-nasdaq-sube-3-por-ciento-chips-micron"
 ]);
