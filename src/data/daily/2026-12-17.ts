@@ -254,6 +254,171 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Mercados",
   },
+  {
+    at: "2026-12-17T19:54:00Z", slug: "sheinbaum-pide-austeridad-ministros-scjn-tarjetas-alimentos", kind: "noticia",
+    title: "Sheinbaum pide a los ministros de la Corte \"comportarse con austeridad\" y cuestiona tarjetas de apoyo para alimentos",
+    subtitle: "La presidenta respondió en la mañanera a reportes de que en la nueva Suprema Corte se planteó recuperar apoyos para gastos de alimentación con recursos públicos.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Sheinbaum", "SCJN", "Suprema Corte", "austeridad", "reforma judicial"],
+    summary: [
+      "Claudia Sheinbaum pidió a los ministros de la Suprema Corte conducirse con austeridad y no regresar a privilegios de la Corte anterior.",
+      "Cuestionó el uso de tarjetas de apoyo pagadas con recursos públicos para cubrir alimentos.",
+      "Pidió a los ministros \"no traicionar\" la reforma judicial que les dio origen.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum pidió este jueves 17 de diciembre a los ministros de la Suprema Corte de Justicia de la Nación (SCJN) que se conduzcan con austeridad, durante su conferencia matutina en Palacio Nacional, según Excélsior, El Financiero y El Heraldo de México.
+
+[HECHO] La mandataria respondió a reportes sobre la intención de asignar a los ministros tarjetas de apoyo para gastos de alimentación con cargo al presupuesto de la Corte, de acuerdo con El Financiero y Excélsior.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] Dijo que los ministros "tienen que comportarse con austeridad" y que "ganan muy bien", según SinEmbargo y El Heraldo de México. También afirmó que no es correcto que se usen recursos públicos para ese tipo de gastos, de acuerdo con El Financiero y Excélsior.
+
+[HECHO] Sheinbaum también pidió a los integrantes de la nueva Corte no traicionar la reforma judicial, informaron Milenio y MVS Noticias.
+
+## El contexto
+
+[HECHO] La actual integración de la SCJN surgió de la reforma judicial de 2024, que llevó a la elección por voto popular de ministros, magistrados y jueces. Uno de los argumentos del oficialismo para esa reforma fueron los salarios y las prestaciones de la Corte anterior.
+
+[EN DESARROLLO] Los reportes difieren sobre el monto de los apoyos planteados y sobre si la propuesta fue aprobada o rechazada al interior de la Corte, por lo que Argus Global 360 no da una cifra ni un resultado.
+
+[ANÁLISIS] El mensaje marca una línea pública de la presidenta frente a una Corte que, por su origen, es percibida como cercana al oficialismo. Que el reclamo venga de Palacio Nacional muestra que el gobierno quiere evitar que el tema de los privilegios judiciales —bandera de la reforma— se vuelva en su contra.`,
+    context: "La reforma judicial de 2024 cambió la forma de elegir a los ministros de la Suprema Corte; los nuevos integrantes asumieron en 2025.",
+    whyItMatters: "Las prestaciones de la Corte fueron uno de los argumentos centrales de la reforma judicial; su regreso pondría en duda uno de sus objetivos.",
+    consequences: "La Corte podría verse presionada a aclarar públicamente qué apoyos recibirán sus integrantes en 2027.",
+    mexicoImpact: "El presupuesto del Poder Judicial se financia con recursos públicos; las decisiones sobre prestaciones inciden en el gasto federal.",
+    mapEvent: { lat: 19.4326, lng: -99.1332, kind: "evento", label: "Suprema Corte de Justicia de la Nación" },
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional, sede de la conferencia matutina. Foto de archivo."),
+    sources: [
+      src("Excélsior — Sheinbaum pide austeridad a ministros de la SCJN ante intento de recuperar gastos de representación", "https://www.excelsior.com.mx/nacional/sheinbaum-pide-austeridad-ministros-scjn-gastos-representacion-pensiones"),
+      src("El Financiero — 'No es correcto que se usen recursos públicos': Sheinbaum cuestiona tarjetas de apoyo para ministros", "https://www.elfinanciero.com.mx/nacional/2026/12/17/no-es-correcto-que-se-usen-recursos-publicos-sheinbaum-cuestiona-tarjetas-de-apoyo-para-ministros/"),
+      src("El Heraldo de México — Sheinbaum llama a ministros de la Corte a no restituir privilegios", "https://heraldodemexico.com.mx/nacional/2026/12/17/sheinbaum-llama-a-ministros-de-la-corte-a-no-restituir-privilegios-tienen-que-comportarse-con-austeridad-2933786.html"),
+      src("SinEmbargo — Sheinbaum pide a los ministros \"comportarse con austeridad\"; \"ganan muy bien\"", "https://www.sinembargo.mx/4922435/sheinbaum-pide-a-los-ministros-comportarse-con-austeridad-ganan-muy-bien-afirma/"),
+      src("Milenio — Sheinbaum llama a ministros a no traicionar reforma judicial", "https://www.milenio.com/politica/sheinbaum-pide-ministros-no-traicionar-reforma-judicial"),
+      src("MVS Noticias — Pide Sheinbaum a ministros austeridad y no traicionar al pueblo", "https://mvsnoticias.com/nacional/2026/12/17/pide-sheinbaum-a-ministros-austeridad-y-no-traicionar-al-pueblo-757232.html"),
+    ],
+    authorName: DESK, authorRole: "Política",
+  },
+  {
+    at: "2026-12-17T19:55:00Z", slug: "sheinbaum-relevo-jonathan-heath-banxico-candidatas-candidatos", kind: "noticia",
+    title: "Sheinbaum aún no define quién relevará a Jonathan Heath en Banxico: \"tengo candidatas y candidatos\"",
+    subtitle: "El periodo del subgobernador termina el 31 de diciembre; la propuesta de la presidenta debe pasar por el Senado y podría llegar hasta 2027.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["Banxico", "Jonathan Heath", "Sheinbaum", "Junta de Gobierno"],
+    summary: [
+      "La presidenta dijo que analiza perfiles para sustituir al subgobernador Jonathan Heath, cuyo periodo concluye el 31 de diciembre.",
+      "No dio fecha para enviar su propuesta; varios medios apuntan a que la designación quedaría para 2027.",
+      "El mismo día, Heath fue el único integrante de la Junta que votó por subir la tasa de interés.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum afirmó este jueves 17 de diciembre que todavía no decide quién sustituirá a Jonathan Heath en la Junta de Gobierno del Banco de México (Banxico), según Infobae, El CEO y El Cronista.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] "En eso estoy, tengo candidatas y candidatos", dijo en su conferencia matutina, de acuerdo con 24 Horas e Imagen del Golfo. No precisó una fecha para presentar su propuesta.
+
+[HECHO] MVS Noticias y El CEO reportaron que el nombramiento podría quedar para 2027, después de que concluya el periodo de Heath el 31 de diciembre.
+
+## Quién es Heath y por qué se va
+
+[HECHO] Jonathan Heath forma parte de la Junta de Gobierno de Banxico desde 2019 y su periodo concluye el 31 de diciembre de 2026, según El CEO y El Cronista.
+
+[HECHO] Horas después de las declaraciones de la presidenta, Heath fue el único de los cinco integrantes de la Junta que votó por subir la tasa de interés a 6.50%; la mayoría la dejó en 6.25%, según Excélsior y Bloomberg Línea.
+
+## Cómo se designa
+
+[HECHO] Los subgobernadores de Banxico son propuestos por el Ejecutivo federal y ratificados por el Senado (o por la Comisión Permanente durante los recesos), conforme a la Ley del Banco de México.
+
+[ANÁLISIS] Heath ha sido la voz más restrictiva de la Junta en los últimos años: votó en contra de varios recortes y ahora a favor de un alza. Su sustituto definirá en buena medida el tono de las decisiones de 2027. Un perfil más afín a bajar tasas reforzaría la mayoría actual; uno más cauto mantendría el contrapeso que Heath representó.`,
+    context: "La Junta de Gobierno de Banxico tiene cinco integrantes: la gobernadora y cuatro subgobernadores, con periodos escalonados de ocho años.",
+    whyItMatters: "La Junta de Gobierno decide la tasa de interés que determina el costo del crédito y el rendimiento del ahorro en México.",
+    consequences: "Si la designación se retrasa, la Junta podría operar con cuatro integrantes al inicio de 2027.",
+    mexicoImpact: "La composición de la Junta influye en la trayectoria de tasas de 2027, que afecta créditos, hipotecas y Cetes.",
+    heroImage: photo("banxico", "Edificio del Banco de México en la Ciudad de México. Foto de archivo."),
+    sources: [
+      src("Infobae — Sheinbaum alista propuesta para nombrar nuevo subgobernador del Banco de México", "https://www.infobae.com/mexico/2026/12/17/sheinbaum-alista-propuesta-para-nombrar-nuevo-subgobernador-del-banco-de-mexico-ante-la-salida-de-jonathan-heath/"),
+      src("El CEO — Sheinbaum aún no define quién sustituirá a Jonathan Heath en Banxico", "https://elceo.com/economia/claudia-sheinbaum-no-ha-decidido-sustituto-jonathan-heath-banxico/"),
+      src("El Cronista — Sheinbaum todavía no definió quién reemplazará a Jonathan Heath", "https://www.cronista.com/mexico/finanzas-economia/claudia-sheinbaum-confeso-que-todavia-no-definio-quien-reemplazara-a-jonathan-heath-en-la-junta-de-gobierno-de-banxico/"),
+      src("24 Horas — Sheinbaum analiza quién sustituirá a Heath: \"Tengo candidatas y candidatos\"", "https://24-horas.mx/mexico/claudia-sheinbaum-analiza-quien-sustituira-a-jonathan-heath-en-banxico-tengo-candidatas-y-candidatos/"),
+      src("Imagen del Golfo — Sheinbaum aún no define relevo de Jonathan Heath en Banxico", "https://imagendelgolfo.mx/nacional/sheinbaum-aun-no-define-relevo-de-jonathan-heath-en-banxico-analiza-candidatas-y-candidatos-20261217-0029.html"),
+      src("MVS Noticias — Sheinbaum deja para 2027 la sucesión de subgobernador en Banxico", "https://mvsnoticias.com/nacional/2026/12/17/sheinbaum-deja-para-2027-la-sucesion-de-subgobernador-en-banxico-757223.html"),
+      src("Excélsior — Banxico mantiene su tasa en 6.25%; Heath votó por subirla", "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla"),
+      src("Bloomberg Línea — Banxico deja la tasa en 6.25%", "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-deja-la-tasa-en-625-en-medio-de-riesgos-al-alza-para-la-inflacion-al-cierre-de-2026/"),
+      src("Banco de México — Ley del Banco de México (texto vigente)", "https://www.banxico.org.mx/marco-normativo/marco-juridico/ley-del-banco-de-mexico/ley-banco-mexico.html", "oficial"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-17T19:56:00Z", eventDate: "2026-12-16T12:00:00Z", slug: "rusia-ucrania-mayor-canje-prisioneros-guerra-bielorrusia", kind: "noticia",
+    title: "Rusia y Ucrania realizan el mayor canje de prisioneros de la guerra; más de 2,000 liberados en dos días",
+    subtitle: "El intercambio, en Bielorrusia y con enviados de EE. UU. como observadores, busca devolver a unos 3,400 prisioneros en total; las fuentes difieren en el saldo final.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania"], countries: ["RUS", "UKR", "BLR", "USA", "ARE"], tags: ["Ucrania", "Rusia", "prisioneros de guerra", "Witkoff", "Kushner"],
+    summary: [
+      "Cada bando entregó 500 prisioneros el 15 de diciembre y 502 el 16, según los reportes de ambos días.",
+      "El canje total anunciado es de unos 3,400 prisioneros, la mitad de cada país; sería el mayor de la guerra.",
+      "Los enviados estadounidenses Steve Witkoff y Jared Kushner supervisaron el intercambio.",
+    ],
+    body: `[HECHO] Rusia y Ucrania llevaron a cabo esta semana el mayor intercambio de prisioneros desde el inicio de la invasión rusa en 2022, según Al Jazeera, PBS NewsHour (AP) y The Washington Times. El canje se realiza en territorio de Bielorrusia.
+
+[HECHO] En la primera jornada, el martes 15 de diciembre, cada bando entregó 500 prisioneros, informaron UPI y Al Jazeera. El miércoles 16 se intercambiaron otros 502 por lado, con lo que la cifra de liberados en dos días superó los 2,000, de acuerdo con AP y El Universal.
+
+[HECHO] El acuerdo completo contempla el regreso de unos 3,400 prisioneros, la mitad de cada país, según Al Jazeera y Euronews. El presidente de EE. UU., Donald Trump, atribuyó el canje a sus llamadas con Vladímir Putin y Volodímir Zelenski, de acuerdo con Al Jazeera y El Universal.
+
+[HECHO] Los enviados estadounidenses Steve Witkoff y Jared Kushner estuvieron presentes y se reunieron con representantes de ambos bandos, según PBS NewsHour (AP) y El Universal. Emiratos Árabes Unidos también participó como mediador.
+
+[EN DESARROLLO] Las fuentes no coinciden en el calendario de las fases restantes ni en el total final: algunas hablan de entregas adicionales antes de fin de año y otras citan cifras distintas por bando. Argus Global 360 no da un saldo único hasta que haya confirmación oficial de ambas partes.
+
+## El contexto
+
+[HECHO] El canje se anunció junto con tres treguas navideñas de 48 horas, mientras las negociaciones de paz siguen estancadas, según Al Jazeera.
+
+[ANÁLISIS] Los intercambios de prisioneros han sido uno de los pocos terrenos de cooperación entre Moscú y Kiev durante la guerra. Su escala actual, junto con las treguas, muestra que la mediación de Washington logra acuerdos humanitarios, pero no ha movido todavía las posiciones de fondo sobre territorio y seguridad.`,
+    context: "Rusia invadió Ucrania en febrero de 2022. Desde entonces, ambos países han hecho decenas de canjes de prisioneros con mediación de terceros, entre ellos Emiratos Árabes Unidos y Turquía.",
+    whyItMatters: "Es el mayor gesto humanitario entre ambos países en casi cinco años de guerra y coincide con un nuevo impulso diplomático de EE. UU.",
+    consequences: "Si se completan las fases restantes y las treguas se respetan, podría abrirse espacio para retomar negociaciones directas en 2027.",
+    mexicoImpact: "El curso de la guerra influye en los precios internacionales de energía y granos, que inciden en la inflación en México.",
+    mapEvent: { lat: 51.5, lng: 30.6, kind: "conflicto", label: "Frontera Bielorrusia–Ucrania, zona del canje" },
+    sources: [
+      src("Al Jazeera — Russia and Ukraine conduct largest prisoner swap of war", "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"),
+      src("PBS NewsHour (AP) — Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch", "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch", "agencia"),
+      src("The Washington Times — The biggest Russia-Ukraine prisoner swap to take place over the next two days", "https://www.washingtontimes.com/news/2026/dec/15/biggest-russia-ukraine-prisoner-swap-take-place-next-two-days/"),
+      src("UPI — First batch of 500 prisoners in Ukraine-Russia exchange come home", "https://www.upi.com/Top_News/World-News/2026/12/15/ukraine-prisoner-swap-russia/3851797360053/"),
+      src("Euronews — Russia-Ukraine prisoner exchange continues with 3,404 releases planned", "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"),
+      src("El Universal — Rusia y Ucrania intercambian más prisioneros; emisarios de Trump supervisan canje", "https://www.eluniversal.com.mx/mundo/rusia-y-ucrania-intercambian-mas-prisioneros-emisarios-de-trump-supervisan-canje-y-se-reunen-con-representantes-de-ambos-bandos/"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-17T19:57:00Z", slug: "wall-street-nasdaq-sube-3-por-ciento-chips-micron", kind: "noticia",
+    title: "Wall Street sube con fuerza a media sesión: el Nasdaq gana más de 3% impulsado por los fabricantes de chips",
+    subtitle: "Las tecnológicas encabezan el rebote del jueves; Micron reporta resultados al cierre. El Dow avanza menos de 1%.",
+    category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "Nasdaq", "S&P 500", "semiconductores", "Micron", "Nvidia"],
+    summary: [
+      "El Nasdaq subía más de 3% a mediodía del jueves 17 de diciembre, con las acciones de semiconductores al frente.",
+      "El Dow Jones avanzaba entre 0.6% y 0.7%, según la hora del reporte.",
+      "Micron presenta su reporte trimestral después del cierre.",
+    ],
+    body: `[HECHO] Las bolsas de Nueva York operaban con fuertes ganancias a media sesión de este jueves 17 de diciembre. El índice Nasdaq Composite subía más de 3%, impulsado por las acciones tecnológicas y de semiconductores, según Yahoo Finance y The Motley Fool.
+
+[HECHO] El Dow Jones Industrial avanzaba entre 0.6% y 0.7%, de acuerdo con los reportes de Yahoo Finance y The Sunday Guardian, tomados en distintos momentos de la sesión.
+
+[HECHO] El S&P 500 también subía con amplitud: la mayoría de sus componentes operaban en terreno positivo, según The Motley Fool. Las cifras exactas de los índices variaban según la hora de cada reporte, por lo que Argus Global 360 no da un nivel único.
+
+## Qué impulsa el alza
+
+[HECHO] Los fabricantes de chips y las grandes tecnológicas encabezaron el avance; Nvidia figuraba entre las acciones con mayor aportación, según The Motley Fool y The Sunday Guardian.
+
+[HECHO] Los inversionistas esperan el reporte trimestral de Micron, que se publica después del cierre de este jueves, de acuerdo con Yahoo Finance y The Motley Fool.
+
+[HECHO] El rebote se suma a la recuperación del miércoles 16, cuando AMD, Micron y Nvidia impulsaron a los índices tras la fuerte caída del martes 15, ligada a un dato de inflación al productor más alto de lo previsto.
+
+[ANÁLISIS] El mercado sigue moviéndose al ritmo de las tecnológicas ligadas a la inteligencia artificial. El reporte de Micron, uno de los principales fabricantes de memorias, servirá como termómetro de la demanda de chips. Las cifras de esta nota son de media sesión; el cierre puede diferir.
+
+${INVEST}`,
+    context: "Wall Street ha tenido una semana volátil, con la Reserva Federal en modo de alzas de tasas y datos de inflación al productor por encima de lo previsto.",
+    whyItMatters: "El ánimo en Wall Street influye en el tipo de cambio y en la Bolsa Mexicana de Valores.",
+    consequences: "Un reporte débil de Micron podría revertir parte del avance en la sesión de mañana.",
+    mexicoImpact: "Las alzas en Nueva York suelen favorecer al peso y a la Bolsa Mexicana, aunque la decisión de Banxico de este jueves también pesa en la jornada local.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no de la sesión descrita."),
+    sources: [
+      src("Yahoo Finance — Stock market today: Nasdaq surges over 3%, Dow and S&P 500 rally as tech stocks gallop higher", "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"),
+      src("The Motley Fool — Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism", "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"),
+      src("The Sunday Guardian — US Stock Market Today: Nasdaq jumps, Dow rises 287 points", "https://sundayguardianlive.com/business/us-stock-market-today-nasdaq-jumps-19-sp-500-climbs-14-dow-jones-rises-287-points-06-as-nvidia-tesla-other-tech-stocks-rally-check-what-investors-should-know-337493/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
 ];
 
 export default day;

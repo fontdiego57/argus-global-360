@@ -175,16 +175,26 @@ El panel de metales de Argus Global 360 aplica esta fórmula con datos en vivo d
 
   // ───────────── ECONOMÍA MÉXICO ─────────────
   {
-    at: "2026-12-17T06:00:00Z", slug: "banxico-decide-tasa-17-diciembre-consenso-pausa", kind: "noticia", featured: true, developing: true,
-    title: "Banxico anuncia hoy su última decisión de tasas de 2026; los analistas esperan una pausa en 6.25%",
-    subtitle: "El anuncio está programado para las 13:00 horas. Un peso por encima de 20 por dólar y la inflación cerca de 4% pesan sobre la decisión.",
+    at: "2026-12-17T06:00:00Z", slug: "banxico-decide-tasa-17-diciembre-consenso-pausa", kind: "noticia", featured: true, developing: false, updatedAt: "2026-12-17T19:53:00Z",
+    title: "Banxico deja su tasa en 6.25% en su última decisión de 2026; Jonathan Heath votó por subirla",
+    subtitle: "La Junta de Gobierno decidió la pausa por cuatro votos contra uno, elevó su pronóstico de inflación para el cierre del año y prevé mantener la tasa por un tiempo prolongado.",
     category: "economia", regions: ["mexico"], countries: ["MEX", "USA"], tags: ["Banxico", "tasas de interés", "peso", "inflación"],
     summary: [
-      "La Junta de Gobierno del Banco de México dará a conocer su decisión este jueves 17 de diciembre a las 13:00 horas.",
-      "La tasa objetivo está en 6.25% desde el recorte de noviembre.",
-      "La mayoría de los analistas encuestados espera que se mantenga sin cambio.",
+      "El Banco de México mantuvo su tasa objetivo en 6.25% este jueves 17 de diciembre, como esperaba la mayoría de los analistas.",
+      "La decisión fue por cuatro votos contra uno: el subgobernador Jonathan Heath votó por subirla a 6.50%.",
+      "Banxico elevó a 4.0% su pronóstico de inflación general para el cuarto trimestre de 2026.",
     ],
-    body: `[HECHO] El Banco de México (Banxico) publicará este jueves 17 de diciembre, a las 13:00 horas del centro del país, su última decisión de política monetaria del año, de acuerdo con su calendario y con la cobertura de medios financieros.
+    body: `**Actualización (17 de diciembre, 13:53 h del centro de México):** se agregó el resultado de la decisión.
+
+[HECHO] El Banco de México (Banxico) mantuvo sin cambio su tasa de interés objetivo en 6.25% en su última decisión de política monetaria de 2026, anunciada este jueves 17 de diciembre a las 13:00 horas del centro del país, según Expansión, La Razón y Excélsior.
+
+[HECHO] La decisión no fue unánime. La gobernadora Victoria Rodríguez Ceja y los subgobernadores Galia Borja, Gabriel Cuadra y Omar Mejía votaron por la pausa; el subgobernador Jonathan Heath votó por un alza de 25 puntos base, a 6.50%, de acuerdo con Excélsior y Bloomberg Línea. Heath concluye su periodo en la Junta de Gobierno el 31 de diciembre.
+
+[HECHO] El banco central elevó su pronóstico de inflación general para el cuarto trimestre de 2026 a 4.0%, informaron Mi Bolsillo y The Rio Times. Bloomberg Línea destacó que la Junta ve riesgos al alza para la inflación al cierre del año.
+
+[HECHO] En su mensaje hacia adelante, la Junta indicó que prevé mantener la tasa en su nivel actual por un tiempo prolongado, según Diario.mx y Bloomberg Línea.
+
+## Antes del anuncio
 
 [HECHO] La tasa de interés objetivo se ubica en 6.25%, tras un recorte de 25 puntos base en noviembre que tomó por sorpresa a parte del mercado.
 
@@ -196,12 +206,12 @@ El panel de metales de Argus Global 360 aplica esta fórmula con datos en vivo d
 
 [ANÁLISIS] El contexto externo también cuenta: la Reserva Federal subió su tasa el 9 de diciembre. Recortar mientras Estados Unidos sube reduciría el diferencial de tasas que sostiene al peso.
 
-[EN DESARROLLO] Esta nota se actualizará con el comunicado oficial de Banxico en cuanto se publique.`,
+[ANÁLISIS] El voto de Heath a favor de subir y la guía de "tiempo prolongado" alejan, por ahora, la posibilidad de nuevos recortes en el arranque de 2027. La pausa conserva un diferencial de 2 puntos porcentuales frente al tope del rango de la Fed (4.25%), el más estrecho desde 2008 según IntelliNews.`,
     context: "Banxico recortó su tasa de manera gradual durante 2025 y 2026 desde niveles de dos dígitos.",
     whyItMatters: "La tasa de Banxico determina el costo de los créditos y el rendimiento del ahorro en pesos.",
-    consequences: "Una pausa mantendría el atractivo del peso; un recorte sorpresivo podría presionar el tipo de cambio.",
+    consequences: "La pausa y la guía de mantener la tasa por un tiempo prolongado sostienen el diferencial frente a EE. UU.; un nuevo alza de la Fed lo estrecharía aún más.",
     mexicoImpact: "Afecta tasas de tarjetas, hipotecas, créditos a empresas y rendimientos de Cetes.",
-    mapEvent: { lat: 19.4352, lng: -99.1395, kind: "economia", label: "Decisión de Banxico" },
+    mapEvent: { lat: 19.4352, lng: -99.1395, kind: "economia", label: "Banxico mantiene su tasa en 6.25%" },
     heroImage: photo("banxico", "Edificio del Banco de México en la Ciudad de México. Foto de archivo."),
     sources: [
       src("Mexican Times — Banxico decide su tasa el 17 de diciembre", "https://www.mexicantimes.com.mx/banxico-decide-su-tasa-el-17-de-diciembre-que-esperar/"),
@@ -210,6 +220,14 @@ El panel de metales de Argus Global 360 aplica esta fórmula con datos en vivo d
       src("Acento Noticias — Banxico decidirá tasa con peso sobre 20", "https://acentonoticias.com.mx/negocios/banxico-decision-tasa-peso-20-diciembre/"),
       src("Expansión — Banxico promete mantener tasa en 6.25%", "https://expansion.mx/economia/2026/11/09/banxico-promete-mantener-tasa-barclays-preve-otro-recorte"),
       src("Milenio — Banxico sorprende y baja tasa de interés a 6.25%", "https://www.milenio.com/negocios/banxico-sorprende-y-baja-tasa-de-interes-de-referencia"),
+      src("Expansión — Banxico llega a la Navidad sin sorpresas y mantiene la tasa en 6.25%", "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026"),
+      src("Excélsior — Banxico mantiene su tasa en 6.25% en votación dividida; Heath votó por subirla", "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla"),
+      src("Bloomberg Línea — Banxico deja la tasa en 6.25% en medio de riesgos al alza para la inflación", "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-deja-la-tasa-en-625-en-medio-de-riesgos-al-alza-para-la-inflacion-al-cierre-de-2026/"),
+      src("La Razón — Banxico, en su última decisión del 2026, mantiene en 6.25% la tasa", "https://www.razon.com.mx/negocios/2026/12/17/banxico-en-su-ultima-decision-del-2026-mantiene-en-625-tasa-de-interes/"),
+      src("Mi Bolsillo — Banxico deja su tasa en 6.25% y ajusta al alza previsiones de inflación", "https://www.mibolsillo.com/noticias/banco-de-mexico-deja-su-tasa-de-referencia-en-6.25-y-ajusta-al-alza-previsiones-de-inflacion-para-fin-de-ano-20261217-0017.html"),
+      src("Diario.mx — Dejan tasa en 6.25% y prevén mantenerla 'tiempo prolongado'", "https://diario.mx/nacional/2026/dec/17/dejan-tasa-en-625-y-preven-mantenerla-tiempo-prolongado-1153589.html"),
+      src("The Rio Times — Mexico holds rate at 6.25% in December", "https://www.riotimesonline.com/mexico-central-bank-holds-rate-6-25-percent-december-2026/"),
+      src("IntelliNews — Mexico's rate lead over US falls to record low of 200bp", "https://www.intellinews.com/mexicos-rate-lead-over-us-falls-to-record-low-of-200bp-as-banxico-decision-nears/"),
     ],
     authorName: DESK, authorRole: "Economía",
   },
