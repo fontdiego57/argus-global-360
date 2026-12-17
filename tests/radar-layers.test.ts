@@ -75,3 +75,14 @@ describe("tipo de suceso: ataque genérico", () => {
     expect(detectEventType("Dos cascos azules mueren en un ataque israelí contra una posición de la ONU; la ONU pide una investigación")?.id).toBe("ataque");
   });
 });
+
+import { CONFLICT_CONTEXT } from "@/lib/radar/layers/conflict-context";
+import { CONFLICT_ZONES as ZONAS } from "@/lib/radar/layers/conflicts";
+it("cada zona de conflicto tiene su explicación", () => {
+  for (const z of ZONAS) {
+    const c = CONFLICT_CONTEXT[z.id];
+    expect(c, z.id).toBeTruthy();
+    expect(c.resumen.length, z.id).toBeGreaterThan(80);
+    expect(c.claves.length, z.id).toBeGreaterThanOrEqual(2);
+  }
+});

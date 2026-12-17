@@ -9,6 +9,7 @@ import { CATEGORIES, SEVERITIES, VERIFICATIONS, categoryById, relevanceLabel, se
 import { MX_STATES_LIGHT } from "@/lib/radar/mxStates";
 import type { CategoryId, OriginId, RadarEvent, RadarSnapshot, Severity, Verification } from "@/lib/radar/types";
 import { CONFLICT_REFS, CONFLICT_ZONES, CONFLICTS_REVIEWED_AT, INTENSITY_COLORS, circlePolygon, type ConflictZone } from "@/lib/radar/layers/conflicts";
+import { CONFLICT_CONTEXT } from "@/lib/radar/layers/conflict-context";
 import { BASES, CHOKEPOINTS, PORTS, type StrategicPlace } from "@/lib/radar/layers/strategic";
 import { SEA_ROUTES } from "@/lib/radar/layers/routes";
 import { haversineKm } from "@/lib/radar/text";
@@ -954,6 +955,16 @@ export default function RadarApp() {
                 <span>{info.zone.region}</span>
               </div>
               <h2>{info.zone.name}</h2>
+              {CONFLICT_CONTEXT[info.zone.id] && (
+                <section className={s.context} aria-label="Qué está pasando">
+                  <h3>¿Qué está pasando?</h3>
+                  <p>{CONFLICT_CONTEXT[info.zone.id].resumen}</p>
+                  <h3>Claves para entenderlo</h3>
+                  <ul>{CONFLICT_CONTEXT[info.zone.id].claves.map((c) => <li key={c}>{c}</li>)}</ul>
+                  <h3>Qué vigilar</h3>
+                  <p>{CONFLICT_CONTEXT[info.zone.id].vigilar}</p>
+                </section>
+              )}
               <dl className={s.facts}>
                 <dt>Partes</dt>
                 <dd>{info.zone.parties}</dd>
@@ -971,7 +982,11 @@ export default function RadarApp() {
                 </dd>
               </dl>
               <p className={s.help}>
-                Ficha de contexto revisada el {new Date(CONFLICTS_REVIEWED_AT + "T12:00:00Z").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" })} con fuentes abiertas. El área es aproximada y no representa líneas de frente. Lo más reciente está en las noticias de abajo.
+                Ficha de contexto revisada el {new Date(CONFLICTS_REVIEWED_AT + "T12:00:00Z").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" })} con fuentes abiertas. El área es aproximada y no representa líneas de frente. Lo más reciente está en las noticias de abajo. Fuentes de contexto:{" "}
+                {CONFLICT_REFS.map((r, k) => (
+                  <span key={r.url}>{k > 0 && ", "}<a href={r.url} target="_blank" rel="noopener noreferrer">{r.name.split(" — ")[0]}</a></span>
+                ))}
+                .
               </p>
             </>
           )}

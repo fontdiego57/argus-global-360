@@ -851,16 +851,17 @@
     overflow-y: auto;
     margin-top: 6px;
   }
-  .card {
-    bottom: 58px;
-    max-height: 60%;
+  .root .card {
+    top: auto;
+    bottom: calc(62px + env(safe-area-inset-bottom));
+    max-height: 62%;
   }
   .root[data-tl="1"] .card {
-    bottom: 220px;
+    bottom: calc(240px + env(safe-area-inset-bottom));
     max-height: 45%;
   }
   .toast {
-    bottom: 64px;
+    bottom: calc(64px + env(safe-area-inset-bottom));
   }
   .cursorLabel {
     display: none;
@@ -871,10 +872,34 @@
   }
   .root[data-tl="1"] :global(.maplibregl-ctrl-bottom-right),
   .root[data-tl="1"] :global(.maplibregl-ctrl-bottom-left) {
-    bottom: 230px;
+    bottom: calc(235px + env(safe-area-inset-bottom));
   }
   .panel.mobileOpen {
     max-height: 75%;
     z-index: 15;
   }
+}
+
+/* Ficha de zona: explicación del conflicto */
+.context {
+  margin: 8px 0 12px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.context h3 {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.context p {
+  margin: 0;
+}
+.context ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.context li {
+  margin: 3px 0;
 }
