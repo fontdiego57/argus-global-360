@@ -34,7 +34,8 @@ export const RSS_FEEDS: Record<"onu" | "f24", RssFeed> = {
     url: "https://www.france24.com/es/rss",
     name: "France 24",
     kind: "medio",
-    keep: CONFLICT_CATS,
+    // France 24 publica mucha política general: solo se conserva lo de conflictos, defensa y comercio marítimo.
+    keep: ["conflictos", "defensa", "maritimo"],
     maxAgeDays: 3,
   },
 };
@@ -46,11 +47,13 @@ export async function fetchRss(feed: RssFeed, now = Date.now()): Promise<DraftEv
   const xml = await fetchText(feed.url, { timeoutMs: 8000, maxBytes: 2_000_000 });
   const out: DraftEvent[] = [];
   const seen = new Set<string>();
+  let windowStart = now;
   for (const item of xmlItems(xml)) {
     const title = plainText(xmlTag(item, "title"), 220);
     const guid = xmlTag(item, "guid") ?? "";
     const link = safeUrl(/^https?:\/\//.test(guid) ? guid : xmlTag(item, "link"));
     const t = Date.parse(xmlTag(item, "pubDate") ?? "");
+    if (Number.isFinite(t)) windowStart = Math.min(windowStart, t);
     if (!title || !link || !Number.isFinite(t) || ROUNDUP.test(title)) continue;
     if (t > now + 3_600_000 || now - t > feed.maxAgeDays * 86_400_000) continue;
     const id = `${feed.origin}-${hashId(link)}`;
@@ -85,5 +88,6 @@ export async function fetchRss(feed: RssFeed, now = Date.now()): Promise<DraftEv
       lang: "es",
     });
   }
-  return out;
+  // Periodo que cubre el feed completo (antes de filtrar): lo guardado de este periodo que ya no aparece se retira.
+  return Object.assign(out, { windowStart: Math.max(windowStart, now - feed.maxAgeDays * 86_400_000) });
 }

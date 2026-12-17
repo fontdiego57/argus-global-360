@@ -62,9 +62,11 @@ export async function runIngest(opts: { force?: boolean } = {}): Promise<IngestR
       st.lastAttempt = new Date(t0).toISOString();
       if (r.status === "fulfilled") {
         // Fuentes que entregan la lista vigente completa: lo que dejó de aparecer dentro de su ventana se retira.
-        if (s.id !== "gdelt" && s.id !== "onu" && s.id !== "f24" && r.value.length) {
+        const windowStart = (r.value as { windowStart?: number }).windowStart;
+        if (s.id !== "gdelt" && (r.value.length || windowStart)) {
           const fresh = new Set(r.value.map((e) => e.id));
-          const from = Math.min(...r.value.map((e) => Date.parse(e.occurredAt)));
+          // RSS: se usa el periodo que cubre el feed completo (antes de filtrar por tema).
+          const from = windowStart ?? Math.min(...r.value.map((e) => Date.parse(e.occurredAt)));
           for (const [id, e] of raw) if (e.origin === s.id && !fresh.has(id) && Date.parse(e.occurredAt) >= from) raw.delete(id);
         }
         for (const e of r.value) raw.set(e.id, e);

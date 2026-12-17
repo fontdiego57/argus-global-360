@@ -43,7 +43,7 @@ const KW: Record<CategoryId, string[]> = {
   desastres: [
     "sismo", "terremoto", "earthquake", "huracan", "hurricane", "tifon", "typhoon", "ciclon", "cyclone", "tormenta tropical",
     "tropical storm", "inundacion", "inundaciones", "flood", "floods", "incendio forestal", "wildfire", "volcan", "volcano",
-    "erupcion", "eruption", "tsunami", "sequia", "drought", "deslave", "landslide",
+    "erupcion", "eruption", "tsunami", "sequia", "drought", "deslave", "landslide", "deslizamiento de tierra", "alud", "avalancha", "lluvias torrenciales",
   ],
   tecnologia: [
     "inteligencia artificial", "artificial intelligence", " ia ", " ai ", "semiconductores", "semiconductor", "chips", "chip",
