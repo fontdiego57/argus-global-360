@@ -40,10 +40,10 @@ export function integrationStatus(): IntegrationStatus[] {
       env: ["SUPABASE_SERVICE_ROLE_KEY"],
     },
     {
-      key: "news", name: "Noticias diarias desde GitHub", state: has("ARGUS_GITHUB_TOKEN") ? "activa" : "requiere_credenciales",
+      key: "news", name: "Noticias diarias desde GitHub", state: "activa",
       detail: has("ARGUS_GITHUB_TOKEN")
-        ? "Las notas de content/noticias/*.json se leen de GitHub al momento: aparecen sin volver a publicar el sitio."
-        : "Sin llave, las notas diarias nuevas solo aparecen al publicar el sitio. Cree una llave de GitHub de solo lectura (Contents: Read-only) para el repositorio y guárdela en Netlify como ARGUS_GITHUB_TOKEN.",
+        ? "Las notas de content/noticias/*.json se leen de GitHub al momento (con llave de solo lectura): aparecen sin volver a publicar el sitio."
+        : "Las notas de content/noticias/*.json se leen de GitHub al momento (repositorio público): aparecen sin volver a publicar el sitio. Si el repositorio vuelve a ser privado, agregue ARGUS_GITHUB_TOKEN (llave de solo lectura) o las notas nuevas solo saldrán al publicar.",
       env: ["ARGUS_GITHUB_TOKEN", "ARGUS_NEWS_REPO (opcional)", "ARGUS_NEWS_BRANCH (opcional)"],
     },
     {
