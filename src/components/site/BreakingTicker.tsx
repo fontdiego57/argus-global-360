@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { fmtTime } from "@/lib/format";
 
 /**
  * Barra de última hora. Con una sola nota se muestra fija; con varias, se desplaza
  * (marquesina sin duplicar el contenido en el HTML).
  */
-export default function BreakingTicker({ items }: { items: { slug: string; title: string }[] }) {
+export default function BreakingTicker({ items }: { items: { slug: string; title: string; at?: string }[] }) {
   if (!items.length) return null;
   const single = items.length === 1;
   const seconds = Math.max(25, items.reduce((n, i) => n + i.title.length, 0) * 0.28);
@@ -21,7 +22,10 @@ export default function BreakingTicker({ items }: { items: { slug: string; title
             <ul className="flex w-max animate-marquee gap-10 pl-[100%] hover:[animation-play-state:paused] motion-reduce:animate-none motion-reduce:pl-0" style={{ animationDuration: `${seconds}s` }}>
               {items.map((i) => (
                 <li key={i.slug} className="shrink-0 text-sm font-medium">
-                  <Link href={`/noticia/${i.slug}`} className="hover:underline">{i.title}</Link>
+                  <Link href={`/noticia/${i.slug}`} className="hover:underline">
+                    {i.at && <span className="mr-2 font-mono text-xs opacity-80">{fmtTime(i.at)}</span>}
+                    {i.title}
+                  </Link>
                 </li>
               ))}
             </ul>

@@ -135,9 +135,24 @@ export const INDICATORS: Def[] = [
   { key: "btc", label: "Bitcoin", unit: "USD", providers: [coingecko, fmp("BTCUSD")] },
 ];
 
+const TROY_OZ_G = 31.1034768;
+const GOLD_GRAM = { key: "gold_mxn_g", label: "Oro por gramo", unit: "MXN/g" };
+
+/** Oro por gramo en pesos: cálculo directo a partir de la onza troy en pesos (no es otro proveedor). */
+function withGoldGram(list: Quote[]): Quote[] {
+  const i = list.findIndex((q) => q.key === "gold_mxn");
+  if (i < 0) return list;
+  const oz = list[i];
+  const g: Quote =
+    oz.status === "live" && oz.value !== null
+      ? { ...oz, ...GOLD_GRAM, value: oz.value / TROY_OZ_G, source: `${oz.source ?? ""} · onza ÷ 31.1035 g` }
+      : unavailable("Sin precio del oro en pesos para calcular el gramo.")(GOLD_GRAM);
+  return [...list.slice(0, i + 1), g, ...list.slice(i + 1)];
+}
+
 export async function getQuotes(): Promise<Quote[]> {
-  if (process.env.MARKETS_DISABLED === "1") return INDICATORS.map(unavailable("Indicadores desactivados por configuración."));
-  return Promise.all(
+  if (process.env.MARKETS_DISABLED === "1") return withGoldGram(INDICATORS.map(unavailable("Indicadores desactivados por configuración.")));
+  return withGoldGram(await Promise.all(
     INDICATORS.map(async (d) => {
       for (const p of d.providers) {
         const r = await p();
@@ -145,7 +160,7 @@ export async function getQuotes(): Promise<Quote[]> {
       }
       return unavailable("Sin conexión activa con un proveedor de datos.")(d);
     }),
-  );
+  ));
 }
 
 const unavailable = (note: string) => (d: Pick<Def, "key" | "label" | "unit">): Quote => ({

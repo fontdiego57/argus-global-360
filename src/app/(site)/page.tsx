@@ -33,7 +33,14 @@ export default async function Home() {
     return out;
   };
   const featured = all.filter((a) => a.featured);
-  const [lead] = take(featured.length ? featured : all, 1);
+  // Nota principal rotativa: entre las destacadas y de última hora de las últimas 24 h (completando con las más
+  // recientes) se alterna cada 30 minutos, para que la portada no se quede todo el día con la misma.
+  const pubT = (a: Article) => Date.parse(a.publishedAt || a.createdAt) || 0;
+  const now = Date.now();
+  const fresh = all.filter((a) => now - pubT(a) <= 86_400_000).sort((a, b) => pubT(b) - pubT(a));
+  const rotation = [...fresh.filter((a) => a.featured || a.breaking), ...fresh].filter((a, i, arr) => arr.findIndex((b) => b.id === a.id) === i).slice(0, 4);
+  const leadPool = rotation.length >= 2 ? [rotation[Math.floor(now / 1_800_000) % rotation.length]] : featured.length ? featured : all;
+  const [lead] = take(leadPool, 1);
   const secondary = take([...featured, ...all], 2);
   const rail = take(all, 5);
   const latest = all.slice(0, 12);

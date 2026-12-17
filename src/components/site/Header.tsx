@@ -9,7 +9,13 @@ import { todayLong } from "@/lib/format";
 import { publicQuery } from "@/lib/articles";
 
 export default async function Header() {
-  const [s, cats, breaking] = await Promise.all([getSettings(), getCategories(), publicQuery({ breaking: true, limit: 6 })]);
+  const [s, cats, recent] = await Promise.all([getSettings(), getCategories(), publicQuery({ limit: 60 })]);
+  // Barra de última hora: notas de las últimas 24 h (primero las marcadas como "última hora"); si no hay, las más recientes.
+  const t = Date.now();
+  const pub = (a: { publishedAt?: string | null; createdAt: string }) => Date.parse(a.publishedAt || a.createdAt) || 0;
+  const pool = recent.items.filter((a) => !a.highlightYear).sort((a, b) => Number(b.breaking) - Number(a.breaking) || pub(b) - pub(a));
+  const day = pool.filter((a) => t - pub(a) <= 86_400_000);
+  const ticker = (day.length >= 3 ? day : pool).slice(0, 10);
   const regions = cats.filter((c) => c.group === "region");
   const topics = cats.filter((c) => c.group === "tema");
   return (
@@ -52,7 +58,7 @@ export default async function Header() {
         </div>
       </nav>
       </div>
-      {breaking.items.length > 0 && <BreakingTicker items={breaking.items.map((a) => ({ slug: a.slug, title: a.title }))} />}
+      {ticker.length > 0 && <BreakingTicker items={ticker.map((a) => ({ slug: a.slug, title: a.title, at: a.publishedAt || a.createdAt }))} />}
     </header>
   );
 }
