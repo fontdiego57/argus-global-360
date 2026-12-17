@@ -39,7 +39,7 @@ export default async function Header() {
           <ul className="scrollbar-none -mx-1 flex flex-1 items-center overflow-x-auto">
             {PRIMARY_NAV.map((n, i) => (
               <li key={n.href} className="shrink-0">
-                <Link href={n.href} className={`block px-2.5 py-2.5 font-sans text-[13px] font-semibold tracking-wide hover:text-brand ${i === 0 ? "text-alert" : "text-ink"}`}>
+                <Link href={n.href} className={`block px-2.5 py-2.5 font-sans text-[13px] font-semibold tracking-wide hover:text-brand ${i === 0 ? "text-alert" : n.href === "/radar" ? "text-brand" : "text-ink"}`}>
                   {n.label}
                 </Link>
               </li>

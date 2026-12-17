@@ -47,6 +47,7 @@ export default function MobileNav({ regions, topics }: { regions: Category[]; to
             <ul className="space-y-2.5 font-serif text-lg">
               <li><Link onClick={() => setOpen(false)} href="/archivo#filtros">Archivo de meses anteriores</Link></li>
               <li><Link onClick={() => setOpen(false)} href="/lo-mas-relevante-2026">Lo más relevante de 2026</Link></li>
+              <li><Link onClick={() => setOpen(false)} href="/radar" className="font-bold">ARGUS RADAR</Link></li>
               <li><Link onClick={() => setOpen(false)} href="/mapa">Mapa mundial</Link></li>
               <li><Link onClick={() => setOpen(false)} href="/mercados">Indicadores económicos</Link></li>
               <li><Link onClick={() => setOpen(false)} href="/videos">Videos</Link></li>

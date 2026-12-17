@@ -209,6 +209,13 @@ export default async function Home() {
             <h2 id="mapa-t" className="section-title flex-1">El mundo hoy</h2>
             <Link href="/mapa" className="ml-4 font-sans text-sm font-semibold text-brand">Explorar el mapa →</Link>
           </div>
+          <Link href="/radar" className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded border border-line bg-[#0b1220] px-4 py-3 text-white hover:border-brand">
+            <span>
+              <span className="block font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#60a5fa]">Argus Radar</span>
+              <span className="block font-sans text-sm text-slate-300">Monitoreo en mapa: conflictos, desastres, economía y México, con fuentes y estado de verificación. Se actualiza cada 30 minutos.</span>
+            </span>
+            <span className="shrink-0 rounded bg-[#2563eb] px-3 py-1.5 font-sans text-sm font-semibold">Abrir Radar →</span>
+          </Link>
           <MapClient items={toMapItems(all)} categories={cats} height="h-[300px] md:h-[420px]" compact />
           <p className="meta mt-2">{regionsCount.length} regiones cubiertas · selecciona un punto para abrir la nota.</p>
         </section>

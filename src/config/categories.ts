@@ -28,6 +28,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
 /** Menú principal (compacto, pensado para móvil). */
 export const PRIMARY_NAV = [
   { href: "/seccion/ultima-hora", label: "Última hora" },
+  { href: "/radar", label: "ARGUS RADAR" },
   { href: "/seccion/mexico", label: "México" },
   { href: "/seccion/geopolitica", label: "Geopolítica" },
   { href: "/seccion/economia", label: "Economía" },
