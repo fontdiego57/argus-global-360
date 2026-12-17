@@ -31,4 +31,6 @@ export const SOURCES: SourceDef[] = [
   },
   { id: "onu", name: "Noticias ONU — Paz y seguridad (RSS)", url: "https://news.un.org/es/news/topic/peace-and-security", everyMin: 60, run: () => fetchRss(RSS_FEEDS.onu) },
   { id: "f24", name: "France 24 en español (RSS)", url: "https://www.france24.com/es/", everyMin: 30, run: () => fetchRss(RSS_FEEDS.f24) },
+  { id: "insight", name: "InSight Crime — crimen organizado (RSS)", url: "https://insightcrime.org/es/", everyMin: 120, run: () => fetchRss(RSS_FEEDS.insight) },
+  { id: "infobae", name: "Infobae México — seguridad (RSS)", url: "https://www.infobae.com/mexico/", everyMin: 30, run: () => fetchRss(RSS_FEEDS.infobae) },
 ];

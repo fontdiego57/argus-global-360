@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { EVENT_TYPES } from "@/lib/radar/classify";
 import type { Map as MLMap, GeoJSONSource, MapMouseEvent, FilterSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import s from "./radar.module.css";
@@ -30,6 +31,8 @@ const ORIGINS: { id: OriginId; label: string }[] = [
   { id: "gdelt", label: "Medios vía GDELT" },
   { id: "onu", label: "Noticias ONU" },
   { id: "f24", label: "France 24" },
+  { id: "insight", label: "InSight Crime (crimen organizado)" },
+  { id: "infobae", label: "Infobae México (seguridad)" },
 ];
 type LayerId = "zonas" | "bases" | "estrechos" | "puertos" | "rutas";
 const LAYERS: { id: LayerId; label: string; help: string }[] = [
@@ -129,6 +132,8 @@ export default function RadarApp() {
   const [query, setQuery] = useState("");
   const [onlyMx, setOnlyMx] = useState(false);
   const [mxState, setMxState] = useState("");
+  const [evType, setEvType] = useState("");
+  const [showSummary, setShowSummary] = useState(true);
   const [selectedId, setSelectedIdRaw] = useState<string | null>(null);
   const [info, setInfoRaw] = useState<Info | null>(null);
   const setSelectedId = useCallback((id: string | null) => {
@@ -229,10 +234,11 @@ export default function RadarApp() {
       if (!prefs.cats.includes(e.category) || !prefs.sevs.includes(e.severity) || !prefs.verifs.includes(e.verification) || !prefs.origins.includes(e.origin)) return false;
       if (onlyMx && e.countryIso !== "MX" && e.category !== "mexico") return false;
       if (mxState && e.mxState !== mxState) return false;
+      if (evType && (evType === "__sin" ? !!e.subcategory : e.subcategory !== evType)) return false;
       if (q && !`${e.title} ${e.place} ${e.country ?? ""}`.toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [snap, winStart, winEnd, cursor, prefs.cats, prefs.sevs, prefs.verifs, prefs.origins, onlyMx, mxState, q]);
+  }, [snap, winStart, winEnd, cursor, prefs.cats, prefs.sevs, prefs.verifs, prefs.origins, onlyMx, mxState, evType, q]);
 
   const selected = useMemo(() => snap?.events.find((e) => e.id === selectedId) ?? null, [snap, selectedId]);
 
@@ -488,6 +494,43 @@ export default function RadarApp() {
     }
     return out.sort((a, b) => Date.parse(b.occurredAt) - Date.parse(a.occurredAt));
   }, [snap, info]);
+  const relatedStats = useMemo(() => {
+    const t = Date.now();
+    const d1 = related.filter((e) => t - Date.parse(e.occurredAt) <= 86_400_000);
+    const d7 = related.filter((e) => t - Date.parse(e.occurredAt) <= 7 * 86_400_000);
+    const types = Object.entries(d7.reduce<Record<string, number>>((a, e) => (e.subcategory ? ((a[e.subcategory] = (a[e.subcategory] ?? 0) + 1), a) : a), {}))
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 4);
+    const crit = d7.filter((e) => e.severity === "critico").length;
+    return { d1: d1.length, d7: d7.length, types, crit };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [related, now]);
+
+  // Última hora: lo más grave y reciente (24 h) para la barra superior.
+  const breaking = useMemo(() => {
+    if (!snap) return [] as RadarEvent[];
+    const t = now;
+    return snap.events
+      .filter((e) => t - Date.parse(e.occurredAt) <= 86_400_000 && (e.severity === "critico" || e.severity === "importante") && e.origin !== "eonet")
+      .sort((a, b) => Date.parse(b.occurredAt) - Date.parse(a.occurredAt))
+      .slice(0, 14);
+  }, [snap, now]);
+
+  // Resumen de las últimas 24 h: por categoría, tipo de suceso y país.
+  const summary24 = useMemo(() => {
+    const out = { total: 0, crit: 0, mx: 0, cats: [] as [string, number][], types: [] as [string, number][], countries: [] as [string, number][] };
+    if (!snap) return out;
+    const evs = snap.events.filter((e) => now - Date.parse(e.occurredAt) <= 86_400_000);
+    const tally = (f: (e: RadarEvent) => string | undefined) =>
+      Object.entries(evs.reduce<Record<string, number>>((a, e) => { const k = f(e); if (k) a[k] = (a[k] ?? 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
+    out.total = evs.length;
+    out.crit = evs.filter((e) => e.severity === "critico").length;
+    out.mx = evs.filter((e) => e.countryIso === "MX").length;
+    out.cats = tally((e) => e.category).slice(0, 5);
+    out.types = tally((e) => e.subcategory).slice(0, 6);
+    out.countries = tally((e) => e.country).slice(0, 6);
+    return out;
+  }, [snap, now]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -646,6 +689,22 @@ export default function RadarApp() {
         </div>
       </header>
 
+      {breaking.length > 0 && !hideAll && (
+        <div className={s.ticker} role="region" aria-label="Última hora">
+          <strong className={s.tickerLabel}>Última hora</strong>
+          <div className={s.tickerTrack}>
+            <div className={s.tickerInner} style={{ animationDuration: `${Math.max(40, breaking.length * 9)}s` }}>
+              {[...breaking, ...breaking].map((e, i) => (
+                <button key={`${e.id}-${i}`} className={s.tickerItem} onClick={() => setSelectedId(e.id)} aria-hidden={i >= breaking.length} tabIndex={i >= breaking.length ? -1 : 0}>
+                  <i style={{ background: colorFor(e) }} />
+                  <b>{fmtTime(e.occurredAt).slice(-5)}</b> {e.subcategory ? `${e.subcategory}: ` : ""}{e.title} <small>· {e.place}</small>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
       <div className={s.mapWrap}>
         <div ref={mapEl} className={s.map} role="region" aria-label="Mapa de acontecimientos" />
         {mapError && <div className={s.notice}>{mapError}</div>}
@@ -683,6 +742,17 @@ export default function RadarApp() {
               </label>
             ))}
             <p className={s.help}>Toca una zona, una base, un puerto o cualquier país para ver su ficha.</p>
+          </section>
+          <section>
+            <h3>Tipo de suceso</h3>
+            <select value={evType} onChange={(e) => setEvType(e.target.value)} aria-label="Tipo de suceso" className={s.select}>
+              <option value="">Todos los tipos</option>
+              {EVENT_TYPES.map((t) => (
+                <option key={t.id} value={t.label}>{t.label}</option>
+              ))}
+              <option value="__sin">Sin tipo identificado</option>
+            </select>
+            <p className={s.help}>El tipo se asigna por palabras clave del titular; es orientativo.</p>
           </section>
           <section>
             <h3>México</h3>
@@ -774,6 +844,37 @@ export default function RadarApp() {
             <h2>Acontecimientos <small>{filtered.length}</small></h2>
             <button onClick={() => (mobilePanel === "right" ? setMobilePanel("none") : update("right", false))} aria-label="Cerrar lista">Cerrar</button>
           </div>
+          {snap && (
+            <section className={s.summaryBox}>
+              <button className={s.summaryHead} onClick={() => setShowSummary(!showSummary)} aria-expanded={showSummary}>
+                Resumen de las últimas 24 h {showSummary ? "−" : "+"}
+              </button>
+              {showSummary && (
+                <>
+                  <div className={s.kpis}>
+                    <span><b>{summary24.total}</b> sucesos</span>
+                    <span><b>{summary24.crit}</b> críticos</span>
+                    <span><b>{summary24.mx}</b> en México</span>
+                  </div>
+                  {summary24.types.length > 0 && (
+                    <div className={s.chips}>
+                      {summary24.types.map(([t, n]) => (
+                        <button key={t} aria-pressed={evType === t} onClick={() => setEvType(evType === t ? "" : t)}>{t} <em>{n}</em></button>
+                      ))}
+                    </div>
+                  )}
+                  {summary24.countries.length > 0 && (
+                    <div className={s.chips}>
+                      {summary24.countries.map(([c, n]) => (
+                        <button key={c} aria-pressed={query === c} onClick={() => setQuery(query === c ? "" : c)}>{c} <em>{n}</em></button>
+                      ))}
+                    </div>
+                  )}
+                  <p className={s.help}>{summary24.cats.map(([c, n]) => `${categoryById[c as CategoryId]?.label ?? c} ${n}`).join(" · ")}</p>
+                </>
+              )}
+            </section>
+          )}
           {!snap && loading && <p className={s.help}>Cargando acontecimientos…</p>}
           {snap && !list.length && <p className={s.help}>No hay acontecimientos con estos filtros en el periodo seleccionado.</p>}
           <ul className={s.list}>
@@ -782,7 +883,7 @@ export default function RadarApp() {
                 <button className={e.id === selectedId ? s.itemActive : s.item} onClick={() => { setSelectedId(e.id); setMobilePanel("none"); }}>
                   <span className={s.itemMeta}>
                     <i style={{ background: colorFor(e) }} />
-                    {categoryById[e.category].label} · {ago(e.occurredAt, now)}
+                    {e.subcategory ?? categoryById[e.category].label} · {ago(e.occurredAt, now)}
                   </span>
                   <span className={s.itemTitle}>{e.title}</span>
                   <span className={s.itemPlace}>{e.place}{e.precision !== "exacta" ? " (aprox.)" : ""}</span>
@@ -854,6 +955,14 @@ export default function RadarApp() {
                 <dd>{info.zone.since}</dd>
                 <dt>Situación general</dt>
                 <dd>{info.zone.status}</dd>
+                <dt>Actividad en el Radar</dt>
+                <dd>
+                  Últimas 24 h: <b>{relatedStats.d1}</b> · últimos 7 días: <b>{relatedStats.d7}</b>
+                  {relatedStats.crit > 0 && <> · {relatedStats.crit} crítico{relatedStats.crit === 1 ? "" : "s"}</>}
+                  {relatedStats.types.length > 0 && (
+                    <em className={s.approx}> · {relatedStats.types.map(([t, n]) => `${t} ${n}`).join(", ")}</em>
+                  )}
+                </dd>
               </dl>
               <p className={s.help}>
                 Ficha de contexto revisada el {new Date(CONFLICTS_REVIEWED_AT + "T12:00:00Z").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" })} con fuentes abiertas. El área es aproximada y no representa líneas de frente. Lo más reciente está en las noticias de abajo.

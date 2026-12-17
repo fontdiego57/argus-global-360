@@ -1,5 +1,6 @@
 // Ingesta del Radar: consulta las fuentes que tocan, fusiona, deduplica, puntúa y guarda una "foto" única
 // que todos los visitantes leen (nunca se consulta a terceros por cada visita).
+import { detectEventType } from "./classify";
 import { SOURCES, type DraftEvent } from "./sources";
 import { openStore } from "./store";
 import { scoreEvent } from "./score";
@@ -159,6 +160,7 @@ export function buildView(rawList: DraftEvent[], t0 = now()): RadarEvent[] {
     const domains = new Set(base.sources.filter((s) => s.kind === "medio").map((s) => host(s.url)));
     if (!argus) base.verification = domains.size >= 2 ? "en_desarrollo" : "pendiente";
     base.updatedAt = g.members.map((m) => m.updatedAt).sort().at(-1) ?? base.updatedAt;
+    if (!base.subcategory) base.subcategory = detectEventType(`${base.title} ${base.summary ?? ""}`)?.label;
     if (rank(g.members.reduce((s, m) => (rank(m.severity) > rank(s) ? m.severity : s), base.severity)) > rank(base.severity))
       base.severity = g.members.reduce((s, m) => (rank(m.severity) > rank(s) ? m.severity : s), base.severity);
     merged.push(base);

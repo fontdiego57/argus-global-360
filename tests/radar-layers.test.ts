@@ -57,3 +57,16 @@ describe("Capas de referencia", () => {
     }
   });
 });
+
+import { detectEventType } from "@/lib/radar/classify";
+describe("tipo de suceso", () => {
+  it("reconoce tipos de seguridad y conflicto", () => {
+    expect(detectEventType("Ataque con drones contra refinería en Riazán")?.id).toBe("drones");
+    expect(detectEventType("Capturan en Culiacán a operador del Cártel de Sinaloa")?.id).toBe("captura");
+    expect(detectEventType("Aseguran 300 kilos de fentanilo en Sonora")?.id).toBe("decomiso");
+    expect(detectEventType("Balacera en Celaya deja tres muertos")?.id).toBe("enfrentamiento");
+    expect(detectEventType("FGR abre investigación por lavado de dinero")?.id).toBe("investigacion");
+    expect(detectEventType("Israel y Hamás acuerdan alto el fuego")?.security).toBe(false);
+    expect(detectEventType("Banxico deja su tasa sin cambios")).toBeUndefined();
+  });
+});

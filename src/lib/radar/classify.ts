@@ -107,3 +107,29 @@ export function classifyText(text: string, opts: { countryIso?: string } = {}): 
 }
 
 export const KEYWORDS = KW;
+
+/**
+ * Tipo de suceso (subcategoría) por palabras clave. Orden = prioridad: gana el primero que coincida.
+ * Es una etiqueta orientativa a partir del titular, no una verificación del hecho.
+ */
+export const EVENT_TYPES: { id: string; label: string; security: boolean; kw: string[] }[] = [
+  { id: "drones", label: "Ataque con drones", security: true, kw: ["drone strike", "ataque con dron", "ataque con drones", "drones", "dron", "drone attack", "drones kamikaze"] },
+  { id: "buque", label: "Ataque a buque", security: true, kw: ["ataque a buque", "buque atacado", "petrolero atacado", "ataque contra un buque", "ataques a embarcaciones", "ataque a embarcacion", "ship attacked", "attack on ship", "tanker attacked", "lancha"] },
+  { id: "misiles", label: "Misiles", security: true, kw: ["misil", "misiles", "missile", "missiles", "cohetes", "rockets", "balistico", "ballistic"] },
+  { id: "bombardeo", label: "Bombardeo / ataque aéreo", security: true, kw: ["bombardeo", "bombardeos", "bombardea", "bombardean", "airstrike", "airstrikes", "ataque aereo", "ataques aereos", "air strike", "shelling"] },
+  { id: "atentado", label: "Atentado / explosión", security: true, kw: ["atentado", "coche bomba", "car bomb", "explosivo", "explosivos", "explosion", "explosiones", "bombing", "suicide bomber"] },
+  { id: "enfrentamiento", label: "Enfrentamiento armado", security: true, kw: ["enfrentamiento", "enfrentamientos", "balacera", "balaceras", "tiroteo", "clashes", "combates", "fighting", "emboscada", "ambush", "agresion armada", "ataque armado"] },
+  { id: "homicidio", label: "Homicidio / masacre", security: true, kw: ["masacre", "massacre", "homicidio", "homicidios", "asesinato", "asesinan", "asesinado", "asesinada", "ejecutados", "fosa clandestina", "fosas", "cuerpos", "killed", "murdered"] },
+  { id: "secuestro", label: "Secuestro / desaparición", security: true, kw: ["secuestro", "secuestran", "secuestrados", "desaparecidos", "desaparecidas", "desaparicion", "privados de la libertad", "kidnapping", "kidnapped", "abducted", "rehenes", "hostages"] },
+  { id: "captura", label: "Detención / captura", security: true, kw: ["detienen", "detenido", "detenidos", "detencion", "capturan", "captura", "arrestan", "arresto", "arrested", "extradicion", "extraditado", "extradited", "abatido", "abatidos"] },
+  { id: "decomiso", label: "Decomiso", security: true, kw: ["decomiso", "decomisan", "aseguran", "aseguramiento", "incautan", "incautacion", "seized", "seizure", "fentanilo", "cocaina", "narcolaboratorio", "narcolaboratorios", "metanfetamina"] },
+  { id: "investigacion", label: "Investigación / proceso judicial", security: true, kw: ["investigacion", "investigan", "fiscalia", "fgr", "uif", "lavado de dinero", "money laundering", "acusado", "acusada", "acusacion", "imputado", "vinculan a proceso", "vinculado a proceso", "sentencia", "sentenciado", "juicio", "tribunal", "corte penal internacional", "indictment", "indicted", "sancion", "sanciones del tesoro", "ofac"] },
+  { id: "alto-el-fuego", label: "Negociación / alto el fuego", security: false, kw: ["alto el fuego", "cese al fuego", "ceasefire", "tregua", "truce", "conversaciones de paz", "peace talks", "negociaciones", "acuerdo de paz", "peace deal"] },
+  { id: "protesta", label: "Protesta / bloqueo", security: false, kw: ["protesta", "protestas", "manifestacion", "manifestantes", "marcha", "bloqueo", "bloqueos", "protest", "protesters"] },
+  { id: "ciber", label: "Ciberataque", security: false, kw: ["ciberataque", "ciberataques", "hackeo", "hackers", "ransomware", "cyberattack"] },
+];
+
+export function detectEventType(text: string): (typeof EVENT_TYPES)[number] | undefined {
+  const t = " " + normalize(text).replace(/[^a-z0-9ñ\s-]/g, " ") + " ";
+  return EVENT_TYPES.find((x) => count(t, x.kw) > 0);
+}
