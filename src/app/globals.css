@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Valores por defecto; ThemeVars.tsx los sobrescribe con la configuración. */
+:root {
+  --paper: 233 236 241;
+  --surface: 246 247 250;
+  --ink: 6 10 20;
+  --muted: 74 82 96;
+  --line: 206 212 222;
+  --brand: 12 28 56;
+  --brand-ink: 255 255 255;
+  --alert: 200 16 46;
+  --gold: 176 128 30;
+  --ok: 22 128 74;
+  color-scheme: light;
+}
+.dark {
+  --paper: 5 8 15;
+  --surface: 11 16 27;
+  --ink: 232 234 237;
+  --muted: 152 160 172;
+  --line: 38 47 64;
+  --brand: 140 168 222;
+  --brand-ink: 10 13 18;
+  --alert: 240 72 88;
+  --gold: 222 176 84;
+  --ok: 74 200 130;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; }
+  body { @apply bg-paper text-ink font-sans antialiased; font-feature-settings: "kern", "liga"; }
+  ::selection { background: rgb(var(--brand) / .2); }
+  :focus-visible { outline: 2px solid rgb(var(--brand)); outline-offset: 2px; border-radius: 2px; }
+  a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+}
+
+@layer components {
+  .kicker { @apply font-sans text-2xs font-semibold uppercase tracking-[0.14em] text-brand; }
+  .kicker-alert { @apply font-sans text-2xs font-semibold uppercase tracking-[0.14em] text-alert; }
+  .headline { @apply font-serif font-semibold tracking-[-0.01em] text-ink; font-variation-settings: "opsz" 48; }
+  .dek { @apply font-serif text-muted; font-variation-settings: "opsz" 18; }
+  .meta { @apply font-sans text-xs text-muted; }
+  .rule { @apply border-t border-ink/90; }
+  .rule-thin { @apply border-t border-line; }
+  .section-title { @apply flex items-center gap-3 border-t-2 border-ink pt-2 font-sans text-xs font-bold uppercase tracking-[0.16em] text-ink; }
+  .link-hover { @apply decoration-brand/50 hover:underline; }
+  .card-link:hover .headline { @apply underline decoration-1 underline-offset-4; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-[3px] px-4 py-2 font-sans text-sm font-semibold transition-colors disabled:opacity-50; }
+  .btn-primary { @apply btn bg-ink text-paper hover:bg-brand; }
+  .btn-brand { @apply btn bg-brand text-brand-ink hover:opacity-90; }
+  .btn-ghost { @apply btn border border-line bg-surface text-ink hover:border-ink; }
+  .btn-danger { @apply btn bg-alert text-white hover:opacity-90; }
+  .input { @apply w-full rounded-[3px] border border-line bg-surface px-3 py-2 font-sans text-sm text-ink placeholder:text-muted/70 focus:border-brand focus:outline-none; }
+  .label { @apply mb-1 block font-sans text-xs font-semibold uppercase tracking-wider text-muted; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-0.5 font-sans text-xs text-muted; }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}
+
+/* Cuerpo del artículo */
+.article-body p { @apply mb-5 font-serif text-[1.125rem] leading-[1.7] text-ink/90 md:text-[1.1875rem]; font-variation-settings: "opsz" 20; }
+.article-body a { @apply text-brand underline; }
+.article-body h2 { @apply headline mb-3 mt-10 text-2xl; }
+
+/* Leaflet */
+.leaflet-container { background: rgb(var(--surface)) !important; font-family: inherit; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: rgb(var(--surface)); color: rgb(var(--ink)); border-radius: 4px; }
+.leaflet-control-attribution { font-size: 10px !important; background: rgb(var(--surface) / .85) !important; color: rgb(var(--muted)) !important; }
+.leaflet-control-attribution a { color: rgb(var(--brand)) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

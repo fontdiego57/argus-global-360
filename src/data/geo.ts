@@ -1,0 +1,93 @@
+/**
+ * Países con nombre en español, ISO alfa-3, código numérico (para unir con
+ * world-atlas / Natural Earth, dominio público) y centroide aproximado.
+ */
+export interface Country {
+  iso3: string;
+  num: string;
+  name: string;
+  lat: number;
+  lng: number;
+}
+
+export const COUNTRIES: Country[] = [
+  { iso3: "MEX", num: "484", name: "México", lat: 23.6, lng: -102.5 },
+  { iso3: "USA", num: "840", name: "Estados Unidos", lat: 39.8, lng: -98.6 },
+  { iso3: "CAN", num: "124", name: "Canadá", lat: 56.1, lng: -106.3 },
+  { iso3: "GTM", num: "320", name: "Guatemala", lat: 15.8, lng: -90.2 },
+  { iso3: "HND", num: "340", name: "Honduras", lat: 15.2, lng: -86.2 },
+  { iso3: "SLV", num: "222", name: "El Salvador", lat: 13.8, lng: -88.9 },
+  { iso3: "NIC", num: "558", name: "Nicaragua", lat: 12.9, lng: -85.2 },
+  { iso3: "CRI", num: "188", name: "Costa Rica", lat: 9.7, lng: -83.8 },
+  { iso3: "PAN", num: "591", name: "Panamá", lat: 8.5, lng: -80.8 },
+  { iso3: "CUB", num: "192", name: "Cuba", lat: 21.5, lng: -77.8 },
+  { iso3: "HTI", num: "332", name: "Haití", lat: 19.0, lng: -72.3 },
+  { iso3: "DOM", num: "214", name: "República Dominicana", lat: 18.7, lng: -70.2 },
+  { iso3: "COL", num: "170", name: "Colombia", lat: 4.6, lng: -74.3 },
+  { iso3: "VEN", num: "862", name: "Venezuela", lat: 6.4, lng: -66.6 },
+  { iso3: "ECU", num: "218", name: "Ecuador", lat: -1.8, lng: -78.2 },
+  { iso3: "PER", num: "604", name: "Perú", lat: -9.2, lng: -75.0 },
+  { iso3: "BOL", num: "068", name: "Bolivia", lat: -16.3, lng: -63.6 },
+  { iso3: "BRA", num: "076", name: "Brasil", lat: -14.2, lng: -51.9 },
+  { iso3: "CHL", num: "152", name: "Chile", lat: -35.7, lng: -71.5 },
+  { iso3: "ARG", num: "032", name: "Argentina", lat: -38.4, lng: -63.6 },
+  { iso3: "URY", num: "858", name: "Uruguay", lat: -32.5, lng: -55.8 },
+  { iso3: "PRY", num: "600", name: "Paraguay", lat: -23.4, lng: -58.4 },
+  { iso3: "GBR", num: "826", name: "Reino Unido", lat: 55.4, lng: -3.4 },
+  { iso3: "FRA", num: "250", name: "Francia", lat: 46.2, lng: 2.2 },
+  { iso3: "DEU", num: "276", name: "Alemania", lat: 51.2, lng: 10.5 },
+  { iso3: "ESP", num: "724", name: "España", lat: 40.5, lng: -3.7 },
+  { iso3: "ITA", num: "380", name: "Italia", lat: 41.9, lng: 12.6 },
+  { iso3: "BEL", num: "056", name: "Bélgica", lat: 50.5, lng: 4.5 },
+  { iso3: "NLD", num: "528", name: "Países Bajos", lat: 52.1, lng: 5.3 },
+  { iso3: "POL", num: "616", name: "Polonia", lat: 51.9, lng: 19.1 },
+  { iso3: "UKR", num: "804", name: "Ucrania", lat: 48.4, lng: 31.2 },
+  { iso3: "RUS", num: "643", name: "Rusia", lat: 61.5, lng: 105.3 },
+  { iso3: "BLR", num: "112", name: "Bielorrusia", lat: 53.7, lng: 27.9 },
+  { iso3: "TUR", num: "792", name: "Turquía", lat: 39.0, lng: 35.2 },
+  { iso3: "GRC", num: "300", name: "Grecia", lat: 39.1, lng: 21.8 },
+  { iso3: "SWE", num: "752", name: "Suecia", lat: 60.1, lng: 18.6 },
+  { iso3: "FIN", num: "246", name: "Finlandia", lat: 61.9, lng: 25.7 },
+  { iso3: "NOR", num: "578", name: "Noruega", lat: 60.5, lng: 8.5 },
+  { iso3: "ISR", num: "376", name: "Israel", lat: 31.0, lng: 34.9 },
+  { iso3: "PSE", num: "275", name: "Palestina", lat: 31.9, lng: 35.2 },
+  { iso3: "LBN", num: "422", name: "Líbano", lat: 33.9, lng: 35.9 },
+  { iso3: "SYR", num: "760", name: "Siria", lat: 34.8, lng: 39.0 },
+  { iso3: "IRQ", num: "368", name: "Irak", lat: 33.2, lng: 43.7 },
+  { iso3: "IRN", num: "364", name: "Irán", lat: 32.4, lng: 53.7 },
+  { iso3: "SAU", num: "682", name: "Arabia Saudita", lat: 23.9, lng: 45.1 },
+  { iso3: "ARE", num: "784", name: "Emiratos Árabes Unidos", lat: 23.4, lng: 53.8 },
+  { iso3: "QAT", num: "634", name: "Catar", lat: 25.4, lng: 51.2 },
+  { iso3: "KWT", num: "414", name: "Kuwait", lat: 29.3, lng: 47.5 },
+  { iso3: "YEM", num: "887", name: "Yemen", lat: 15.6, lng: 48.5 },
+  { iso3: "JOR", num: "400", name: "Jordania", lat: 30.6, lng: 36.2 },
+  { iso3: "EGY", num: "818", name: "Egipto", lat: 26.8, lng: 30.8 },
+  { iso3: "LBY", num: "434", name: "Libia", lat: 26.3, lng: 17.2 },
+  { iso3: "DZA", num: "012", name: "Argelia", lat: 28.0, lng: 1.7 },
+  { iso3: "MAR", num: "504", name: "Marruecos", lat: 31.8, lng: -7.1 },
+  { iso3: "SDN", num: "729", name: "Sudán", lat: 12.9, lng: 30.2 },
+  { iso3: "ETH", num: "231", name: "Etiopía", lat: 9.1, lng: 40.5 },
+  { iso3: "SOM", num: "706", name: "Somalia", lat: 5.2, lng: 46.2 },
+  { iso3: "KEN", num: "404", name: "Kenia", lat: -0.0, lng: 37.9 },
+  { iso3: "NGA", num: "566", name: "Nigeria", lat: 9.1, lng: 8.7 },
+  { iso3: "MLI", num: "466", name: "Malí", lat: 17.6, lng: -4.0 },
+  { iso3: "NER", num: "562", name: "Níger", lat: 17.6, lng: 8.1 },
+  { iso3: "BFA", num: "854", name: "Burkina Faso", lat: 12.2, lng: -1.6 },
+  { iso3: "COD", num: "180", name: "R. D. del Congo", lat: -4.0, lng: 21.8 },
+  { iso3: "ZAF", num: "710", name: "Sudáfrica", lat: -30.6, lng: 22.9 },
+  { iso3: "CHN", num: "156", name: "China", lat: 35.9, lng: 104.2 },
+  { iso3: "TWN", num: "158", name: "Taiwán", lat: 23.7, lng: 121.0 },
+  { iso3: "JPN", num: "392", name: "Japón", lat: 36.2, lng: 138.3 },
+  { iso3: "KOR", num: "410", name: "Corea del Sur", lat: 35.9, lng: 127.8 },
+  { iso3: "PRK", num: "408", name: "Corea del Norte", lat: 40.3, lng: 127.5 },
+  { iso3: "IND", num: "356", name: "India", lat: 20.6, lng: 79.0 },
+  { iso3: "PAK", num: "586", name: "Pakistán", lat: 30.4, lng: 69.3 },
+  { iso3: "AFG", num: "004", name: "Afganistán", lat: 33.9, lng: 67.7 },
+  { iso3: "PHL", num: "608", name: "Filipinas", lat: 12.9, lng: 121.8 },
+  { iso3: "VNM", num: "704", name: "Vietnam", lat: 14.1, lng: 108.3 },
+  { iso3: "IDN", num: "360", name: "Indonesia", lat: -0.8, lng: 113.9 },
+  { iso3: "AUS", num: "036", name: "Australia", lat: -25.3, lng: 133.8 },
+];
+
+export const countryByIso3 = (iso3: string) => COUNTRIES.find((c) => c.iso3 === iso3);
+export const countryByNum = (num: string | number) => COUNTRIES.find((c) => c.num === String(num).padStart(3, "0"));
