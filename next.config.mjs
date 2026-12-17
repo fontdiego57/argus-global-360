@@ -12,6 +12,8 @@ const securityHeaders = [
 
 const nextConfig = {
   reactStrictMode: true,
+  // Las vistas previas por rama leen las noticias (content/noticias) de su propia rama de GitHub.
+  env: { ARGUS_BUILD_BRANCH: process.env.CONTEXT === "branch-deploy" ? process.env.BRANCH || "" : "" },
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],

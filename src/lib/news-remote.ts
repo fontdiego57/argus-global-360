@@ -3,7 +3,8 @@
  * para que una nota nueva aparezca en el sitio SIN volver a publicarlo (cada publicación a
  * producción cuesta créditos de Netlify).
  *
- * - Repositorio y rama: ARGUS_NEWS_REPO (por omisión fontdiego57/argus-global-360) y ARGUS_NEWS_BRANCH (main).
+ * - Repositorio y rama: ARGUS_NEWS_REPO (por omisión fontdiego57/argus-global-360) y ARGUS_NEWS_BRANCH (main;
+ *   en una vista previa por rama, la rama de la vista previa).
  * - Repositorio privado: requiere ARGUS_GITHUB_TOKEN (llave de GitHub de SOLO LECTURA de contenido),
  *   guardada como variable de entorno en Netlify. Nunca se envía al navegador.
  * - Se consultan solo los días recientes (los que pudieron cambiar) y se guardan en memoria unos minutos.
@@ -47,7 +48,7 @@ async function fetchDay(day: string): Promise<DayCache> {
   const cache = (g.__agNewsDay ||= new Map());
   const prev = cache.get(day);
   const repo = env("ARGUS_NEWS_REPO") || "fontdiego57/argus-global-360";
-  const branch = env("ARGUS_NEWS_BRANCH") || "main";
+  const branch = env("ARGUS_NEWS_BRANCH") || (process.env.ARGUS_BUILD_BRANCH ?? "").trim() || "main";
   const token = env("ARGUS_GITHUB_TOKEN");
   const headers: Record<string, string> = { "User-Agent": "argus-global-360" };
   if (token) headers.Authorization = `Bearer ${token}`;
