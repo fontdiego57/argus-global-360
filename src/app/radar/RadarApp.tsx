@@ -154,14 +154,23 @@ export default function RadarApp() {
   useEffect(() => {
     try {
       const raw = localStorage.getItem(PREFS_KEY);
-      if (raw) setPrefs({ ...DEFAULT_PREFS, ...(JSON.parse(raw) as Partial<Prefs>) });
+      if (raw) {
+        const saved = JSON.parse(raw) as Partial<Prefs> & { known?: string[] };
+        // Fuentes y capas nuevas aparecen activadas aunque el visitante ya tuviera preferencias guardadas.
+        const known = new Set(saved.known ?? ["argus", "usgs", "gdacs", "eonet", "gdelt"]);
+        const merged = { ...DEFAULT_PREFS, ...saved };
+        merged.origins = [...new Set([...(saved.origins ?? DEFAULT_PREFS.origins), ...ORIGINS.map((o) => o.id).filter((id) => !known.has(id))])];
+        if (!saved.layers) merged.layers = DEFAULT_PREFS.layers;
+        delete (merged as { known?: string[] }).known;
+        setPrefs(merged);
+      }
     } catch {}
     const e = new URLSearchParams(window.location.search).get("e");
     if (e) setSelectedId(e);
     setPrefsLoaded(true);
   }, []);
   useEffect(() => {
-    if (prefsLoaded) localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+    if (prefsLoaded) localStorage.setItem(PREFS_KEY, JSON.stringify({ ...prefs, known: ORIGINS.map((o) => o.id) }));
   }, [prefs, prefsLoaded]);
 
   const update = useCallback(<K extends keyof Prefs>(k: K, v: Prefs[K]) => setPrefs((p) => ({ ...p, [k]: v })), []);
