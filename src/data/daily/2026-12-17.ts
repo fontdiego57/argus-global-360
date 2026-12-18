@@ -433,14 +433,14 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-18T02:06:00Z", slug: "micron-ingresos-record-63-mil-millones-acciones-caen-costos", kind: "noticia",
+    at: "2026-12-18T02:06:00Z", slug: "micron-ingresos-record-63-mil-millones-acciones-caen-costos", kind: "noticia", developing: false, updatedAt: "2026-12-18T19:58:00Z",
     title: "Micron reporta ingresos récord de 63,600 millones de dólares, pero sus acciones caen por el alza de costos",
     subtitle: "El fabricante de memorias superó las estimaciones y prevé otro trimestre récord; el mercado castigó la advertencia sobre costos de arranque de nuevas fábricas.",
     category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Micron", "semiconductores", "memorias", "HBM", "inteligencia artificial", "resultados"],
     summary: [
       "Micron reportó ingresos de 63,610 millones de dólares en su primer trimestre fiscal de 2027, por encima de lo que esperaban los analistas.",
       "Para el siguiente trimestre prevé ingresos de 68,000 millones de dólares, más o menos 1,500 millones.",
-      "Sus acciones cayeron en operaciones fuera de horario por la advertencia de mayores costos de arranque de nuevas plantas.",
+      "Sus acciones cayeron fuera de horario y siguieron a la baja en la sesión del viernes, con pérdidas de entre 7.9% y 9.6% según la hora.",
     ],
     body: `[HECHO] Micron Technology, uno de los mayores fabricantes de chips de memoria del mundo, reportó este jueves 17 de diciembre, después del cierre de Wall Street, ingresos de 63,610 millones de dólares en el primer trimestre de su año fiscal 2027, una cifra récord, según Investing.com, StockTitan y GazeWire.
 
@@ -456,7 +456,9 @@ ${INVEST}`,
 
 [HECHO] Pese a las cifras récord, las acciones de Micron bajaron en las operaciones posteriores al cierre. El director financiero, Mark Murphy, advirtió que los costos de arranque de nuevas fábricas aumentarán en el segundo y tercer trimestres fiscales, y la empresa reconoció que la rentabilidad de sus memorias de alto ancho de banda (HBM) sigue por debajo de la de la memoria DRAM convencional, según Investing.com y GazeWire.
 
-[EN DESARROLLO] Los reportes no coinciden en la magnitud de la caída fuera de horario: las cifras citadas van de alrededor de 4% a más de 8%, según la hora de cada reporte. Argus Global 360 no da una cifra única; el movimiento en la sesión regular del viernes puede ser distinto.
+[HECHO] _Actualización del 18 de diciembre:_ en la sesión regular del viernes 18 de diciembre, las acciones de Micron cayeron con fuerza y devolvieron parte de lo que habían ganado en los dos días previos, según Yahoo Finance, The Motley Fool y Benzinga. Los reportes citan bajas de entre 7.9% y 9.6%, con la acción entre unos 777 y 793 dólares, según la hora de cada medición, por lo que Argus Global 360 no da una cifra única de cierre.
+
+[HECHO] El mercado consideró insuficiente el pronóstico: el punto medio de 68,000 millones de dólares en ingresos para el segundo trimestre fiscal apenas supera el consenso de analistas, de alrededor de 67,400 millones, según Benzinga y Yahoo Finance.
 
 [ANÁLISIS] Micron es un termómetro de la demanda de chips para inteligencia artificial: las memorias HBM acompañan a los procesadores de Nvidia y otros fabricantes en los centros de datos. Que los ingresos sigan creciendo con fuerza confirma esa demanda; que el mercado venda tras un reporte récord muestra que la atención ya está en los márgenes y en el costo de ampliar la capacidad.
 
@@ -472,6 +474,9 @@ ${INVEST}`,
       src("GazeWire — Micron tops Q1 estimates, shares fall on cost outlook", "https://gazewire.com/technology-innovation/semiconductors/micron-beats-q1-estimates-but-shares-fall-on-rising-startup-costs-and-hbm-margin-gap"),
       src("StockTitan — Micron posts record $63.61 billion in fiscal Q1 2027 revenue", "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"),
       src("Micron — Reports Record Results for the First Quarter of Fiscal 2027", "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx", "oficial"),
+      src("Yahoo Finance — Micron stock slumps as Wall Street says some guidance was 'underwhelming'", "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"),
+      src("The Motley Fool — Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?", "https://www.fool.com/investing/2026/12/18/micron-is-plummeting-after-earnings-is-the-stock-a-buy-right-now/"),
+      src("Benzinga — Micron Posts Seventh Straight Revenue Record, but Near-Term Demand Headwinds Persist", "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64299407/micron-posts-seventh-straight-revenue-record-but-near-term-demand-headwinds-persist"),
     ],
     authorName: DESK, authorRole: "Tecnología",
   },

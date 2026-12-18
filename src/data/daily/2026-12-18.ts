@@ -215,6 +215,173 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Comercio",
   },
+  // ───────────── RUSIA-UCRANIA ─────────────
+  {
+    at: "2026-12-18T19:55:00Z", slug: "ucrania-ataca-puente-kerch-crimea-antes-treguas-navidenas", kind: "noticia",
+    title: "Ucrania vuelve a atacar el puente de Crimea a una semana de las treguas navideñas",
+    subtitle: "El tránsito por el puente de Kerch se suspendió; Moscú no detalló los daños y los reportes sobre el estado de la estructura no coinciden.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS", "USA"], tags: ["Ucrania", "Rusia", "Crimea", "puente de Kerch", "tregua", "Zelensky"],
+    summary: [
+      "Ucrania atacó el viernes el puente que une a Rusia con la península de Crimea, según el gobernador instalado por Moscú, Serguéi Aksiónov.",
+      "El tránsito se suspendió; más tarde el Ministerio de Transporte ruso informó que se reanudó el paso de trenes.",
+      "El ataque ocurre días antes de tres treguas de 48 horas pactadas entre el 24 de diciembre y el 8 de enero, a instancias de Donald Trump.",
+    ],
+    body: `[HECHO] Ucrania atacó la madrugada de este viernes 18 de diciembre el puente de Kerch, que conecta el territorio ruso con la península de Crimea, según informó en Telegram el gobernador de Crimea instalado por Moscú, Serguéi Aksiónov, de acuerdo con Reuters, AP y UPI. Aksiónov dijo que el tránsito vehicular se suspendió mientras los servicios de emergencia trabajaban en el lugar, sin dar detalles de daños.
+
+[HECHO] Más tarde, el Ministerio de Transporte de Rusia informó que se reanudó el tráfico ferroviario en el puente, según Kyiv Post y ABC News.
+
+[EN DESARROLLO] Los reportes no coinciden sobre el estado de la estructura: algunos medios citan imágenes en las que el arco principal sigue en pie y otros hablan de un tramo carretero dañado. Kyiv Post atribuyó el ataque a misiles Neptune con base en canales de monitoreo locales, versión que no ha sido confirmada. Argus Global 360 no da un saldo de daños hasta que haya confirmación independiente. Las autoridades ucranianas no habían comentado el ataque al momento de los reportes.
+
+## No es la primera vez
+
+[HECHO] El mes pasado, Ucrania destruyó parte del tramo carretero central del puente, y el presidente ruso Vladimir Putin prometió responder con dureza, según Reuters y Türkiye Today. El puente, inaugurado en 2018, es la principal vía terrestre de abastecimiento entre Rusia y Crimea, península que Moscú se anexó en 2014.
+
+## Las treguas que vienen
+
+[HECHO] A instancias del presidente estadounidense Donald Trump, Rusia y Ucrania acordaron tres treguas separadas de 48 horas entre el 24 de diciembre y el 8 de enero, que coinciden con la Navidad occidental, el Año Nuevo y la Navidad ortodoxa, según Reuters, NBC News y Ynet. Rusia dijo que las treguas se extenderían al mar Negro siempre que Ucrania no ataque ahí.
+
+[DECLARACIÓN: Volodímir Zelensky, presidente de Ucrania] Zelensky dijo que propuso a Trump intentar extender el cese al fuego más allá del 8 de enero «si es factible», y añadió: «Lo discutimos; ya veremos», según Reuters y NBC News.
+
+[HECHO] Ninguna de las partes dijo si el ataque al puente afectará las treguas previstas, de acuerdo con Reuters.
+
+## Qué sigue
+
+[ANÁLISIS] El ataque muestra que, a días de las pausas navideñas, ambos bandos siguen buscando ventajas militares. El primer periodo de 48 horas, a partir del 24 de diciembre, será la prueba de si las treguas negociadas por Washington se sostienen o si un incidente como este sirve de pretexto para romperlas.`,
+    context: "El puente de Kerch ha sido blanco de Ucrania en 2022, 2023 y noviembre de 2026; es la principal ruta logística de Rusia hacia Crimea.",
+    whyItMatters: "Las treguas navideñas son el primer cese al fuego pactado en meses; cualquier escalada puede descarrilarlas.",
+    consequences: "Si las pausas se cumplen, podrían abrir la puerta a una extensión después del 8 de enero, como pidió Zelensky.",
+    mexicoImpact: "Un alivio en la guerra moderaría la presión sobre los precios de granos, fertilizantes y energía que México importa; una escalada tendría el efecto contrario.",
+    mapEvent: { lat: 45.3075, lng: 36.5106, kind: "conflicto", label: "Puente de Kerch (Crimea)" },
+    sources: [
+      src("Reuters vía WTVB — Ukraine attacks Crimean Bridge, Moscow-installed official says", "https://wtvbam.com/2026/12/18/ukraine-attacks-crimean-bridge-moscow-installed-official-says/"),
+      src("AP vía Local10 — Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says", "https://www.local10.com/news/world/2026/12/18/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/"),
+      src("UPI — Ukrainian forces attack Crimean Bridge, traffic suspended", "https://www.upi.com/Top_News/World-News/2026/12/18/Ukraine-targets-Crimea-Bridge-again/5161797593448/"),
+      src("Kyiv Post — Kerch Bridge Reportedly Struck by Ukraine's Neptune Missiles Overnight", "https://www.kyivpost.com/post/93304"),
+      src("ABC News — Crimean Bridge shut down following reported overnight attack", "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078"),
+      src("NBC News — Ukraine attacks Putin's prized Crimean Bridge ahead of holiday ceasefires", "https://www.nbcnews.com/world/russia/russia-ukraine-war-putin-crimea-kerch-bridge-attack-ceasefires-rcna615307"),
+      src("Ynet — Ukraine strikes Putin's key Crimea bridge as Zelensky seeks extended ceasefire", "https://www.ynetnews.com/article/rjzej1mwmx"),
+      src("Türkiye Today — Crimean Bridge hit again weeks after road span destroyed", "https://www.turkiyetoday.com/world/crimean-bridge-hit-again-weeks-after-road-span-destroyed-3234770"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── COMERCIO ─────────────
+  {
+    at: "2026-12-18T19:56:00Z", eventDate: "2026-12-17T08:00:00Z", slug: "china-confirma-extension-tregua-comercial-eu-10-enero", kind: "noticia",
+    title: "China confirma que extenderá con EE. UU. la tregua comercial que vence el 10 de enero",
+    subtitle: "El Ministerio de Comercio no dio una nueva fecha de vencimiento ni detalles de los términos; las disputas por chips y tierras raras siguen abiertas.",
+    category: "comercio", regions: ["china-asia-pacifico", "estados-unidos-canada", "mexico"], countries: ["CHN", "USA", "MEX"], tags: ["China", "Estados Unidos", "aranceles", "tregua comercial", "tierras raras", "Kuala Lumpur"],
+    summary: [
+      "El Ministerio de Comercio de China dijo que los equipos negociadores de ambos países ejecutarán una nueva extensión de los acuerdos de Kuala Lumpur.",
+      "La tregua vigente vence el 10 de enero de 2027; Pekín no anunció la nueva fecha ni los términos.",
+      "El arreglo limita los aranceles de EE. UU. a productos chinos e incluye exenciones chinas a controles de exportación de minerales críticos.",
+    ],
+    body: `[HECHO] El Ministerio de Comercio de China confirmó el jueves 17 de diciembre que trabaja con Estados Unidos para extender la tregua comercial entre ambos países, que vence el 10 de enero de 2027, según AP (vía Fortune), el South China Morning Post y China Daily.
+
+[DECLARACIÓN: Huang Ling, portavoz del Ministerio de Comercio de China] En su conferencia regular, Huang dijo que los equipos negociadores de los dos países llevarán a cabo una nueva extensión de los arreglos alcanzados en las consultas económicas y comerciales de Kuala Lumpur, y que ambas partes mantendrán la comunicación, de acuerdo con el South China Morning Post y China Daily.
+
+[HECHO] El ministerio no dio una nueva fecha de vencimiento ni detalló los términos de la extensión, según AP e IBTimes.
+
+## Qué cubre la tregua
+
+[HECHO] Los arreglos de Kuala Lumpur, de octubre de 2025, impiden que los aranceles estadounidenses a bienes chinos suban por encima de una tasa acordada de 20% e incluyen exenciones de Pekín a sus controles de exportación de minerales críticos, entre ellos algunas tierras raras, según AP y el South China Morning Post.
+
+[HECHO] El anuncio se produjo tras un encuentro entre los presidentes Donald Trump y Xi Jinping en la cumbre del G20 en Miami, según el South China Morning Post y China Daily.
+
+## Las fricciones que quedan
+
+[HECHO] Las disputas sobre chips y minerales siguen sin resolverse. Legisladores estadounidenses investigan el papel del gobierno de Trump en cómo llegaron a China chips de Nvidia, lo que hace poco probable que se levanten restricciones tecnológicas, según AP y el South China Morning Post. Argus Global 360 reportó el 17 de diciembre la audiencia del secretario de Comercio, Howard Lutnick, en el Senado sobre ese tema.
+
+## Qué sigue
+
+[ANÁLISIS] Una extensión de corto plazo evita, por ahora, un regreso a la escalada arancelaria de 2025, pero no resuelve el fondo: tecnología, tierras raras y exceso de capacidad industrial. El mercado esperará la fecha y la letra fina antes del 10 de enero.`,
+    context: "La guerra arancelaria de 2025 llevó los gravámenes entre EE. UU. y China a niveles récord antes de la tregua de Kuala Lumpur, en octubre de ese año.",
+    whyItMatters: "EE. UU. y China son las dos mayores economías; una tregua estable reduce la incertidumbre para las cadenas de suministro globales.",
+    consequences: "Sin extensión, los aranceles podrían volver a subir en enero y Pekín podría reactivar controles sobre tierras raras.",
+    mexicoImpact: "México compite con China por el mercado estadounidense; una tregua prolongada reduce la ventaja arancelaria relativa de los productos mexicanos, aunque da estabilidad a las cadenas que usan insumos chinos.",
+    mapEvent: { lat: 39.9042, lng: 116.4074, kind: "diplomacia", label: "Ministerio de Comercio de China, Pekín" },
+    sources: [
+      src("AP vía Fortune — China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline", "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline"),
+      src("South China Morning Post — Beijing says US, China to extend trade truce as chip, rare earth disputes linger", "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"),
+      src("China Daily — Beijing, Washington work to further extend tariff truce", "https://www.chinadaily.com.cn/a/202612/18/WS6b247589e4b03ebf851a2f8c.html"),
+      src("IBTimes — China Confirms Plans to Extend US Trade Truce as January Deadline Approaches", "https://cn.ibtimes.com/china-us-trade-truce-extension-talks-1812991"),
+    ],
+    authorName: DESK, authorRole: "Comercio",
+  },
+  // ───────────── ECONOMÍA MÉXICO ─────────────
+  {
+    at: "2026-12-18T19:57:00Z", eventDate: "2026-12-18T12:00:00Z", slug: "inegi-ioae-economia-habria-crecido-2-8-noviembre", kind: "noticia",
+    title: "La economía mexicana habría crecido 2.8% anual en noviembre, estima el INEGI",
+    subtitle: "El Indicador Oportuno anticipa, sin embargo, una ligera baja de 0.1% frente a octubre.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["INEGI", "IOAE", "IGAE", "crecimiento", "economía mexicana"],
+    summary: [
+      "El Indicador Oportuno de la Actividad Económica (IOAE) anticipa un crecimiento anual de 2.8% en noviembre de 2026.",
+      "A tasa mensual, la actividad habría retrocedido 0.1% frente a octubre.",
+      "Es una estimación adelantada; el dato definitivo del IGAE se publicará en enero.",
+    ],
+    body: `[HECHO] La actividad económica de México habría crecido 2.8% anual en noviembre de 2026, según el Indicador Oportuno de la Actividad Económica (IOAE) que publicó este viernes 18 de diciembre el INEGI, de acuerdo con el boletín del instituto, T21 y El Diario del Noroeste.
+
+[HECHO] Frente a octubre, el indicador anticipa un retroceso de 0.1% en el Indicador Global de la Actividad Económica (IGAE), según el INEGI y T21.
+
+[HECHO] Para octubre, el IOAE había estimado un crecimiento anual de 2.3%, según el boletín previo del INEGI y la revista Siempre!. El IOAE es una estimación estadística adelantada que no sustituye al cálculo tradicional del IGAE, advierte el propio instituto.
+
+## Cómo leer el dato
+
+[ANÁLISIS] Un crecimiento anual cercano a 3% con una pausa mensual sugiere que la economía mantiene un ritmo moderado hacia el cierre del año, apoyada en una base de comparación baja de 2025. La caída mensual, aunque pequeña, coincide con un entorno de tasas altas: Banxico mantuvo su tasa en 6.25% el 17 de diciembre, y los bancos centrales de EE. UU., Europa y Japón han endurecido su política en las últimas semanas.
+
+[ANÁLISIS] El dato llega un día después de que la CEPAL elevara su pronóstico de crecimiento para México a 1.9% en 2026, como informó Argus Global 360. Si se confirma, noviembre reforzaría la idea de un cierre de año mejor que el previsto a mediados de 2026.
+
+## Qué sigue
+
+[HECHO] El INEGI publicará el IGAE observado de noviembre en enero de 2027, según su calendario de difusión. Ese dato confirmará o corregirá la estimación.`,
+    context: "El IOAE combina indicadores adelantados y técnicas estadísticas para anticipar el IGAE, la medición mensual más amplia de la economía mexicana.",
+    whyItMatters: "Es la primera lectura sobre el desempeño económico de noviembre y la usan Banxico y los analistas para ajustar sus pronósticos.",
+    consequences: "Un crecimiento sostenido da margen a Banxico para mantener su postura; una caída mensual repetida en diciembre encendería alertas.",
+    mexicoImpact: "El ritmo de la actividad incide en empleo, recaudación y en las decisiones de inversión de empresas mexicanas.",
+    mapEvent: { lat: 21.8566, lng: -102.2849, kind: "economia", label: "INEGI, Aguascalientes" },
+    sources: [
+      src("INEGI — Indicador Oportuno de la Actividad Económica (IOAE), noviembre de 2026", "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_11.pdf", "oficial"),
+      src("T21 — Perfilan avance anual de economía mexicana en noviembre", "https://t21.com.mx/perfilan-avance-anual-de-economia-mexicana-en-noviembre/"),
+      src("El Diario del Noroeste — Crece 2.8% actividad económica de México en noviembre", "https://eldiariodelnoroeste.mx/noticias/2026/dec/18/crece-28-actividad-economica-de-mexico-en-noviembre-866816.html"),
+      src("INEGI — Boletín IOAE de octubre de 2026", "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_10.pdf", "oficial"),
+      src("Siempre! — INEGI anticipa alza anual de 2.3% en octubre", "https://www.siempre.mx/2026/11/inegi-anticipa-alza-anual-de-2-3-en-octubre/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  // ───────────── POLÍTICA MEXICANA ─────────────
+  {
+    at: "2026-12-18T19:58:00Z", eventDate: "2026-12-18T13:30:00Z", slug: "sheinbaum-suspende-mananera-24-25-diciembre-tigres-del-norte", kind: "breve",
+    title: "Sheinbaum no dará mañanera el 24 ni el 25 de diciembre; dedica la del viernes a Los Tigres del Norte",
+    subtitle: "Por el Día Internacional del Migrante, la presidenta homenajeó al grupo por sus 50 años y suprimió la ronda de preguntas.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Claudia Sheinbaum", "mañanera", "Los Tigres del Norte", "migrantes", "Navidad"],
+    summary: [
+      "La presidenta anunció que no habrá conferencia matutina el jueves 24 ni el viernes 25 de diciembre por Nochebuena y Navidad.",
+      "La mañanera del 18 de diciembre se dedicó al Día Internacional del Migrante, con Los Tigres del Norte como invitados.",
+      "No hubo sesión de preguntas de la prensa; fue una de las conferencias más cortas del sexenio.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum anunció este viernes 18 de diciembre que no habrá conferencia matutina el jueves 24 ni el viernes 25 de diciembre, con motivo de la Nochebuena y la Navidad, según La Jornada e Infobae. Como lo hizo el año pasado, suspenderá la mañanera en esas fechas.
+
+[HECHO] La conferencia de este viernes se dedicó al Día Internacional del Migrante, que se conmemora cada 18 de diciembre, y contó con la presencia de Los Tigres del Norte, a quienes la presidenta rindió homenaje por sus 50 años de trayectoria, según Proceso, El Financiero e Infobae.
+
+[HECHO] Para dar espacio al homenaje, Sheinbaum canceló la sesión de preguntas y respuestas con la prensa, informaron Proceso y El Independiente. La conferencia duró menos de media hora; medios como Zócalo la describieron como la más corta del sexenio.
+
+[EN DESARROLLO] Los reportes no coinciden en el calendario de conferencias del resto de las fiestas, en particular el 31 de diciembre y el 1 de enero, que no fueron confirmados formalmente. Argus Global 360 actualizará cuando Presidencia lo precise.
+
+[ANÁLISIS] Dedicar la conferencia a una de las agrupaciones más asociadas con la migración mexicana a Estados Unidos es un mensaje político en un momento de deportaciones y endurecimiento migratorio en ese país. Las remesas siguen siendo una de las principales fuentes de divisas de México.`,
+    context: "La mañanera es el principal espacio de comunicación del gobierno federal; se realiza de lunes a viernes en Palacio Nacional.",
+    whyItMatters: "La suspensión de la ronda de preguntas y las pausas navideñas reducen los espacios de interlocución directa entre la prensa y la presidenta.",
+    consequences: "La agenda informativa del gobierno se concentrará en giras y comunicados durante los días festivos.",
+    mexicoImpact: "Millones de familias mexicanas dependen de migrantes en EE. UU.; el mensaje busca reconocer a esa comunidad en plena temporada de envíos y visitas decembrinas.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional, sede de las conferencias matutinas. Foto de archivo, no de la conferencia del 18 de diciembre."),
+    sources: [
+      src("La Jornada — Sheinbaum anuncia que por festejos navideños no habrá mañanera el 24 ni el 25 de diciembre", "https://www.jornada.com.mx/noticia/2026/12/18/politica/sheinbaum-anuncia-que-por-festejos-navidenos-no-habra-mananera-el-24-ni-el-25-de-diciembre-les-dare-vacaciones"),
+      src("Infobae — Sheinbaum suspenderá 'La Mañanera' para celebrar Navidad", "https://www.infobae.com/mexico/2026/12/18/sheinbaum-suspendera-la-mananera-par-celebrar-navidad-visitara-estados-en-temporada-vacacional/"),
+      src("Proceso — Sheinbaum dedica la mañanera a Los Tigres del Norte; cancela sesión de preguntas", "https://www.proceso.com.mx/nacional/2026/12/18/sheinbaum-dedica-la-mananera-a-los-tigres-del-norte-cancela-sesion-de-preguntas-385693.html"),
+      src("El Financiero — 'La jefa de jefas, señores': Los Tigres del Norte en la mañanera por Día del Migrante", "https://www.elfinanciero.com.mx/nacional/2026/12/18/claudia-sheinbaum-mananera-temas-hoy-18-de-diciembre-de-2026-en-vivo/"),
+      src("El Independiente — Sheinbaum cancela preguntas de la mañanera para homenajear a Los Tigres del Norte", "https://elindependiente.mx/nacional/2026/12/18/sheinbaum-cancela-preguntas-de-la-mananera-para-homenajear-a-los-tigres-del-norte/"),
+      src("Zócalo — Sheinbaum encabeza la mañanera más corta de su sexenio y homenajea a Los Tigres del Norte", "https://www.zocalo.com.mx/con-27-minutos-sheinbaum-encabeza-la-mananera-mas-corta-de-su-sexenio-y-homenajea-a-los-tigres-del-norte"),
+    ],
+    authorName: DESK, authorRole: "Política",
+  },
 ];
 
 export default day;
