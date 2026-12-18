@@ -381,41 +381,258 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-17T19:57:00Z", slug: "wall-street-nasdaq-sube-3-por-ciento-chips-micron", kind: "noticia",
-    title: "Wall Street sube con fuerza a media sesión: el Nasdaq gana más de 3% impulsado por los fabricantes de chips",
-    subtitle: "Las tecnológicas encabezan el rebote del jueves; Micron reporta resultados al cierre. El Dow avanza menos de 1%.",
+    at: "2026-12-17T19:57:00Z", slug: "wall-street-nasdaq-sube-3-por-ciento-chips-micron", kind: "noticia", updatedAt: "2026-12-18T02:05:00Z",
+    title: "Wall Street cierra con su segundo mejor día de 2026: el Nasdaq sube 4.1% y Nvidia casi 12%",
+    subtitle: "Los fabricantes de chips encabezaron el rebote del jueves; los 11 sectores del S&P 500 terminaron en positivo. Micron reportó tras el cierre.",
     category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "Nasdaq", "S&P 500", "semiconductores", "Micron", "Nvidia"],
     summary: [
-      "El Nasdaq subía más de 3% a mediodía del jueves 17 de diciembre, con las acciones de semiconductores al frente.",
-      "El Dow Jones avanzaba entre 0.6% y 0.7%, según la hora del reporte.",
-      "Micron presenta su reporte trimestral después del cierre.",
+      "El Nasdaq cerró el jueves 17 de diciembre con un alza de alrededor de 4.1% y el S&P 500 con cerca de 3.2%, su segunda mayor subida diaria del año.",
+      "Nvidia ganó casi 12%, impulsada por reportes de que Anthropic negocia un financiamiento de unos 17 mil millones de dólares para comprar sus chips.",
+      "Los 11 sectores del S&P 500 terminaron en terreno positivo.",
     ],
-    body: `[HECHO] Las bolsas de Nueva York operaban con fuertes ganancias a media sesión de este jueves 17 de diciembre. El índice Nasdaq Composite subía más de 3%, impulsado por las acciones tecnológicas y de semiconductores, según Yahoo Finance y The Motley Fool.
+    body: `**Actualización (17 de diciembre, 20:05 h del centro de México):** se agregaron las cifras de cierre; la versión anterior tenía datos de media sesión.
 
-[HECHO] El Dow Jones Industrial avanzaba entre 0.6% y 0.7%, de acuerdo con los reportes de Yahoo Finance y The Sunday Guardian, tomados en distintos momentos de la sesión.
+[HECHO] Las bolsas de Nueva York cerraron este jueves 17 de diciembre con fuertes ganancias. El Nasdaq Composite subió alrededor de 4.1% y el S&P 500 cerca de 3.2%, según AP (vía The Telegraph), Invezz y The Company Chronicle. Para el S&P 500 fue su segunda mayor alza diaria de 2026, de acuerdo con AP y Chip Dispatch.
 
-[HECHO] El S&P 500 también subía con amplitud: la mayoría de sus componentes operaban en terreno positivo, según The Motley Fool. Las cifras exactas de los índices variaban según la hora de cada reporte, por lo que Argus Global 360 no da un nivel único.
+[HECHO] El Dow Jones Industrial también terminó con ganancias, aunque más moderadas que las del Nasdaq, según AP e Invezz.
 
-## Qué impulsa el alza
+[HECHO] Los 11 sectores del S&P 500 cerraron en positivo, con tecnología al frente, de acuerdo con The Motley Fool y Vista Global.
 
-[HECHO] Los fabricantes de chips y las grandes tecnológicas encabezaron el avance; Nvidia figuraba entre las acciones con mayor aportación, según The Motley Fool y The Sunday Guardian.
+## Qué impulsó el alza
 
-[HECHO] Los inversionistas esperan el reporte trimestral de Micron, que se publica después del cierre de este jueves, de acuerdo con Yahoo Finance y The Motley Fool.
+[HECHO] Nvidia subió casi 12% y fue la acción que más aportó al avance del S&P 500, según AP y The Motley Fool.
 
-[HECHO] El rebote se suma a la recuperación del miércoles 16, cuando AMD, Micron y Nvidia impulsaron a los índices tras la fuerte caída del martes 15, ligada a un dato de inflación al productor más alto de lo previsto.
+[HECHO] Anthropic negocia con Goldman Sachs, Apollo Global Management y Blackstone un financiamiento de deuda de alrededor de 17 mil millones de dólares para comprar chips de Nvidia, informaron Bloomberg y Reuters. Las conversaciones están en una etapa temprana y el acuerdo se cerraría, en su caso, el próximo año; no hay una operación firmada.
 
-[ANÁLISIS] El mercado sigue moviéndose al ritmo de las tecnológicas ligadas a la inteligencia artificial. El reporte de Micron, uno de los principales fabricantes de memorias, servirá como termómetro de la demanda de chips. Las cifras de esta nota son de media sesión; el cierre puede diferir.
+[HECHO] El rebote se da después de una fuerte caída: al cierre del martes 15, Nvidia cotizaba muy por debajo de su máximo histórico de octubre, según TipRanks y The Motley Fool.
+
+[HECHO] Micron, que subió durante la sesión regular, presentó su reporte trimestral después del cierre y sus acciones bajaron en las operaciones fuera de horario (ver nota aparte).
+
+[ANÁLISIS] Una jornada así no borra la debilidad reciente: el S&P 500 sigue lejos de su máximo y parte del alza es recuperación tras las pérdidas de la semana pasada. El mercado sigue atado a la demanda de chips para inteligencia artificial y a las expectativas de nuevas alzas de la Reserva Federal.
 
 ${INVEST}`,
-    context: "Wall Street ha tenido una semana volátil, con la Reserva Federal en modo de alzas de tasas y datos de inflación al productor por encima de lo previsto.",
+    context: "Wall Street ha tenido una semana volátil, con la Reserva Federal en modo de alzas de tasas y un dato de inflación al productor por encima de lo previsto.",
     whyItMatters: "El ánimo en Wall Street influye en el tipo de cambio y en la Bolsa Mexicana de Valores.",
-    consequences: "Un reporte débil de Micron podría revertir parte del avance en la sesión de mañana.",
-    mexicoImpact: "Las alzas en Nueva York suelen favorecer al peso y a la Bolsa Mexicana, aunque la decisión de Banxico de este jueves también pesa en la jornada local.",
+    consequences: "La caída de Micron en operaciones fuera de horario podría moderar el ánimo en la sesión del viernes.",
+    mexicoImpact: "El alza en Nueva York y el retroceso del dólar acompañaron la apreciación del peso tras la decisión de Banxico de este jueves.",
     heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no de la sesión descrita."),
     sources: [
       src("Yahoo Finance — Stock market today: Nasdaq surges over 3%, Dow and S&P 500 rally as tech stocks gallop higher", "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"),
       src("The Motley Fool — Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism", "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"),
       src("The Sunday Guardian — US Stock Market Today: Nasdaq jumps, Dow rises 287 points", "https://sundayguardianlive.com/business/us-stock-market-today-nasdaq-jumps-19-sp-500-climbs-14-dow-jones-rises-287-points-06-as-nvidia-tesla-other-tech-stocks-rally-check-what-investors-should-know-337493/"),
+      src("The Telegraph (AP) — How major US stock indexes fared Thursday 12/17/2026", "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-thursday-22586631.php"),
+      src("Invezz — Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge", "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"),
+      src("The Company Chronicle — Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1%", "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"),
+      src("Chip Dispatch — Nvidia jumps 12% as chip stocks power S&P 500's second-biggest rally of 2026", "https://chipdispatch.com/articles/nvidia-jumps-12-as-chip-stocks-power-s-p-500-s-second-biggest-rally"),
+      src("The Motley Fool — Stock Market Today, Dec. 17: Stocks surge as Nvidia jumps nearly 12%", "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"),
+      src("Vista Global — Stock Market Today, December 17, 2026: all S&P 500 sectors green", "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"),
+      src("Bloomberg — Goldman, Apollo in talks on $17 billion Anthropic chip financing deal", "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"),
+      src("Reuters (vía Investing.com) — Anthropic in talks for $17 billion financing to buy Nvidia chips", "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"),
+      src("TipRanks — Why Nvidia stock is surging today", "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-18T02:06:00Z", slug: "micron-ingresos-record-63-mil-millones-acciones-caen-costos", kind: "noticia",
+    title: "Micron reporta ingresos récord de 63,600 millones de dólares, pero sus acciones caen por el alza de costos",
+    subtitle: "El fabricante de memorias superó las estimaciones y prevé otro trimestre récord; el mercado castigó la advertencia sobre costos de arranque de nuevas fábricas.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Micron", "semiconductores", "memorias", "HBM", "inteligencia artificial", "resultados"],
+    summary: [
+      "Micron reportó ingresos de 63,610 millones de dólares en su primer trimestre fiscal de 2027, por encima de lo que esperaban los analistas.",
+      "Para el siguiente trimestre prevé ingresos de 68,000 millones de dólares, más o menos 1,500 millones.",
+      "Sus acciones cayeron en operaciones fuera de horario por la advertencia de mayores costos de arranque de nuevas plantas.",
+    ],
+    body: `[HECHO] Micron Technology, uno de los mayores fabricantes de chips de memoria del mundo, reportó este jueves 17 de diciembre, después del cierre de Wall Street, ingresos de 63,610 millones de dólares en el primer trimestre de su año fiscal 2027, una cifra récord, según Investing.com, StockTitan y GazeWire.
+
+[HECHO] La utilidad por acción ajustada fue de 39.93 dólares, frente a 38.44 dólares que esperaban los analistas; los ingresos también superaron el consenso, de alrededor de 62,160 millones, de acuerdo con GazeWire e Investing.com.
+
+[HECHO] El margen bruto se mantuvo cerca de 87%, informaron Investing.com y StockTitan.
+
+## Lo que viene
+
+[HECHO] Para el segundo trimestre fiscal, Micron prevé ingresos de 68,000 millones de dólares, más o menos 1,500 millones, un margen bruto de alrededor de 87% y una utilidad por acción diluida de 43.50 dólares, más o menos un dólar, según Investing.com y GazeWire.
+
+## Por qué cayó la acción
+
+[HECHO] Pese a las cifras récord, las acciones de Micron bajaron en las operaciones posteriores al cierre. El director financiero, Mark Murphy, advirtió que los costos de arranque de nuevas fábricas aumentarán en el segundo y tercer trimestres fiscales, y la empresa reconoció que la rentabilidad de sus memorias de alto ancho de banda (HBM) sigue por debajo de la de la memoria DRAM convencional, según Investing.com y GazeWire.
+
+[EN DESARROLLO] Los reportes no coinciden en la magnitud de la caída fuera de horario: las cifras citadas van de alrededor de 4% a más de 8%, según la hora de cada reporte. Argus Global 360 no da una cifra única; el movimiento en la sesión regular del viernes puede ser distinto.
+
+[ANÁLISIS] Micron es un termómetro de la demanda de chips para inteligencia artificial: las memorias HBM acompañan a los procesadores de Nvidia y otros fabricantes en los centros de datos. Que los ingresos sigan creciendo con fuerza confirma esa demanda; que el mercado venda tras un reporte récord muestra que la atención ya está en los márgenes y en el costo de ampliar la capacidad.
+
+${INVEST}`,
+    context: "Micron ha encadenado trimestres récord gracias a la demanda de memorias para centros de datos de inteligencia artificial.",
+    whyItMatters: "Los resultados de Micron se leen como señal de la salud del ciclo de inversión en inteligencia artificial, que mueve a buena parte de Wall Street.",
+    consequences: "La reacción de su acción puede influir en el resto del sector de semiconductores en la sesión del viernes.",
+    mexicoImpact: "México participa en la cadena de ensamble de servidores y equipo electrónico para centros de datos; el ritmo de esa inversión incide en exportaciones manufactureras del país.",
+    mapEvent: { lat: 43.5258, lng: -116.1478, kind: "economia", label: "Sede de Micron, Boise (Idaho)" },
+    sources: [
+      src("Investing.com — Micron FQ1 2027 slides: record $63.6B revenue, shares swing on costs", "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856"),
+      src("Investing.com — Earnings call transcript: Micron tops Q1 2027 estimates, shares swing lower", "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921"),
+      src("GazeWire — Micron tops Q1 estimates, shares fall on cost outlook", "https://gazewire.com/technology-innovation/semiconductors/micron-beats-q1-estimates-but-shares-fall-on-rising-startup-costs-and-hbm-margin-gap"),
+      src("StockTitan — Micron posts record $63.61 billion in fiscal Q1 2027 revenue", "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"),
+      src("Micron — Reports Record Results for the First Quarter of Fiscal 2027", "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx", "oficial"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-18T02:07:00Z", slug: "peso-cierra-19-94-por-dolar-tras-pausa-banxico", kind: "noticia",
+    title: "El peso se aprecia tras la pausa de Banxico y cierra cerca de 19.94 por dólar",
+    subtitle: "La moneda mexicana recuperó terreno después de que el banco central mantuvo su tasa en 6.25%; el dólar retrocedió desde su nivel más alto en 21 meses.",
+    category: "economia", regions: ["mexico"], countries: ["MEX", "USA"], tags: ["peso", "tipo de cambio", "Banxico", "dólar"],
+    summary: [
+      "El peso cerró el jueves 17 de diciembre alrededor de 19.94 unidades por dólar, con una ganancia de alrededor de 0.3%.",
+      "Un día antes había terminado por encima de 20 pesos por dólar.",
+      "El dólar retrocedió a nivel global desde su máximo en 21 meses.",
+    ],
+    body: `[HECHO] El peso mexicano cerró este jueves 17 de diciembre con una apreciación frente al dólar y se ubicó alrededor de 19.94 unidades por billete verde, según El Financiero, Heraldo Binario y Ahora Noticias.
+
+[HECHO] Las fuentes difieren ligeramente en la magnitud: El Financiero reporta una ganancia de 0.29%, mientras que Cadena Política la sitúa en 0.34%. Ambas coinciden en que el peso se fortaleció tras el anuncio de Banxico.
+
+[HECHO] El miércoles 16, el tipo de cambio había cerrado en 20.0009 pesos por dólar, de acuerdo con El Financiero y Palco Quintanarroense.
+
+## Qué movió al peso
+
+[HECHO] El Banco de México mantuvo su tasa de interés en 6.25% en su última decisión del año, con el voto en contra del subgobernador Jonathan Heath, que propuso subirla a 6.50%, según El Financiero y Cadena Política.
+
+[HECHO] En el mercado internacional, el dólar retrocedió este jueves desde su nivel más alto en 21 meses, informaron Reuters (vía Investing.com) y Kitco.
+
+[ANÁLISIS] La pausa conserva un diferencial de 2 puntos porcentuales entre la tasa de Banxico y el tope del rango de la Reserva Federal, lo que sostiene el atractivo de los activos en pesos. La guía de mantener la tasa "por un tiempo prolongado" y el voto de Heath a favor de subir alejaron, por ahora, la expectativa de recortes. El nivel de 20 pesos por dólar sigue siendo una referencia que el mercado vigila, sobre todo mientras persistan las expectativas de nuevas alzas de la Fed.
+
+${INVEST}`,
+    context: "El peso llegó a la decisión de Banxico debilitado, por encima de 20 por dólar, presionado por un dólar fuerte y por la incertidumbre comercial con Estados Unidos.",
+    whyItMatters: "El tipo de cambio afecta el precio de importaciones, viajes, deudas en dólares y el poder de compra de las remesas.",
+    consequences: "Si la Fed vuelve a subir su tasa en enero, el diferencial con Banxico se estrecharía y podría presionar de nuevo al peso.",
+    mexicoImpact: "Un peso más fuerte abarata importaciones y ayuda a contener la inflación, pero reduce el valor en pesos de las remesas y de las exportaciones.",
+    mapEvent: { lat: 19.4352, lng: -99.1395, kind: "economia", label: "Banco de México, Ciudad de México" },
+    sources: [
+      src("El Financiero — Peso gana tras la decisión sobre la tasa de interés del Banxico: así cierra ante el dólar", "https://www.elfinanciero.com.mx/mercados/2026/12/17/peso-dolar-precio-hoy-17-de-diciembre-de-2026/"),
+      src("Heraldo Binario — Peso cierra con ligera apreciación este jueves 17 de diciembre", "https://www.heraldobinario.com.mx/tendencias/2026/12/17/precio-dolar-peso-cierra-con-ligera-apreciacion-este-jueves-17-de-diciembre-44502.html"),
+      src("Ahora Noticias — Peso mexicano se fortalece y cierra en 19.94 unidades por dólar tras decisión de Banxico", "https://ahoranoticias.com.mx/nacional/peso-mexicano-se-fortalece-y-cierra-en-19-94-unidades-por-dolar-tras-decision-de-banxico/"),
+      src("Cadena Política — Banxico cierra 2026 con tasa de 6.25%; peso mantiene ganancias frente al dólar", "https://cadenapolitica.com/2026/12/17/banxico-cierra-2026-con-tasa-de-interes-de-6-25-peso-mantiene-ganancias-frente-al-dolar/"),
+      src("Palco Quintanarroense — Tipo de cambio peso dólar: cierra en 20.0009 antes de Banxico", "https://www.palcoquintanarroense.com.mx/tipo-de-cambio-peso-dolar-bmv-cierre-16-diciembre-2026/"),
+      src("Reuters (vía Investing.com) — Dollar retreats from 21-month peak ahead of central bank decisions", "https://www.investing.com/news/economy-news/dollar-retreats-from-21month-peak-ahead-of-central-bank-decisions-5092251"),
+      src("Kitco — Gold and silver rebound as U.S. dollar eases", "http://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-18T02:08:00Z", eventDate: "2026-12-16T18:00:00Z", slug: "cepal-eleva-pronostico-crecimiento-mexico-1-9-2026-2-3-2027", kind: "noticia",
+    title: "La Cepal eleva su pronóstico para México: prevé un crecimiento de 1.9% en 2026 y 2.3% en 2027",
+    subtitle: "El organismo de la ONU revisó al alza ambos años en su Balance Preliminar; atribuye la mejora a la inversión pública, el consumo y el comercio.",
+    category: "economia", regions: ["mexico", "america-latina"], countries: ["MEX"], tags: ["Cepal", "PIB", "crecimiento económico", "pronósticos"],
+    summary: [
+      "La Cepal estima que la economía mexicana crecerá 1.9% en 2026, por encima del 1.6% que preveía en octubre.",
+      "Para 2027 subió su previsión de 2.2% a 2.3%.",
+      "Para América Latina y el Caribe proyecta 1.9% en 2026 y 2.4% en 2027.",
+    ],
+    body: `[HECHO] La Comisión Económica para América Latina y el Caribe (Cepal) elevó su pronóstico de crecimiento para México en 2026 a 1.9%, desde el 1.6% que estimaba en octubre, según Infobae, La Jornada y La Razón. La revisión forma parte del Balance Preliminar de las Economías de América Latina y el Caribe 2026, publicado el miércoles 16 de diciembre.
+
+[HECHO] Para 2027, el organismo prevé que la economía mexicana crezca 2.3%, frente al 2.2% estimado previamente, de acuerdo con La Jornada e IMER Noticias. La Jornada destacó que México es de los pocos países de la región con revisiones al alza para ambos años.
+
+## Por qué la mejora
+
+[HECHO] La Cepal atribuye el mejor desempeño de 2026 a una mayor inversión pública, al consumo y al dinamismo del comercio, según Infobae y La Razón.
+
+[HECHO] Para 2027, el organismo condiciona su pronóstico a que se concreten las inversiones previstas y a que mejoren las perspectivas internacionales, en particular las de Estados Unidos, informaron Infobae y Debate.
+
+## El panorama regional
+
+[HECHO] Para el conjunto de América Latina y el Caribe, la Cepal proyecta un crecimiento de 1.9% en 2026 y de 2.4% en 2027, y advierte que la región sigue en una trayectoria de bajo crecimiento, según La Jornada e Infobae.
+
+[ANÁLISIS] La revisión es una buena noticia relativa, pero las cifras siguen siendo modestas: crecer menos de 2% no basta para cerrar rezagos en empleo formal y salarios. El pronóstico de 2027 depende de dos variables que México no controla del todo: la revisión del T-MEC y la política comercial de Washington, y el ritmo de la economía estadounidense en un entorno de alzas de tasas de la Reserva Federal.`,
+    context: "Los pronósticos para México se habían recortado durante buena parte de 2025 y 2026 por la incertidumbre comercial con Estados Unidos.",
+    whyItMatters: "Los pronósticos de organismos internacionales influyen en las expectativas de inversionistas y en la planeación fiscal.",
+    consequences: "Si las inversiones anunciadas no se concretan o la economía de EE. UU. se desacelera, el pronóstico de 2027 podría revisarse a la baja.",
+    mexicoImpact: "Un crecimiento cercano a 2% implica una mejora moderada en empleo y recaudación, sin cambiar de fondo el panorama de bajo crecimiento.",
+    mapEvent: { lat: -33.3932, lng: -70.5856, kind: "economia", label: "Sede de la Cepal, Santiago de Chile" },
+    sources: [
+      src("Infobae — Cepal eleva su previsión de crecimiento para México en 2026 y 2027", "https://www.infobae.com/mexico/2026/12/16/cepal-eleva-su-prevision-de-crecimiento-para-mexico-en-2026-y-2027/"),
+      src("La Jornada — Eleva Cepal proyecciones de crecimiento en 2026 y 2027", "https://www.jornada.com.mx/2026/12/17/economia/017n2eco"),
+      src("La Razón — Cepal mejora expectativa del PIB de México para 2026 y prevé mayor crecimiento en 2027", "https://www.razon.com.mx/negocios/2026/12/16/cepal-mejora-expectativa-del-pib-de-mexico-para-2026-y-preve-mayor-crecimiento-en-2027/"),
+      src("IMER Noticias — Economía mexicana crecerá 2.3% en 2027: Cepal", "https://noticias.imer.mx/blog/economia-mexicana-crecera-2-3-en-2027-cepal/"),
+      src("Debate — México crecería 2.3% en 2027, estima Cepal", "https://www.debate.com.mx/economia/mexico-creceria-2.3-en-2027-estima-cepal-estos-factores-impulsan-la-economia-20261216-0195.html"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-18T02:09:00Z", slug: "lutnick-senado-audiencia-chips-nvidia-megaspeed-china", kind: "noticia",
+    title: "Lutnick enfrenta críticas de ambos partidos en el Senado por el desvío de chips de Nvidia a China",
+    subtitle: "El secretario de Comercio defendió el manejo de su departamento en el caso Megaspeed y dijo que espera una acusación formal contra una exejecutiva de esa empresa.",
+    category: "geopolitica", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Howard Lutnick", "Nvidia", "controles de exportación", "chips", "China", "Senado de EE. UU."],
+    summary: [
+      "El secretario de Comercio, Howard Lutnick, compareció ante el Comité de Banca del Senado en una audiencia sobre controles de exportación.",
+      "Senadores republicanos y demócratas lo cuestionaron por el caso de Megaspeed, empresa con sede en Singapur acusada de desviar chips de Nvidia a China.",
+      "Lutnick dijo que espera que el Departamento de Justicia acuse formalmente pronto a una exejecutiva de Megaspeed.",
+    ],
+    body: `[HECHO] El secretario de Comercio de Estados Unidos, Howard Lutnick, compareció este jueves 17 de diciembre ante el Comité de Banca del Senado, en una audiencia titulada "Supervisión de los controles de exportación de EE. UU.", según el propio comité y CBS News.
+
+[HECHO] La audiencia se centró en el caso de Megaspeed, una empresa con sede en Singapur señalada de desviar a China chips de inteligencia artificial de Nvidia, cuya venta a ese país está restringida, de acuerdo con Time, NBC News y CBS News.
+
+[HECHO] El presidente del comité, el republicano Tim Scott, y la principal demócrata, Elizabeth Warren, presionaron a Lutnick sobre cómo manejó el Departamento de Comercio el contrabando de chips, informaron CBS News y Time.
+
+## Lo que dijo Lutnick
+
+[DECLARACIÓN: Howard Lutnick, secretario de Comercio] Reconoció que el contrabando de chips ocurre y dijo que hacen falta mejores reglas, según CBS News y ABC News.
+
+[HECHO] Lutnick se deslindó de la decisión de no incluir a Megaspeed en la lista de entidades restringidas del gobierno y trasladó parte de la responsabilidad a otros funcionarios del gobierno de Trump, informaron CBS News y ABC News.
+
+[HECHO] Lutnick dijo que espera que el Departamento de Justicia acuse formalmente "muy pronto" a una exejecutiva de Megaspeed, según NBC News y CNBC. No se ha confirmado que esa acusación se haya presentado; la persona señalada goza de la presunción de inocencia.
+
+[HECHO] Varios senadores de ambos partidos se dijeron insatisfechos con sus respuestas, de acuerdo con Time y CBS News.
+
+[ANÁLISIS] El caso pone a prueba la credibilidad de los controles de exportación con los que Washington busca frenar el avance tecnológico de China. Si los chips más avanzados llegan a China a través de terceros países, la presión del Congreso irá hacia reglas más estrictas para intermediarios en Asia, lo que puede afectar a fabricantes y distribuidores de servidores.`,
+    context: "Estados Unidos restringe desde hace años la venta a China de los chips más avanzados para inteligencia artificial, y el desvío a través de terceros países es una preocupación recurrente del Congreso.",
+    whyItMatters: "Los controles de exportación de chips son una pieza central de la competencia tecnológica entre Estados Unidos y China.",
+    consequences: "El Congreso podría impulsar reglas más estrictas para intermediarios y nuevas comparecencias de otros funcionarios del gobierno.",
+    mexicoImpact: "México es un centro de ensamble de servidores y equipo electrónico; reglas más estrictas sobre el destino final de los chips implicarían mayores controles para las plantas y distribuidores que operan en el país.",
+    mapEvent: { lat: 38.8926, lng: -77.0042, kind: "evento", label: "Senado de EE. UU., Washington" },
+    sources: [
+      src("Comité de Banca del Senado — Oversight of U.S. Export Controls", "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/", "oficial"),
+      src("CBS News — Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing", "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"),
+      src("Time — 'You're Hurting Your Country': Lutnick endures bipartisan grilling over Nvidia scandal", "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china"),
+      src("NBC News — Live updates: Lutnick says he expects DOJ will indict Megaspeed executive", "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"),
+      src("ABC News — Lutnick deflects blame in hearing on Nvidia chip scandal", "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"),
+      src("CNBC — Howard Lutnick goes on defense in testimony before Senate panel", "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-18T02:10:00Z", slug: "plata-sube-2-5-por-ciento-oro-3680-dolar-retrocede", kind: "noticia",
+    title: "La plata sube más de 2.5% y el oro avanza ligeramente mientras el dólar se aleja de su máximo en 21 meses",
+    subtitle: "Los metales preciosos rebotaron el jueves; la expectativa de otra alza de la Fed en enero limita la recuperación.",
+    category: "metales-preciosos", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["oro", "plata", "dólar", "Reserva Federal"],
+    summary: [
+      "La plata ganó entre 2.5% y 2.7% el jueves 17 de diciembre y cotizó alrededor de 43 a 44 dólares la onza.",
+      "El oro subió alrededor de medio punto porcentual, cerca de 3,680 dólares la onza.",
+      "El dólar retrocedió desde su nivel más alto en 21 meses.",
+    ],
+    body: `[HECHO] La plata subió con fuerza este jueves 17 de diciembre: los reportes ubican la ganancia entre 2.5% y 2.7%, con el precio al contado entre unos 43.3 y 43.9 dólares por onza troy, según USAGold, The Eastern Herald y FinScans. Las cifras varían según la hora de cada reporte, por lo que Argus Global 360 no da un precio único.
+
+[HECHO] El oro avanzó de forma más moderada, alrededor de 0.5%, y cotizó cerca de 3,680 dólares por onza troy, de acuerdo con USAGold, The Rio Times y Baltimore Chronicle.
+
+## Qué los movió
+
+[HECHO] El dólar retrocedió este jueves desde su nivel más alto en 21 meses, informaron Reuters (vía Investing.com) y Kitco. Un dólar más débil suele favorecer a los metales, que se cotizan en esa moneda.
+
+[HECHO] Los mercados de tasas aún asignan una probabilidad de alrededor de 80% a otra alza de la Reserva Federal en enero, según USAGold y FinScans.
+
+[ANÁLISIS] El rebote es un respiro, no un cambio de tendencia: con la Fed subiendo tasas, mantener metales que no pagan intereses resulta más costoso, y la plata sigue muy por debajo de los máximos que alcanzó a inicios de año. Para el ahorrador mexicano, el precio en pesos depende también del tipo de cambio: la apreciación del peso de este jueves moderó la ganancia en moneda local.
+
+${INVEST}`,
+    context: "El oro y la plata han retrocedido en las últimas semanas por la fortaleza del dólar y las alzas de tasas de la Reserva Federal.",
+    whyItMatters: "El oro y la plata son refugio de valor y la plata tiene un peso importante en la economía mexicana como productor mundial.",
+    consequences: "Una nueva alza de la Fed en enero podría volver a presionar los precios de los metales.",
+    mexicoImpact: "México es uno de los principales productores de plata del mundo; su precio incide en la minería y en los ingresos de estados productores.",
+    heroImage: photo("plata", "Barra de plata de 100 onzas troy. Foto de archivo/referencia."),
+    sources: [
+      src("USAGold — Silver jumps 2.7% to $43.94 as dollar retreats from 21-month high; gold firms at $3,680", "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"),
+      src("The Eastern Herald — Silver price today, Dec 17, 2026: spot jumps 2.5% as dollar eases", "https://easternherald.com/market/silver-price-today-december-17-2026/"),
+      src("FinScans — Silver rallies 3% to $43.66 as US dollar pullback offers temporary relief", "https://finscans.com/news/2026/12/17/silver-rallies-3-to-4366-as-us-dollar-pullback-offers"),
+      src("The Rio Times — Gold rises 0.6% to US$3,683 as dollar slips", "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-17-2026"),
+      src("Baltimore Chronicle — Gold price today, December 17, 2026", "https://baltimorechronicle.com/finances/gold-price-today-december-17-2026-bullion-rebounds-as-us-dollar-retreats-from-21-month-high/"),
+      src("Reuters (vía Investing.com) — Dollar retreats from 21-month peak ahead of central bank decisions", "https://www.investing.com/news/economy-news/dollar-retreats-from-21month-peak-ahead-of-central-bank-decisions-5092251"),
+      src("Kitco — Gold and silver rebound as U.S. dollar eases, Wall Street surges", "http://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"),
     ],
     authorName: DESK, authorRole: "Mercados",
   },
