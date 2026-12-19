@@ -382,6 +382,236 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Política",
   },
+  // ───────────── MERCADOS (noche) ─────────────
+  {
+    at: "2026-12-19T01:54:00Z", eventDate: "2026-12-18T21:00:00Z", slug: "wall-street-sp500-cierra-7301-tercera-alza-semana-3-3-por-ciento", kind: "noticia",
+    title: "Wall Street cierra la semana en alza: el S&P 500 sube 1.5% y termina en 7,301 puntos",
+    subtitle: "Tercera sesión consecutiva de ganancias; el S&P avanza 3.3% en la semana y el Nasdaq, cerca de 5.5%. Micron cae más de 6% pese a ventas récord.",
+    category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "S&P 500", "Nasdaq", "Dow Jones", "Micron", "vencimiento de opciones"],
+    summary: [
+      "El S&P 500 subió 1.5% a 7,301.33 puntos; el Dow Jones, 1.2% a 49,574.63, y el Nasdaq, 1.9% a 24,888.18.",
+      "En la semana el S&P 500 ganó 3.3%, con lo que borró las pérdidas de inicios de semana.",
+      "Micron cayó cerca de 6.2% pese a reportar ingresos récord, por su pronóstico y costos.",
+    ],
+    body: `[HECHO] Los tres principales índices de Wall Street cerraron al alza este viernes 18 de diciembre por tercera sesión consecutiva, según el resumen de cierre de AP (vía The Seattle Times), Yahoo Finanzas y The Company Chronicle. El S&P 500 subió 104.73 puntos, o 1.5%, a 7,301.33; el Dow Jones Industrial ganó 600.84 puntos, o 1.2%, a 49,574.63, y el Nasdaq Compuesto avanzó 468 puntos, o 1.9%, a 24,888.18. El Russell 2000, de empresas pequeñas, sumó 0.7%, a 2,687.17.
+
+[HECHO] En el balance semanal, el S&P 500 ganó 3.3%, según AP y The Company Chronicle, y en lo que va de 2026 acumula un alza de 6.7%, de acuerdo con AP. Seeking Alpha y Yahoo Finanzas reportaron que el Nasdaq sumó alrededor de 5.5% en la semana, después del tropiezo del lunes y el martes por las dudas sobre las ganancias ligadas a la inteligencia artificial.
+
+[HECHO] Micron Technology cayó alrededor de 6.2% en la sesión, según Swingfolio y The Company Chronicle, pese a haber reportado ingresos trimestrales récord. Los inversionistas reaccionaron a su pronóstico y al alza de costos, como explicó Argus Global 360 en su nota del jueves.
+
+[HECHO] La sesión coincidió con el vencimiento trimestral de opciones y futuros, que suele elevar el volumen de operaciones al cierre, según Yahoo Finanzas y Particle.
+
+## Qué sigue
+
+[ANÁLISIS] La semana cerró con un mercado que digirió en pocos días las alzas de tasas del BCE y del Banco de Japón, sin que eso frenara el apetito por tecnología. Con el S&P 500 en la zona de 7,300 y la temporada navideña de bajo volumen por delante, cualquier dato de inflación o de energía puede mover los precios con más fuerza de lo habitual.
+
+${INVEST}`,
+    context: "Wall Street venía de un inicio de semana a la baja, con el S&P 500 cayendo 1.3% el martes 15, antes de rebotar con fuerza desde el miércoles.",
+    whyItMatters: "El ánimo de Wall Street marca el tono para los mercados emergentes y para el flujo de inversión hacia activos mexicanos.",
+    consequences: "Un cierre de año con apetito por riesgo suele favorecer a las monedas emergentes; un revés en tecnología lo revertiría rápido.",
+    mexicoImpact: "La Bolsa Mexicana y el peso suelen moverse en la misma dirección que el apetito por riesgo en EE. UU.; las afores y fondos con exposición a acciones estadounidenses también lo resienten.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no de la sesión del 18 de diciembre."),
+    sources: [
+      src("AP vía The Seattle Times — How major US stock indexes fared Friday 12/18/2026", "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"),
+      src("Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq extend gains for third day", "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"),
+      src("The Company Chronicle — Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week", "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"),
+      src("Seeking Alpha — Nasdaq adds 5.5% this week as Wall Street ends in the green", "https://seekingalpha.com/news/4684772-nasdaq-adds-55-this-week-as-wall-street-ends-in-the-green"),
+      src("Swingfolio — US Close 18 Dec 2026", "https://swingfolio.com/daily/us/2026-12-18/afternoon"),
+      src("Particle — Wall Street rally lifts Nasdaq out of correction", "https://particle.news/story/wall-street-rally-lifts-nasdaq-out-of-correction-as-tech-and-cybersecurity-lead"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  // ───────────── ESTADOS UNIDOS ─────────────
+  {
+    at: "2026-12-19T01:55:00Z", eventDate: "2026-12-17T20:00:00Z", slug: "congreso-anula-veto-trump-ley-archivos-epstein-415-5-98-1", kind: "noticia",
+    title: "El Congreso de EE. UU. anula el veto de Trump y convierte en ley la segunda norma sobre los archivos Epstein",
+    subtitle: "La Cámara de Representantes votó 415-5 y el Senado 98-1. Es la primera vez en su segundo mandato que el Congreso revierte un veto de Trump.",
+    category: "geopolitica", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Donald Trump", "Jeffrey Epstein", "Congreso de EE. UU.", "veto", "Departamento de Justicia"],
+    summary: [
+      "Trump vetó la ley la noche del miércoles 16, menos de una hora antes de que entrara en vigor sin su firma.",
+      "El jueves 17, la Cámara anuló el veto por 415 votos contra 5 y el Senado por 98 contra 1.",
+      "La ley permite a víctimas, fiscales estatales y legisladores demandar al Departamento de Justicia si retiene documentos del caso.",
+    ],
+    body: `[HECHO] El Congreso de Estados Unidos anuló el jueves 17 de diciembre el veto del presidente Donald Trump a la llamada Ley de Transparencia de los Archivos Epstein II, que con ello se convirtió en ley, según NBC News, NPR, CBS News y The Washington Post. La Cámara de Representantes votó 415 a 5 y, horas después, el Senado votó 98 a 1; ambas cifras superan la mayoría de dos tercios que exige la Constitución.
+
+[HECHO] Trump había vetado la iniciativa la noche del miércoles 16, menos de una hora antes de que se convirtiera en ley de forma automática, según NPR y NBC News. Es la primera vez que el Congreso revierte un veto de Trump en su segundo mandato y la primera anulación de un veto presidencial desde enero de 2021, de acuerdo con Axios y The Hill.
+
+[HECHO] El único voto en contra en el Senado fue el del republicano Tommy Tuberville, de Alabama, según Axios y Forbes. En la Cámara votaron en contra cinco republicanos, entre ellos Clay Higgins, Tom McClintock y John Rutherford, de acuerdo con Axios.
+
+## Qué cambia
+
+[HECHO] La nueva ley refuerza la de noviembre de 2025, que obligó al Departamento de Justicia a publicar los registros no clasificados de la investigación contra el delincuente sexual Jeffrey Epstein. Ahora, víctimas, fiscales generales estatales y miembros del Congreso podrán demandar al Departamento si retiene documentos, según NBC News, CBS News y The Hill. La iniciativa había sido aprobada en la Cámara el 1 de diciembre por 419 votos contra 4 y en el Senado por consentimiento unánime.
+
+[DECLARACIÓN: Donald Trump] El presidente calificó la ley de una posible «pesadilla» de cumplir y escribió que la vetará «una y otra vez» si se vuelve a presentar, según Axios y The Hill.
+
+[ANÁLISIS] Que incluso el presidente de la Cámara, Mike Johnson, votara por anular el veto muestra los límites del control de Trump sobre su bancada en un tema con amplio respaldo ciudadano. El golpe llega a menos de un año de las elecciones intermedias de noviembre de 2027.`,
+    context: "La primera ley sobre los archivos Epstein se firmó en noviembre de 2025; el Departamento de Justicia dice haber publicado cerca de la mitad de los documentos en su poder.",
+    whyItMatters: "Una anulación de veto con votaciones casi unánimes es poco común y refleja tensiones entre la Casa Blanca y el Congreso controlado por su propio partido.",
+    consequences: "El Departamento de Justicia enfrentará la posibilidad de demandas si no completa la publicación de los registros.",
+    mexicoImpact: "La pérdida de fuerza de Trump ante el Congreso puede influir en otras negociaciones que pasan por el Capitolio, como la revisión del T-MEC y las leyes arancelarias.",
+    mapEvent: { lat: 38.8899, lng: -77.0091, kind: "evento", label: "Capitolio de EE. UU." },
+    sources: [
+      src("NBC News — Congress overrides Trump's veto of the Epstein files enforcement bill", "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"),
+      src("NPR — Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law", "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"),
+      src("CBS News — House and Senate override Trump's veto of bill to release more Epstein files", "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"),
+      src("The Washington Post — Senate joins House in voting to override Trump's veto of Epstein bill", "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"),
+      src("Axios — Congress overrides Trump's Epstein veto", "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"),
+      src("The Hill — Republicans dumbstruck by Trump decision to veto Epstein bill", "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"),
+      src("Forbes — Epstein Files Bill Will Become Law As Senate Overrides Trump's Veto In 98-1 Vote", "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── ASIA-PACÍFICO ─────────────
+  {
+    at: "2026-12-19T01:56:00Z", eventDate: "2026-12-17T08:00:00Z", slug: "senado-filipinas-condena-sara-duterte-destituida-inhabilitada", kind: "noticia",
+    title: "El Senado de Filipinas condena a la vicepresidenta Sara Duterte: queda destituida e inhabilitada de por vida",
+    subtitle: "El tribunal de juicio político la halló culpable por enriquecimiento inexplicable con 15 votos a favor, 4 en contra y una abstención. Su defensa impugna el resultado.",
+    category: "geopolitica", regions: ["china-asia-pacifico"], countries: ["PHL"], tags: ["Filipinas", "Sara Duterte", "juicio político", "Ferdinand Marcos Jr.", "elecciones 2028"],
+    summary: [
+      "El Senado, constituido en tribunal de juicio político, condenó a Sara Duterte el 17 de diciembre por 15 votos contra 4 y una abstención.",
+      "La sentencia la destituye y le prohíbe ocupar cargos públicos, lo que le cierra el paso a la elección presidencial de 2028.",
+      "El cargo se basó en un presunto patrimonio inexplicable de unos 817 millones de pesos filipinos.",
+    ],
+    body: `[HECHO] El Senado de Filipinas, constituido en tribunal de juicio político, declaró culpable el jueves 17 de diciembre a la vicepresidenta Sara Duterte por el cargo de enriquecimiento inexplicable, según AP (vía PBS), Philippine Daily Inquirer, ABC News de Australia y la agencia estatal PNA. La votación fue de 15 a favor de la condena, 4 en contra y una abstención.
+
+[HECHO] La sentencia la destituye del cargo y la inhabilita para ocupar puestos públicos, lo que le impide competir en la elección presidencial de 2028, para la que ya era considerada aspirante, según AP, The Diplomat y Arab News. Es la primera vicepresidenta del país condenada en un juicio político y la segunda funcionaria removida por esa vía, después del presidente de la Suprema Corte Renato Corona en 2012, de acuerdo con Inquirer y Philstar.
+
+[HECHO] La acusación se centró en un patrimonio no explicado de alrededor de 817 millones de pesos filipinos entre 2022 y 2025, según el testimonio de un perito forense citado por Daily Tribune y Vera Files. Los fiscales habían retirado otros tres cargos en octubre, informaron Philstar y Arab News.
+
+[DECLARACIÓN: Sheila Sison, abogada principal de la defensa] La defensa sostuvo que la fiscalía no presentó pruebas claras, según Arab News y ABC News. Duterte, que niega cualquier irregularidad, no comentó de inmediato.
+
+[EN DESARROLLO] Los abogados de Duterte cuestionan el umbral de votos aplicado por el Senado y esperaban la sentencia escrita para impugnarla; no se ha confirmado si presentarán un recurso ante la Suprema Corte.
+
+[ANÁLISIS] La condena profundiza la ruptura entre los clanes Marcos y Duterte, aliados en 2022. Sin Sara Duterte en la boleta, la sucesión de 2028 queda abierta, en un país clave en la disputa entre Estados Unidos y China por el mar de China Meridional.`,
+    context: "Sara Duterte es hija del expresidente Rodrigo Duterte. Un primer juicio político en su contra fue frenado por la Suprema Corte en julio de 2025; este es el segundo proceso.",
+    whyItMatters: "Es la destitución de mayor rango en la historia de Filipinas y reconfigura la carrera presidencial de 2028.",
+    consequences: "Se abre una disputa legal sobre la validez del fallo y una recomposición de las alianzas políticas rumbo a 2028.",
+    mexicoImpact: "Impacto directo limitado; Filipinas es socio de México en foros del Pacífico y su estabilidad pesa en las rutas comerciales de Asia.",
+    mapEvent: { lat: 14.5351, lng: 120.9850, kind: "evento", label: "Senado de Filipinas, Pasay" },
+    sources: [
+      src("AP vía PBS NewsHour — Philippine senators remove Vice President Sara Duterte from office over unexplained wealth", "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"),
+      src("Philippine Daily Inquirer — Sara Duterte found guilty by the Senate impeachment court", "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"),
+      src("Philstar — Sara Duterte convicted, barred from office in historic impeachment vote", "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"),
+      src("ABC News (Australia) — Philippines Senate convicts Vice-President Sara Duterte over unexplained wealth", "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"),
+      src("Philippine News Agency — Senate court convicts VP Sara, bars her from public office", "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"),
+      src("Arab News — Philippines impeaches VP Sara Duterte, bars her from public office for life", "https://www.arabnews.com/world/philippines-impeaches-vp-sara-duterte-bars-her-from-public-office-for-life-3016834"),
+      src("The Diplomat — Sara Duterte Impeached, Barred From Running in the Philippines' 2028 Election", "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/"),
+      src("Daily Tribune — Sara's unexplained wealth: P817M", "https://tribune.net.ph/2026/10/09/saras-unexplained-wealth-p817m"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── TECNOLOGÍA ─────────────
+  {
+    at: "2026-12-19T01:57:00Z", eventDate: "2026-12-17T11:00:00Z", slug: "ue-multa-tiktok-1910-millones-euros-diseno-adictivo-dsa", kind: "noticia",
+    title: "La UE multa a TikTok con 1,910 millones de euros por su diseño adictivo, la mayor sanción de la Ley de Servicios Digitales",
+    subtitle: "Bruselas concluyó que el desplazamiento infinito, la reproducción automática y el feed personalizado dañan a menores. TikTok apelará.",
+    category: "tecnologia", regions: ["europa", "mexico"], countries: ["BEL", "CHN", "MEX"], tags: ["TikTok", "Unión Europea", "Ley de Servicios Digitales", "redes sociales", "menores"],
+    summary: [
+      "La Comisión Europea impuso a TikTok una multa de 1,910 millones de euros, unos 2,000 millones de dólares.",
+      "Concluyó que la plataforma no atendió el daño de su diseño al bienestar físico y mental de los usuarios, en especial menores.",
+      "TikTok tiene hasta finales de mayo de 2027 para presentar un plan de cambios; la empresa anunció que apelará.",
+    ],
+    body: `[HECHO] La Comisión Europea multó el jueves 17 de diciembre a TikTok con 1,910 millones de euros por violar la Ley de Servicios Digitales (DSA) con un diseño que fomenta el uso compulsivo, según el comunicado oficial de la Comisión, The Hill, Brussels Times y BleepingComputer. Es la sanción más alta impuesta hasta ahora bajo esa ley. Al tipo de cambio, equivale a entre 2,000 y 2,040 millones de dólares, según el medio.
+
+[HECHO] La Comisión concluyó que TikTok no atendió los daños que su diseño causa al bienestar físico y mental de los usuarios, en particular de menores y adultos vulnerables. Señaló como problemáticos el desplazamiento infinito, la reproducción automática, los videos cortos y el feed altamente personalizado, de acuerdo con la Comisión y Brussels Times.
+
+[HECHO] Además de la multa, TikTok deberá modificar el diseño de su servicio en Europa y tiene hasta finales de mayo de 2027 para presentar un plan de acción, según la Comisión y BleepingComputer. La resolución llega tras las conclusiones preliminares que Bruselas dio a conocer en febrero de 2026, informaron Al Jazeera y Euronews en su momento.
+
+[DECLARACIÓN: TikTok] Un portavoz de la empresa dijo que TikTok está «en total desacuerdo» con la decisión y que la apelará ante los tribunales de la UE, según The Hill y BleepingComputer.
+
+## Qué sigue
+
+[ANÁLISIS] La decisión convierte el «diseño adictivo» en una falta sancionable y no solo en un debate de salud pública. Otras plataformas con feeds similares, como Instagram y YouTube, quedan bajo la misma lupa, mientras el Parlamento Europeo discute leyes específicas sobre el tema. La sanción también se suma a las fricciones con Washington, que considera estas reglas una carga para las tecnológicas.`,
+    context: "La DSA, vigente desde 2024, permite multas de hasta 6% de la facturación mundial anual de las grandes plataformas.",
+    whyItMatters: "Es la primera vez que un regulador de peso castiga el diseño de una red social, y no un contenido específico, por su efecto en menores.",
+    consequences: "TikTok podría tener que desactivar o limitar funciones clave en Europa; otras plataformas podrían adelantarse con cambios propios.",
+    mexicoImpact: "México es uno de los mercados más grandes de TikTok en América Latina; en el Congreso mexicano hay iniciativas sobre redes y menores que suelen tomar como referencia la regulación europea.",
+    mapEvent: { lat: 50.8436, lng: 4.3826, kind: "evento", label: "Comisión Europea, Bruselas" },
+    sources: [
+      src("Comisión Europea — Commission fines TikTok €1.91 billion for breaching the Digital Services Act", "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act", "oficial"),
+      src("The Hill — EU fines TikTok $2 billion for addictive features", "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/"),
+      src("The Brussels Times — EU fines TikTok €1.91b, citing addictive design harms for minors", "https://www.brusselstimes.com/eu-affairs/2455289/eu-fines-tiktok-e1-91b-citing-addictive-design-harms-for-minors"),
+      src("BleepingComputer — EU fines TikTok record $2 billion over addictive design", "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"),
+      src("Al Jazeera — European Union says video app TikTok must change 'addictive' design", "https://www.aljazeera.com/news/2026/2/7/european-union-says-video-app-tiktok-must-change-addictive-design"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  // ───────────── SEGURIDAD ─────────────
+  {
+    at: "2026-12-19T01:58:00Z", eventDate: "2026-12-18T18:00:00Z", slug: "fgr-detiene-tres-servidores-publicos-desaparicion-mexiquenses-mazatlan", kind: "noticia",
+    title: "FGR detiene a un agente del MP, un marino y un elemento de Protección Federal por la desaparición de cuatro mexiquenses en Mazatlán",
+    subtitle: "Se les acusa de delincuencia organizada para cometer delitos contra la salud y secuestro. Los cuatro hombres siguen sin ser localizados desde febrero.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["FGR", "Mazatlán", "Sinaloa", "desaparecidos", "Estado de México", "Secretaría de Marina"],
+    summary: [
+      "La FGR detuvo a tres servidores públicos: un agente del Ministerio Público, un integrante de la Secretaría de Marina y un elemento del Servicio de Protección Federal.",
+      "Se les investiga por delincuencia organizada con fines de delitos contra la salud y secuestro.",
+      "Los hermanos Omar Alexis, Javier y Gregorio Ramírez Sabino y su cuñado Óscar desaparecieron en Mazatlán el 3 de febrero de 2026.",
+    ],
+    body: `[HECHO] La Fiscalía General de la República (FGR) detuvo a tres servidores públicos por su presunta participación en la desaparición de cuatro hombres originarios del Estado de México en Mazatlán, Sinaloa, según Infobae, La Razón, Noroeste y MVS Noticias. Los detenidos son un agente del Ministerio Público, un integrante de la Secretaría de Marina y un elemento del Servicio de Protección Federal.
+
+[HECHO] Un juez libró las órdenes de aprehensión por delincuencia organizada con la finalidad de cometer delitos contra la salud y secuestro, de acuerdo con la FGR, citada por Infobae y La Razón. La Fiscalía informó que realiza otras diligencias contra posibles integrantes de la delincuencia organizada que ya están presos en penales federales por otras causas.
+
+## El caso
+
+[HECHO] Los hermanos Omar Alexis, Javier y Gregorio Ramírez Sabino y su cuñado Óscar García, originarios de Santa Ana Ixtlahuaca, Estado de México, desaparecieron la noche del 3 de febrero de 2026, cuando vacacionaban en Mazatlán, según Crónica, Uno TV y El Imparcial. Habían viajado para celebrar el cumpleaños de su madre, Verónica Sabino.
+
+[HECHO] En mayo, el Gabinete de Seguridad informó de 22 detenidos durante la búsqueda, nueve de ellos señalados por participar directamente en los hechos, según La Razón y Uno TV. El 2 de diciembre, la FGR ofreció una recompensa de hasta 4 millones de pesos por información para localizarlos, informaron Crónica y Uno TV.
+
+[EN DESARROLLO] Las identidades completas de los funcionarios detenidos y su papel específico en los hechos no han sido detalladas oficialmente; los medios difieren en las iniciales que publican. Los cuatro hombres siguen sin ser localizados.
+
+[ANÁLISIS] La detención de funcionarios de tres instituciones federales distintas, entre ellas la Marina, apunta a una red de protección institucional al crimen organizado en Mazatlán, uno de los destinos turísticos más importantes del Pacífico, en medio de la guerra interna del Cártel de Sinaloa.`,
+    context: "Sinaloa vive desde septiembre de 2024 una ola de violencia por la disputa entre facciones del Cártel de Sinaloa, que ha golpeado también al turismo en Mazatlán.",
+    whyItMatters: "Que servidores públicos federales estén implicados en una desaparición muestra la colusión de autoridades con el crimen organizado.",
+    consequences: "El caso pone presión sobre la FGR para localizar a las víctimas y sobre la Marina para depurar a sus elementos.",
+    mexicoImpact: "Las desapariciones de turistas afectan la imagen de Mazatlán y del país como destino; las familias de víctimas exigen resultados al gobierno federal.",
+    mapEvent: { lat: 23.2494, lng: -106.4111, kind: "evento", label: "Mazatlán, Sinaloa" },
+    sources: [
+      src("Infobae — FGR detiene a tres servidores públicos por la desaparición de la familia originaria del Edomex en Mazatlán", "https://www.infobae.com/mexico/2026/12/18/fgr-detiene-a-tres-servidores-publicos-por-la-desaparicion-de-la-familia-originaria-del-edomex-en-mazatlan/"),
+      src("La Razón — FGR detiene a 3 servidores públicos por desaparición de una familia en Mazatlán", "https://www.razon.com.mx/mexico/2026/12/18/fgr-detiene-a-3-servidores-publicos-por-desaparicion-de-una-familia-en-mazatlan/"),
+      src("Noroeste — FGR detiene a tres funcionarios por la desaparición de turistas del Estado de México en Mazatlán", "https://www.noroeste.com.mx/seguridad/fgr-detiene-a-tres-funcionarios-por-la-desaparicion-de-turistas-del-estado-de-mexico-en-mazatlan-PP1272393"),
+      src("MVS Noticias — Detienen a 3 servidores públicos por desaparición de turistas en Mazatlán", "https://mvsnoticias.com/nacional/policiaca/2026/12/18/detienen-a-3-servidores-publicos-por-desaparicion-de-turistas-en-mazatlan-757413.html"),
+      src("Crónica — Caso Mazatlán: FGR ofrece recompensa de 4 millones de pesos por cuatro desaparecidos", "https://www.cronica.com.mx/nacional/2026/12/02/caso-mazatlan-fgr-ofrece-recompensa-de-4-millones-de-pesos-por-cuatro-desaparecidos-quienes-son-esta-es-la-historia/"),
+      src("Uno TV — FGR: recompensa de hasta 4 millones por cuatro turistas desaparecidos en Mazatlán", "https://www.unotv.com/nacional/fgr-recompensa-de-hasta-4-millones-por-cuatro-turistas-desaparecidos-en-mazatlan/"),
+      src("La Razón — Suman 22 detenidos por desaparición de cuatro turistas del Edomex en Sinaloa", "https://www.razon.com.mx/mexico/2026/05/18/suman-22-detenidos-por-desaparicion-de-cuatro-turistas-del-edomex-en-sinaloa/"),
+      src("El Imparcial — Los cuatro hombres desaparecidos visitaban Mazatlán para celebrar el cumpleaños de su madre", "https://www.elimparcial.com/mexico/2026/02/10/los-cuatro-hombres-desaparecidos-originarios-del-estado-de-mexico-visitaban-mazatlan-para-celebrar-el-cumpleanos-de-su-madre-familiares-denuncian-levantamiento-por-grupo-armado-y-exigen-a-las-autoridades-su-localizacion-con-vida/"),
+    ],
+    authorName: DESK, authorRole: "Seguridad",
+  },
+  // ───────────── MEDIO ORIENTE ─────────────
+  {
+    at: "2026-12-19T01:59:00Z", eventDate: "2026-12-18T12:00:00Z", slug: "iran-ataca-ocho-buques-tanque-24-horas-record-bloqueo-eu-ormuz", kind: "noticia",
+    title: "Irán ataca ocho buques tanque en 24 horas, un récord desde el inicio de la guerra, y desafía el bloqueo naval de EE. UU.",
+    subtitle: "La Guardia Revolucionaria habla de una «nueva fase» en Ormuz y amenaza a los buques estadounidenses que hacen cumplir el bloqueo.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada", "mexico"], countries: ["IRN", "USA", "OMN", "MEX"], tags: ["Irán", "Ormuz", "bloqueo naval", "buques tanque", "Guardia Revolucionaria", "petróleo"],
+    summary: [
+      "Al menos ocho buques tanque fueron alcanzados en 24 horas, la mayor cifra en un solo día desde que empezó la guerra en febrero.",
+      "La Guardia Revolucionaria anunció una «nueva fase» en el manejo del estrecho y reclamó el derecho a operaciones preventivas contra buques de EE. UU.",
+      "El ejército estadounidense ha desmentido varias afirmaciones iraníes sobre buques hundidos o incendiados.",
+    ],
+    body: `[HECHO] Irán atacó al menos ocho buques tanque en el estrecho de Ormuz y sus alrededores en un lapso de 24 horas, la cifra más alta en un solo día desde que comenzó la guerra en febrero, según Democracy Now, Al Jazeera y The New Arab. De acuerdo con fuentes de seguridad marítima citadas por Reuters, seis de los ocho buques transportaban crudo.
+
+[HECHO] Los ataques se concentran cada vez más en embarcaciones que llevan petróleo de los países del Golfo por el lado omaní del estrecho, y se han extendido a remolcadores, cargueros y buques que transfieren crudo en altamar, según Al Jazeera y The New Arab.
+
+[DECLARACIÓN: Guardia Revolucionaria de Irán] La Guardia Revolucionaria calificó la escalada como una «nueva fase» en la gestión del estrecho y reclamó el derecho a realizar operaciones preventivas contra los buques estadounidenses que hacen cumplir el bloqueo naval de los puertos iraníes, según Al Jazeera y The New Arab. Teherán ha advertido que atacará a los buques de guerra de EE. UU. que se acerquen demasiado.
+
+[DECLARACIÓN: canciller de Irán] El ministro de Exteriores iraní dijo que los ataques seguirán hasta que Washington acepte un acuerdo «digno» que proteja los intereses de Irán, según Democracy Now y Al Jazeera.
+
+[EN DESARROLLO] El ejército estadounidense ha desmentido varias afirmaciones iraníes sobre buques hundidos o incendiados tras chocar con minas, y las fuentes no coinciden en el día exacto ni en el total de buques alcanzados en la semana. Al Jazeera contabiliza al menos 15 entre el 13 y el 17 de diciembre. Argus Global 360 no da una cifra única.
+
+[ANÁLISIS] Estados Unidos mantiene el bloqueo sobre los puertos iraníes y escolta a buques por el estrecho. La estrategia de Teherán busca elevar el costo del bloqueo atacando el crudo de sus vecinos. Aun así, según un analista citado por Al Jazeera, unos 10 millones de barriles diarios siguen saliendo por Ormuz, lo que explica por qué el precio sube por riesgo y no por escasez.`,
+    context: "La guerra entre Irán y Estados Unidos comenzó en febrero de 2026; Washington impuso un bloqueo naval a los puertos iraníes que ha sido levantado y restablecido.",
+    whyItMatters: "Por Ormuz pasa cerca de una quinta parte del petróleo que se consume en el mundo; cualquier escalada se refleja en los precios de la energía.",
+    consequences: "Un choque directo entre la Guardia Revolucionaria y la Marina de EE. UU. elevaría de golpe el riesgo para el transporte marítimo y los seguros.",
+    mexicoImpact: "Un petróleo más caro presiona la inflación y el costo de las gasolinas importadas en México, aunque mejora los ingresos por exportación de crudo.",
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia, no de los ataques."),
+    mapEvent: { lat: 26.5667, lng: 56.25, kind: "conflicto", label: "Estrecho de Ormuz" },
+    sources: [
+      src("Democracy Now — Iran Strikes Eight Vessels in Strait of Hormuz", "https://democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz"),
+      src("Al Jazeera — How long can US hold out in Hormuz as Iran pushes back against blockade?", "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"),
+      src("The New Arab — 8 oil tankers hit in Hormuz, fighting centres on Yemen's Taiz", "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
 ];
 
 export default day;
