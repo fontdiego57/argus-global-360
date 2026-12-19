@@ -90,7 +90,7 @@ ${INVEST}`,
   },
   // ───────────── EUROPA / RUSIA-UCRANIA ─────────────
   {
-    at: "2026-12-19T12:57:00Z", eventDate: "2026-12-17T12:00:00Z", slug: "ue-adopta-22-paquete-sanciones-rusia-extiende-36-meses-flota-fantasma", kind: "noticia",
+    at: "2026-12-19T12:57:00Z", eventDate: "2026-12-17T12:00:00Z", slug: "ue-adopta-22-paquete-sanciones-rusia-extiende-36-meses-flota-fantasma", kind: "noticia", developing: false, updatedAt: "2026-12-19T19:56:00Z",
     title: "La UE adopta su 22.º paquete de sanciones contra Rusia y las extiende por tres años, hasta 2029",
     subtitle: "Las sanciones económicas dejan de renovarse cada 12 meses y pasan a 36; la lista de buques de la «flota fantasma» rusa llega a 735.",
     category: "rusia-ucrania", regions: ["europa", "rusia-ucrania"], countries: ["RUS", "UKR", "HUN", "SVK"], tags: ["Unión Europea", "sanciones", "Rusia", "Ucrania", "flota fantasma", "adhesión"],
@@ -111,7 +111,7 @@ ${INVEST}`,
 
 [HECHO] Las conclusiones de la cumbre de jefes de Estado y de Gobierno del 16 de diciembre dieron la bienvenida al acuerdo sobre el paquete y expresaron la expectativa de abrir antes de fin de año los grupos de negociación pendientes para la adhesión de Ucrania, según el documento del Consejo Europeo y Ukrainska Pravda.
 
-[EN DESARROLLO] Los reportes no coinciden sobre si ya se despejó el camino para abrir los grupos cuarto y quinto: algunos medios ucranianos informan que Hungría retiró su reserva, mientras Kyiv Independent reporta que Eslovaquia condiciona su visto bueno a disputas de otros candidatos de los Balcanes. Argus Global 360 no da la apertura por confirmada.
+[HECHO] Actualización del 19 de diciembre: la duda quedó resuelta. Hungría y Eslovaquia retiraron sus objeciones, los 27 Estados miembros dieron su visto bueno y el viernes 18 de diciembre la UE abrió formalmente los grupos cuarto y quinto de negociación con Ucrania y con Moldavia en sendas conferencias intergubernamentales en Bruselas, según Infobae (con información de agencias), Censor.net y The Copenhagen Post. Con ello, ambos países tienen abiertos los seis grupos de la negociación de adhesión. Esta nota decía antes que los reportes no coincidían y que Argus Global 360 no daba la apertura por confirmada.
 
 ## Qué sigue
 
@@ -132,6 +132,9 @@ ${INVEST}`,
       src("Consejo Europeo — Conclusiones, 16 de diciembre de 2026 (EUCO 20/26)", "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf"),
       src("Ukrainska Pravda — EU summit backs continued support for Ukraine and further sanctions against Russia", "https://www.pravda.com.ua/eng/news/2026/12/17/8068123/"),
       src("Kyiv Independent — Ukraine, Moldova EU bids held up as Slovakia seeks to link accession to Serbia, Montenegro disputes", "https://kyivindependent.com/ukraine-moldova-eu-bids-held-up-as-slovakia-seeks-to-link-accession-to-serbia-montenegro-disputes/"),
+      src("Infobae (agencias) — Ucrania y Moldavia despejan su camino a la adhesión a la UE abriendo todos los capítulos de negociación", "https://www.infobae.com/america/agencias/2026/12/18/ucrania-y-moldavia-despejan-su-camino-a-la-adhesion-a-la-ue-abriendo-todos-los-capitulos-de-negociacion/"),
+      src("Censor.net — All EU countries have agreed to opening of final two negotiating clusters for Ukraine", "https://censor.net/en/news/4039169/all-eu-countries-have-agreed-to-opening-of-final-two-negotiating-clusters-for-ukraine"),
+      src("The Copenhagen Post — Ukraine opens all six negotiating areas on path to EU membership", "https://cphpost.dk/2026-12-18/global/ukraine-opens-all-six-negotiating-areas-on-path-to-eu-membership/"),
     ],
     authorName: DESK, authorRole: "Internacional",
   },
@@ -216,6 +219,208 @@ ${INVEST}`,
       src("The Nation — Brent rises 6.2% in week to Dec 18 after tanker attacks", "https://www.nationthailand.com/news/world/40074805"),
     ],
     authorName: DESK, authorRole: "Energía",
+  },
+  // ───────────── EUROPA / RUSIA-UCRANIA (tarde) ─────────────
+  {
+    at: "2026-12-19T19:56:00Z", eventDate: "2026-12-18T12:00:00Z", slug: "ue-abre-todos-grupos-negociacion-adhesion-ucrania-moldavia", kind: "noticia",
+    title: "La UE abre los últimos grupos de negociación con Ucrania y Moldavia: ya tienen abiertos los seis",
+    subtitle: "Hungría y Eslovaquia levantaron sus objeciones y las conferencias intergubernamentales del 18 de diciembre formalizaron la apertura de los grupos cuarto y quinto.",
+    category: "europa", regions: ["europa", "rusia-ucrania"], countries: ["UKR", "MDA", "HUN", "SVK"], tags: ["Unión Europea", "Ucrania", "Moldavia", "adhesión", "Hungría", "Eslovaquia", "Zelenski"],
+    summary: [
+      "La Unión Europea abrió el viernes 18 de diciembre los dos últimos grupos de capítulos de las negociaciones de adhesión de Ucrania y de Moldavia.",
+      "La apertura se formalizó en conferencias intergubernamentales en Bruselas, después de que Hungría y Eslovaquia retiraran sus objeciones.",
+      "Con ello, ambos países tienen abiertos los seis grupos temáticos de la negociación; la adhesión, sin embargo, todavía tomará años.",
+    ],
+    body: `[HECHO] La Unión Europea abrió el viernes 18 de diciembre los grupos cuarto y quinto de las negociaciones de adhesión de Ucrania y de Moldavia, en sendas conferencias intergubernamentales celebradas en Bruselas, según el Consejo de la UE, Infobae (con información de agencias), The Copenhagen Post y 112 Ukraine. Con esos dos, ambos países tienen abiertos los seis grupos temáticos en que se reparten los capítulos de la negociación.
+
+[HECHO] El grupo cuarto corresponde a la agenda verde y la conectividad sostenible, y el quinto a recursos, agricultura y cohesión, el más delicado por el peso del campo ucraniano, de acuerdo con el Consejo de la UE y The Copenhagen Post. La conferencia con Ucrania fue presidida por el ministro irlandés de Asuntos Europeos, Thomas Byrne, cuyo país ocupa la presidencia rotatoria del Consejo.
+
+[HECHO] El paso fue posible porque Hungría y Eslovaquia levantaron sus objeciones y los 27 Estados miembros dieron su visto bueno unánime, según Kyiv Post, Censor.net e Infobae. Hungría había bloqueado estos grupos durante el gobierno de Viktor Orbán; el primer ministro Péter Magyar respaldó en la cumbre del 16 de diciembre las conclusiones que pedían abrirlos antes de fin de año, según Euronews y Kyiv Post. En noviembre, Budapest había anunciado que retiraría su veto tras un acuerdo con Kiev sobre los derechos de la minoría húngara en el oeste de Ucrania, según Euronews y Brussels Signal.
+
+[DECLARACIÓN: Volodímir Zelenski, presidente de Ucrania] Zelenski celebró la decisión como un paso importante en el camino de su país hacia la UE, según Infobae y TRT World.
+
+## Lo que falta
+
+[HECHO] Abrir los grupos no equivale a la adhesión: los candidatos deben adaptar su legislación a la europea y cerrar capítulo por capítulo, y cada etapa requiere unanimidad de los Estados miembros, recordaron Euronews y The Copenhagen Post. Ucrania y Moldavia son candidatas desde junio de 2022.
+
+## Qué sigue
+
+[ANÁLISIS] Con el bloqueo húngaro superado, la discusión se traslada al fondo: la agricultura, los subsidios y los fondos de cohesión, donde productores de Polonia, Hungría o Eslovaquia temen la competencia ucraniana. Para Kiev, el avance es también una señal política en plena guerra, a días de las treguas navideñas anunciadas por Rusia.`,
+    context: "Ucrania y Moldavia solicitaron su ingreso a la UE tras la invasión rusa de 2022; las negociaciones arrancaron formalmente en 2024 y Hungría las frenó durante meses.",
+    whyItMatters: "Es el mayor avance formal de Ucrania hacia la UE desde que comenzaron las negociaciones y elimina el principal punto de bloqueo político dentro del bloque.",
+    consequences: "Las próximas etapas se centrarán en cerrar capítulos; cualquier Estado miembro puede volver a frenar el proceso en cada paso.",
+    mexicoImpact: "Una Ucrania integrada a la UE cambiaría el mapa agrícola europeo, un mercado donde México compite con exportaciones agroalimentarias bajo su tratado de libre comercio con el bloque.",
+    mapEvent: { lat: 50.8423, lng: 4.3826, kind: "diplomacia", label: "Conferencias de adhesión, Bruselas" },
+    sources: [
+      src("Consejo de la UE — 5th Accession Conference with Ukraine, 18 de diciembre de 2026", "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/18/ukraine/"),
+      src("Infobae (agencias) — Ucrania y Moldavia despejan su camino a la adhesión a la UE abriendo todos los capítulos de negociación", "https://www.infobae.com/america/agencias/2026/12/18/ucrania-y-moldavia-despejan-su-camino-a-la-adhesion-a-la-ue-abriendo-todos-los-capitulos-de-negociacion/"),
+      src("The Copenhagen Post — Ukraine opens all six negotiating areas on path to EU membership", "https://cphpost.dk/2026-12-18/global/ukraine-opens-all-six-negotiating-areas-on-path-to-eu-membership/"),
+      src("112 Ukraine — Ukraine opens all EU negotiation clusters", "https://112.ua/en/ukraina-oficijno-vidkrila-vsi-peregovorni-klasteri-z-es-slah-do-clenstva-trivae-205688"),
+      src("Censor.net — All EU countries have agreed to opening of final two negotiating clusters for Ukraine", "https://censor.net/en/news/4039169/all-eu-countries-have-agreed-to-opening-of-final-two-negotiating-clusters-for-ukraine"),
+      src("Kyiv Post — Hungary and Slovakia Drop Vetoes on Ukraine's EU Membership Bid", "https://www.kyivpost.com/post/93237"),
+      src("Euronews — Ukraine and Moldova inch toward opening all EU negotiation clusters", "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"),
+      src("Euronews — Hungary to drop veto on Ukraine's remaining EU accession clusters", "https://www.euronews.com/2026/11/20/hungary-to-drop-veto-on-ukraines-remaining-eu-accession-clusters"),
+      src("Brussels Signal — Hungary set to lift veto on Ukraine's final EU accession clusters", "https://brusselssignal.eu/2026/11/hungary-set-to-lift-veto-on-ukraines-final-eu-accession-clusters/"),
+      src("Infobae (agencias) — Zelenski celebra el «paso importante» de abrir todos los capítulos de las negociaciones para entrar en la UE", "https://www.infobae.com/america/agencias/2026/12/17/zelenski-celebra-el-paso-importante-de-abrir-todos-los-capitulos-de-las-negociaciones-para-entrar-en-la-ue/"),
+      src("TRT World — Ukraine's Zelenskyy hails moving closer to EU accession", "https://trtworld.com/article/c2f26edb0522"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── MEDIO ORIENTE ─────────────
+  {
+    at: "2026-12-19T19:57:00Z", eventDate: "2026-12-18T20:00:00Z", slug: "onu-aprueba-retirada-gradual-finul-libano-2027-undof-golan", kind: "noticia",
+    title: "La ONU aprueba la retirada gradual de los cascos azules del Líbano a lo largo de 2027",
+    subtitle: "El Consejo de Seguridad adoptó la propuesta francesa con 13 votos a favor y las abstenciones de Rusia y China; días antes renovó la misión del Golán tras la muerte de cuatro cascos azules nepalíes.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "ISR", "SYR", "FRA", "NPL"], tags: ["ONU", "FINUL", "Líbano", "Israel", "Golán", "cascos azules", "Consejo de Seguridad"],
+    summary: [
+      "El Consejo de Seguridad de la ONU aprobó el 18 de diciembre la retirada gradual de la Fuerza Provisional de la ONU en el Líbano (FINUL).",
+      "La resolución, presentada por Francia, obtuvo 13 votos a favor y las abstenciones de Rusia y China; el retiro debe completarse a finales de 2027.",
+      "Por separado, el Consejo renovó hasta el 30 de junio de 2027 la misión de observadores del Golán, un día después de que un ataque israelí matara a cuatro cascos azules nepalíes.",
+    ],
+    body: `[HECHO] El Consejo de Seguridad de las Naciones Unidas aprobó el jueves 18 de diciembre una resolución que ordena la retirada gradual de la Fuerza Provisional de la ONU en el Líbano (FINUL), desplegada en el sur de ese país desde 1978, según Noticias ONU, Infobae y Quartz en español.
+
+[HECHO] El texto, presentado por Francia, obtuvo 13 votos a favor y las abstenciones de Rusia y China; ningún miembro votó en contra, de acuerdo con Infobae, Noticias SIN y El Mundo de El Salvador. El mandato actual vence al cierre de 2026 y la salida de los contingentes se hará de forma escalonada a lo largo de 2027, según Noticias ONU y The Annapurna Express.
+
+[HECHO] Noticias ONU destacó que la resolución organiza la retirada sin definir qué esquema de seguridad la sustituirá en la frontera entre el Líbano e Israel.
+
+## La misión del Golán
+
+[HECHO] Por separado, el Consejo renovó por unanimidad, con la resolución 2842, el mandato de la Fuerza de las Naciones Unidas de Observación de la Separación (FNUOS o UNDOF, por sus siglas en inglés) en los Altos del Golán hasta el 30 de junio de 2027, según el servicio de prensa de la ONU, The New Arab y Yeni Şafak.
+
+[HECHO] La renovación se votó un día después de que un ataque de artillería israelí del 16 de diciembre matara a cuatro cascos azules de Nepal, según la ONU, The National y Yeni Şafak. Los primeros reportes daban una cifra menor, que después se elevó a cuatro. Israel reconoció el ataque y dijo que fue un error, y los miembros del Consejo pidieron una investigación, de acuerdo con The National y The New Arab.
+
+## Qué sigue
+
+[ANÁLISIS] La salida de la FINUL deja al Ejército libanés como principal garante del sur del país en un momento de alta tensión regional por la guerra con Irán y los ataques en el Golfo. La muerte de los cascos azules nepalíes reabre el debate sobre la protección de las misiones de paz, en las que también participa personal mexicano.`,
+    context: "La FINUL se creó en 1978 y se amplió en 2006 tras la guerra entre Israel y Hezbolá; la UNDOF vigila desde 1974 la separación entre fuerzas israelíes y sirias en el Golán.",
+    whyItMatters: "La retirada de una de las misiones de paz más antiguas de la ONU cambia el equilibrio de seguridad en la frontera entre el Líbano e Israel.",
+    consequences: "El Líbano deberá asumir con sus propias fuerzas el control del sur, mientras la ONU define qué apoyo dará después de 2027.",
+    mexicoImpact: "México participa en operaciones de paz de la ONU y su diplomacia ha defendido la protección de los cascos azules; la estabilidad en Medio Oriente influye en el precio del petróleo.",
+    mapEvent: { lat: 33.2721, lng: 35.2033, kind: "diplomacia", label: "Sur del Líbano, zona de la FINUL" },
+    sources: [
+      src("Noticias ONU — Líbano: la ONU organiza la retirada de los cascos azules sin definir qué habrá después", "https://news.un.org/es/story/2026/12/1542313"),
+      src("Infobae (agencias) — El Consejo de Seguridad aprueba la propuesta de Francia para la retirada gradual de la FINUL en Líbano", "https://www.infobae.com/america/agencias/2026/12/18/el-consejo-de-seguridad-aprueba-la-propuesta-de-francia-para-la-retirada-gradual-de-la-finul-en-libano/"),
+      src("Quartz en español — El Consejo de Seguridad de la ONU aprueba la retirada de la FINUL del Líbano", "https://es.qz.com/un-security-council-approves-unifil-phased-withdrawal-lebanon-121826"),
+      src("Noticias SIN — La ONU aprueba la retirada progresiva de la FINUL en Líbano", "https://noticiassin.com/mundo/mundo-general/2026/12/18/la-onu-aprueba-la-retirada-progresiva-de-la-finul-en-libano-2191696/"),
+      src("The Annapurna Express — Nepali peacekeepers set for phased withdrawal from Lebanon by end of 2027", "https://theannapurnaexpress.com/story/69729/"),
+      src("ONU, prensa — Security Council Renews UNDOF Mandate as Delegates Demand Accountability for Deaths of Four Nepali Peacekeepers", "https://press.un.org/en/2026/sc16545.doc.htm"),
+      src("The New Arab — Security Council extends Golan Heights mission for six months", "https://www.newarab.com/news/security-council-extends-golan-heights-mission-six-months"),
+      src("The National — UN Security Council votes to renew Golan peacekeeping force", "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"),
+      src("Yeni Şafak — UN extends UNDOF mandate six months after Nepali peacekeepers killed", "https://en.yenisafak.com/world/un-extends-undof-mandate-six-months-after-nepali-peacekeepers-killed-3726850"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── ASIA-PACÍFICO ─────────────
+  {
+    at: "2026-12-19T19:58:00Z", eventDate: "2026-12-18T20:00:00Z", slug: "trump-preve-reunirse-kim-jong-un-2027-tropas-corea-del-sur", kind: "noticia",
+    title: "Trump dice que prevé reunirse con Kim Jong-un en 2027 y presiona a Corea del Sur por el costo de las tropas",
+    subtitle: "Lo anunció junto al presidente surcoreano Lee Jae-myung, sin fecha ni sede; Pyongyang no ha confirmado ningún encuentro.",
+    category: "geopolitica", regions: ["china-asia-pacifico", "estados-unidos-canada"], countries: ["USA", "PRK", "KOR"], tags: ["Donald Trump", "Kim Jong-un", "Corea del Norte", "Corea del Sur", "Lee Jae-myung", "tropas"],
+    summary: [
+      "Donald Trump dijo el 18 de diciembre que espera reunirse con el líder norcoreano Kim Jong-un en algún momento de 2027.",
+      "No dio fecha ni lugar, y Corea del Norte no ha confirmado ni aceptado públicamente la cita.",
+      "En el mismo encuentro con el presidente surcoreano Lee Jae-myung, Trump ligó la permanencia de unos 28,500 soldados estadounidenses a un acuerdo de costos.",
+    ],
+    body: `[HECHO] El presidente de Estados Unidos, Donald Trump, dijo el jueves 18 de diciembre que espera reunirse con el líder de Corea del Norte, Kim Jong-un, en algún momento de 2027, según Infobae, Uno TV, El Litoral y WMAL. Lo dijo en un encuentro con el presidente de Corea del Sur, Lee Jae-myung.
+
+[DECLARACIÓN: Donald Trump] «Supongo que se programará una reunión en algún momento del próximo año», dijo Trump, según WMAL y Particle; añadió que no sabía dónde se celebraría.
+
+[HECHO] No hay fecha ni sede, y Pyongyang no ha confirmado ni aceptado públicamente ningún encuentro, de acuerdo con Infobae y Moncloa.com. Si se concreta, sería la cuarta reunión entre ambos: se vieron en Singapur y Hanói, y brevemente en la zona desmilitarizada, durante el primer mandato de Trump.
+
+## Presión sobre Seúl
+
+[HECHO] En la misma comparecencia, Trump calificó de injusto que Estados Unidos mantenga tropas en Corea del Sur sin recibir nada a cambio y condicionó la permanencia de sus cerca de 28,500 soldados en la península a un acuerdo sobre costos, según Infobae, Uno TV y NewsLooks. Trump vinculó el tema con el déficit comercial de su país con Seúl.
+
+[DECLARACIÓN: Donald Trump] Trump dijo que le gustaría que Lee y Kim pudieran hablar y reconoció que ambos líderes en realidad no se hablan, según Infobae y El Litoral.
+
+## Qué sigue
+
+[ANÁLISIS] La oferta de diálogo con Pyongyang y la presión sobre Seúl forman parte del mismo estilo de negociación: Trump usa la presencia militar como moneda de cambio comercial. Para Corea del Sur, el riesgo es quedar en medio de una negociación directa entre Washington y Pyongyang. Corea del Norte, que ha reiterado que no renunciará a sus armas nucleares, tiene hoy menos incentivos que en 2018 para sentarse a la mesa.`,
+    context: "Trump y Kim se reunieron tres veces entre 2018 y 2019 sin acuerdo de desnuclearización; Estados Unidos mantiene unos 28,500 soldados en Corea del Sur.",
+    whyItMatters: "Un nuevo acercamiento con Corea del Norte y un posible retiro de tropas de Corea del Sur cambiarían el equilibrio de seguridad en Asia oriental.",
+    consequences: "Seúl enfrenta presión para pagar más por la presencia militar estadounidense y para hacer concesiones comerciales.",
+    mexicoImpact: "La presión de Trump sobre Seúl es el mismo método que aplica con México: vincular seguridad y comercio. Corea del Sur es además un inversionista relevante en la industria automotriz y electrónica mexicana.",
+    mapEvent: { lat: 38.3166, lng: 127.2333, kind: "tension", label: "Península de Corea" },
+    sources: [
+      src("Infobae — Trump dijo que se reunirá con Kim Jong-un en 2027 y analiza retirar tropas estadounidenses de Corea del Sur", "https://www.infobae.com/estados-unidos/2026/12/19/trump-dijo-que-se-reunira-con-kim-jong-un-en-2027-y-amenazo-con-retirar-tropas-estadounidenses-de-corea-del-sur/"),
+      src("Uno TV — Donald Trump plantea reunión con Kim Jong Un mientras aumenta presión sobre Corea del Sur", "https://www.unotv.com/internacional/trump-busca-nuevo-encuentro-con-kim-jong-un-y-lanza-advertencia-a-corea-del-sur/"),
+      src("El Litoral — Trump busca retomar el diálogo con Corea del Norte y proyecta un encuentro con Kim", "https://www.ellitoral.com/internacionales/donaldtrump-trump-kimjong-un-leejae-myung-mar-a-lago-coreadelnorte-coreadelsur-estadosunidos-apec_0_3E5I5ckzK9.html"),
+      src("WMAL — Trump Plans to Meet With North Korean Leader in 2027", "https://www.wmal.com/2026/12/19/trump-plans-to-meet-with-north-korean-leader-in-2027/"),
+      src("Moncloa.com — Trump anuncia una cumbre con Kim Jong-un para 2027", "https://www.moncloa.com/2026/12/19/trump-cumbre-kim-jong-un-2027-3489839"),
+      src("NewsLooks — Trump Plans to Meet Kim Jong Un in 2027, Warns U.S. Could Pull Troops From South Korea", "https://www.newslooks.com/trump-plans-to-meet-kim-jong-un-in-2027-warns-u-s-could-pull-troops-from-south-korea/"),
+      src("Particle — Trump Says He Expects to Meet Kim Jong Un in 2027", "https://particle.news/story/trump-says-he-expects-to-meet-kim-jong-un-in-2027"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── MÉXICO ─────────────
+  {
+    at: "2026-12-19T19:59:00Z", eventDate: "2026-12-19T04:56:00Z", slug: "sismo-5-5-costa-chiapas-ciudad-hidalgo-sin-danos", kind: "breve",
+    title: "Sismo de magnitud 5.5 frente a la costa de Chiapas; no se reportan daños",
+    subtitle: "El epicentro estuvo en el Pacífico, a unos 108 kilómetros al sur de Ciudad Hidalgo, a las 22:56 horas del viernes 18 de diciembre.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX", "GTM"], tags: ["sismo", "Chiapas", "Servicio Sismológico Nacional", "Protección Civil"],
+    summary: [
+      "Un sismo de magnitud 5.5 se registró la noche del viernes 18 de diciembre frente a la costa de Chiapas, según el Servicio Sismológico Nacional.",
+      "El epicentro se ubicó en el océano Pacífico, a unos 108 kilómetros al sur de Ciudad Hidalgo, con 10 kilómetros de profundidad.",
+      "Las autoridades no reportaron daños materiales ni personas lesionadas; el sábado hubo otro sismo, de 4.1, en la misma zona.",
+    ],
+    body: `[HECHO] Un sismo de magnitud 5.5 se registró a las 22:56 horas (tiempo del centro de México) del viernes 18 de diciembre frente a la costa de Chiapas, según el Servicio Sismológico Nacional (SSN), citado por El Heraldo de México, Infobae y Estrella Digital.
+
+[HECHO] El epicentro se localizó en el océano Pacífico, a unos 108 kilómetros al sur de Ciudad Hidalgo, municipio de Suchiate, en la frontera con Guatemala, con una profundidad de 10 kilómetros, de acuerdo con El Heraldo de México e Infobae.
+
+[HECHO] Protección Civil no reportó afectaciones materiales ni personas lesionadas, según Estrella Digital e Infobae.
+
+[HECHO] El sábado 19 se registró otro sismo, de magnitud 4.1, con epicentro a 119 kilómetros al suroeste de Ciudad Hidalgo, según el SSN, citado por Infobae y El Heraldo de México.
+
+## Qué saber
+
+[ANÁLISIS] La costa de Chiapas es una de las zonas de mayor actividad sísmica del país por el choque entre las placas de Cocos y Norteamérica; ahí se originó el sismo de magnitud 8.2 de septiembre de 2017. Los movimientos de magnitud 5 lejos de la costa rara vez causan daños, pero son un recordatorio para revisar planes familiares de emergencia, sobre todo en temporada de fiestas, cuando muchas familias viajan. La información oficial y actualizada está en el sitio del SSN.`,
+    context: "El SSN registra a diario decenas de sismos en México; la mayoría son de baja magnitud y ocurren en la costa del Pacífico, de Jalisco a Chiapas.",
+    whyItMatters: "Chiapas concentra buena parte de la actividad sísmica del país y ahí se originó el sismo más fuerte registrado en México en un siglo.",
+    consequences: "Sin daños reportados, no se esperan medidas extraordinarias; Protección Civil mantiene la vigilancia habitual.",
+    mexicoImpact: "Los sismos frente a Chiapas pueden sentirse en el sureste y en Guatemala; mantener mochila de emergencia y rutas de evacuación reduce riesgos.",
+    mapEvent: { lat: 13.71, lng: -92.056, kind: "evento", label: "Epicentro del sismo de magnitud 5.5" },
+    sources: [
+      src("El Heraldo de México — Sismo magnitud 5.5 en Ciudad Hidalgo, Chiapas", "https://heraldodemexico.com.mx/nacional/2026/12/18/sismo-magnitud-55-en-ciudad-hidalgo-chiapas-hoy-19-de-diciembre-2026-2934722.html"),
+      src("Infobae — Sismo de 5.5 de magnitud se registra en Chiapas", "https://www.infobae.com/mexico/2026/12/19/sismo-de-55-de-magnitud-se-registra-en-chiapas/"),
+      src("Estrella Digital — Sismo de magnitud 5.5 sacude el estado de Chiapas", "https://estrelladigital.com.mx/estados/sismo-magnitud-chiapas-15/"),
+      src("El Heraldo de México — Sismos en México: registran temblores de magnitud 5.5 y 4.1 al sur del país", "https://heraldodemexico.com.mx/nacional/2026/12/19/sismos-en-mexico-registran-temblores-de-magnitud-55-y-41-al-sur-del-pais-2934766.html"),
+      src("Infobae — Temblor hoy en México: sismo de magnitud 4.1 al suroeste de Ciudad Hidalgo, Chiapas", "https://www.infobae.com/mexico/2026/12/19/temblor-hoy-en-mexico-noticias-actividad-sismica-19-de-diciembre-de-2026/"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-19T20:00:00Z", slug: "rio-atmosferico-frente-frio-13-nieve-seis-estados-heladas", kind: "breve",
+    title: "Río atmosférico y frente frío 13 traen lluvias, posible nieve en seis estados y heladas severas",
+    subtitle: "El Servicio Meteorológico Nacional prevé nevadas o aguanieve en zonas altas de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["clima", "frente frío", "río atmosférico", "nieve", "heladas", "SMN"],
+    summary: [
+      "Un río atmosférico y el frente frío número 13 provocan este fin de semana lluvias, viento y descenso de temperatura en gran parte de México.",
+      "El SMN prevé posible nieve o aguanieve en zonas altas de seis estados del norte y centro-norte.",
+      "Las temperaturas mínimas podrían bajar hasta 15 grados bajo cero en zonas serranas.",
+    ],
+    body: `[HECHO] La combinación de un río atmosférico con el frente frío número 13 y la masa de aire frío que lo acompaña provoca lluvias, rachas de viento y un marcado descenso de temperatura en buena parte del país, según el Servicio Meteorológico Nacional (SMN), citado por La Silla Rota, El Informador y El Nacional.
+
+[HECHO] El pronóstico mantiene la posibilidad de nevadas o aguanieve en zonas altas de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León, de acuerdo con El Nacional y El Informador.
+
+[HECHO] Las temperaturas mínimas podrían llegar hasta 15 grados bajo cero en zonas serranas del norte, según El Nacional y Línea Directa. Para el sábado 19 de diciembre se esperan lluvias, frío y aguanieve en varias regiones del país, según López-Dóriga Digital y El Informador.
+
+## Qué hacer
+
+[ANÁLISIS] Las heladas son el mayor riesgo de estos días: afectan sobre todo a personas en situación de calle, adultos mayores y niños, y aumentan las intoxicaciones por usar anafres o calentadores en espacios cerrados. Abrigarse en capas, ventilar los espacios donde se use gas o carbón y evitar carreteras de montaña con hielo son medidas básicas de prevención. Antes de salir a carretera en estas fechas, conviene revisar el aviso más reciente del SMN.`,
+    context: "La temporada de frentes fríos va de septiembre a mayo; los ríos atmosféricos son corrientes de humedad del Pacífico que, al combinarse con aire frío, generan lluvias intensas y nieve.",
+    whyItMatters: "Las heladas y nevadas coinciden con los viajes de fin de año y elevan el riesgo en carreteras y para la población vulnerable.",
+    consequences: "Podría haber cierres temporales de carreteras en zonas serranas del norte y afectaciones a cultivos por heladas.",
+    mexicoImpact: "Afecta directamente a millones de personas en el norte y centro del país durante el arranque de las vacaciones decembrinas.",
+    mapEvent: { lat: 28.6353, lng: -106.0889, kind: "evento", label: "Norte de México: posible nieve y heladas" },
+    sources: [
+      src("La Silla Rota — Río atmosférico y frente frío 13: lluvias, nieve y heladas en México", "https://lasillarota.com/nacion/2026/12/18/rio-atmosferico-y-frente-frio-13-lluvias-nieve-y-heladas-en-mexico-542290.html"),
+      src("El Informador — Frente frío 13 y río atmosférico congelan a México: ¿Qué estados tendrán nieve hoy?", "https://informador.mx/mexico/frente-frio-13-y-rio-atmosferico-congelan-a-mexico-que-estados-tendran-nieve-hoy-20261218-0047.html"),
+      src("El Nacional — Frente frío 13 y río atmosférico activan alerta por nieve en 6 estados y heladas de hasta -15 grados", "https://www.elnacionaldiario.com/nacional/frente-frio-13-alerta-nieve-seis-estados-heladas/"),
+      src("Línea Directa — Río atmosférico provocará lluvias intensas y frío en México", "https://lineadirectaportal.com/clima/rio-atmosferico-provocara-lluvias-intensas-y-frio-en-mexico-a-titiritar-con-hasta-10-c-2026-12-19__1753663"),
+      src("López-Dóriga Digital — Lluvias, frío y aguanieve: así estará el clima de este sábado 19 de diciembre en México", "https://lopezdoriga.com/nacional/lluvias-frio-y-aguanieve-asi-estara-el-clima-de-este-sabado-19-de-diciembre-en-mexico/"),
+      src("El Informador — Río atmosférico y nieve congelarán a México este 19 de diciembre", "https://www.informador.mx/mexico/rio-atmosferico-y-nieve-congelaran-a-mexico-este-19-de-diciembre-estas-regiones-seran-afectadas-20261219-0024.html"),
+    ],
+    authorName: DESK, authorRole: "México",
   },
 ];
 
