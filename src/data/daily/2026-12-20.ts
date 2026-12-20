@@ -232,6 +232,235 @@ const day: NewsSeed[] = [
     ],
     authorName: DESK, authorRole: "México",
   },
+  // ───────────── MEDIO ORIENTE (tarde) ─────────────
+  {
+    at: "2026-12-20T19:55:00Z", slug: "hezbola-mayor-protesta-beirut-disparos-cola-muertos-embajador-eu", kind: "noticia",
+    title: "Hezbolá realiza en Beirut su mayor protesta contra el gobierno; disparos contra manifestantes dejan al menos un muerto",
+    subtitle: "Naim Qassem exigió expulsar al embajador de EE. UU.; el ejército libanés detuvo al tirador en el barrio de Cola y las fuentes difieren sobre el número de víctimas.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "USA", "ISR"], tags: ["Líbano", "Hezbolá", "Beirut", "Naim Qassem", "Nawaf Salam", "desarme"],
+    summary: [
+      "Decenas de miles de simpatizantes de Hezbolá se manifestaron el domingo en el centro de Beirut; una fuente de seguridad calculó más de 150 mil.",
+      "El líder del grupo, Naim Qassem, pidió expulsar al embajador estadounidense Michel Issa por \"injerencia\" en asuntos internos.",
+      "Tras la marcha, un hombre disparó contra manifestantes en el barrio de Cola; el ejército lo detuvo. Los reportes hablan de uno o dos muertos.",
+    ],
+    body: `[HECHO] Hezbolá llevó a cabo el domingo 20 de diciembre la mayor manifestación de su campaña contra el gobierno libanés, en el centro de Beirut, según France 24, PBS (AP) y Daily Sabah. Una fuente de seguridad citada por AFP calculó la asistencia en más de 150 mil personas. Las protestas, que llevan alrededor de 20 días, rechazan los planes del gobierno para desarmar al grupo, en el marco del alto el fuego con Israel negociado con apoyo de Estados Unidos.
+
+[DECLARACIÓN: Naim Qassem, secretario general de Hezbolá] Pidió la expulsión del embajador de Estados Unidos en Líbano, Michel Issa, a quien acusó de "interferir en los asuntos internos del país", según France 24 y The Media Line.
+
+[HECHO] Después de la concentración, un hombre abrió fuego contra un grupo de manifestantes que pasaba por el barrio de Cola, en Beirut. El ejército libanés informó que detuvo al tirador, de acuerdo con The Times of Israel, TRT World y The National. Su identidad y su motivo no se habían dado a conocer.
+
+[HECHO] El primer ministro Nawaf Salam ordenó una investigación rápida y dijo que los responsables recibirán el castigo más severo, según su oficina, citada por The National y TRT World.
+
+[EN DESARROLLO] Las fuentes no coinciden en el número de víctimas: AP reportó un muerto, mientras que The National, Daily Sabah y otros medios informaron de dos muertos —un hombre y una mujer que murió en el hospital— y al menos cinco heridos. Argus Global 360 no da una cifra única.
+
+## Qué sigue
+
+[ANÁLISIS] La calle se convirtió en el principal instrumento de presión de Hezbolá contra un gobierno que busca el monopolio estatal de las armas. Un tiroteo en una zona de mayoría suní, tras una marcha chiita, toca la fibra más sensible de Líbano: el riesgo de choques sectarios. La reacción del ejército y el resultado de la investigación serán clave para que la tensión no escale.`,
+    context: "Tras la guerra de 2024 con Israel, el gobierno libanés se comprometió a desarmar a Hezbolá dentro de un marco respaldado por Estados Unidos; el grupo rechaza entregar sus armas.",
+    whyItMatters: "Es la mayor movilización de Hezbolá contra el Estado libanés y llega con un muerto o más, en un país marcado por la guerra civil sectaria.",
+    consequences: "Una escalada podría frenar el plan de desarme, tensar la relación de Beirut con Washington y reabrir frentes con Israel.",
+    mexicoImpact: "México tiene una comunidad de origen libanés numerosa y sigue de cerca la estabilidad del país; cualquier escalada regional repercute en el precio del petróleo.",
+    mapEvent: { lat: 33.8786, lng: 35.4925, kind: "tension", label: "Barrio de Cola, Beirut" },
+    sources: [
+      src("France 24 — Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut", "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"),
+      src("PBS NewsHour (AP) — Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks", "https://pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"),
+      src("The National — Two killed in gunfire on Hezbollah supporters after mass Beirut rally", "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"),
+      src("The Times of Israel — At least 1 killed in shooting near Hezbollah rally in Beirut, shooter arrested", "https://www.timesofisrael.com/liveblog_entry/at-least-1-killed-in-shooting-near-hezbollah-rally-in-beirut-shooter-arrested"),
+      src("TRT World — Lebanon arrests shooter who opened fire on Hezbollah supporters at Beirut rally", "https://www.trtworld.com/article/bcb38c334b8a"),
+      src("Daily Sabah — 2 killed as Hezbollah stages massive anti-govt rally in Beirut", "https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut"),
+      src("The Media Line — Hezbollah Calls for US Ambassador's Removal During Mass Demonstration in Beirut", "https://themedialine.org/headlines/hezbollah-calls-for-us-ambassadors-removal-during-mass-demonstration-in-beirut/"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-20T19:56:00Z", eventDate: "2026-12-19T20:00:00Z", slug: "tel-aviv-protesta-violenta-contra-gobierno-eisenkot-29-policias-heridos", kind: "noticia",
+    title: "Protesta contra el nuevo gobierno de Eisenkot se vuelve violenta en Tel Aviv: 29 policías heridos y más de 20 detenidos",
+    subtitle: "Simpatizantes de Netanyahu bloquearon la autopista Ayalon; el exprimer ministro prometió oponerse al gobierno \"en las calles\", pero dijo rechazar la violencia.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["ISR"], tags: ["Israel", "Gadi Eisenkot", "Benjamin Netanyahu", "protestas", "Tel Aviv"],
+    summary: [
+      "La policía israelí informó que 29 agentes resultaron heridos y más de 20 personas fueron detenidas en una protesta el sábado 19 de diciembre en Tel Aviv.",
+      "Los manifestantes, simpatizantes de Benjamin Netanyahu, protestaban contra el gobierno de Gadi Eisenkot, que asumió el 10 de diciembre.",
+      "Netanyahu critica que el nuevo gobierno dependa de legisladores árabes; dijo no querer violencia.",
+    ],
+    body: `[HECHO] Una manifestación contra el nuevo gobierno israelí encabezado por Gadi Eisenkot terminó en enfrentamientos con la policía el sábado 19 de diciembre en Tel Aviv, según Euronews, The Japan Times, Dawn y Arab News. La concentración, de simpatizantes del exprimer ministro Benjamin Netanyahu, comenzó en la calle Kaplan y se extendió a la autopista Ayalon.
+
+[DECLARACIÓN: Policía de Israel] "Hasta ahora, más de 20 alborotadores han sido detenidos y 29 policías han resultado heridos, con lesiones de diversa gravedad", señaló la corporación en un comunicado, citado por Euronews y Dawn. Las cifras provienen de la policía; no hay un conteo independiente.
+
+[HECHO] De acuerdo con los reportes, manifestantes quemaron llantas y lanzaron piedras y pirotecnia contra los agentes, que usaron cañones de agua.
+
+[DECLARACIÓN: Benjamin Netanyahu, exprimer ministro] Dijo que se opondrá al gobierno "en las calles y en todas partes", y cuestionó que Eisenkot dependa de diputados de la minoría árabe; también afirmó que no quiere violencia y que los ataques son inaceptables, según Arab News y The Japan Times.
+
+## Contexto
+
+[HECHO] Eisenkot juró como el 15.º primer ministro de Israel el 10 de diciembre, después de que la Knesset aprobó su gobierno por 58 votos contra 50, según The Times of Israel y Al Jazeera. Es un gobierno de minoría, que no alcanza los 61 escaños y que contó con el voto a favor del partido árabe Ra'am.
+
+## Qué sigue
+
+[ANÁLISIS] La debilidad aritmética del nuevo gobierno y la movilización de la base de Netanyahu anticipan meses de alta polarización. La forma en que el nuevo ministro de Seguridad Interior gestione las protestas, y si la violencia se repite, marcará la estabilidad de la coalición en sus primeras semanas.`,
+    context: "Gadi Eisenkot, exjefe del Estado Mayor, sustituyó a Netanyahu tras las elecciones de 2026 con una coalición diversa y minoritaria.",
+    whyItMatters: "La transición de poder en Israel, actor central de la guerra y la diplomacia en Medio Oriente, enfrenta su primera crisis de orden público.",
+    consequences: "Más protestas podrían presionar a la frágil coalición y condicionar sus decisiones sobre Gaza, Líbano e Irán.",
+    mexicoImpact: "La estabilidad política israelí influye en el riesgo geopolítico de la región, que a su vez mueve el precio del petróleo y los mercados de los que depende México.",
+    mapEvent: { lat: 32.0731, lng: 34.7925, kind: "tension", label: "Calle Kaplan, Tel Aviv" },
+    sources: [
+      src("Euronews — At least 29 police officers injured as Israeli anti-government protests turn violent", "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"),
+      src("The Japan Times — At least 29 police injured at protests against new Israeli government", "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/"),
+      src("Dawn — 29 Israeli cops wounded as protests against new govt turn violent", "https://www.dawn.com/news/2052543/29-israeli-cops-wounded-as-protests-against-new-govt-turn-violent"),
+      src("Arab News — Twenty-nine police wounded as protests against new Israeli govt turns violent", "https://www.arabnews.com/middle-east/twenty-nine-police-wounded-as-protests-against-new-israeli-govt-turns-violent-3017120"),
+      src("The Times of Israel — Gadi Eisenkot sworn in as Israel's 15th prime minister, ousting Netanyahu", "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"),
+      src("Al Jazeera — Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-20T19:57:00Z", slug: "jordania-ejecuta-nueve-condenados-terrorismo-ataque-iglesia-karak", kind: "breve",
+    title: "Jordania ejecuta a nueve condenados por terrorismo, tres de ellos por el ataque a una iglesia en Karak",
+    subtitle: "Es la mayor ejecución en el país desde 2017; los tres hombres dispararon contra los asistentes a un funeral ortodoxo el 23 de octubre.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["JOR"], tags: ["Jordania", "pena de muerte", "terrorismo", "cristianos", "Karak"],
+    summary: [
+      "El gobierno jordano informó que nueve condenados por delitos de terrorismo fueron ahorcados al amanecer del domingo en la prisión de Sawaqa.",
+      "Tres de ellos fueron sentenciados por el ataque del 23 de octubre contra un funeral en una iglesia ortodoxa griega de Hamoud, en Karak.",
+      "Los otros seis fueron condenados en casos distintos.",
+    ],
+    body: `[HECHO] Jordania ejecutó en la horca a nueve personas condenadas por delitos de terrorismo al amanecer del domingo 20 de diciembre en la prisión de Sawaqa, según anunció el gobierno, de acuerdo con The National, ABC News (AP), The New Arab y L'Orient Today. Es la mayor ejecución colectiva en el país desde 2017.
+
+[HECHO] Tres de los ejecutados —dos hermanos y su cuñado, según los reportes— fueron condenados por el ataque armado del 23 de octubre contra los asistentes a un funeral en la iglesia ortodoxa griega de San Jorge, en la localidad de Hamoud, gobernación de Karak. Los otros seis fueron sentenciados en casos distintos relacionados con terrorismo.
+
+[EN DESARROLLO] Las fuentes no coinciden sobre el saldo del ataque a la iglesia: algunos medios hablan de nueve muertos y otros de diez, tras la muerte posterior de un herido. Argus Global 360 no da una cifra única.
+
+## Contexto
+
+[HECHO] Jordania había reanudado las ejecuciones en junio, con seis ahorcamientos que pusieron fin a una moratoria de nueve años y que fueron condenados por la Unión Europea, según L'Orient Today y The National. El ataque de Karak fue uno de los pocos episodios de violencia dirigidos contra la comunidad cristiana jordana.
+
+[ANÁLISIS] Amán envía una señal de mano dura en un contexto regional volátil, pero las ejecuciones masivas suelen atraer críticas de organizaciones de derechos humanos, que han cuestionado el uso de la pena capital en el país.`,
+    context: "Jordania, aliado clave de Estados Unidos, ha endurecido su política antiterrorista tras el ataque contra la iglesia en Karak.",
+    whyItMatters: "Es la mayor ejecución en casi una década en un país considerado pilar de estabilidad en Medio Oriente.",
+    consequences: "Puede generar presión diplomática de la UE y de organizaciones de derechos humanos sobre Amán.",
+    mexicoImpact: "Impacto directo limitado; México se opone a la pena de muerte y suele respaldar en la ONU las resoluciones por su moratoria.",
+    mapEvent: { lat: 31.1853, lng: 35.7048, kind: "evento", label: "Karak, Jordania" },
+    sources: [
+      src("The National — Jordan hangs nine including three convicted of church attack", "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/"),
+      src("ABC News (AP) — Jordan executes 3 convicted in church attack, and other Mideast news", "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690"),
+      src("The New Arab — Jordan executes perpetrators of deadly church attack", "https://www.newarab.com/news/jordan-executes-perpetrators-deadly-church-attack"),
+      src("L'Orient Today — Jordan executes 9 people convicted of terrorism, including 3 linked to church attack", "https://today.lorientlejour.com/article/1558350/jordan-executes-9-people-convicted-of-terrorism-including-3-linked-to-church-attack.html"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── EUROPA / ÁFRICA ─────────────
+  {
+    at: "2026-12-20T19:58:00Z", eventDate: "2026-12-18T12:00:00Z", slug: "naufragio-lampedusa-19-muertos-nueve-ninos-libia", kind: "noticia",
+    title: "Sube a 19 la cifra de muertos por el naufragio de una lancha migrante en Lampedusa; nueve eran niños",
+    subtitle: "La embarcación neumática, que salió de Libia con unas 50 personas, chocó contra las rocas de la isla italiana; 32 personas fueron rescatadas.",
+    category: "europa", regions: ["europa", "africa"], countries: ["ITA", "LBY"], tags: ["Italia", "Lampedusa", "migración", "Mediterráneo", "naufragio"],
+    summary: [
+      "Una lancha neumática con unas 50 personas que había salido de Libia chocó contra las rocas de Lampedusa el 18 de diciembre.",
+      "La Guardia Costera italiana elevó a 19 los muertos, entre ellos nueve niños; 32 personas sobrevivieron.",
+      "La primera ministra Giorgia Meloni expresó sus condolencias y pidió combatir el tráfico de personas.",
+    ],
+    body: `[HECHO] El número de muertos por el naufragio de una embarcación con migrantes frente a la isla italiana de Lampedusa subió a 19, entre ellos nueve niños, según Euronews, CBS News y AP (vía The Seattle Times). La lancha neumática, de unos ocho metros de largo, chocó contra las rocas cerca de la costa de la isla el jueves 18 de diciembre y se hundió.
+
+[HECHO] Las primeras cifras hablaban de 14 y luego 15 muertos; el saldo aumentó conforme los rescatistas recuperaron más cuerpos en los días siguientes. Según la Guardia Costera italiana, 32 personas fueron rescatadas. Los migrantes habían zarpado de Libia y procedían de Etiopía, Ghana, Nigeria, Sudán y Somalia, de acuerdo con las mismas fuentes.
+
+[EN DESARROLLO] Los sobrevivientes dijeron inicialmente que iban 49 personas a bordo, pero la suma de muertos y rescatados ya llega a 51, por lo que el número total de pasajeros podría revisarse. Las fuentes difieren sobre el día en que se recuperaron los últimos cuerpos.
+
+[DECLARACIÓN: Giorgia Meloni, primera ministra de Italia] Expresó sus condolencias a las familias y dijo que la tragedia subraya la necesidad de combatir el tráfico de personas, según AP y CBS News.
+
+[DECLARACIÓN: Rosario Valastro, presidente de la Cruz Roja Italiana] Calificó las muertes como "un precio intolerable pagado en la búsqueda de paz y seguridad", según AP y CBS News. Organizaciones de rescate humanitario criticaron la política migratoria del gobierno italiano.
+
+## Por qué importa
+
+[ANÁLISIS] El Mediterráneo central sigue siendo la ruta migratoria más letal hacia Europa. Cada naufragio reabre el debate entre los gobiernos que priorizan el control de salidas desde Libia y las organizaciones que piden más capacidad de búsqueda y rescate.`,
+    context: "Lampedusa, más cerca de África que de la península italiana, es el principal punto de llegada de las embarcaciones que salen de Libia y Túnez.",
+    whyItMatters: "La muerte de nueve niños convierte el naufragio en uno de los más graves del año en la ruta del Mediterráneo central.",
+    consequences: "Presiona al gobierno de Meloni y a la UE en el debate sobre su política migratoria.",
+    mexicoImpact: "México enfrenta dilemas similares como país de tránsito migratorio; las políticas de contención europeas suelen citarse en el debate sobre la frontera con EE. UU.",
+    mapEvent: { lat: 35.5, lng: 12.6, kind: "evento", label: "Lampedusa, Italia" },
+    sources: [
+      src("Euronews — Death toll rises to 19 after migrant boat hits rocks off Italy's Lampedusa Island", "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island"),
+      src("CBS News — 19 migrants dead after boat sinks off Italian island", "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"),
+      src("The Seattle Times (AP) — Death toll in migrant shipwreck off Italy rises to 19, including 9 children", "https://www.seattletimes.com/nation-world/world/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-9-children/"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-20T19:59:00Z", slug: "tedros-visita-kivu-norte-ebola-pide-treguas-mabalako", kind: "noticia",
+    title: "El director de la OMS visita el este del Congo y pide treguas: en Mabalako los casos de ébola se duplicaron tras ataques rebeldes",
+    subtitle: "Tedros Adhanom Ghebreyesus dijo que el brote está controlado donde no hay violencia, pero persiste en las zonas de conflicto. \"La mejor medicina es la paz\".",
+    category: "africa", regions: ["africa"], countries: ["COD"], tags: ["ébola", "OMS", "Tedros", "República Democrática del Congo", "Kivu del Norte"],
+    summary: [
+      "Tedros visitó el sábado Bunia, en Ituri, y el domingo Mabalako, en Kivu del Norte, en su tercera visita al Congo desde que se declaró el brote en mayo.",
+      "Según la OMS, en Mabalako los casos se duplicaron y las muertes se triplicaron tras dos ataques rebeldes que mataron a casi 100 civiles el mes pasado.",
+      "Pidió a todas las partes pausas en los combates y corredores humanitarios.",
+    ],
+    body: `[HECHO] El director general de la Organización Mundial de la Salud (OMS), Tedros Adhanom Ghebreyesus, visitó el fin de semana el este de la República Democrática del Congo para pedir treguas que permitan contener el brote de ébola, según ABC News (AP), Euronews, The Washington Post y Al Jazeera. Es su tercera visita al país desde que se declaró el brote, en mayo.
+
+[HECHO] El sábado 19, en Bunia (provincia de Ituri), pidió a todas las partes pausar los combates y abrir corredores humanitarios para que el personal de salud llegue a las comunidades afectadas. Dijo que el brote está bajo control en las zonas sin violencia, pero persiste en las de conflicto.
+
+[HECHO] El domingo 20 visitó Mabalako, en Kivu del Norte, donde —según dijo— los casos de ébola se duplicaron y las muertes se triplicaron desde que dos ataques de rebeldes islamistas mataron el mes pasado a casi 100 civiles y desplazaron a unas 34 mil personas, de acuerdo con Euronews y The Washington Post. Entre los desplazados había cinco pacientes confirmados y alrededor de mil personas con alto riesgo de contagio, lo que complicó el rastreo de contactos.
+
+[DECLARACIÓN: Tedros Adhanom Ghebreyesus, director general de la OMS] "La mejor medicina es la paz", dijo, según AP y Euronews.
+
+## Contexto
+
+[HECHO] Tedros ya había pedido al Consejo de Seguridad de la ONU una pausa de al menos seis meses en los combates en todas las provincias afectadas. El brote, el más mortífero en la historia del Congo, se ha extendido a ocho provincias y es emergencia de salud pública de importancia internacional.
+
+## Qué sigue
+
+[ANÁLISIS] La violencia armada se ha vuelto el principal obstáculo sanitario: sin acceso seguro, no hay vacunación ni rastreo. Una tregua humanitaria dependería de grupos rebeldes que no responden a Kinshasa, por lo que el riesgo de que el brote se prolongue en 2027 es alto.`,
+    context: "El brote de ébola en el Congo, declarado en mayo de 2026, es emergencia sanitaria internacional y coincide con conflictos armados en el este del país.",
+    whyItMatters: "Muestra cómo la guerra multiplica los contagios y frena la respuesta de salud en el brote más mortífero del Congo.",
+    consequences: "Sin treguas, el brote podría seguir expandiéndose y elevar el riesgo de casos exportados a países vecinos.",
+    mexicoImpact: "Riesgo directo bajo para México, pero las autoridades sanitarias mantienen vigilancia en puntos de entrada ante viajeros de zonas afectadas.",
+    mapEvent: { lat: 0.4486, lng: 29.3, kind: "evento", label: "Mabalako, Kivu del Norte" },
+    sources: [
+      src("ABC News (AP) — WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response", "https://abcnews.com/Health/wireStory/chief-arrives-eastern-congo-push-truce-violence-hampers-139057658"),
+      src("Euronews — WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces", "https://euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"),
+      src("The Washington Post — WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola", "https://www.washingtonpost.com/world/2026/12/20/congo-ebola-world-health-organization-kivu-tedros/5ab20f6a-fc93-11f1-80de-af242cb53285_story.html"),
+      src("Al Jazeera — WHO chief urges end to conflict complicating Congo's bid to beat Ebola", "https://aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  // ───────────── MÉXICO ─────────────
+  {
+    at: "2026-12-20T20:00:00Z", slug: "frente-frio-14-segunda-tormenta-invernal-lunes-21-diciembre-nieve", kind: "noticia",
+    title: "El frente frío 14 entra el lunes y podría originar la segunda tormenta invernal: nieve, vientos fuertes y desplome de temperaturas antes de Navidad",
+    subtitle: "El Servicio Meteorológico Nacional prevé un marcado descenso de temperatura desde el martes 22 en el norte y centro del país; las cifras de frío y viento varían entre medios.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["clima", "frente frío 14", "tormenta invernal", "SMN", "nieve", "Navidad"],
+    summary: [
+      "El frente frío 14 ingresará por la frontera noroeste en las primeras horas del lunes 21 de diciembre, según el SMN.",
+      "Al interactuar con una vaguada, podría originar la segunda tormenta invernal de la temporada, con nieve o aguanieve en zonas serranas.",
+      "Desde el martes 22 se espera un fuerte descenso de temperaturas en el noroeste, norte, noreste y centro.",
+    ],
+    body: `[HECHO] El frente frío 14 entrará por la frontera noroeste de México en las primeras horas del lunes 21 de diciembre y, al interactuar con una vaguada en niveles medios y altos de la atmósfera, podría dar origen a la segunda tormenta invernal de la temporada, según el pronóstico del Servicio Meteorológico Nacional (SMN) recogido por Infobae, UnoTV, El Heraldo de México y Radio Fórmula.
+
+[HECHO] El sistema avanzaría hacia el este el martes 22, con mayor probabilidad de lluvias en entidades del norte, y a partir de la madrugada de ese día se registraría un marcado descenso de temperatura en el noroeste, norte, noreste y centro del país. El miércoles 23 una masa de aire polar reforzaría el enfriamiento en el norte, que el jueves 24 se extendería hacia el centro, de acuerdo con las mismas fuentes.
+
+[HECHO] Se prevé caída de nieve o aguanieve en zonas serranas del norte y lluvias fuertes en el noroeste. Este domingo 20, un río atmosférico ya provoca lluvias en el occidente del país, según El Financiero y Ámbito.
+
+[EN DESARROLLO] Las cifras extremas difieren entre medios: algunos hablan de temperaturas inferiores a −15 °C y otros de hasta −20 °C en zonas altas entre lunes y jueves; para el viento se mencionan rachas de 90 y de hasta 100 km/h. Al tratarse de un pronóstico, Argus Global 360 no da un valor único y recomienda seguir los avisos oficiales del SMN y de Protección Civil.
+
+## Qué hacer
+
+[ANÁLISIS] El frío coincide con los traslados por las fiestas de fin de año. Las nevadas en sierras de Chihuahua, Durango y Coahuila suelen provocar cierres carreteros, y las heladas elevan el riesgo de intoxicaciones por calentadores en espacios cerrados. Conviene revisar el estado de las carreteras antes de viajar y abrigar a niños y adultos mayores.
+
+## Contexto
+
+[HECHO] El frente frío 13, que llegó el viernes 19 de diciembre junto con un río atmosférico, ya trajo lluvias y posibilidad de nieve en seis estados del norte del país.`,
+    context: "La temporada invernal 2026-2027 avanza con frentes fríos frecuentes; la primera tormenta invernal ya trajo nevadas al norte de México.",
+    whyItMatters: "La ola de frío llega en plena temporada de viajes navideños y puede afectar carreteras, vuelos y la salud de la población vulnerable.",
+    consequences: "Posibles cierres de tramos carreteros en el norte, suspensión de actividades en zonas serranas y aumento de enfermedades respiratorias.",
+    mexicoImpact: "Afecta directamente a los estados del norte y centro; el frío intenso también puede dañar cultivos y elevar el consumo de gas LP y gas natural.",
+    mapEvent: { lat: 28.6, lng: -106.1, kind: "evento", label: "Norte de México" },
+    sources: [
+      src("Infobae — Frente Frío 14 se aproxima a México: prevén nieve y temperaturas de hasta -15 grados en estos estados", "https://www.infobae.com/mexico/2026/12/20/frente-frio-14-se-aproxima-a-mexico-preven-nieve-y-temperaturas-de-hasta-15-grados-en-estos-estados/"),
+      src("UnoTV — Frente frío 14 y segunda tormenta invernal: pronóstico de lluvias, nieve y frío en México", "https://www.unotv.com/clima/preparate-frente-frio-14-y-segunda-tormenta-invernal-llegarian-con-lluvias-intensas-y-temperaturas-bajo-cero/"),
+      src("El Heraldo de México — Segunda tormenta invernal llegaría a México este lunes 21 de diciembre", "https://heraldodemexico.com.mx/nacional/2026/12/19/segunda-tormenta-invernal-llegaria-a-mexico-este-lunes-21-de-diciembre-caera-nieve-y-habra-tolvaneras-de-90-kmh-2934735.html"),
+      src("Radio Fórmula — Segunda tormenta invernal se adelanta con nevadas y heladas de hasta -20° C de lunes a jueves", "https://www.radioformula.com.mx/nacional/segunda-tormenta-invernal-se-adelanta-con-nevadas-y-heladas-de-hasta--20-c-de-lunes-a-jueves-20261219-0050.html"),
+      src("El Financiero — Clima en México hoy domingo 20 de diciembre: lluvias fuertes por frente frío 14", "https://www.elfinanciero.com.mx/nacional/2026/12/20/clima-en-mexico-hoy-domingo-20-de-diciembre-lluvias-fuertes-por-frente-frio-14/"),
+      src("Ámbito — SMN anuncia que río atmosférico provoca tormentas y vientos de 70 km/h en al menos 5 estados hoy, domingo 20 de diciembre 2026", "https://www.ambito.com/mexico/informacion-general/smn-anuncia-que-rio-atmosferico-provoca-tormentas-y-vientos-70-kmh-al-menos-5-estados-hoy-domingo-20-diciembre-2026-n6357443"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
 ];
 
 export default day;
