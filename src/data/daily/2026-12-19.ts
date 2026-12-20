@@ -422,6 +422,176 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "México",
   },
+  // ───────────── POLÍTICA MEXICANA (noche) ─────────────
+  {
+    at: "2026-12-20T01:55:00Z", eventDate: "2026-12-19T18:00:00Z", slug: "sheinbaum-decreto-restituye-7039-hectareas-pueblo-yaqui-potam", kind: "noticia",
+    title: "Sheinbaum firma en Pótam un decreto que restituye 7 mil 39 hectáreas al pueblo yaqui",
+    subtitle: "Con este decreto, el gobierno federal cifra en 509 mil 164 hectáreas el territorio del pueblo yaqui; la inversión del Plan de Justicia suma 19 mil 107 millones de pesos.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Claudia Sheinbaum", "pueblo yaqui", "Sonora", "Plan de Justicia", "INPI", "tierras"],
+    summary: [
+      "La presidenta Claudia Sheinbaum firmó el sábado 19 de diciembre, en Pótam, Guaymas, Sonora, un decreto para restituir 7 mil 39 hectáreas al pueblo yaqui.",
+      "Según la Presidencia, con este acto el territorio reconocido del pueblo yaqui llega a 509 mil 164 hectáreas.",
+      "El INPI informó que la inversión acumulada del Plan de Justicia para el Pueblo Yaqui asciende a 19 mil 107 millones de pesos.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum Pardo firmó el sábado 19 de diciembre, en Pótam, municipio de Guaymas, Sonora, un decreto para restituir alrededor de 7 mil 39 hectáreas al pueblo yaqui, en el marco del Plan de Justicia para ese pueblo originario, según La Razón, Radio Fórmula, El Heraldo de México y Mural Sonorense. Algunos medios precisan la superficie en 7 mil 39.84 hectáreas.
+
+[HECHO] De acuerdo con la Presidencia, citada por La Razón y Radio Fórmula, con este decreto el pueblo yaqui suma 509 mil 164 hectáreas de tierras en su posesión. La presidenta comparó esa cifra con las alrededor de 491 mil hectáreas reconocidas en tiempos de Lázaro Cárdenas, según Radio Fórmula y Edomex Al Día.
+
+[HECHO] El director del Instituto Nacional de los Pueblos Indígenas (INPI), Adelfo Regino Montes, informó que la inversión total del Plan de Justicia asciende a 19 mil 107 millones de pesos, que abarca tierras, agua y programas de bienestar, según Mural Sonorense y El Heraldo de México.
+
+[HECHO] Las cifras sobre la superficie devuelta durante los gobiernos de la llamada Cuarta Transformación no coinciden: La Razón habla de más de 52 mil 800 hectáreas, El Mañana de más de 52 mil y Proyecto Puente de 53 mil 140. Argus Global 360 no da una cifra única.
+
+[EN DESARROLLO] Algunos medios mencionan predios todavía en litigio y un documento de la Conagua sobre los derechos históricos de agua del pueblo yaqui que debe validar la autoridad tradicional; no hay detalles suficientes y coincidentes para precisar plazos. Argus Global 360 actualizará la nota.
+
+## Contexto
+
+[ANÁLISIS] El pueblo yaqui ha reclamado durante más de un siglo la restitución de su territorio y el agua del río Yaqui, desviada para el riego del valle agrícola y para ciudades como Hermosillo. El Plan de Justicia arrancó en el sexenio anterior e incluyó obras como el Acueducto Yaqui. La gira es la última de Sheinbaum por el norte en 2026: el domingo 20 tiene prevista una entrega de viviendas en Los Cabos.
+
+## Qué sigue
+
+[ANÁLISIS] El decreto formaliza la superficie, pero la entrega efectiva depende de la resolución de litigios con particulares y de la delimitación en campo. El agua, más que la tierra, sigue siendo el punto central del reclamo yaqui.`,
+    context: "El Plan de Justicia para el Pueblo Yaqui es un programa federal de restitución de tierras, agua e infraestructura iniciado en 2020.",
+    whyItMatters: "Es una de las restituciones territoriales indígenas más grandes en la historia reciente del país y toca el conflicto por el agua en Sonora.",
+    consequences: "La formalización puede abrir o cerrar litigios con productores y ejidatarios de la región, y presiona la gestión del agua del río Yaqui.",
+    mexicoImpact: "Define derechos sobre tierra y agua en una de las principales zonas agrícolas del país, el valle del Yaqui.",
+    mapEvent: { lat: 27.6333, lng: -110.4000, kind: "evento", label: "Pótam, Guaymas, Sonora" },
+    sources: [
+      src("La Razón — Sheinbaum firma decreto del Plan de Justicia para el Pueblo Yaqui; suman 509 mil 164 hectáreas de tierras restituidas", "https://www.razon.com.mx/mexico/2026/12/19/sheinbaum-firma-decreto-del-plan-de-justicia-para-el-pueblo-yaqui-suman-509-mil-164-hectareas-de-tierras-restituidas/"),
+      src("Radio Fórmula — Sheinbaum rebasa el reparto de Cárdenas: devuelve más tierras al Pueblo Yaqui", "https://www.radioformula.com.mx/politica/sheinbaum-rebasa-el-reparto-de-cardenas-devuelve-mas-tierras-al-pueblo-yaqui-20261219-0058.html"),
+      src("El Heraldo de México — Claudia Sheinbaum restituye más de 7 mil hectáreas al Pueblo Yaqui", "https://heraldodemexico.com.mx/nacional/2026/12/19/claudia-sheinbaum-restituye-mas-de-7-mil-hectareas-al-pueblo-yaqui-2934942.html"),
+      src("Mural Sonorense — Sheinbaum firma decreto para restituir 7,039 hectáreas al pueblo yaqui", "https://muralsonorense.com/sheinbaum-firma-decreto-para-restituir-7039-hectareas-al-pueblo-yaqui/"),
+      src("Proyecto Puente — Entrega Claudia Sheinbaum más de 7 mil hectáreas al pueblo yaqui durante visita a Sonora", "https://proyectopuente.com.mx/2026/12/19/entrega-claudia-sheinbaum-mas-de-7-mil-hectareas-al-pueblo-yaqui-durante-visita-a-sonora"),
+      src("El Mañana — Pueblo Yaqui recibe nuevas hectáreas; suman más de 52 mil", "https://elmanana.com.mx/nacional/2026/12/19/pueblo-yaqui-recibe-nuevas-hectareas-suman-mas-de-52-mil-186454.html"),
+    ],
+    authorName: DESK, authorRole: "Política",
+  },
+  // ───────────── ESTADOS UNIDOS / COMERCIO ─────────────
+  {
+    at: "2026-12-20T01:56:00Z", eventDate: "2026-12-18T20:00:00Z", slug: "senado-eu-aprueba-ley-agricola-88-9-retrasa-recortes-snap", kind: "noticia",
+    title: "El Senado de EE. UU. aprueba la primera ley agrícola en ocho años, por 88 votos contra 9",
+    subtitle: "La ley, que retrasa dos años el reparto de costos del programa de ayuda alimentaria SNAP entre estados y permite vender gasolina E15 todo el año, pasa a la firma de Trump.",
+    category: "comercio", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["farm bill", "Senado de EE. UU.", "SNAP", "agricultura", "etanol", "Trump"],
+    summary: [
+      "El Senado de Estados Unidos aprobó el viernes 18 de diciembre la ley agrícola quinquenal por 88 votos a favor y 9 en contra; la Cámara de Representantes la había aprobado por 376 a 43.",
+      "Es la primera ley agrícola que aprueba el Congreso desde 2018.",
+      "La norma retrasa de octubre de 2027 a octubre de 2029 la obligación de los estados de cofinanciar el programa de ayuda alimentaria SNAP y autoriza la venta de gasolina E15 todo el año.",
+    ],
+    body: `[HECHO] El Senado de Estados Unidos aprobó el viernes 18 de diciembre la ley agrícola de cinco años (farm bill) por 88 votos contra 9, con lo que el proyecto pasa al presidente Donald Trump, según NBC News, NPR y Al Jazeera. La Cámara de Representantes la había aprobado la semana anterior por 376 votos contra 43, de acuerdo con NBC News y Hoosier Ag Today.
+
+[HECHO] Es la primera ley agrícola que aprueba el Congreso desde 2018; desde entonces, los programas agrícolas se habían mantenido con prórrogas, según NPR y NBC News.
+
+[HECHO] Una de sus disposiciones centrales retrasa de octubre de 2027 a octubre de 2029 la entrada en vigor de los nuevos requisitos para que los estados cofinancien el Programa de Asistencia Nutricional Suplementaria (SNAP, los antiguos cupones de alimentos), según NBC News y NPR. La ley también permite la venta de gasolina con 15% de etanol (E15) durante todo el año, sin depender de dispensas temporales, de acuerdo con NBC News y The Hill.
+
+[DECLARACIÓN: Donald Trump] El presidente elogió en redes sociales la votación bipartidista y dijo que firmará la ley, según AP (vía Yahoo) y NBC News.
+
+[EN DESARROLLO] Los reportes no coinciden del todo en el alcance de los cambios al SNAP: algunos medios señalan que otros recortes, como los requisitos laborales ampliados, siguen en pie. Argus Global 360 no hace una afirmación única sobre ese punto.
+
+## Por qué importa a México
+
+[ANÁLISIS] La ley agrícola fija subsidios, seguros de cosecha y programas de apoyo a productores estadounidenses de maíz, soya, trigo y lácteos, productos que México importa en grandes volúmenes. Más apoyo a esos productores tiende a sostener exportaciones baratas hacia México, en medio de la discusión del maíz y de la revisión del T-MEC. La autorización de E15 todo el año aumenta la demanda de maíz para etanol en EE. UU., lo que puede influir en el precio del grano que compra México.
+
+## Qué sigue
+
+[ANÁLISIS] Con la firma presidencial, el Departamento de Agricultura deberá aplicar la ley desde 2027. El retraso en el SNAP da a los estados dos años más antes de asumir parte del costo del programa.`,
+    context: "La ley agrícola de EE. UU. se renueva normalmente cada cinco años; la anterior se aprobó en 2018 y desde entonces se extendió con prórrogas.",
+    whyItMatters: "Define la política agrícola y alimentaria del principal socio comercial de México por cinco años.",
+    consequences: "Los apoyos a productores estadounidenses pueden mantener la presión de precios sobre los granos que México importa.",
+    mexicoImpact: "México es el mayor comprador de maíz estadounidense; los subsidios y el impulso al etanol influyen en el precio y la disponibilidad del grano.",
+    mapEvent: { lat: 38.8899, lng: -77.0091, kind: "diplomacia", label: "Capitolio de EE. UU." },
+    sources: [
+      src("NBC News — Senate passes farm bill that delays some SNAP cuts, sending measure to Trump", "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507"),
+      src("NPR — Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts", "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"),
+      src("Al Jazeera — US farm bill passes Senate, heads to Trump for signature", "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature"),
+      src("AP (vía Yahoo) — Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it", "https://ca.finance.yahoo.com/news/senate-nearing-passage-5-farm-151536218.html"),
+      src("The Hill — Farm bill overhaul modernizes safety net and delays food assistance cuts", "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/"),
+      src("Hoosier Ag Today — Senate Passes Farm Bill: Historic 88-9 Vote Sends Legislation to President's Desk", "https://www.hoosieragtoday.com/2026/12/18/senate-passes-five-year-2026-farm-bill/"),
+    ],
+    authorName: DESK, authorRole: "Comercio",
+  },
+  {
+    at: "2026-12-20T01:57:00Z", eventDate: "2026-12-18T20:00:00Z", slug: "jueza-sooknanan-anula-detencion-migrantes-ice-guantanamo", kind: "noticia",
+    title: "Una jueza federal declara ilegal la detención de migrantes del ICE en Guantánamo",
+    subtitle: "La jueza Sparkle Sooknanan anuló la política del gobierno de Trump; el Departamento de Seguridad Nacional criticó el fallo y no ha anunciado si apelará.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada", "america-latina"], countries: ["USA", "CUB", "NIC"], tags: ["Guantánamo", "ICE", "migración", "ACLU", "Trump", "deportaciones"],
+    summary: [
+      "La jueza federal Sparkle Sooknanan, en Washington, resolvió el viernes 18 de diciembre que la política de mantener a detenidos del ICE en la base de Guantánamo es ilegal y la anuló.",
+      "El caso lo promovió la ACLU en nombre de dos ciudadanos nicaragüenses; la jueza certificó una demanda colectiva.",
+      "El fallo no afecta a los presos de Guantánamo detenidos bajo las leyes de guerra.",
+    ],
+    body: `[HECHO] La jueza federal de distrito Sparkle Sooknanan, en Washington, resolvió el viernes 18 de diciembre que la política del gobierno de Donald Trump de mantener a migrantes detenidos por el Servicio de Inmigración y Control de Aduanas (ICE) en la base naval de Guantánamo, en Cuba, es ilegal, y la anuló, según CBS News, Al Jazeera y la ACLU.
+
+[HECHO] La jueza interpretó que la Ley de Inmigración y Nacionalidad no autoriza la detención migratoria fuera del territorio continental de Estados Unidos, Alaska, Hawái y ciertos territorios, y concluyó que el gobierno no explicó por qué necesitaba la base pese a la amplia red de centros de detención del ICE en el país, de acuerdo con CBS News y Al Jazeera.
+
+[HECHO] La demanda fue presentada por la Unión Estadounidense por las Libertades Civiles (ACLU) en nombre de dos ciudadanos nicaragüenses, y la jueza certificó una clase que abarca a los migrantes detenidos inicialmente en EE. UU. que estén o vayan a estar en la base, según la ACLU y CBS News.
+
+[HECHO] El fallo no afecta a los alrededor de 15 hombres presos en Guantánamo bajo las leyes de guerra, entre ellos los acusados por los atentados del 11 de septiembre, según Al Jazeera y CBS News.
+
+[DECLARACIÓN: My Khanh Ngo, abogada de la ACLU] Calificó la decisión como "una gran victoria para los derechos de los inmigrantes y el Estado de derecho", según la ACLU y CBS News.
+
+[EN DESARROLLO] El Departamento de Seguridad Nacional criticó el fallo, pero hasta el sábado no se había informado de una apelación ni de una solicitud para suspenderlo. Las cifras de personas que han pasado por la base difieren según la fuente y el periodo, por lo que Argus Global 360 no da un número único.
+
+## Por qué importa
+
+[ANÁLISIS] El uso de Guantánamo fue uno de los símbolos de la política migratoria de Trump desde 2025. El fallo no frena las deportaciones, pero limita una herramienta que los defensores de derechos humanos consideraban un castigo adicional por su aislamiento. Es probable que el caso llegue a la Corte de Apelaciones del Distrito de Columbia.`,
+    context: "Desde 2025, el gobierno de Trump trasladó a cientos de migrantes en proceso de deportación a la base naval de Guantánamo, en Cuba.",
+    whyItMatters: "Pone un límite judicial a dónde puede detener el gobierno de EE. UU. a migrantes en proceso de expulsión.",
+    consequences: "Si el fallo se sostiene, los detenidos en la base deberán ser trasladados a centros en territorio estadounidense o deportados.",
+    mexicoImpact: "Puede influir en los flujos de deportación hacia México y Centroamérica y en la presión sobre los centros de detención en la frontera.",
+    mapEvent: { lat: 19.9036, lng: -75.0997, kind: "tension", label: "Base naval de Guantánamo, Cuba" },
+    sources: [
+      src("CBS News — Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal", "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"),
+      src("Al Jazeera — US judge bars use of Guantanamo to hold immigrants awaiting deportation", "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"),
+      src("ACLU — Federal Judge Rules Trump Administration Must Stop Detaining Immigrants at Guantánamo Bay", "https://www.aclu.org/press-releases/federal-judge-rules-trump-administration-must-stop-detaining-immigrants-at-guantanamo-bay"),
+      src("The Florida Press — Federal judge strikes down policy of holding ICE detainees at Guantanamo Bay", "https://www.thefloridapress.com/news/federal-judge-strikes-down-policy-of-holding-ice-detainees-at-guantanamo-bay"),
+    ],
+    authorName: DESK, authorRole: "Estados Unidos",
+  },
+  // ───────────── RUSIA–UCRANIA ─────────────
+  {
+    at: "2026-12-20T01:58:00Z", eventDate: "2026-12-19T03:00:00Z", slug: "ucrania-ataca-refineria-ilski-krasnodar-novena-vez-rusia-155-drones", kind: "noticia",
+    title: "Ucrania ataca por novena vez en el año la refinería rusa de Ilski; Rusia lanza 155 drones y tres misiles",
+    subtitle: "El intercambio de ataques ocurre días antes de las treguas navideñas acordadas con mediación de Trump; dos personas murieron en Zaporiyia y Cherkasi.",
+    category: "rusia-ucrania", regions: ["europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "refinería", "Krasnodar", "drones", "tregua"],
+    summary: [
+      "El Estado Mayor ucraniano afirmó haber atacado en la noche del 18 al 19 de diciembre la refinería de Ilski, en el distrito de Seversky, región rusa de Krasnodar.",
+      "Las autoridades de Krasnodar confirmaron un incendio en una empresa no identificada del distrito; la magnitud de los daños no ha sido precisada.",
+      "La Fuerza Aérea ucraniana informó que Rusia lanzó tres misiles balísticos y 155 drones; los ataques dejaron un muerto en Zaporiyia y otro en Cherkasi.",
+    ],
+    body: `[HECHO] El Estado Mayor de las Fuerzas Armadas de Ucrania afirmó haber atacado en la noche del 18 al 19 de diciembre la refinería de Ilski, en el distrito de Seversky de la región rusa de Krasnodar, con incendios y explosiones, según Kyiv Post, Ukrinform, Bloomberg Línea y El Financiero. La planta procesa alrededor de 6.6 millones de toneladas de petróleo al año, de acuerdo con Kyiv Post y El Financiero.
+
+[HECHO] El Ministerio de Defensa ucraniano dijo que es el noveno ataque contra esa refinería en 2026, según Bloomberg Línea y Ukrainska Pravda. Las autoridades regionales de Krasnodar confirmaron un incendio en una empresa no identificada del distrito de Seversky, sin nombrar la refinería, según Kyiv Post y Bloomberg Línea.
+
+[HECHO] Rusia, por su parte, lanzó durante la noche tres misiles balísticos y 155 drones de ataque contra Ucrania, de los cuales la defensa aérea derribó 126 drones, según la Fuerza Aérea ucraniana citada por Kyiv Independent y Lb.ua. En Cherkasi murió un hombre de 65 años y hubo siete heridos, y en Zaporiyia un ataque dejó un muerto y tres heridos, entre ellos una niña de cinco años, según Kyiv Independent y Al Jazeera. En el conjunto del país, autoridades regionales reportaron ocho muertos y al menos 39 heridos en un día, según Kyiv Independent.
+
+[HECHO] Un ataque ucraniano con drones contra la región rusa de Rostov dejó al menos tres heridos y daños en líneas eléctricas, según Al Jazeera y Kyiv Post.
+
+[EN DESARROLLO] Ninguna de las partes ha dado datos verificables de forma independiente sobre los daños en la refinería ni sobre si dejó de operar. Argus Global 360 actualizará la nota.
+
+## Contexto
+
+[ANÁLISIS] Los ataques ocurren después del golpe ucraniano al puente de Kerch del 18 de diciembre y a pocos días de las treguas temporales de Año Nuevo y Navidad ortodoxa acordadas con mediación de Washington. Kiev ha hecho de las refinerías rusas un blanco prioritario para reducir los ingresos petroleros del Kremlin y el suministro de combustible a sus tropas.
+
+## Qué sigue
+
+[ANÁLISIS] La prueba inmediata será si las treguas navideñas se respetan. Cada golpe a refinerías rusas presiona la oferta de combustibles y se suma a la tensión en Ormuz como factor de alza para el petróleo.`,
+    context: "Ucrania ha atacado de forma reiterada refinerías y depósitos de combustible en Rusia durante 2026; ambas partes acordaron treguas temporales para las fiestas de fin de año.",
+    whyItMatters: "El intercambio de ataques pone en duda las treguas navideñas y afecta la producción rusa de combustibles.",
+    consequences: "Los daños a refinerías pueden reducir la exportación rusa de productos refinados y presionar precios internacionales.",
+    mexicoImpact: "México importa gasolinas y diésel; cualquier presión al alza en el mercado internacional de combustibles se refleja en el costo para Pemex y Hacienda.",
+    mapEvent: { lat: 44.84, lng: 38.56, kind: "conflicto", label: "Refinería de Ilski, Krasnodar" },
+    sources: [
+      src("Kyiv Post — General Staff Confirms Strike on Russia's Ilsky Oil Refinery in Krasnodar Krai", "https://www.kyivpost.com/post/93462"),
+      src("Ukrinform — General Staff confirms strike on Ilsk Oil Refinery in Krasnodar Region", "https://www.ukrinform.net/rubric-ato/4197067-general-staff-confirms-strike-on-ilsk-oil-refinery-in-krasnodar-region.html"),
+      src("Ukrainska Pravda — Ukraine strikes major Ilsky oil refinery in southern Russia", "https://www.pravda.com.ua/eng/news/2026/12/19/8068516/"),
+      src("Bloomberg Línea — Ucrania afirma haber atacado la refinería de Ilsky, en el sur de Rusia", "https://www.bloomberglinea.com/actualidad/ucrania-afirma-haber-atacado-la-refineria-de-ilsky-en-el-sur-de-rusia/"),
+      src("El Financiero — Ucrania lleva la guerra al sector energético ruso: ataca una de las mayores refinerías del Kremlin", "https://www.elfinanciero.com.mx/mundo/2026/12/19/ucrania-lleva-la-guerra-al-sector-energetico-ruso-ataca-una-de-las-mayores-refinerias-del-kremlin/"),
+      src("Al Jazeera — Russia kills one, injures three in attacks on Ukraine's Zaporizhzhia", "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"),
+      src("Kyiv Independent — Russian attacks kill 8, injure at least 39 across Ukraine over past day", "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"),
+      src("Lb.ua — Russia Attacks Energy Facility in Novovolynsk, Volyn Region", "https://en.lb.ua/news/2026/12/19/55266_russia_attacks_energy_facility.html"),
+      src("Público — Ucrania asegura haber atacado una de las mayores refinerías en el sur de Rusia", "https://www.publico.es/internacional/ucrania-asegura-haber-atacado-mayores-refinerias-sur-rusia.html"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
 ];
 
 export default day;
