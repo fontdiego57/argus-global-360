@@ -123,7 +123,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Política",
   },
   {
-    at: "2026-12-17T17:11:00Z", eventDate: "2026-12-16T21:00:00Z", slug: "huties-proyectil-planta-electrica-jazan-arabia-saudita", kind: "noticia",
+    at: "2026-12-17T17:11:00Z", eventDate: "2026-12-16T21:00:00Z", slug: "huties-proyectil-planta-electrica-jazan-arabia-saudita", kind: "noticia", updatedAt: "2026-12-20T13:02:00Z",
     title: "Un proyectil atribuido a los hutíes impacta una planta eléctrica en Jazán y deja sin luz a parte de la región saudí",
     subtitle: "La coalición encabezada por Arabia Saudita advirtió que habrá respuesta; la embajada de EE. UU. emitió una alerta de seguridad para toda la región.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["SAU", "YEM", "USA"], tags: ["hutíes", "Arabia Saudita", "Yemen", "infraestructura energética", "Mar Rojo"],
@@ -144,7 +144,9 @@ ${INVEST}`,
 
 [HECHO] El 6 de diciembre, la coalición ya había denunciado un ataque hutí contra una central eléctrica en la isla de Farasán, frente a la costa de Jazán, según The National y Teleamazonas (con información de AFP). A finales de noviembre, un ataque contra la refinería de Aramco en Jazán mató a un trabajador, según Al Jazeera y Khaleej Times.
 
-[EN DESARROLLO] Los medios controlados por los hutíes reportaron bombardeos sauditas sobre Saná y el puerto petrolero de Ras Isa; esa versión no ha sido confirmada por fuentes independientes.
+[HECHO] Actualización (20 de diciembre): el sábado 19 de diciembre la coalición encabezada por Arabia Saudita confirmó que atacó recursos de los hutíes en el puerto de Ras Isa y actuó contra tres buques acusados de contrabando, según Anadolu y Arab News. Los hutíes respondieron declarando objetivos a Yeda y los demás puertos saudíes del Mar Rojo, según Reuters y The Defense Post. Detalles en la nota "La coalición saudí ataca el puerto yemení de Ras Isa y tres buques".
+
+[EN DESARROLLO] La versión de los medios hutíes sobre bombardeos sauditas en Saná sigue sin confirmación de fuentes independientes.
 
 [ANÁLISIS] Los ataques reiterados contra infraestructura energética del sur saudí mantienen una prima de riesgo latente en el Mar Rojo, aunque el petróleo cotiza cerca de mínimos de cuatro meses por las expectativas de sobreoferta en 2027.`,
     context: "Los hutíes reanudaron en septiembre sus ataques con misiles y drones contra Arabia Saudita, lo que puso fin a la tregua de 2022, en el marco de la guerra regional con Irán.",
@@ -160,6 +162,10 @@ ${INVEST}`,
       src("Teleamazonas — Hutíes de Yemen atacan central eléctrica en isla saudí de Farasán", "https://www.teleamazonas.com/actualidad/noticias/internacional/huties-yemen-atacan-central-electrica-isla-saudi-farasan-heridos-135147/"),
       src("Al Jazeera — Attack on Saudi's Jazan refinery kills one person", "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"),
       src("Khaleej Times — 1 killed after attack on Saudi's Jazan Aramco refinery", "https://www.khaleejtimes.com/world/gulf/saudi-arabia-jazan-aramco-refinery-attack-death-operations-halt"),
+      src("Anadolu — Saudi-led coalition targets Houthi resources at Yemen's Port of Ras Isa, acts against 3 ships", "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-targets-houthi-resources-at-yemen-s-port-of-ras-isa-acts-against-3-ships/4164790"),
+      src("Arab News — Coalition targets Houthi resources at Yemen's Ras Issa port", "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-says-three-ships-breached-inspection-rules-3017104"),
+      src("Reuters vía U.S. News — Yemen's Houthis Threaten Saudi Ports After Ras Isa Operation", "https://www.usnews.com/news/world/articles/2026-12-19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"),
+      src("The Defense Post — Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation", "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"),
     ],
     authorName: DESK, authorRole: "Internacional",
   },
