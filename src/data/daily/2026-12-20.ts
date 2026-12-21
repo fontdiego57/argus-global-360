@@ -422,7 +422,7 @@ const day: NewsSeed[] = [
   },
   // ───────────── MÉXICO ─────────────
   {
-    at: "2026-12-20T20:00:00Z", slug: "frente-frio-14-segunda-tormenta-invernal-lunes-21-diciembre-nieve", kind: "noticia",
+    at: "2026-12-20T20:00:00Z", updatedAt: "2026-12-21T19:55:00Z", slug: "frente-frio-14-segunda-tormenta-invernal-lunes-21-diciembre-nieve", kind: "noticia",
     title: "El frente frío 14 entra el lunes y podría originar la segunda tormenta invernal: nieve, vientos fuertes y desplome de temperaturas antes de Navidad",
     subtitle: "El Servicio Meteorológico Nacional prevé un marcado descenso de temperatura desde el martes 22 en el norte y centro del país; las cifras de frío y viento varían entre medios.",
     category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["clima", "frente frío 14", "tormenta invernal", "SMN", "nieve", "Navidad"],
@@ -431,7 +431,15 @@ const day: NewsSeed[] = [
       "Al interactuar con una vaguada, podría originar la segunda tormenta invernal de la temporada, con nieve o aguanieve en zonas serranas.",
       "Desde el martes 22 se espera un fuerte descenso de temperaturas en el noroeste, norte, noreste y centro.",
     ],
-    body: `[HECHO] El frente frío 14 entrará por la frontera noroeste de México en las primeras horas del lunes 21 de diciembre y, al interactuar con una vaguada en niveles medios y altos de la atmósfera, podría dar origen a la segunda tormenta invernal de la temporada, según el pronóstico del Servicio Meteorológico Nacional (SMN) recogido por Infobae, UnoTV, El Heraldo de México y Radio Fórmula.
+    body: `**Actualización del lunes 21 de diciembre:**
+
+[HECHO] El SMN prevé que el frente frío 14 dé origen este lunes a la segunda tormenta invernal de la temporada sobre el noroeste, al combinarse con una vaguada y las corrientes en chorro, según N+, La Silla Rota y PorEsto. El martes 22 el frente avanzará sobre el norte del país mientras la tormenta sigue afectando el noroeste, de acuerdo con N+.
+
+[HECHO] Para la madrugada del martes se pronostican mínimas de −10 a −5 °C en zonas montañosas de Chihuahua y Durango, según PorEsto y Ahora Noticias, que citan al SMN. Es un pronóstico, no una medición.
+
+**Nota original del domingo 20:**
+
+[HECHO] El frente frío 14 entrará por la frontera noroeste de México en las primeras horas del lunes 21 de diciembre y, al interactuar con una vaguada en niveles medios y altos de la atmósfera, podría dar origen a la segunda tormenta invernal de la temporada, según el pronóstico del Servicio Meteorológico Nacional (SMN) recogido por Infobae, UnoTV, El Heraldo de México y Radio Fórmula.
 
 [HECHO] El sistema avanzaría hacia el este el martes 22, con mayor probabilidad de lluvias en entidades del norte, y a partir de la madrugada de ese día se registraría un marcado descenso de temperatura en el noroeste, norte, noreste y centro del país. El miércoles 23 una masa de aire polar reforzaría el enfriamiento en el norte, que el jueves 24 se extendería hacia el centro, de acuerdo con las mismas fuentes.
 
@@ -452,6 +460,10 @@ const day: NewsSeed[] = [
     mexicoImpact: "Afecta directamente a los estados del norte y centro; el frío intenso también puede dañar cultivos y elevar el consumo de gas LP y gas natural.",
     mapEvent: { lat: 28.6, lng: -106.1, kind: "evento", label: "Norte de México" },
     sources: [
+      src("N+ — Hoy Entra el Frente Frío 14 a México: Dará Origen a la Segunda Tormenta Invernal", "https://www.nmas.com.mx/clima/entra-frente-frio-14-2026-mexico-dara-origen-segunda-tormenta-invernal-y-caida-de-nieve/"),
+      src("La Silla Rota — Frente frío 14: segunda tormenta invernal, nieve y heladas", "https://lasillarota.com/nacion/2026/12/21/frente-frio-14-segunda-tormenta-invernal-nieve-y-heladas-542589.html"),
+      src("PorEsto — Segunda tormenta invernal y frente frío 14 traerán nieve, lluvias y temperaturas de hasta -10 grados", "https://www.poresto.com/mexico/2026/12/21/segunda-tormenta-invernal-frente-frio-traeran-nieve-lluvias-temperaturas-grados-mexico.html"),
+      src("Ahora Noticias — Segunda tormenta invernal se formará este lunes en México", "https://ahoranoticias.com.mx/nacional/segunda-tormenta-invernal-se-formara-este-lunes-en-mexico-preven-temperaturas-de-hasta-10-grados/"),
       src("Infobae — Frente Frío 14 se aproxima a México: prevén nieve y temperaturas de hasta -15 grados en estos estados", "https://www.infobae.com/mexico/2026/12/20/frente-frio-14-se-aproxima-a-mexico-preven-nieve-y-temperaturas-de-hasta-15-grados-en-estos-estados/"),
       src("UnoTV — Frente frío 14 y segunda tormenta invernal: pronóstico de lluvias, nieve y frío en México", "https://www.unotv.com/clima/preparate-frente-frio-14-y-segunda-tormenta-invernal-llegarian-con-lluvias-intensas-y-temperaturas-bajo-cero/"),
       src("El Heraldo de México — Segunda tormenta invernal llegaría a México este lunes 21 de diciembre", "https://heraldodemexico.com.mx/nacional/2026/12/19/segunda-tormenta-invernal-llegaria-a-mexico-este-lunes-21-de-diciembre-caera-nieve-y-habra-tolvaneras-de-90-kmh-2934735.html"),
