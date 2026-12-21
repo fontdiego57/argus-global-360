@@ -461,6 +461,151 @@ const day: NewsSeed[] = [
     ],
     authorName: DESK, authorRole: "México",
   },
+  {
+    at: "2026-12-21T01:56:00Z", slug: "iran-explosion-safadasht-especialista-tecnologico-asesinato-teheran", kind: "noticia",
+    title: "Irán reporta la muerte de un «especialista tecnológico» y su chofer en una explosión al oeste de Teherán; medios locales hablan de asesinato selectivo",
+    subtitle: "La agencia Tasnim atribuyó al ataque una «dimensión de seguridad»; los primeros reportes hablaban de un tanque de gas y nadie se ha atribuido la autoría.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRN"], tags: ["Irán", "Teherán", "asesinato selectivo", "Israel", "seguridad"],
+    summary: [
+      "Un especialista de una empresa tecnológica iraní y su chofer murieron el domingo 20 de diciembre en una explosión en Safadasht, al oeste de Teherán.",
+      "Medios estatales iraníes calificaron el hecho de asesinato selectivo; reportes iniciales lo atribuían a la rotura de un tanque de gas natural.",
+      "Las autoridades no han identificado oficialmente a las víctimas ni nadie ha reivindicado el ataque.",
+    ],
+    body: `[HECHO] Un «especialista tecnológico» iraní y su chofer murieron la mañana del domingo 20 de diciembre en una explosión que alcanzó su vehículo en la zona de Safadasht, al oeste de Teherán, según medios estatales de Irán citados por UPI, The Times of Israel e i24NEWS.
+
+[HECHO] La agencia Tasnim afirmó que el hecho tenía una «dimensión de seguridad» y lo describió como un asesinato. De acuerdo con los reportes, una camioneta estalló hacia las 8:30 de la mañana, hora local, en la ruta que usaba un experto de alto nivel de una empresa «basada en el conocimiento», como Irán denomina a sus firmas de tecnología. La investigación sigue abierta.
+
+[HECHO] Las versiones iniciales no coincidieron: los primeros reportes de la agencia Fars atribuyeron la explosión a la rotura de un tanque de gas natural comprimido, y después la misma agencia habló de un «asesinato selectivo» en el que habrían participado dos vehículos, según las fuentes citadas. Nadie se ha atribuido la autoría.
+
+[EN DESARROLLO] Las autoridades iraníes no han dado a conocer oficialmente la identidad de las víctimas. Algunos medios internacionales publicaron un nombre citando fuentes propias, pero Argus Global 360 no lo reproduce porque no lo encontró confirmado en dos fuentes independientes. Tampoco hay constancia de que el fallecido trabajara en el programa nuclear iraní.
+
+## Contexto
+
+[HECHO] Teherán ha acusado en el pasado a Israel de asesinar a científicos y expertos vinculados con su programa nuclear dentro del territorio iraní. El nuevo hecho ocurre en medio de la guerra que Estados Unidos e Israel libran contra Irán desde febrero de 2026, con un alto el fuego frágil y el estrecho de Ormuz bajo presión.
+
+[ANÁLISIS] Si se confirma como un ataque dirigido, el caso apuntaría a que la campaña contra la base tecnológica iraní continúa por medios encubiertos pese a la pausa en los bombardeos. Una eventual represalia de Teherán podría volver a tensar el tráfico marítimo en el Golfo.`,
+    context: "Irán y la alianza de Estados Unidos e Israel mantienen un conflicto abierto desde febrero de 2026; Teherán acusa desde hace años a Israel de asesinatos selectivos de expertos.",
+    whyItMatters: "Un asesinato selectivo dentro de Irán puede desencadenar represalias y debilitar el alto el fuego vigente.",
+    consequences: "Posible endurecimiento de la postura iraní, nuevos incidentes en Ormuz y más volatilidad en el precio del petróleo.",
+    mexicoImpact: "Cualquier escalada en el Golfo presiona el precio del crudo y de las gasolinas importadas, con efecto en la inflación y en los subsidios a combustibles en México.",
+    mapEvent: { lat: 35.68, lng: 51.03, kind: "conflicto", label: "Safadasht, al oeste de Teherán" },
+    sources: [
+      src("UPI — Iran says 'technological specialist' killed in alleged targeted blast", "https://www.upi.com/Top_News/World-News/2026/12/20/iran-assassination-car-explosion/1471797800870/"),
+      src("The Times of Israel — Iranian 'technological specialist' killed in allegedly targeted car blast near Tehran", "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"),
+      src("i24NEWS — Expert reportedly tied to Iranian nuclear tech firm and his driver killed in car bombing near Tehran", "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-21T01:57:00Z", eventDate: "2026-12-19T12:00:00Z", slug: "bangladesh-choques-seguidores-hasina-gopalganj-madaripur-muertos", kind: "noticia",
+    title: "Choques entre fuerzas de seguridad y seguidores de Sheikh Hasina dejan muertos en Bangladesh ante su anunciado regreso",
+    subtitle: "AP contó siete muertos y Reuters seis en Gopalganj y Madaripur; la Liga Awami habla de una docena. Las cifras no coinciden.",
+    category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["BGD"], tags: ["Bangladesh", "Sheikh Hasina", "Liga Awami", "protestas", "Asia del Sur"],
+    summary: [
+      "Seguidores de la ex primera ministra Sheikh Hasina chocaron el sábado 19 con fuerzas de seguridad en Gopalganj y Madaripur, en el centro de Bangladesh.",
+      "AP reportó al menos siete muertos y 61 heridos; Reuters, seis muertos y más de 50 heridos; la Liga Awami asegura que fueron alrededor de una docena.",
+      "Los manifestantes bloquearon carreteras en apoyo al regreso de Hasina desde su exilio en la India.",
+    ],
+    body: `[HECHO] Simpatizantes de la ex primera ministra de Bangladesh Sheikh Hasina se enfrentaron el sábado 19 de diciembre con fuerzas de seguridad en el distrito de Gopalganj, su tierra natal, y en el vecino Madaripur, en el centro del país, según Associated Press, Reuters y Al Jazeera. Los manifestantes bloquearon carreteras en apoyo a su anunciado regreso desde la India, donde vive en el exilio.
+
+[HECHO] Las cifras de víctimas no coinciden. AP reportó al menos siete muertos y 61 heridos, muchos con heridas de bala; Reuters, citando a médicos y policías, contó seis muertos y más de 50 heridos. La Liga Awami, el partido de Hasina, sostiene que murieron alrededor de una docena de personas y difundió una lista de nombres. Argus Global 360 no da una cifra única.
+
+[HECHO] Según Al Jazeera, la violencia relacionada con el anunciado regreso de Hasina, que ella hizo público en noviembre, ha dejado cerca de 20 muertos. La exmandataria fue condenada a muerte en ausencia por un tribunal de su país, sentencia que rechaza.
+
+## Contexto
+
+[HECHO] Hasina gobernó Bangladesh durante 15 años hasta agosto de 2024, cuando un levantamiento encabezado por estudiantes la obligó a huir a la India. Desde entonces su partido ha sido marginado de la vida política y sus seguidores mantienen protestas periódicas, sobre todo en Gopalganj, considerado su bastión.
+
+## Qué sigue
+
+[ANÁLISIS] El regreso de Hasina, de concretarse, sería el mayor desafío para las autoridades de Daca desde su caída: el gobierno tendría que decidir entre detenerla para que cumpla su condena o negociar, con el riesgo de nuevas protestas violentas en ambos casos. La tensión también afecta la relación con la India, que le ha dado refugio.`,
+    context: "Sheikh Hasina fue derrocada en agosto de 2024 y huyó a la India; en noviembre de 2026 anunció su intención de volver a Bangladesh.",
+    whyItMatters: "Bangladesh es el segundo exportador mundial de ropa y su estabilidad pesa en las cadenas de suministro textiles y en el equilibrio de Asia del Sur.",
+    consequences: "Riesgo de más enfrentamientos, bloqueos carreteros y tensión diplomática entre Daca y Nueva Delhi.",
+    mexicoImpact: "Impacto directo limitado; la inestabilidad en Bangladesh puede alterar el suministro y los precios de prendas importadas y abrir espacio a la maquila textil mexicana.",
+    mapEvent: { lat: 23.0050, lng: 89.8266, kind: "tension", label: "Gopalganj, Bangladesh" },
+    sources: [
+      src("AP vía U.S. News — Scores Hurt and 7 Killed as Bangladesh Security Forces Clash With Supporters of Ex-Leader Hasina", "https://www.usnews.com/news/world/articles/2026-12-19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina"),
+      src("Reuters vía U.S. News — Six Killed in Bangladesh as Supporters of Former PM Hasina Clash With Security Forces", "https://www.usnews.com/news/world/articles/2026-12-19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports"),
+      src("Al Jazeera — Seven killed as Hasina's supporters clash with Bangladeshi security forces", "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"),
+      src("Nikkei Asia — 7 killed as Bangladesh security forces clash with Hasina's supporters", "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-21T01:58:00Z", slug: "ecuador-lluvias-el-nino-san-vicente-manabi-19-muertos", kind: "noticia",
+    title: "Sube a 19 la cifra de muertos por las lluvias de El Niño en San Vicente, en la costa de Ecuador",
+    subtitle: "Los rescatistas hallaron más cuerpos entre el lodo en Manabí; a nivel nacional, las lluvias suman al menos 74 muertos desde agosto, según el organismo de gestión de riesgos.",
+    category: "america-latina", regions: ["america-latina"], countries: ["ECU"], tags: ["Ecuador", "El Niño", "lluvias", "Manabí", "deslaves", "clima"],
+    summary: [
+      "Las autoridades elevaron este domingo 20 a 19 el número de muertos en San Vicente, provincia de Manabí, tras inundaciones repentinas y deslaves.",
+      "El sábado la cifra era de nueve; los rescatistas siguen buscando desaparecidos entre los escombros.",
+      "Las lluvias asociadas a El Niño suman al menos 74 muertos en Ecuador desde agosto, según la autoridad nacional de riesgos citada por AP.",
+    ],
+    body: `[HECHO] La cifra de muertos por las lluvias torrenciales en San Vicente, localidad costera de la provincia ecuatoriana de Manabí, subió este domingo 20 de diciembre a 19, según Associated Press y la agencia de noticias citada por Infobae. Los rescatistas encontraron más cuerpos entre el lodo y los escombros que dejó una crecida repentina el viernes 19.
+
+[HECHO] Según AP, el sábado el saldo era de nueve muertos en el pueblo; en la cercana ciudad portuaria de Manta se reportaron otras tres muertes. Alrededor de 250 familias de San Vicente permanecen en albergues, de acuerdo con la prefectura provincial citada por la misma agencia.
+
+[EN DESARROLLO] El número de desaparecidos no está claro: Infobae señala que las autoridades no lo han precisado, mientras que balances anteriores hablaban de 14 o 17 personas buscadas. AP recoge además que el prefecto de Manabí mencionó al menos 27 muertos en San Vicente, cifra que no coincide con la oficial de 19.
+
+[HECHO] A nivel nacional, la Secretaría de Gestión de Riesgos registra al menos 74 muertes asociadas a las lluvias de El Niño desde agosto, más de 80 heridos y unas 142 mil personas afectadas, según AP. El gobierno de Ecuador declaró una emergencia nacional de 90 días el 13 de diciembre, de acuerdo con reportes previos de Infobae.
+
+## Contexto
+
+[HECHO] El fenómeno de El Niño calienta las aguas del Pacífico frente a Sudamérica y suele traer lluvias extremas a la costa de Ecuador y el norte de Perú. La Unión Europea anunció una ayuda de alrededor de 1.2 millones de euros, según AP.
+
+[ANÁLISIS] El pico de lluvias en la costa ecuatoriana suele llegar entre enero y marzo, por lo que la emergencia podría prolongarse. Para la región, El Niño también implica sequías en otras zonas, incluido el sur de México.`,
+    context: "Ecuador enfrenta desde agosto de 2026 una temporada de lluvias intensificada por El Niño, con decenas de muertos y más de cien mil afectados.",
+    whyItMatters: "La tragedia muestra la vulnerabilidad de la costa del Pacífico latinoamericano ante El Niño, que también altera el clima en México.",
+    consequences: "Más búsquedas y evacuaciones, daños a cultivos de exportación como banano y camarón, y presión sobre las finanzas públicas de Ecuador.",
+    mexicoImpact: "El mismo episodio de El Niño suele traer menos lluvias al sur y centro de México en invierno y primavera, lo que puede agravar la sequía y afectar cosechas.",
+    mapEvent: { lat: -0.6, lng: -80.41, kind: "evento", label: "San Vicente, Manabí, Ecuador" },
+    sources: [
+      src("AP vía CP24 — The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19", "https://www.cp24.com/news/world/2026/12/20/the-death-toll-in-a-coastal-town-in-ecuador-battered-by-el-nino-rains-rises-to-19/"),
+      src("Infobae — Aumentan a 19 los muertos por las fuertes lluvias en el centro de la costa de Ecuador", "https://www.infobae.com/america/agencias/2026/12/20/aumentan-a-19-los-muertos-por-las-fuertes-lluvias-en-el-centro-de-la-costa-de-ecuador/"),
+      src("Infobae — Ascendieron a 12 los muertos por las fuertes lluvias de El Niño en la costa de Ecuador", "https://www.infobae.com/america/america-latina/2026/12/19/ascendieron-a-12-los-muertos-por-las-fuertes-lluvias-de-el-nino-en-la-costa-de-ecuador/"),
+      src("El Universo — Manabí suma 11 fallecidos y continúa la búsqueda de 17 desaparecidos en San Vicente", "https://www.eluniverso.com/comunidad/ecuador/manabi-suma-11-fallecidos-y-continua-la-busqueda-de-17-desaparecidos-en-san-vicente-nota/"),
+    ],
+    authorName: DESK, authorRole: "América Latina",
+  },
+  {
+    at: "2026-12-21T01:59:00Z", slug: "vence-plazo-aguinaldo-20-diciembre-como-reclamar-profedet", kind: "explicador",
+    title: "Venció el plazo del aguinaldo: qué dice la ley y cómo reclamarlo si tu patrón no te lo pagó",
+    subtitle: "La Ley Federal del Trabajo obliga a pagar al menos 15 días de salario antes del 20 de diciembre; quien no lo recibió o lo recibió incompleto tiene un año para reclamar ante la Profedet.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["aguinaldo", "Ley Federal del Trabajo", "Profedet", "derechos laborales", "finanzas personales"],
+    summary: [
+      "El 20 de diciembre fue la fecha límite legal para que los patrones pagaran el aguinaldo.",
+      "El mínimo es el equivalente a 15 días de salario, o la parte proporcional para quien no trabajó el año completo.",
+      "Quien no lo recibió o lo recibió incompleto puede pedir asesoría gratuita a la Profedet y tiene un año para reclamar.",
+    ],
+    body: `[HECHO] El domingo 20 de diciembre venció el plazo que fija la Ley Federal del Trabajo (LFT) para que los patrones paguen el aguinaldo a sus trabajadores, según UnoTV, El Imparcial y Emprendedor, que recogen las disposiciones de la ley y las orientaciones de la Procuraduría Federal de la Defensa del Trabajo (Profedet).
+
+## Qué dice la ley
+
+[HECHO] El artículo 87 de la LFT establece que los trabajadores tienen derecho a un aguinaldo anual equivalente a por lo menos 15 días de salario, que debe pagarse antes del 20 de diciembre. Quienes no hayan laborado el año completo tienen derecho a la parte proporcional al tiempo trabajado, sin importar si siguen o no en la empresa. Es una prestación obligatoria para todo trabajador con relación laboral subordinada, incluidos los eventuales.
+
+## Qué hacer si no te pagaron
+
+[HECHO] Si el aguinaldo no se pagó o se pagó incompleto, el trabajador puede exigir el pago completo o la diferencia. La Profedet ofrece orientación, conciliación y, cuando corresponde, representación jurídica gratuita ante los tribunales laborales, de acuerdo con las fuentes consultadas. El plazo para reclamar es de un año contado a partir del 20 de diciembre.
+
+[HECHO] Los patrones que incumplen se exponen a multas previstas en el artículo 1002 de la LFT, según UnoTV y Emprendedor.
+
+[ANÁLISIS] Antes de iniciar un reclamo conviene reunir recibos de nómina, el contrato o cualquier prueba de la relación laboral y del salario. Los datos de contacto de la Profedet cambian con el tiempo; lo más seguro es consultarlos en su página oficial en gob.mx y desconfiar de intermediarios que cobren por un trámite que es gratuito.
+
+## Contexto
+
+[HECHO] El aguinaldo es una de las prestaciones más importantes para el consumo de fin de año en México: llega en plena temporada navideña y suele destinarse a regalos, pago de deudas y gastos de enero.`,
+    context: "El aguinaldo es una prestación obligatoria establecida en el artículo 87 de la Ley Federal del Trabajo, con fecha límite de pago el 20 de diciembre.",
+    whyItMatters: "Millones de trabajadores dependen del aguinaldo para cerrar el año y afrontar la llamada «cuesta de enero».",
+    consequences: "Los patrones que no pagaron pueden enfrentar reclamos ante la Profedet y los tribunales laborales, además de multas.",
+    mexicoImpact: "Afecta directamente a los trabajadores formales del país; el pago del aguinaldo impulsa el consumo de diciembre y la recaudación por ventas.",
+    sources: [
+      src("UnoTV — Se acaba plazo para el aguinaldo: qué pasa si no te depositan antes del 20 de diciembre", "https://www.unotv.com/negocios/se-acaba-plazo-para-el-aguinaldo-que-pasa-si-no-te-depositan-antes-del-20-de-diciembre/"),
+      src("El Imparcial — Qué debo hacer si mi jefe no me paga el aguinaldo completo antes del 20 de diciembre", "https://www.elimparcial.com/dinero/2026/10/19/que-debo-hacer-si-mi-jefe-no-me-paga-el-aguinaldo-completo-antes-del-20-de-diciembre-y-cuanto-tiempo-tengo-para-reclamar-la-asesoria-gratuita-ante-la-profedet/"),
+      src("Emprendedor — Aguinaldo 2026: qué hacer si no pagan completo, multas a patrones y empresas", "https://emprendedor.com/aguinaldo-2026-que-hacer-si-no-pagan-completo-multas-patrones-empresas-ley-trabajo-profedet/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
 ];
 
 export default day;
