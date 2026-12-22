@@ -722,7 +722,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T09:30:00Z", slug: "acapulco-disturbios-incendio-penal-las-cruces-operativo-heridos", kind: "noticia", updatedAt: "2026-12-22T12:55:00Z",
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T09:30:00Z", slug: "acapulco-disturbios-incendio-penal-las-cruces-operativo-heridos", kind: "noticia", updatedAt: "2026-12-22T19:55:00Z",
     title: "Un operativo en el penal de Las Cruces, en Acapulco, deja un interno muerto y más de 30 heridos",
     subtitle: "Fuerzas estatales y federales entraron de madrugada a revisar la cárcel; dos internos no han sido localizados y familiares bloquearon la vialidad para pedir información.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Acapulco", "Guerrero", "Cereso Las Cruces", "motín", "cárceles"],
@@ -742,6 +742,8 @@ ${INVEST}`,
 [HECHO] La Secretaría de Seguridad Pública de Guerrero confirmó la muerte de un interno y el traslado de 18 reclusos a penales federales, según El Heraldo de México y El Sur. Tras un pase de lista, dos internos no fueron localizados, según El Heraldo de México y La Plaza Diario.
 
 [HECHO] Aristegui Noticias y La Plaza Diario reportan 32 lesionados, en su mayoría integrantes de las fuerzas de seguridad; El Sur cuenta 33. Entre los heridos está el secretario de Seguridad estatal, según El Sur.
+
+[HECHO] Cuatro servidores públicos quedaron a disposición del Ministerio Público por la ausencia de los dos internos, según Código San Luis, Proyecto Puente y El Heraldo de México. Conservan la presunción de inocencia.
 
 [EN DESARROLLO] Aristegui Noticias habla de fuga de los dos internos, pero los reportes consultados no recogen una confirmación oficial de ese término. El gobierno estatal sostiene que fue una requisa y no un motín; El Sur atribuye los disturbios al traslado de reos.
 
@@ -771,6 +773,8 @@ ${INVEST}`,
       src("El Sur — El traslado de 18 internos provoca un motín en Las Cruces que deja un muerto", "https://suracapulco.mx/el-traslado-de-18-internos-provoca-un-motin-en-las-cruces-que-deja-un-muerto/"),
       src("El Sur — Un reo muerto en penal de Acapulco; hieren al jefe de Seguridad estatal", "https://suracapulco.mx/un-reo-muerto-en-penal-de-acapulco-hieren-al-jefe-de-seguridad-estatal/"),
       src("La Plaza Diario — Un muerto, 32 lesionados y dos internos no localizados deja requisa en penal de Acapulco", "https://www.laplazadiario.com.mx/un-muerto-32-lesionados-y-dos-internos-no-localizados-deja-requisa-en-penal-de-acapulco/"),
+      src("Proyecto Puente — Motín en penal de Acapulco deja un reo muerto, 32 heridos y dos presuntos fugados", "https://proyectopuente.com.mx/2026/12/22/motin-en-penal-de-acapulco-deja-un-reo-muerto-32-heridos-y-dos-presuntos-fugados/"),
+      src("Código San Luis — Deja motín en Acapulco un muerto y 32 heridos; investigan presunta fuga", "https://codigosanluis.com/deja-motin-en-acapulco-un-muerto-y-32-heridos-investigan-presunta-fuga/"),
       src("Zeta — Traslado de 155 internos a penales federales provoca motín en Cereso de Acapulco (2022)", "https://zetatijuana.com/2022/02/traslado-de-155-internos-a-penales-federales-provoca-motin-en-cereso-de-acapulco/"),
       src("El Universal — Con motín, reos evitan traslado de 155 internos (2022)", "https://www.eluniversal.com.mx/estados/con-motin-reos-evitan-traslado-de-155-internos/"),
       src("El Heraldo — Motín en cárcel de Acapulco deja 28 muertos (2017)", "https://www.elheraldo.co/mundo/2017/07/06/motin-en-carcel-de-acapulco-deja-28-muertos-379413/"),

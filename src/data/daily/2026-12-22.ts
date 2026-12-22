@@ -238,7 +238,7 @@ const day: NewsSeed[] = [
     summary: [
       "La Fiscalía de Jalisco detuvo al escritor Sergio Jesús Rodríguez Méndez, autor de una novela de vampiros de 2013.",
       "Fue vinculado a proceso por provocación o apología de un delito.",
-      "El caso abrió un debate sobre si una obra de ficción puede generar responsabilidad penal.",
+      "Sigue su proceso en libertad; Sheinbaum y el gobernador Lemus pidieron explicaciones a la Fiscalía.",
     ],
     body: `[HECHO] El escritor Sergio Jesús Rodríguez Méndez, de 59 años, fue detenido en Guadalajara y vinculado a proceso por provocación o apología de un delito, según La Jornada, El Universal, Aristegui Noticias e Infobae. La detención ocurrió el 18 de diciembre y se dio a conocer esta semana.
 
@@ -248,7 +248,15 @@ const day: NewsSeed[] = [
 
 [HECHO] La Fiscalía de Jalisco sostiene que la obra inspiró a un hombre que asesinó a una joven nutrióloga en Zapopan en septiembre de 2025, según Reforma, La Jornada e Infobae. Es la hipótesis de la autoridad, no un hecho probado, y el escritor conserva la presunción de inocencia.
 
-[EN DESARROLLO] En los reportes consultados, la Fiscalía no detalla qué pasajes habría imitado el agresor ni cómo estableció el vínculo entre la lectura y el crimen. Tampoco queda claro qué medida cautelar enfrenta el autor.
+[EN DESARROLLO] En los reportes consultados, la Fiscalía no detalla qué pasajes habría imitado el agresor ni cómo estableció el vínculo entre la lectura y el crimen.
+
+## Sigue su proceso en libertad (actualización del martes 22, tarde)
+
+[HECHO] Rodríguez enfrenta el proceso en libertad, con medidas cautelares, según La Jornada, Diario de Yucatán y SDP Noticias. Incluyen límites a la difusión: el portal de José Cárdenas habla de material relacionado con la investigación y La Jornada, de la propia novela.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] Pidió a la Fiscalía de Jalisco explicar qué pruebas tiene y defendió la libertad de expresión, según El Financiero, Forbes México y Excélsior.
+
+[HECHO] El gobernador de Jalisco, Pablo Lemus, también cuestionó el proceso y pidió información a la Fiscalía, según Publimetro, El Universal y Radio Fórmula.
 
 ## Las críticas
 
@@ -268,8 +276,18 @@ const day: NewsSeed[] = [
       src("Aristegui Noticias — Procesan a escritor en Jalisco por presunta influencia de su novela en un feminicidio", "https://aristeguinoticias.com/2212/mexico/procesan-a-escritor-en-jalisco-por-presunta-influencia-de-su-novela-en-un-feminicidio/"),
       src("Reforma — Procesan a escritor por novela que habría inspirado crimen", "https://reforma.com/procesan-a-escritor-por-novela-que-habria-inspirado-crimen/ar3337052"),
       src("Infobae — Sergio Jesús Rodríguez: quién es el escritor que fue detenido por la Fiscalía de Jalisco", "https://www.infobae.com/mexico/2026/12/22/sergio-jesus-rodriguez-quien-es-el-escritor-que-fue-detenido-por-la-fiscalia-de-jalisco/"),
+      src("La Jornada — Escritor acusado de «apología del delito» enfrenta proceso en libertad: Fiscalía", "https://www.jornada.com.mx/noticia/2026/12/22/cultura/sergio-rodriguez-escritor-acusado-de-apologia-del-delito-en-jalisco-enfrenta-proceso-en-libertad-fiscalia"),
+      src("Diario de Yucatán — Sergio Jesús enfrenta proceso en libertad", "https://www.yucatan.com.mx/imagen/2026/12/22/sergio-jesus-rodriguez-mendez-enfrenta-proceso-en-libertad-tras-ser-vinculado-a-proceso-quien-es-el-escritor-acusado-de-inspirar-un-feminicidio.html"),
+      src("SDP Noticias — Obtiene libertad condicional tras caso por su novela", "https://www.sdpnoticias.com/mexico/sergio-jesus-rodriguez-obtiene-libertad-condicional-tras-caso-por-su-novela/"),
+      src("José Cárdenas — Escritor Sergio Jesús Rodríguez seguirá su proceso en libertad", "https://josecardenas.com/2026/12/escritor-sergio-jesus-rodriguez-seguira-su-proceso-en-libertad/"),
+      src("El Financiero — Sheinbaum cuestiona detención de autor de novela de vampiros", "https://www.elfinanciero.com.mx/nacional/2026/12/22/sheinbaum-cuestiona-detencion-de-escritor-sergio-jesus-rodriguez/"),
+      src("Forbes México — Sheinbaum exige pruebas tras detención del escritor", "https://forbes.com.mx/sheinbaum-exige-pruebas-tras-detencion-del-escritor-sergio-jesus-rodriguez/"),
+      src("Excélsior — Sheinbaum pide a Fiscalía de Jalisco explicar detención de escritor", "https://excelsior.com.mx/nacional/sheinbaum-pide-explicar-detencion-escritor-sergio-jesus-rodriguez-jalisco"),
+      src("Radio Fórmula — Sheinbaum y Lemus piden explicar detención de escritor", "https://www.radioformula.com.mx/politica/sheinbaum-y-lemus-piden-explicar-detencion-de-escritor-acusado-de-apologia-del-delito-por-escribir-una-novela-20261222-0012.html"),
+      src("Publimetro — Lemus y Máynez rechazan proceso contra escritor", "https://www.publimetro.com.mx/jalisco/2026/12/22/lemus-y-maynez-rechazan-proceso-contra-escritor-sergio-jesus-rodriguez-en-jalisco/"),
+      src("El Universal — «Escribir no es asesinar»: gremio cultural rechaza detención", "https://www.eluniversal.com.mx/cultura/escribir-no-es-asesinar-gremio-cultural-rechaza-detencion-de-sergio-jesus-rodriguez/"),
     ],
-    developing: true, authorName: DESK, authorRole: "México",
+    updatedAt: "2026-12-22T19:55:00Z", developing: true, authorName: DESK, authorRole: "México",
   },
   {
     at: "2026-12-22T12:55:00Z", slug: "oro-baja-3600-dolares-bolsas-asia-chips-petroleo-22-diciembre", kind: "noticia",
@@ -321,6 +339,334 @@ ${INVEST}`,
       src("Aktiencheck — Oil Price: Saudi Exports at Eight-Month High, US Reserve at Record Low", "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"),
     ],
     authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "sheinbaum-indignante-muerte-ricardo-rojas-morales-custodia-ice-tennessee", kind: "noticia", featured: true,
+    title: "Sheinbaum llama «muy indignante» la muerte de un mexicano bajo custodia del ICE en Tennessee",
+    subtitle: "Ricardo Rojas Morales, de 37 años, murió cuatro días después de ser detenido; México envió una nota diplomática y pide una investigación completa.",
+    category: "mexico", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["ICE", "migración", "Claudia Sheinbaum", "SRE", "Tennessee", "Ricardo Rojas Morales"],
+    summary: [
+      "Ricardo Rojas Morales murió el 18 de diciembre en un hospital de Knoxville, bajo custodia migratoria.",
+      "El ICE menciona de forma preliminar una hemorragia cerebral; la causa oficial está pendiente.",
+      "El gobierno mexicano cuenta 19 connacionales muertos bajo custodia o en operativos del ICE.",
+    ],
+    body: `[HECHO] Ricardo Rojas Morales, mexicano de 37 años, murió el viernes 18 de diciembre en el Centro Médico de la Universidad de Tennessee, en Knoxville, mientras estaba bajo custodia del Servicio de Inmigración y Control de Aduanas (ICE), según un comunicado de la propia agencia, UPI e Infobae.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] Calificó el caso de «muy indignante» en su conferencia del martes 22 de diciembre y lo consideró una violación de derechos humanos, según La Jornada, El Universal y El Comercio.
+
+## Cómo ocurrió
+
+[HECHO] Rojas Morales había sido detenido el 14 de diciembre, según el ICE y El Imparcial. La agencia afirma que el día 17 el personal médico de la cárcel del condado de Knox reportó una aparente convulsión y que por eso fue llevado al hospital; WBIR, medio local, también informa que enfermó en esa cárcel.
+
+[EN DESARROLLO] El ICE señala como causa preliminar una hemorragia intracerebral hipertensiva, dato que recoge Radio Fórmula. La causa oficial depende de exámenes médicos aún no concluidos, y no hay una versión independiente sobre la atención que recibió.
+
+## La respuesta de México
+
+[HECHO] La Secretaría de Relaciones Exteriores envió una nota diplomática a la embajada de Estados Unidos y, mediante el consulado en Atlanta, pidió los reportes médicos y una investigación inmediata, exhaustiva y transparente, según Infobae y Excélsior.
+
+[HECHO] Con este caso, el gobierno mexicano cuenta 19 connacionales fallecidos en hechos relacionados con el ICE, según El Imparcial y El Vigía. La cifra reúne muertes bajo custodia y durante operativos.
+
+## Qué sigue
+
+[ANÁLISIS] Hay dos preguntas separadas que conviene no mezclar: de qué murió y si recibió atención a tiempo. La primera la responderá el examen médico; la segunda exige los registros de la cárcel, que México ya solicitó. Las notas diplomáticas dejan constancia, pero no obligan a Washington a entregar resultados. La presión efectiva dependerá de lo que hagan las autoridades de Tennessee y la familia, si decide litigar.`,
+    context: "El ICE utiliza cárceles de condado, además de centros propios, para retener a personas detenidas por motivos migratorios.",
+    whyItMatters: "Pone a prueba la capacidad de México para proteger a sus ciudadanos detenidos en Estados Unidos.",
+    consequences: "Podrían venir más gestiones diplomáticas y acciones legales, además de nuevos roces en una relación ya tensa por el comercio.",
+    mexicoImpact: "Afecta de manera directa a las familias mexicanas con parientes en Estados Unidos y a la red consular.",
+    mapEvent: { lat: 35.9606, lng: -83.9207, kind: "evento", label: "Knoxville, Tennessee" },
+    sources: [
+      src("ICE — Comunicado sobre la muerte en Tennessee", "https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee", "oficial"),
+      src("La Jornada — \"Indignante\", Sheinbaum sobre la muerte de otro mexicano bajo custodia del ICE", "https://www.jornada.com.mx/noticia/2026/12/22/politica/indignante-califica-sheinbaum-la-muerte-de-otro-mexicano-bajo-custodia-del-ice"),
+      src("El Universal — Sheinbaum condena muerte de mexicano Ricardo Rojas bajo custodia del ICE", "https://www.eluniversal.com.mx/nacion/sheinbaum-condena-muerte-de-mexicano-bajo-custodia-del-ice-levantamos-la-voz-por-la-defensa-de-nuestros-paisanos-dice/"),
+      src("El Comercio — Sheinbaum considera \"violación de derechos humanos\" muerte de mexicano", "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-considera-violacion-de-derechos-humanos-muerte-de-mexicano-custodiado-por-el-ice-en-estados-unidos-ricardo-rojas-morales-mexico-ultimas-noticia"),
+      src("UPI — Mexican immigrant dies in ICE custody; Mexico demands answers", "https://www.upi.com/Top_News/US/2026/12/21/latam-Mexican-national-dies-ICE-custody/1151797909887"),
+      src("WBIR — TBI investigating death of Mexican man who fell ill while in Knox County jail", "https://www.wbir.com/article/news/crime/tbi-investigating-death-of-mexican-man-who-fell-ill-while-in-knox-county-jail/51-1bb35b91-0000-4a4a-ae50-c1c5f6f1342e"),
+      src("Infobae — SRE lamenta y exige una investigación por la muerte de Ricardo Rojas Morales", "https://www.infobae.com/mexico/2026/12/22/sre-lamenta-y-exige-una-investigacion-por-la-muerte-del-mexicano-ricardo-rojas-morales-bajo-custodia-de-ice/"),
+      src("Excélsior — SRE exige investigar muerte de mexicano bajo custodia del ICE", "https://www.excelsior.com.mx/nacional/sre-exige-investigar-muerte-mexicano-ricardo-rojas-morales-bajo-custodia-ice"),
+      src("Radio Fórmula — Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar", "https://www.radioformula.com.mx/nacional/muere-mexicano-bajo-custodia-de-ice-por-hemorragia-cerebral-sre-exige-aclarar-las-circunstancias-20261221-0080.html"),
+      src("El Imparcial — Ricardo Rojas-Morales fue detenido por ICE en Tennessee y murió cuatro días después", "https://elimparcial.com/mexico/2026/12/22/ricardo-rojas-morales-fue-detenido-por-ice-en-tennessee-y-murio-cuatro-dias-despues-mexico-exige-investigar-un-caso-que-eleva-a-19-los-mexicanos-fallecidos-en-hechos-relacionados-con-la-agencia"),
+      src("El Vigía — México exige investigar muerte bajo custodia del ICE; suman 19 casos", "https://elvigia.com.mx/2026/12/22/mexico-exige-investigar-muerte-de-ricardo-rojas-morales-bajo-custodia-del-ice-suman-19-casos/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "sheinbaum-sin-fecha-acuerdo-comercial-eu-rechaza-sobrecapacidad-constitucion", kind: "noticia",
+    title: "Sheinbaum no pone fecha al acuerdo comercial con EE. UU. y dice que pide temas fuera de la Constitución",
+    subtitle: "La presidenta rechazó que México tenga sobrecapacidad de producción, como concluyó la oficina comercial estadounidense el 11 de diciembre.",
+    category: "comercio", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["T-MEC", "aranceles", "Claudia Sheinbaum", "USTR", "Sección 301", "sobrecapacidad"],
+    summary: [
+      "Sheinbaum reconoció que las pláticas con Washington no han sido sencillas y evitó dar un plazo.",
+      "Afirmó que en la negociación se piden temas que no caben en la Constitución ni en las leyes mexicanas.",
+      "Negó que el país tenga sobrecapacidad industrial, acusación que sostiene la USTR.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum evitó el martes 22 de diciembre fijar una fecha para cerrar el acuerdo comercial con Estados Unidos y admitió que las negociaciones no han sido sencillas, según Infobae, Excélsior y La Silla Rota.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] Dijo que en ocasiones Washington pide temas que no están dentro de la Constitución ni de las leyes mexicanas y con los que su gobierno no está de acuerdo, según La Silla Rota, Ángulo 7 y El Diario de Chihuahua.
+
+[EN DESARROLLO] En los reportes consultados no se precisa cuáles son esas exigencias.
+
+## La acusación de sobrecapacidad
+
+[HECHO] El 11 de diciembre, la Oficina del Representante Comercial de Estados Unidos (USTR), que dirige Jamieson Greer, concluyó que México mantiene un exceso de capacidad manufacturera que afecta al comercio estadounidense, según Infobae y Mexico Business News. La conclusión se apoya en la Sección 301 de la ley comercial de ese país, que permite imponer aranceles.
+
+[DECLARACIÓN: Claudia Sheinbaum, presidenta de México] Rechazó que exista tal sobrecapacidad, según Infobae y El Sureste.
+
+## Lo que está en juego
+
+[HECHO] El T-MEC sigue vigente aunque Estados Unidos no aceptó prorrogarlo en julio, según El Universal y Transporte.mx. La Secretaría de Economía sostiene que los aranceles propuestos bajo la Sección 301 no contemplan a los productos que cumplen las reglas del tratado, punto que también recoge Líder Empresarial.
+
+## Qué sigue
+
+[ANÁLISIS] El mensaje tiene dos destinatarios. Hacia Washington, marca un límite: hay concesiones que el Ejecutivo no puede firmar por sí solo. Hacia adentro, prepara a las empresas para que la incertidumbre siga en 2027. Sin saber qué pide exactamente Estados Unidos, es imposible medir qué tan lejos están las partes. La señal útil será si la USTR convierte su conclusión en tasas concretas o la usa solo como palanca.`,
+    context: "La Sección 301 permite a Estados Unidos investigar prácticas comerciales que considera injustas y responder con aranceles.",
+    whyItMatters: "Estados Unidos es el principal destino de las exportaciones mexicanas y la incertidumbre frena decisiones de inversión.",
+    consequences: "Las conversaciones se extenderían a 2027, con los aranceles a autos y acero entre los temas abiertos.",
+    mexicoImpact: "Afecta a la industria exportadora, al empleo manufacturero y al tipo de cambio.",
+    heroImage: photo("ustr", "Edificio Winder, sede de la USTR en Washington. Foto de archivo."),
+    sources: [
+      src("Infobae — Sheinbaum evita poner fecha a acuerdo comercial con EEUU, niega sobrecapacidad", "https://infobae.com/mexico/2026/12/22/sheinbaum-evita-poner-fecha-a-acuerdo-comercial-con-eeuu-niega-sobrecapacidad-de-produccion-en-mexico-platicas-no-han-sido-sencillas"),
+      src("Excélsior — Aún no hay fecha para concretar un acuerdo arancelario con Estados Unidos", "https://www.excelsior.com.mx/nacional/sheinbaum-sin-fecha-acuerdo-aranceles-estados-unidos-trump"),
+      src("La Silla Rota — Sheinbaum: EU pone exigencias que rebasan la Constitución mexicana", "https://lasillarota.com/nacion/2026/12/22/sheinbaum-eu-pone-exigencias-que-rebasan-la-constitucion-mexicana-542754.html"),
+      src("Ángulo 7 — EU pide en negociación comercial acciones fuera de la Constitución: Sheinbaum", "https://www.angulo7.com.mx/2026/nacional/eu-pide-en-negociacion-comercial-acciones-fuera-de-la-constitucion-sheinbaum/743199/"),
+      src("El Diario de Chihuahua — Admite CSP exigencias de EU que rebasan leyes mexicanas", "https://www.eldiariodechihuahua.mx/nacional/2026/dec/22/admite-csp-exigencias-de-eu-que-rebasan-leyes-mexicanas-867671.html"),
+      src("Mexico Business News — México rechaza acusaciones de sobrecapacidad de EE. UU.", "https://mexicobusiness.news/es/trade-and-investment/news/mexico-rechaza-acusaciones-de-sobrecapacidad-de-ee-uu"),
+      src("El Sureste — Sheinbaum rechaza acusación de sobrecapacidad industrial y busca acuerdo", "https://www.elsureste.com.mx/sobrecapacidad-produccion-mexico-sheinbaum-rechaza-eu/"),
+      src("Secretaría de Economía — Propuesta de aranceles de la Sección 301 no contempla a comercio que cumpla el T-MEC", "https://www.gob.mx/se/prensa/propuesta-de-aranceles-como-resultado-de-investigacion-de-la-seccion-301-no-contempla-a-comercio-que-cumpla-con-las-reglas-del-t-mec?state=published", "oficial"),
+      src("Líder Empresarial — ¿México queda fuera de los nuevos aranceles de Estados Unidos?", "https://www.liderempresarial.com/mexico-queda-fuera-de-los-nuevos-aranceles-de-estados-unidos-esto-sabemos/"),
+      src("El Universal — El T-MEC sin prórroga y la estrategia de agencia mexicana", "https://www.eluniversal.com.mx/opinion/articulista-invitado/el-t-mec-sin-prorroga-y-la-estrategia-de-agencia-mexicana/"),
+      src("Transporte.mx — T-MEC: EU no lo renovó y sigue vigente hasta 2036", "https://transporte.mx/tmec-no-renovado-vigente-2036-ebrard-10-anos-arancel-efectivo-mexico-2-7-por-ciento/"),
+    ],
+    authorName: DESK, authorRole: "Comercio",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "china-amenaza-contramedidas-ley-chips-eu-nvidia-cae-nasdaq-22-diciembre", kind: "noticia",
+    title: "China promete contramedidas por la ley de chips de EE. UU. y Nvidia arrastra al Nasdaq",
+    subtitle: "Pekín no detalla qué hará; a media jornada, Nvidia perdía más de 4% y el Nasdaq cerca de 1.5%. La tregua comercial vence el 10 de enero.",
+    category: "tecnologia", regions: ["china-asia-pacifico", "estados-unidos-canada"], countries: ["CHN", "USA"], tags: ["China", "chips", "Nvidia", "Marvell", "Nasdaq", "controles a la exportación"],
+    summary: [
+      "El Ministerio de Comercio chino advirtió que responderá si Estados Unidos sigue adelante con la ley.",
+      "Las acciones de fabricantes de chips cayeron el martes, con Nvidia y Marvell entre las más golpeadas.",
+      "La ley aprobada por el Congreso está en manos de Donald Trump.",
+    ],
+    body: `[HECHO] El Ministerio de Comercio de China advirtió el martes 22 de diciembre que tomará contramedidas si Estados Unidos sigue adelante con la ley que endurece los controles a la exportación de chips avanzados, según Quartz, The Daily Star y TRT World. No especificó cuáles serían.
+
+[HECHO] El Congreso estadounidense terminó de aprobar el paquete el lunes, con 331 votos a favor y ninguno en contra en la Cámara de Representantes, según Infobae y Bloomberg Línea. Falta la decisión del presidente Donald Trump. Argus Global 360 explicó el contenido de la ley el lunes.
+
+## El golpe en la bolsa
+
+[HECHO] A media jornada del martes, el Nasdaq Composite bajaba alrededor de 1.5% y el S&P 500 cerca de 0.8%, según The Motley Fool y Quartz, este último con una caída del Nasdaq de 1.1% en una hora anterior. Son datos durante la sesión, no de cierre, y cambian según la hora de consulta.
+
+[HECHO] Nvidia perdía entre 4% y 5%, según The Motley Fool e Infobae. Marvell fue otra de las más castigadas, según The Motley Fool y CNBC.
+
+## El calendario
+
+[HECHO] La disputa coincide con el fin próximo de la tregua comercial entre ambos países, que vence el 10 de enero, según Stock Analysis. Argus Global 360 informó el 18 de diciembre, con otras fuentes, sobre la negociación de su extensión.
+
+## Qué sigue
+
+[ANÁLISIS] Hay tres decisiones pendientes: la de Trump sobre la ley, la de Pekín sobre su respuesta y la de ambos sobre la tregua. Que China no haya anunciado medidas concretas sugiere que prefiere conservar margen para negociar. Su carta más fuerte son las tierras raras, insumo de buena parte de la industria electrónica y automotriz. El cierre de la sesión dirá si la caída fue una toma de ganancias tras cuatro alzas seguidas o algo más duradero.
+
+${INVEST}`,
+    context: "La ley busca impedir que los chips más avanzados para inteligencia artificial lleguen a China, directamente o por terceros países.",
+    whyItMatters: "Las empresas de chips pesan mucho en los índices de EE. UU. y su acceso a China influye en la inversión en inteligencia artificial.",
+    consequences: "Una represalia china podría encarecer componentes electrónicos y complicar la prórroga de la tregua.",
+    mexicoImpact: "México ensambla electrónica, servidores y autos con insumos de ambos países; nuevas restricciones encarecerían esas cadenas.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no corresponde a la jornada descrita."),
+    sources: [
+      src("Quartz — China threatens countermeasures after Congress passes AI chip export bill", "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226"),
+      src("The Daily Star — China threatens 'countermeasures' over new US chip restrictions", "https://www.thedailystar.net/business/news/china-threatens-countermeasures-over-new-us-chip-restrictions-4366891"),
+      src("TRT World — China calls new US chip export restrictions 'egregious', vows countermeasures", "https://www.trtworld.com/article/8f04f4ae3728"),
+      src("Stock Analysis — China threatens countermeasures as trade truce nears January 10 expiry", "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill"),
+      src("The Motley Fool — Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9%", "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"),
+      src("Quartz — El Nasdaq cae un 1.1% mientras las acciones de chips bajan", "https://es.qz.com/nasdaq-chip-stocks-china-export-bill-122226"),
+      src("Infobae — Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley", "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/"),
+      src("Bloomberg Línea — S&P 500 cae arrastrado por Nvidia ante nuevos controles", "https://www.bloomberglinea.com/mercados/sp-500-cae-arrastrado-por-nvidia-ante-nuevos-controles-a-las-exportaciones-de-chips-a-china/"),
+      src("CNBC — Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design", "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "huties-reivindican-ataques-uthmaniyah-aramco-riad-brent-sube-3-por-ciento", kind: "noticia",
+    title: "Los hutíes dicen haber atacado una planta de gas y a Aramco en Arabia Saudita; el Brent sube cerca de 3%",
+    subtitle: "Riad no ha confirmado daños. El crudo de referencia superó los 93 dólares durante la sesión y encadena cinco jornadas de alzas.",
+    category: "energia", regions: ["medio-oriente"], countries: ["SAU", "YEM"], tags: ["hutíes", "Arabia Saudita", "Aramco", "Brent", "petróleo", "Uthmaniyah"],
+    summary: [
+      "Los hutíes reivindicaron ataques contra la planta de gas de Uthmaniyah, instalaciones de Aramco en Riad y el puerto de Jazán.",
+      "Las autoridades saudíes no habían respondido a esas afirmaciones en los reportes consultados.",
+      "El Brent subía alrededor de 3% y rebasaba los 93 dólares por barril.",
+    ],
+    body: `[HECHO] Los hutíes de Yemen reivindicaron el martes 22 de diciembre ataques contra la planta de gas de Uthmaniyah, en el este de Arabia Saudita, instalaciones de la petrolera Aramco en Riad y el puerto de Jazán, según The Jerusalem Post, Middle East Eye y Türkiye Today.
+
+[DECLARACIÓN: los hutíes] El grupo asegura que la planta de Uthmaniyah recibió un impacto directo que provocó un incendio, según Türkiye Today y Nation Press.
+
+[EN DESARROLLO] No hay confirmación independiente de esos daños. Las autoridades saudíes no habían respondido a las afirmaciones, según Voice of Emirates y Türkiye Today.
+
+## La reacción del petróleo
+
+[HECHO] El Brent subía alrededor de 3% y superaba los 93 dólares por barril durante la sesión, según Herqles y Yahoo Finance. Sería su quinta alza consecutiva, de acuerdo con FXStreet y Herqles. Son precios intradía, no de cierre.
+
+[HECHO] El movimiento contrasta con la mañana, cuando el crudo se mantenía casi sin cambios, entre 90 y 91 dólares, como informó Argus Global 360 con datos de The Express Tribune y Aktiencheck.
+
+## Lo que ya había pasado
+
+[HECHO] Jazán ya había sido atacado: un trabajador murió y dos resultaron heridos en un golpe previo que la coalición encabezada por Arabia Saudita atribuyó a los hutíes. El domingo, un dron alcanzó además una planta de gas en Yeda. Argus Global 360 publicó ambos hechos el lunes, con sus fuentes.
+
+## Qué sigue
+
+[ANÁLISIS] El mercado no reacciona solo a lo ocurrido, sino a dónde pudo ocurrir. Los ataques recientes se concentraban en el mar Rojo; Uthmaniyah está en el este, corazón de la industria petrolera saudí. Si Riad confirma daños ahí, el alza tendría sustento físico; si los desmiente, parte del aumento podría deshacerse tan rápido como llegó. Con poca liquidez por las fiestas, los movimientos se amplifican.
+
+${INVEST}`,
+    context: "Los hutíes, aliados de Irán, han intensificado este mes los ataques contra territorio saudí. Uthmaniyah forma parte de la zona del gran yacimiento de Ghawar.",
+    whyItMatters: "Arabia Saudita es el mayor exportador de crudo del mundo; un daño real en su infraestructura reduciría la oferta.",
+    consequences: "Podría haber una respuesta militar de la coalición saudí y más volatilidad en los precios de la energía.",
+    mexicoImpact: "Un petróleo más caro mejora los ingresos por exportación de Pemex, pero encarece las gasolinas importadas y presiona la inflación.",
+    mapEvent: { lat: 25.2, lng: 49.3, kind: "conflicto", label: "Zona de Uthmaniyah, Arabia Saudita (ubicación aproximada)" },
+    sources: [
+      src("The Jerusalem Post — Iran-backed Houthis claim to target port, energy facilities in Saudi Arabia", "https://www.jpost.com/middle-east/article-919017"),
+      src("Middle East Eye — Houthis say they attacked Saudi Arabia's Jazan port and energy facilities", "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities"),
+      src("Türkiye Today — Houthis claim strike sparks fire at Saudi Arabia's Uthmaniyah gas plant", "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056"),
+      src("Nation Press — Houthis claim attacks on Aramco, Saudi gas plant and Jazan port", "https://www.nationpress.com/international/houthis-claim-strikes-on-aramco-saudi-gas-plant"),
+      src("Voice of Emirates — Houthi group announces targeting Jazan port amid official silence from Riyadh", "https://www.voiceofemirates.com/en/news/2026/12/22/the-houthi-group-announces-targeting-jazan-port-and-energy-facilities-in-saudi-arabia-amid-official-silence-from-riyadh/"),
+      src("Yahoo Finance — Oil prices jump 3% on escalating Middle East attacks", "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"),
+      src("Herqles — El petróleo Brent sube más de un 3% hasta los 93 dólares por los ataques a buques", "https://herqles.com/2026/12/22/petroleo-brent-sube-ataques-buques/"),
+      src("FXStreet — Attacks on Saudi energy sites lift Crude Oil for a fifth day", "https://www.fxstreet.com/news/attacks-on-saudi-energy-sites-lift-crude-oil-for-a-fifth-day-202612221642"),
+      src("The Express Tribune — Oil prices little changed as rising supply in Middle East offsets shipping risks", "https://tribune.com.pk/story/2646842/oil-prices-little-changed-as-rising-supply-in-middle-east-offsets-shipping-risks"),
+      src("Aktiencheck — Oil Price: Saudi Exports at Eight-Month High", "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Energía",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "peru-huaico-san-gaban-puno-buses-carretera-interoceanica-23-muertos", kind: "noticia",
+    title: "Un huaico arrastra dos autobuses en Puno, Perú; el gobierno reporta 23 muertos",
+    subtitle: "El alud cayó el lunes por la noche sobre la carretera Interoceánica Sur, en San Gabán. Los balances aún difieren y sigue la búsqueda.",
+    category: "america-latina", regions: ["america-latina"], countries: ["PER"], tags: ["Perú", "Puno", "San Gabán", "huaico", "lluvias", "desastres"],
+    eventDate: "2026-12-22T04:00:00Z",
+    summary: [
+      "Un alud de lodo y piedras arrastró varios vehículos, entre ellos dos autobuses interprovinciales.",
+      "El ministro Marco Vinelli informó de 23 fallecidos; un balance policial anterior hablaba de tres.",
+      "La carretera Interoceánica quedó bloqueada y continúan las labores de búsqueda.",
+    ],
+    body: `[HECHO] Un huaico, como se llama en Perú a los aludes de lodo y piedras, arrastró el lunes 21 de diciembre por la noche varios vehículos en la carretera Interoceánica Sur, en el distrito de San Gabán, región de Puno, según RPP, La República y la agencia Andina. Entre ellos había dos autobuses interprovinciales.
+
+[HECHO] El ministro peruano Marco Vinelli informó de 23 fallecidos, según RPP y Crónica Viva. Diario Correo y Trome publican la misma cifra de muertes.
+
+## Las cifras no coinciden
+
+[EN DESARROLLO] El número de heridos varía: 38 según RPP y Crónica Viva, 42 según Diario Correo y Trome, y cerca de 120 según Caretas. Argus Global 360 no da un total único.
+
+[EN DESARROLLO] También hubo diferencias sobre los muertos. Un primer balance policial, citado por La República, hablaba de tres. El Nuevo Diario, de República Dominicana, llegó a plantear que los 23 correspondían a otro deslizamiento, en Huancavelica; los medios peruanos consultados, que citan al ministro, los ubican en San Gabán.
+
+## El rescate
+
+[HECHO] La búsqueda de víctimas continuaba el martes, según Altavoz y ATV. La vía quedó bloqueada, según la agencia Andina y Altavoz.
+
+## Qué sigue
+
+[ANÁLISIS] El balance puede cambiar por una razón práctica: en autobuses de ruta no siempre hay una lista completa de quienes viajaban, sobre todo si suben pasajeros en el camino. La prioridad es cotejar listas con familiares y hospitales. Después vendrá la discusión de siempre en los Andes: qué tramos deben cerrarse de noche cuando hay lluvias intensas y quién toma esa decisión.`,
+    context: "La Interoceánica Sur une la selva de Madre de Dios con el altiplano y cruza laderas inestables, propensas a aludes en temporada de lluvias.",
+    whyItMatters: "Es una de las rutas principales entre el sureste peruano y Brasil, y el accidente expone el riesgo de viajar en ella con lluvias.",
+    consequences: "Se esperan nuevos balances, interrupciones en el transporte y revisión de los protocolos de cierre.",
+    mexicoImpact: "No hay reportes de víctimas mexicanas en las notas consultadas. Sirve de alerta para carreteras de montaña mexicanas con riesgos parecidos.",
+    mapEvent: { lat: -13.44, lng: -70.4, kind: "evento", label: "San Gabán, Puno, Perú (ubicación aproximada)" },
+    sources: [
+      src("RPP — Huaico arrastró varios vehículos en Puno: ministro Vinelli reporta 23 fallecidos", "https://rpp.pe/peru/puno/puno-huaico-arrastro-varios-vehiculos-entre-ellos-dos-buses-interprovinciales-en-la-interoceanica-noticia-1723891"),
+      src("La República — Huaico en Puno arrastra dos buses interprovinciales y deja tres fallecidos, 40 heridos", "https://larepublica.pe/sociedad/2026/12/22/huaico-en-puno-arrastra-dos-buses-interprovinciales-y-deja-pasajeros-fallecidos-y-desaparecidos-en-san-gaban-1943920"),
+      src("Andina — Puno: huaico de grandes proporciones arrastra vehículos", "https://andina.pe/agencia/noticia-puno-huaico-grandes-proporciones-arrastra-vehiculos-y-deja-fallecidos-y-desaparecidos-1104644.aspx"),
+      src("Crónica Viva — Al menos 23 muertos y 38 heridos tras caer huaico en San Gabán", "https://www.cronicaviva.com.pe/puno-huaico-en-san-gaban-deja-23-fallecidos-y-38-heridos/"),
+      src("Diario Correo — Aumenta a 23 la cifra de fallecidos y a 42 los heridos", "https://diariocorreo.pe/edicion/puno/puno-aumenta-a-23-la-cifra-de-fallecidos-y-a-42-los-heridos-por-huaico-en-san-gaban-noticia/"),
+      src("Trome — Gobierno confirma que huaico en San Gabán deja 23 muertos y 42 heridos", "https://trome.com/actualidad/nacional/tragedia-en-puno-gobierno-confirma-que-huaico-en-san-gaban-deja-23-muertos-y-42-heridos-tras-arrastrar-buses-y-vehiculos-video-noticia/"),
+      src("Caretas — Huaico arrastró vehículos y deja al menos 23 fallecidos", "https://caretas.pe/nacional/huaico-en-puno-deja-23-fallecidos-y-cerca-de-120-heridos-en-la-carretera-interoceanica"),
+      src("El Nuevo Diario — Deslizamiento de tierra en el sur de Perú", "https://elnuevodiario.com.do/deslizamiento-de-tierra-deja-23-muertos-y-mas-de-100-heridos-en-el-sur-de-peru/"),
+      src("Altavoz — Confirman 23 muertos; sigue la búsqueda en la vía", "https://altavoz.pe/locales/puno-confirman-23-muertos-y-mas-de-30-heridos-por-huaico-sigue-la-busqueda-en-la-via/"),
+      src("ATV — Puno: continúan las labores de rescate tras deslizamiento", "https://www.atv.pe/noticia/deslizamiento-san-gaban-puno-fallecidos/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "América Latina",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", slug: "serbia-explosiones-prva-iskra-baric-sube-20-muertos-rusia-niega", kind: "noticia",
+    title: "Suben a 20 los muertos por las explosiones en la fábrica Prva Iskra, en Serbia",
+    subtitle: "El ministro del Interior en funciones actualizó el saldo del desastre del 12 de diciembre. La causa sigue sin determinarse y Rusia niega estar implicada.",
+    category: "europa", regions: ["europa"], countries: ["SRB", "RUS"], tags: ["Serbia", "Prva Iskra", "Barič", "explosión", "Eurojust", "Rusia"],
+    summary: [
+      "El saldo oficial pasó de 16 a 20 muertos.",
+      "Más de 1,700 personas resultaron heridas en las explosiones de Barič, cerca de Belgrado.",
+      "Funcionarios de inteligencia citados por The New York Times apuntan a Rusia, que lo rechaza.",
+    ],
+    body: `[HECHO] El número de muertos por las explosiones en la fábrica de explosivos Prva Iskra, en Barič, cerca de Belgrado, subió de 16 a 20, informó el martes 22 de diciembre el ministro del Interior en funciones, Ivica Dačić, según TRT World, Arab News y The New Voice of Ukraine.
+
+[HECHO] Las detonaciones ocurrieron el 12 de diciembre. Los heridos superan los 1,700, según ABC News; Arab News eleva el número a más de 1,800.
+
+## La causa, sin resolver
+
+[EN DESARROLLO] Las autoridades serbias no han determinado qué provocó las explosiones. El sabotaje no está descartado, según ABC News y Gulf News.
+
+[EN DESARROLLO] The New York Times publicó que la inteligencia estadounidense considera responsable al espionaje militar ruso, según Arab News. The Moscow Times también recoge esa acusación. Se basa en funcionarios anónimos y Argus Global 360 no encontró pruebas públicas que la respalden.
+
+[DECLARACIÓN: Kremlin] El gobierno ruso rechaza cualquier participación, según The Moscow Times, TRT World y la cadena australiana ABC.
+
+## La investigación
+
+[HECHO] Especialistas de Eurojust, la agencia de cooperación judicial de la Unión Europea, apoyan la investigación, según Arab News y N1. Su presencia no implica una conclusión sobre el origen.
+
+## Qué sigue
+
+[ANÁLISIS] Entre un accidente industrial y un sabotaje de otro país hay consecuencias opuestas: lo primero llevaría a revisar permisos y responsabilidades de la empresa y el Estado; lo segundo abriría una crisis diplomática con un socio histórico de Serbia. Mientras no haya un peritaje público, atribuir culpas es prematuro. El caso se suma a una semana agitada en Belgrado, con la detención del alcalde y de un ex primer ministro por asuntos distintos.`,
+    context: "Prva Iskra es una planta de explosivos situada en una zona habitada al suroeste de la capital serbia.",
+    whyItMatters: "Es uno de los peores desastres industriales recientes en Europa y tiene posibles implicaciones de seguridad.",
+    consequences: "El peritaje definirá si el caso queda en el terreno penal e industrial o pasa al diplomático.",
+    mexicoImpact: "Sin efecto directo. Recuerda la importancia de vigilar la distancia entre plantas de explosivos o pirotecnia y zonas habitadas.",
+    mapEvent: { lat: 44.65, lng: 20.26, kind: "evento", label: "Barič, Serbia (ubicación aproximada)" },
+    sources: [
+      src("TRT World — Serbia factory blast death toll rises to 20 as Russia rejects involvement", "https://www.trtworld.com/article/143444d2fcc5"),
+      src("Arab News — Serbia factory blast death toll rises to 20: minister", "https://www.arabnews.com/world/serbia-factory-blast-death-toll-rises-to-20-minister-3017417"),
+      src("The New Voice of Ukraine — Prva Iskra plant blast near Belgrade: Death toll rises to 20", "https://english.nv.ua/nation/prva-iskra-plant-blast-near-belgrade-death-toll-rises-to-20-50670247.html"),
+      src("Gulf News — Serbia Explosives Factory Blasts: Death Toll Rises to 20 Amid Sabotage Concerns", "https://gulfnews.com/world/europe/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20-1.500792579"),
+      src("ABC News — 14 dead, over 1,700 injured in blast at Serbian explosives factory", "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"),
+      src("The Moscow Times — Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20", "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"),
+      src("ABC (Australia) — Serbia explosion death toll climbs to 20, as Russia continues to deny involvement", "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"),
+      src("N1 — Eurojust to assist investigation into deadly factory explosions in Serbia", "https://n1info.rs/eurojust-to-assist-investigation-into-deadly-factory-explosions-in-serbia/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Europa",
+  },
+  {
+    at: "2026-12-22T19:55:00Z", eventDate: "2026-12-21T20:00:00Z", slug: "buffalo-payton-gendron-culpable-27-cargos-federales-odio-pena-muerte", kind: "noticia",
+    title: "Declaran culpable de crímenes de odio al autor de la matanza de Buffalo; la fiscalía pide la pena de muerte",
+    subtitle: "Un jurado federal condenó a Payton Gendron por los 27 cargos. El mismo jurado decidirá a partir de enero si es ejecutado o no.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Buffalo", "crímenes de odio", "Payton Gendron", "pena de muerte", "racismo"],
+    summary: [
+      "Payton Gendron fue hallado culpable el lunes de los 27 cargos federales en su contra.",
+      "En 2022 asesinó a diez personas negras en un supermercado de Buffalo, Nueva York.",
+      "Ya cumple cadena perpetua por la condena estatal; ahora enfrenta una posible pena de muerte.",
+    ],
+    body: `[HECHO] Un jurado federal declaró culpable el lunes 21 de diciembre a Payton Gendron de los 27 cargos en su contra, entre ellos crímenes de odio, por la matanza de 2022 en un supermercado de Buffalo, Nueva York, según CBS News, UPI y ABC News.
+
+[HECHO] Gendron, supremacista blanco, mató a diez personas negras en ese ataque, según UPI y Democracy Now.
+
+## Lo que decidirá el jurado
+
+[HECHO] La fiscalía federal pide la pena de muerte, según The Washington Post y Fox News. La decisión se tomará en una segunda etapa del juicio, según CBS News y UPI, prevista para comienzos de 2027.
+
+## La condena que ya tenía
+
+[HECHO] El atacante ya cumple cadena perpetua sin libertad condicional por los cargos estatales, de los que se declaró culpable en 2022, según ABC News y CBS News.
+
+## Qué sigue
+
+[ANÁLISIS] El veredicto de culpabilidad era previsible, pues el atacante ya había admitido los hechos ante la justicia estatal. Lo que está en juego es el castigo. Para imponer la muerte, un jurado federal debe ser unánime; si no lo es, la pena es de prisión. Entre las familias de víctimas de crímenes como este suele haber opiniones distintas sobre la ejecución, y la etapa de enero volverá a exponerlas al relato del ataque. Aunque hubiera sentencia de muerte, las apelaciones suelen durar años.`,
+    context: "El ataque ocurrió el 14 de mayo de 2022 en un supermercado Tops, en un barrio de mayoría negra. Nueva York no aplica la pena de muerte, pero el sistema federal sí la contempla.",
+    whyItMatters: "Es una prueba del uso de la pena de muerte federal en casos de terrorismo racista.",
+    consequences: "La etapa de sentencia empezará en enero; cualquiera que sea el resultado, se esperan apelaciones.",
+    mexicoImpact: "El caso recuerda la matanza de El Paso de 2019, en la que murieron ciudadanos mexicanos y que también tuvo motivación racista.",
+    mapEvent: { lat: 42.8864, lng: -78.8784, kind: "evento", label: "Buffalo, Nueva York" },
+    sources: [
+      src("CBS News — Buffalo supermarket shooter convicted of federal hate crimes and could get death sentence", "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"),
+      src("The Washington Post — Buffalo shooter convicted of federal hate crimes; prosecutors seek death penalty", "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"),
+      src("UPI — Shooter who killed 10 Black people at Buffalo grocery store convicted of hate crimes", "https://www.upi.com/Top_News/US/2026/12/21/buffalo-supermarket-shooter-found-guilty-federal-charges/7541797886692"),
+      src("ABC News — Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court", "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749"),
+      src("Fox News — Buffalo supermarket mass killer found guilty on all 27 federal counts", "https://www.foxnews.com/us/buffalo-supermarket-mass-killer-found-guilty-all-27-federal-counts-now-faces-death-penalty"),
+      src("Democracy Now — Headlines for December 22, 2026", "https://www.democracynow.org/2026/12/22/headlines"),
+    ],
+    authorName: DESK, authorRole: "Estados Unidos",
   },
 ];
 
