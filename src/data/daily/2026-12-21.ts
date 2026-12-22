@@ -556,6 +556,306 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Internacional",
   },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T21:30:00Z", slug: "congreso-eu-aprueba-331-0-controles-exportacion-chips-china-nvidia", kind: "noticia",
+    title: "El Congreso de EE. UU. aprueba endurecer la venta de chips de IA a China y envía la ley a Trump",
+    subtitle: "La Cámara de Representantes votó 331 a 0 un día después del aval unánime del Senado; la Casa Blanca no ha dicho si el presidente la firmará.",
+    category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["chips", "inteligencia artificial", "Nvidia", "controles de exportación", "China", "Congreso de EE. UU."],
+    summary: [
+      "La Cámara aprobó por 331 votos a 0 la Ley de Modernización de los Controles de Exportación.",
+      "El paquete prohíbe vender a China los chips Blackwell de Nvidia y pide mecanismos para verificar la ubicación de los equipos exportados.",
+      "Falta la firma de Donald Trump, que no ha fijado postura pública.",
+    ],
+    body: `[HECHO] La Cámara de Representantes de Estados Unidos aprobó el lunes 21 de diciembre, por 331 votos a 0, un paquete que endurece los controles a la exportación de chips de inteligencia artificial, según CNBC, ABC News y AP. El Senado lo había avalado sin oposición durante el fin de semana, por lo que el texto pasa al escritorio del presidente Donald Trump.
+
+[HECHO] La Ley de Modernización de los Controles de Exportación reúne tres iniciativas: AI OVERWATCH, Chip Security y MATCH, de acuerdo con Startup Fortune y Americans for Responsible Innovation, una organización que apoya la medida.
+
+## Qué cambia
+
+[HECHO] El gobierno tendría que avisar al Congreso cuando autorice la venta de ciertos chips a China, y quedaría prohibida la venta de los más avanzados, como los Blackwell de Nvidia, según AP y Yahoo Finance.
+
+[HECHO] Los chips exportados deberán incorporar tecnología de verificación de ubicación u otros medios para detectar desvíos, informaron AP y Startup Fortune.
+
+[HECHO] La votación llega después de las audiencias sobre el desvío de chips de Nvidia a China. Argus Global 360 informó el jueves de la comparecencia del secretario de Comercio, Howard Lutnick, sobre el caso Megaspeed.
+
+[EN DESARROLLO] La Casa Blanca no ha dicho si Trump firmará la ley. Mientras no lo haga, las nuevas reglas no están en vigor.
+
+## Qué sigue
+
+[ANÁLISIS] Una votación sin un solo voto en contra reduce el margen político para un veto, aunque no lo impide. El Congreso busca recuperar control sobre decisiones que hoy toma el Departamento de Comercio. Si la ley se promulga, habrá que ver dos cosas: cómo se verificará en la práctica la ubicación de los chips y si China responde con restricciones propias, justo cuando ambos países mantienen una tregua comercial.`,
+    context: "Washington restringe desde 2022 la venta a China de los chips más avanzados, pero el desvío por terceros países ha puesto en duda la eficacia de esas reglas.",
+    whyItMatters: "Los chips de inteligencia artificial son el centro de la competencia tecnológica entre las dos mayores economías del mundo.",
+    consequences: "Si se promulga, fabricantes y distribuidores enfrentarán más controles, y la relación comercial con Beijing podría tensarse.",
+    mexicoImpact: "México ensambla y exporta servidores a Estados Unidos; reglas más estrictas de rastreo podrían añadir requisitos a las plantas que manejan equipos con estos chips.",
+    mapEvent: { lat: 38.8899, lng: -77.0091, kind: "evento", label: "Capitolio, Washington D. C." },
+    sources: [
+      src("CNBC — House passes AI export control bills, sending them to Trump", "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"),
+      src("ABC News — House unanimously passes chip export control package", "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"),
+      src("AP vía US News — House Passes Bill to Tighten AI Export Controls in Aftermath of Nvidia Hearings", "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"),
+      src("Yahoo Finance — House unanimously passes export control legislation, bill heads to Trump's desk", "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"),
+      src("Startup Fortune — Senate passes AI OVERWATCH, Chip Security and MATCH Acts before Monday House vote", "https://startupfortune.com/senate-passes-ai-overwatch-chip-security-and-match-acts-before-monday-house-vote/"),
+      src("Americans for Responsible Innovation — House Passes Sweeping AI Chip Export Controls", "https://ari.us/senate-passes-landmark-ai-chip-security-measures/"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T21:00:00Z", slug: "wall-street-cuarta-alza-sp500-7349-alphabet-meta-21-diciembre", kind: "noticia",
+    title: "Wall Street suma su cuarta alza seguida: el S&P 500 cierra en 7,349 puntos",
+    subtitle: "Es la racha más larga del índice desde octubre; Alphabet y Meta encabezaron el avance en una semana recortada por la Navidad.",
+    category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "S&P 500", "Nasdaq", "Dow Jones", "Alphabet", "Meta"],
+    summary: [
+      "El S&P 500 subió 0.66% a 7,349.16 puntos; el Dow Jones, 0.45% a 49,799.83, y el Nasdaq, 0.52% a 25,017.28.",
+      "Es la racha ganadora más larga del S&P 500 desde principios de octubre.",
+      "Alphabet y Meta estuvieron entre las acciones que impulsaron la sesión.",
+    ],
+    body: `[HECHO] Los tres principales índices de Wall Street cerraron al alza el lunes 21 de diciembre. El S&P 500 ganó 47.83 puntos, o 0.66%, a 7,349.16; el Dow Jones Industrial sumó 225.20 puntos, o 0.45%, a 49,799.83, y el Nasdaq Compuesto avanzó 129.10 puntos, o 0.52%, a 25,017.28, según Reuters (vía MarketScreener). TV News Check y CEO Economy publicaron cifras coincidentes.
+
+[HECHO] Para el S&P 500 fue la cuarta sesión consecutiva de ganancias, su racha más larga desde principios de octubre, de acuerdo con AP y Bloomberg (vía Swissinfo).
+
+## Qué movió la sesión
+
+[HECHO] Las grandes tecnológicas volvieron a impulsar el mercado, con Alphabet y Meta entre las ganadoras, según Reuters y AP.
+
+[HECHO] El avance ocurrió pese al alza del petróleo: el Brent cerró en 90.61 dólares por barril, según The Circuitry e Investing.com. Argus Global 360 publica el detalle en una nota aparte.
+
+## De dónde viene
+
+[HECHO] El viernes 18 el S&P 500 había terminado en 7,301.33 puntos, con una ganancia semanal de 3.3%, como informó Argus Global 360 con datos de AP y otros medios.
+
+## Qué sigue
+
+[ANÁLISIS] La semana es corta por la Navidad y suele tener poco volumen, lo que puede exagerar los movimientos en ambos sentidos. La racha descansa de nuevo en pocas empresas de gran tamaño ligadas a la inteligencia artificial, el mismo grupo que provocó la caída de principios de la semana pasada. Los próximos datos de inflación serán la prueba: si muestran presión, crecerá la expectativa de otra alza de la Reserva Federal en enero.
+
+${INVEST}`,
+    context: "El mercado estadounidense rebotó desde el miércoles 16 de diciembre, tras dos jornadas de caídas por dudas sobre las ganancias de la inteligencia artificial.",
+    whyItMatters: "Wall Street marca el ánimo de los mercados globales, incluido el apetito por activos mexicanos.",
+    consequences: "Un cierre de año favorable apoyaría a las monedas emergentes; un dato de inflación alto podría cortar la racha.",
+    mexicoImpact: "El mejor ánimo coincidió con una recuperación del peso; afores y fondos con acciones estadounidenses también se benefician.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no de la sesión del 21 de diciembre."),
+    sources: [
+      src("Reuters vía MarketScreener — Wall St closes higher for fourth straight day as Alphabet, Meta climb", "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"),
+      src("AP vía CP24 — U.S. stocks roll to another gain and Wall Street's longest winning streak since October", "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"),
+      src("Bloomberg vía Swissinfo — S&P 500 Set for Longest Winning Run Since October", "https://www.swissinfo.ch/eng/s&p-500-set-for-longest-winning-run-since-october:-markets-wrap/92575480"),
+      src("TV News Check — Dow Adds 225, Nasdaq Climbs 129, S&P 500 Gains 48", "https://tvnewscheck.com/business/article/dow-adds-225-nasdaq-climbs-129-sp-500-gains-48"),
+      src("CEO Economy — S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak", "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"),
+      src("The Circuitry — Brent settles at $90.61 and WTI at $81.94", "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"),
+      src("Investing.com — Oil holds gains as Middle East shipping attacks fuel supply concerns", "https://au.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-4848274"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T20:00:00Z", slug: "peso-cierra-19-93-por-dolar-recupera-lunes-21-diciembre", kind: "noticia",
+    title: "El peso se recupera y cierra en 19.93 por dólar, de vuelta por debajo de las 20 unidades",
+    subtitle: "La moneda mexicana ganó cerca de 1% el lunes y borró la caída del viernes; Expansión la describe como su mejor jornada desde el 4 de noviembre.",
+    category: "trading", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["peso mexicano", "tipo de cambio", "dólar", "Banxico", "mercados"],
+    summary: [
+      "El peso cerró el lunes 21 de diciembre en alrededor de 19.93 por dólar.",
+      "La ganancia fue de entre 0.86% y cerca de 1%, según la fuente.",
+      "El viernes el dólar había terminado por encima de los 20 pesos.",
+    ],
+    body: `[HECHO] El peso mexicano cerró el lunes 21 de diciembre en 19.93 unidades por dólar, según Milenio y Expansión. Heraldo Binario, con datos del Banco de México, precisó el nivel en 19.9350, e Infobae reportó 19.94.
+
+[HECHO] La recuperación fue de alrededor de 1%, aunque el cálculo cambia según el dato previo que toma cada medio: Milenio habla de 0.86% y Expansión de una cifra cercana a 1%, la mejor jornada desde el 4 de noviembre.
+
+[HECHO] Con ello, la moneda deshizo casi por completo la caída del viernes 18, cuando el tipo de cambio interbancario terminó en 20.1365 pesos, según Milenio y Heraldo Binario.
+
+## Qué lo impulsó
+
+[HECHO] Los medios especializados atribuyen el avance a un dólar más débil, según Expansión y Milenio. El CEO añade un ambiente global de menor aversión al riesgo, que coincidió con la cuarta alza seguida de Wall Street.
+
+## Qué sigue
+
+[ANÁLISIS] El rebote alivia, pero no cambia la tendencia del trimestre, que ha sido de debilidad para el peso. El Banco de México dejó sin cambios su tasa el 17 de diciembre, mientras el mercado espera que la Reserva Federal siga subiendo la suya; un diferencial más estrecho le quita atractivo a la moneda mexicana. Con el poco volumen de las fiestas, el nivel de 20 pesos puede cruzarse varias veces en cualquier sentido sin que eso indique un cambio de fondo.
+
+${INVEST}`,
+    context: "El tipo de cambio ha oscilado en torno a los 20 pesos desde la decisión de Banxico del 17 de diciembre.",
+    whyItMatters: "El tipo de cambio influye en el precio de los importados, en la deuda en dólares y en el valor de las remesas.",
+    consequences: "Si el peso se sostiene por debajo de 20, disminuye la presión sobre los precios de importación al inicio de 2027.",
+    mexicoImpact: "Un dólar más barato favorece a importadores y viajeros; quienes reciben remesas obtienen menos pesos por cada envío.",
+    mapEvent: { lat: 19.4326, lng: -99.1332, kind: "economia", label: "Mercado cambiario en México" },
+    sources: [
+      src("Expansión — Dólar cierra en 19.93 pesos; moneda mexicana tiene su mejor jornada desde el 4 de noviembre", "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre"),
+      src("Milenio — Cierre del dólar, cotización del peso mexicano hoy 21 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-21-diciembre-2026"),
+      src("Heraldo Binario — Precio dólar: Peso cierra ganando terreno este lunes 21 de diciembre", "https://www.heraldobinario.com.mx/tendencias/2026/12/21/precio-dolar-peso-cierra-ganando-terreno-este-lunes-21-de-diciembre-44596.html"),
+      src("Infobae — Precio del dólar hoy en México: cotización de cierre del 21 de diciembre", "https://www.infobae.com/mexico/2026/12/21/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-21-de-diciembre/"),
+      src("El CEO — Precio del dólar hoy 21 de diciembre: el peso vuelve a cotizar por debajo de las 20 unidades", "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-21-de-diciembre-de-2026/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T19:30:00Z", slug: "petroleo-brent-cierra-90-61-ataques-petroleros-exceso-oferta-2027", kind: "breve",
+    title: "El petróleo sube: el Brent cierra en 90.61 dólares por los ataques en Medio Oriente",
+    subtitle: "El WTI terminó en 81.94 dólares en el último día del contrato de enero; la expectativa de exceso de oferta en 2027 limitó el avance.",
+    category: "energia", regions: ["medio-oriente", "mexico"], countries: ["SAU", "IRQ", "USA", "MEX"], tags: ["petróleo", "Brent", "WTI", "buques tanque", "hutíes"],
+    summary: [
+      "El Brent ganó 59 centavos, cerca de 0.7%, y cerró en 90.61 dólares por barril.",
+      "El WTI para enero, que venció el lunes, terminó en 81.94 dólares.",
+      "Los ataques a petroleros y a instalaciones saudíes pesaron más que el temor a un exceso de oferta.",
+    ],
+    body: `[HECHO] El Brent, referencia internacional del crudo, cerró el lunes 21 de diciembre en 90.61 dólares por barril, con un alza de 59 centavos, cerca de 0.7%, según The Circuitry y Global Oil Shock. El CEO publicó un nivel casi idéntico, de 90.63 dólares.
+
+[HECHO] El WTI estadounidense para entrega en enero terminó en 81.94 dólares en su último día de operación, según The Circuitry y Global Oil Shock.
+
+## Las dos fuerzas del mercado
+
+[HECHO] Los operadores reaccionaron a los ataques contra buques tanque en Medio Oriente y a los de los hutíes contra instalaciones de Arabia Saudita, según PrimeXBT y Garowe Online. Argus Global 360 informó durante el día del dron contra una planta de gas en Yeda y de los petroleros alcanzados frente a Basora.
+
+[HECHO] Del otro lado pesa la previsión de un exceso de oferta en 2027, señalada por PrimeXBT y The Circuitry, que moderó las ganancias.
+
+## Qué sigue
+
+[ANÁLISIS] El precio refleja una prima por riesgo más que una escasez efectiva: los ataques encarecen seguros y rutas, pero el crudo sigue fluyendo. Por eso el mercado sube poco a poco y no de golpe. El riesgo mayor es que se dañe un puerto o una terminal de exportación; en sentido contrario, una pausa en los ataques durante las fiestas devolvería la atención al exceso de oferta.
+
+${INVEST}`,
+    context: "El Brent ganó alrededor de 6% la semana pasada y cerró el viernes 18 en la zona de 90 dólares.",
+    whyItMatters: "El precio del crudo influye en la gasolina, el transporte y la inflación en todo el mundo.",
+    consequences: "Con el Brent sostenido sobre 90 dólares, los bancos centrales tendrían menos margen para dejar de subir tasas.",
+    mexicoImpact: "Sube el ingreso por exportaciones de Pemex, pero también el costo de las gasolinas que México importa.",
+    mapEvent: { lat: 26.5667, lng: 56.25, kind: "economia", label: "Estrecho de Ormuz" },
+    sources: [
+      src("The Circuitry — Brent settles at $90.61 and WTI at $81.94 on Middle East attacks", "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"),
+      src("Global Oil Shock — Brent Crude Price: $90.61 Close", "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"),
+      src("PrimeXBT — Oil settles higher as Middle East attacks outweigh oversupply concerns", "https://primexbt.com/news/oil-settles-higher-as-middle-east-attacks-outweigh-oversupply-concerns/"),
+      src("Garowe Online — Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen", "https://www.garoweonline.com/en/business/markets/brent-crude-climbs-above-90-as-red-sea-and-gulf-tanker-attacks-widen"),
+      src("El CEO — BMV y Wall Street hoy: así cierran las bolsas este 21 de diciembre", "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-21-de-diciembre-de-2026-cierre/"),
+    ],
+    authorName: DESK, authorRole: "Energía",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T09:30:00Z", slug: "acapulco-disturbios-incendio-penal-las-cruces-operativo-heridos", kind: "noticia",
+    title: "Un operativo en el penal de Las Cruces, en Acapulco, desata disturbios e incendios y deja heridos",
+    subtitle: "Fuerzas estatales y federales entraron de madrugada a revisar la cárcel; los balances de lesionados no coinciden y familiares bloquearon la vialidad para pedir información.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Acapulco", "Guerrero", "Cereso Las Cruces", "motín", "cárceles"],
+    summary: [
+      "Un operativo de revisión en el penal de Las Cruces derivó en disturbios e incendios la madrugada del lunes.",
+      "Hay heridos, pero los medios publican cifras distintas.",
+      "Las autoridades dicen haber recuperado el control del centro.",
+    ],
+    body: `[HECHO] Un operativo de revisión en el Centro de Reinserción Social de Las Cruces, en Acapulco, Guerrero, terminó en disturbios e incendios la madrugada del lunes 21 de diciembre, según El Comercio, Publimetro y Tribuna.
+
+[HECHO] La movilización dentro del penal comenzó alrededor de las tres de la mañana, con participación de fuerzas estatales y federales, según los reportes de prensa local y nacional. Las autoridades informaron después que habían retomado el control, de acuerdo con Tribuna de México y Esfera Noticias.
+
+[HECHO] Familiares de los internos se concentraron en la zona y cerraron la circulación para exigir información, según Publimetro y Radio Fórmula, que reportó enfrentamientos con las autoridades.
+
+## Lo que no está claro
+
+[EN DESARROLLO] No hay una cifra única de heridos. Publimetro publicó un saldo preliminar de 18, entre internos y policías; Esfera Noticias habla de 20 policías lesionados y de 155 internos trasladados a penales federales. Argus Global 360 no da por confirmados estos dos últimos datos: son idénticos a los que se difundieron tras el motín ocurrido en la misma cárcel en febrero de 2022, por lo que podría tratarse de una confusión.
+
+[EN DESARROLLO] También difieren las versiones sobre el origen: unos medios lo atribuyen a la revisión y otros al traslado de reos.
+
+## Contexto
+
+[HECHO] El penal tiene antecedentes graves. En julio de 2017 una riña dejó 28 muertos, según El Heraldo y Vanguardia, y en febrero de 2022 un traslado de internos provocó otro motín, según Zeta y El Universal.
+
+## Qué sigue
+
+[ANÁLISIS] La repetición de episodios violentos indica que los operativos recuperan el control por un tiempo, pero no resuelven el problema de fondo: quién manda dentro de la cárcel. La prioridad inmediata es un balance oficial con cifras verificables e información directa a las familias.`,
+    context: "Las Cruces es el principal penal de Acapulco y ha registrado motines y riñas en varias ocasiones durante la última década.",
+    whyItMatters: "El control de las cárceles es una pieza clave de la seguridad en Guerrero, donde operan varios grupos criminales.",
+    consequences: "Podría haber más traslados y revisiones, además de una investigación sobre la actuación en el operativo.",
+    mexicoImpact: "Afecta a Acapulco en plena temporada turística de fin de año y reabre el debate sobre el estado de las prisiones del país.",
+    mapEvent: { lat: 16.8531, lng: -99.8237, kind: "evento", label: "Acapulco, Guerrero" },
+    sources: [
+      src("El Comercio — Motín en cárcel de Acapulco, México, deja varios heridos tras operativo", "https://www.elcomercio.com/actualidad/mundo/motin-incendio-carcel-acapulco-tras-operativo-seguridad/"),
+      src("Publimetro — Motín en penal de Acapulco: 18 heridos, bloqueos y decomiso de armas blancas", "https://www.publimetro.com.mx/noticias/2026/12/22/motin-en-penal-de-acapulco-deja-18-heridos-decomisan-armas-blancas-y-celulares/"),
+      src("Tribuna — Motín e incendio en penal de Acapulco deja varios heridos", "https://tribuna.com.mx/seguridad/2026/12/21/motin-e-incendio-en-penal-de-acapulco-deja-internos-y-elementos-de-seguridad-heridos_738520/"),
+      src("Tribuna de México — Controlan motín en Cereso de Acapulco; hay reos y custodios heridos", "https://tribunademexico.com/controlan-motin-cereso-acapulco/"),
+      src("Radio Fórmula — ¿Qué pasó en el Cereso de Acapulco? Familiares enfrentan a autoridades", "https://www.radioformula.com.mx/seguridad/que-paso-en-el-cereso-de-acapulco-reportan-intento-de-motin-y-lesionados-familiares-enfrentan-a-autoridades-20261221-0024.html"),
+      src("Esfera Noticias — Disturbios e incendios en el Cereso de Las Cruces en Acapulco", "https://esferanoticias.mx/2026/12/21/disturbios-e-incendios-en-el-cereso-de-las-cruces-en-acapulco-dejan-20-policias-heridos-y-155-reos-trasladados/"),
+      src("Zeta — Traslado de 155 internos a penales federales provoca motín en Cereso de Acapulco (2022)", "https://zetatijuana.com/2022/02/traslado-de-155-internos-a-penales-federales-provoca-motin-en-cereso-de-acapulco/"),
+      src("El Universal — Con motín, reos evitan traslado de 155 internos (2022)", "https://www.eluniversal.com.mx/estados/con-motin-reos-evitan-traslado-de-155-internos/"),
+      src("El Heraldo — Motín en cárcel de Acapulco deja 28 muertos (2017)", "https://www.elheraldo.co/mundo/2017/07/06/motin-en-carcel-de-acapulco-deja-28-muertos-379413/"),
+      src("Vanguardia — Aumenta a 28 el número de muertos en el penal de Acapulco (2017)", "https://vanguardia.com.mx/articulo/aumenta-28-numero-de-muertos-en-el-penal-de-acapulco"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T18:00:00Z", slug: "salamanca-atacan-balazos-gerardo-arredondo-aspirante-pan-alcaldia", kind: "noticia",
+    title: "Balean en Salamanca a Gerardo Arredondo, aspirante del PAN a la alcaldía; hay un detenido",
+    subtitle: "El empresario fue atacado frente a su negocio de materiales de construcción; ya había sido secuestrado en febrero. Las autoridades lo reportan estable.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Salamanca", "Guanajuato", "PAN", "violencia política", "elecciones 2027"],
+    summary: [
+      "Gerardo Arredondo, aspirante del PAN a la alcaldía de Salamanca, fue herido a balazos el lunes.",
+      "Una persona fue detenida y quedó a disposición del Ministerio Público.",
+      "En febrero de este año había sido secuestrado y rescatado horas después.",
+    ],
+    body: `[HECHO] Gerardo Arredondo Hernández, empresario y aspirante del Partido Acción Nacional a la presidencia municipal de Salamanca, Guanajuato, fue herido a balazos el lunes 21 de diciembre afuera de uno de sus negocios, dedicado a la venta de materiales para la construcción, según El Universal, El Financiero e Informador.
+
+[HECHO] Una persona fue detenida tras el ataque y quedó a disposición del Ministerio Público, según La Silla Rota y La Razón. La Fiscalía General del Estado investiga el caso. La persona detenida conserva la presunción de inocencia.
+
+[HECHO] Las autoridades informaron que Arredondo recibe atención hospitalaria y se encuentra estable, según El Universal y La Silla Rota. Los primeros reportes lo describían como grave.
+
+## El antecedente
+
+[HECHO] No es el primer ataque en su contra: el 6 de febrero de 2026 hombres armados lo privaron de la libertad, y fue rescatado horas después en un operativo de la Fiscalía, según El Financiero y Tribuna.
+
+## Lo que falta por saber
+
+[EN DESARROLLO] No se ha informado de un móvil. Tampoco hay confirmación de que el ataque esté relacionado con su aspiración política o con el secuestro de febrero. Argus Global 360 actualizará la nota cuando la Fiscalía dé más información.
+
+## Qué sigue
+
+[ANÁLISIS] El caso llega cuando los partidos definen candidaturas para las elecciones de 2027. Aun sin un móvil establecido, un ataque a un aspirante manda un mensaje de miedo a quienes piensan competir por un cargo local, el nivel de gobierno más expuesto a la presión del crimen. Será clave saber si tendrá protección y si se ofrece a otros aspirantes en riesgo.`,
+    context: "Salamanca, sede de una refinería de Pemex, es uno de los municipios de Guanajuato más golpeados por la violencia en los últimos años.",
+    whyItMatters: "La violencia contra aspirantes puede condicionar quién compite y quién gobierna en los municipios.",
+    consequences: "Crecerá la presión para activar protocolos de protección a aspirantes antes de las campañas de 2027.",
+    mexicoImpact: "Es una alerta temprana sobre la seguridad del proceso electoral de 2027, que renovará la Cámara de Diputados y numerosos cargos locales.",
+    mapEvent: { lat: 20.5739, lng: -101.1957, kind: "evento", label: "Salamanca, Guanajuato" },
+    sources: [
+      src("El Universal — Atacan a balazos a Gerardo Arredondo, aspirante del PAN a la alcaldía de Salamanca", "https://www.eluniversal.com.mx/estados/atacan-a-balazos-a-gerardo-arredondo-aspirante-del-pan-a-la-alcaldia-de-salamanca-reportan-que-esta-estable/"),
+      src("El Financiero — Balean a Gerardo Arredondo; ya había sido secuestrado este año", "https://www.elfinanciero.com.mx/estados/2026/12/21/balean-a-gerardo-arredondo-aspirante-del-pan-a-alcaldia-de-salamanca-guanajuato/"),
+      src("La Silla Rota — Fiscalía investiga el ataque armado contra Gerardo Arredondo; hay un detenido", "https://lasillarota.com/guanajuato/estado/2026/12/21/fiscalia-investiga-el-ataque-armado-contra-gerardo-arredondo-hay-un-detenido-542676.html"),
+      src("La Silla Rota — Gerardo Arredondo es baleado en Salamanca; reportan su estado de salud", "https://lasillarota.com/guanajuato/estado/2026/12/21/gerardo-arredondo-es-baleado-en-salamanca-reportan-su-estado-de-salud-542652.html"),
+      src("La Razón — Detienen a uno tras ataque armado a aspirante del PAN a la alcaldía de Salamanca", "https://www.razon.com.mx/estados/2026/12/21/detienen-a-uno-tras-ataque-armado-a-aspirante-del-pan-a-la-alcaldia-de-salamanca/"),
+      src("Informador — Atacan a balazos a Gerardo Arredondo, aspirante del PAN", "https://www.informador.mx/mexico/guanajuato-atacan-a-balazos-a-gerardo-arredondo-aspirante-del-pan-a-la-alcaldia-de-salamanca-20261221-0153.html"),
+      src("Tribuna — Acribillan a Gerardo Arredondo; ya había sufrido secuestro", "https://tribuna.com.mx/seguridad/2026/12/21/acribillan-a-gerardo-arredondo-aspirante-del-pan-a-alcaldia-de-salamanca-ya-habia-sufrido-secuestro_738571/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-22T01:54:00Z", slug: "eisenkot-trump-mar-a-lago-martes-22-diciembre-iran-gaza", kind: "noticia",
+    title: "Eisenkot se reúne este martes con Trump en Mar-a-Lago, con Irán a la cabeza de la agenda",
+    subtitle: "Es el primer encuentro cara a cara del nuevo primer ministro israelí con el presidente de EE. UU.; también hablarán de Gaza, Líbano y Siria.",
+    category: "diplomacia", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["ISR", "USA", "IRN"], tags: ["Gadi Eisenkot", "Donald Trump", "Israel", "Irán", "Gaza", "Mar-a-Lago"],
+    summary: [
+      "El primer ministro israelí, Gadi Eisenkot, verá a Donald Trump el martes 22 de diciembre en Florida.",
+      "Irán y su programa nuclear son el tema principal; también están en la agenda Gaza, Líbano y Siria.",
+      "El viaje es breve: Eisenkot regresará a Israel al terminar la reunión.",
+    ],
+    body: `[HECHO] El primer ministro de Israel, Gadi Eisenkot, se reunirá el martes 22 de diciembre con el presidente Donald Trump en Mar-a-Lago, Florida, en su primer encuentro cara a cara, según AP (vía PBS), The Times of Israel y la agencia JTA.
+
+[HECHO] Será una visita relámpago: Eisenkot volverá a Israel en cuanto termine la reunión, según The Times of Israel y AP.
+
+[EN DESARROLLO] La hora difiere: la oficina israelí habló de las 16:00 en Florida, mientras que la agenda de la Casa Blanca marca las 17:00, según The Times of Israel e Israel National News.
+
+## Los temas
+
+[HECHO] Irán encabeza la agenda, de acuerdo con JTA y The Times of Israel, que cita a la oficina del primer ministro sobre el programa nuclear iraní. Axios ya había informado que Trump sopesa posibles ataques contra ese país.
+
+[HECHO] También se hablará de Gaza, donde está pendiente el plan estadounidense de 20 puntos, así como de Líbano y Siria, según AP y JTA.
+
+## El contexto interno
+
+[HECHO] Eisenkot llega a Florida con protestas en casa. El fin de semana, una manifestación contra su gobierno en Tel Aviv terminó con policías heridos y detenidos, como informó Argus Global 360 con datos de varios medios.
+
+## Qué sigue
+
+[ANÁLISIS] El encuentro servirá más para medir la relación personal que para cerrar acuerdos: el viaje es corto y el gobierno israelí es nuevo. La señal que importa es Irán. Si ambos salen con un lenguaje común sobre plazos o condiciones, los mercados de energía lo leerán de inmediato; si solo hay cortesías, las decisiones de fondo quedarán para 2027.`,
+    context: "Eisenkot encabeza el nuevo gobierno que sustituyó al de Benjamin Netanyahu, quien prometió oponerse a él «en las calles».",
+    whyItMatters: "La relación entre Washington e Israel pesa en las decisiones sobre Irán, la tregua en Gaza y la estabilidad regional.",
+    consequences: "Un mensaje de confrontación con Irán podría elevar el precio del petróleo; uno de contención podría relajarlo.",
+    mexicoImpact: "El efecto más directo sería por el petróleo: una escalada con Irán encarecería los combustibles que México importa.",
+    mapEvent: { lat: 26.677, lng: -80.037, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
+    sources: [
+      src("AP vía PBS — Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump", "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump"),
+      src("The Times of Israel — Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit", "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"),
+      src("JTA — Eisenkot heads to Mar-a-Lago for first meeting with Trump, with Iran topping a crowded agenda", "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda"),
+      src("The Times of Israel — Meeting will focus on Iran's nuclear program, PM's office", "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-meeting-will-focus-on-irans-nuclear-program-options-for-action-but-regime-cant-be-toppled-from-the-air-pms-office/"),
+      src("Israel National News — White House announces time for pivotal Trump-Eisenkot meeting", "https://www.israelnationalnews.com/news/439144"),
+      src("Axios — Trump to meet Israel's Gadi Eisenkot at Mar-a-Lago as he weighs Iran strikes", "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
 ];
 
 export default day;
