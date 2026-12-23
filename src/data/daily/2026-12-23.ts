@@ -59,24 +59,24 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-23T12:55:00Z", slug: "rusia-ataca-zaporiyia-kiev-14-muertos-horas-antes-tregua-navidad", kind: "noticia",
-    title: "Rusia bombardea Zaporiyia y Kiev horas antes de la tregua de Navidad; hay al menos 14 muertos",
+    at: "2026-12-23T12:55:00Z", slug: "rusia-ataca-zaporiyia-kiev-14-muertos-horas-antes-tregua-navidad", kind: "noticia", updatedAt: "2026-12-23T19:55:00Z",
+    title: "Rusia bombardea Zaporiyia y Kiev horas antes de la tregua de Navidad; hay al menos 17 muertos",
     subtitle: "El primer alto el fuego de 48 horas debe comenzar este miércoles a las 15:00, hora del centro de México.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Zaporiyia", "Kiev", "tregua", "Zelenski"],
     summary: [
       "Misiles y drones rusos golpearon varias ciudades entre la noche del martes y la mañana del miércoles.",
-      "Zaporiyia concentró la mayoría de las víctimas; en Kiev murieron dos personas.",
+      "Zaporiyia concentró la mayoría de las víctimas; en Kiev hubo ataques de noche y de día.",
       "El Kremlin asegura que respetará la tregua si Ucrania también lo hace.",
     ],
-    body: `[HECHO] Rusia lanzó misiles y drones contra Kiev, Zaporiyia y otras zonas de Ucrania entre la noche del martes 22 y la mañana del miércoles 23 de diciembre, horas antes de la tregua navideña. Al menos 14 personas murieron, según Al Jazeera y NBC News.
+    body: `[HECHO] Rusia lanzó misiles y drones contra Kiev, Zaporiyia y otras zonas de Ucrania entre la noche del martes 22 y la mañana del miércoles 23 de diciembre, horas antes de la tregua navideña. Al menos 17 personas murieron, según la actualización de AP que publican ABC News y KSAT; un conteo posterior de Reuters habla de al menos 19.
 
-[EN DESARROLLO] El balance sigue cambiando y los medios no coinciden: los primeros reportes hablaban de 7 a 12 fallecidos y otros posteriores dan cifras superiores a 14. La diferencia depende de la hora del corte y de las regiones incluidas.
+[EN DESARROLLO] Actualización de la tarde: el balance subió durante el día. Al Jazeera y NBC News hablaban de 14 fallecidos por la mañana, AP pasó de 16 a 17 y Reuters llegó a 19. La diferencia depende de la hora del corte y de las regiones incluidas, por lo que la cifra puede volver a cambiar.
 
 ## Dónde golpearon
 
 [HECHO] Zaporiyia fue la ciudad más castigada. Un ataque nocturno mató a siete personas, según AP y Euronews. Otro bombardeo, ya por la mañana, elevó el saldo; entre las víctimas hay una madre y sus dos hijas, según reportes de EFE publicados por Infobae y Última Hora.
 
-[HECHO] En Kiev murieron dos personas y unas veinte resultaron heridas, según AP e Infobae.
+[HECHO] En Kiev, el ataque nocturno mató a dos personas e hirió a unas veinte, según AP e Infobae. Otro, ya de día, causó cinco muertes más, según AP y Fox News, que cita al gobierno de la ciudad.
 
 ## La tregua
 
@@ -105,6 +105,11 @@ ${INVEST}`,
       src("The Standard — Kremlin confirms Christmas ceasefire", "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"),
       src("APA — Kremlin: Russia will respond to any attempts by Kyiv to violate Christmas ceasefire", "https://en.apa.az/cis-countries/kremlin-russia-will-respond-to-any-attempts-by-kyiv-to-violate-christmas-ceasefire-543989"),
       src("Clash Report — Kremlin Confirms Ukraine Holiday Ceasefire After Bridge Strikes", "https://clashreport.com/world/articles/kremlin-confirms-holiday-ceasefire-despite-crimean-bridge-strikes-y25vl0ka91"),
+      src("ABC News (AP) — An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine", "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"),
+      src("KSAT (AP) — An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17", "https://www.ksat.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"),
+      src("MLQ (Reuters) — Russian strikes kill at least 19 in Ukraine hours before Christmas truce", "https://mlq.ai/news/russian-strikes-kill-at-least-19-in-ukraine-hours-before-christmas-truce/"),
+      src("KOMO News — Russia kills at least 19 in Ukraine hours before Christmas ceasefire begins", "https://komonews.com/news/nation-world/russia-kills-at-least-19-in-ukraine-hours-before-christmas-ceasefire-begins-is-this-conver"),
+      src("Fox News — Zelenskyy says Putin 'cannot celebrate Christmas without destruction and deaths'", "https://foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -157,24 +162,24 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-23T12:55:00Z", slug: "oro-3600-dolares-espera-pce-nikkei-cae-kospi-sube-23-diciembre", kind: "noticia",
-    title: "El oro se estabiliza cerca de 3,600 dólares a la espera del dato de inflación en EE. UU.; el Nikkei cae 1.3%",
-    subtitle: "Las bolsas de Asia cerraron divididas por el golpe a las empresas de chips, mientras los mercados aguardan el índice PCE de noviembre.",
+    at: "2026-12-23T12:55:00Z", slug: "oro-3600-dolares-espera-pce-nikkei-cae-kospi-sube-23-diciembre", kind: "noticia", updatedAt: "2026-12-23T19:55:00Z",
+    title: "El oro se estabiliza cerca de 3,600 dólares tras el dato de inflación en EE. UU.; el Nikkei cae 1.3%",
+    subtitle: "Las bolsas de Asia cerraron divididas por el golpe a las empresas de chips, y el índice PCE de noviembre salió sin grandes sorpresas para el metal.",
     category: "metales-preciosos", regions: ["china-asia-pacifico", "estados-unidos-canada", "mexico"], countries: ["USA", "JPN", "KOR", "MEX"], tags: ["oro", "PCE", "Reserva Federal", "Nikkei", "Kospi", "chips"],
     summary: [
       "El oro se movía entre 3,595 y 3,607 dólares por onza la mañana del miércoles.",
       "El Nikkei perdió 1.34% y el Kospi ganó 0.97%.",
-      "El índice PCE de noviembre se publica a las 7:30, hora del centro de México.",
+      "El PCE subyacente de noviembre fue de 3.4% anual y el oro casi no reaccionó.",
     ],
     body: `[HECHO] El oro frenó su caída este miércoles 23 de diciembre y cotizaba alrededor de 3,600 dólares por onza. Yahoo Finance lo ubicó en 3,607.21 dólares y Mitrade en 3,595.42, a distintas horas de la mañana.
 
 [HECHO] El metal venía de varias bajas consecutivas. Le pesan los rendimientos de los bonos del Tesoro estadounidense por encima de 5% y las apuestas a una nueva alza de tasas de la Reserva Federal, según Mitrade y The Sunday Guardian.
 
-## El dato que todos esperan
+## El dato que todos esperaban
 
-[HECHO] El gobierno de Estados Unidos publica este miércoles, a las 13:30 GMT, el índice de precios PCE de noviembre, la medida de inflación que prefiere la Fed, según FXStreet y MarketIntelLabs. En octubre, su componente subyacente fue de 3.3% anual.
+[HECHO] El gobierno de Estados Unidos publicó este miércoles, a las 13:30 GMT, el índice de precios PCE de noviembre, la medida de inflación que prefiere la Fed, según FXStreet y MarketIntelLabs. En octubre, su componente subyacente fue de 3.3% anual.
 
-[EN DESARROLLO] El resultado no se conocía al publicarse esta nota. Los pronósticos consultados para la tasa subyacente anual se mueven entre 3.3% y 3.4%.
+[HECHO] Actualización con el resultado: el PCE subyacente subió 3.4% anual en noviembre, su nivel más alto en tres años, y el general, 3.8%, según CNBC y StockAnalysis. El oro casi no se movió tras el dato: rondaba los 3,593 dólares según Admiral Markets y los 3,599 según FinanceFeeds.
 
 ## Asia, dividida
 
@@ -186,12 +191,12 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] Un PCE más alto de lo previsto reforzaría la idea de otra alza de la Fed y presionaría al oro. Uno más bajo le daría un respiro. Con poca actividad por las fiestas, la reacción puede ser más brusca de lo habitual en cualquiera de los dos casos.
+[ANÁLISIS] El dato mantiene viva la idea de otra alza de la Fed en enero, y eso limita al oro. Que el precio no cayera sugiere que el mercado ya lo descontaba. Con poca actividad por las fiestas, cualquier sorpresa puede provocar movimientos más bruscos de lo habitual.
 
 ${INVEST}`,
     context: "El oro no paga intereses, por lo que suele perder atractivo cuando suben las tasas y los rendimientos de los bonos.",
     whyItMatters: "El PCE orienta las decisiones de la Fed, que a su vez mueven al dólar, al oro y al costo del crédito en el mundo.",
-    consequences: "El dato definirá el tono de los mercados en las últimas sesiones del año.",
+    consequences: "El dato marca el tono de los mercados en las últimas sesiones del año.",
     mexicoImpact: "Una Fed más dura tiende a fortalecer al dólar frente al peso, que este miércoles rondaba las 20 unidades.",
     heroImage: photo("orobdf", "Lingote y barra de oro en el Banco de Francia. Foto de referencia, no corresponde a la jornada descrita."),
     sources: [
@@ -206,8 +211,12 @@ ${INVEST}`,
       src("Seoul Economic Daily — KOSPI Closes at 5,223.44, Up 50.03 Points", "https://en.sedaily.com/market/2026/12/23/kospi-closes-at-522344-up-5003-points-or-097-percent"),
       src("Infobae — Precio del dólar hoy en México: cotización de apertura del 23 de diciembre", "https://www.infobae.com/mexico/2026/12/23/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-23-de-diciembre/"),
       src("N+ — Peso se mantiene estable: ¿cómo cotiza el dólar este miércoles?", "https://www.nmas.com.mx/economia/dolar/peso-se-mantiene-estable-como-cotiza-el-dolar-estadounidense-este-miercoles-23-diciembre-2026/"),
+      src("CNBC — Core inflation accelerated to a three-year high, Fed's preferred measure shows", "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"),
+      src("StockAnalysis — US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%", "https://stockanalysis.com/news/us-pce-inflation-november-2026/"),
+      src("FinanceFeeds — Gold Price Today $3,599: Flat After Core PCE Hits 3.4%", "https://financefeeds.com/gold-price-today-3599-wednesday-flat-after-core-pce-hits-3-4-percent-bull-3745-bear-3515/"),
+      src("Admiral Markets — Gold Price Today, 23 December 2026", "https://admiralmarkets.com/analytics/traders-blog/gold-price-today-23-december-2026"),
     ],
-    developing: true, authorName: DESK, authorRole: "Mercados",
+    developing: false, authorName: DESK, authorRole: "Mercados",
   },
   {
     at: "2026-12-23T12:55:00Z", slug: "eu-ejercicios-militares-guantanamo-cuba-comando-sur-tension", kind: "noticia", eventDate: "2026-12-22T18:00:00Z",
@@ -345,6 +354,303 @@ ${INVEST}`,
       src("GMA News — SC: Motions vs. ruling on votes needed to convict Sara Duterte remain pending", "https://www.gmanetwork.com/news/topstories/nation/1013533/sc-motions-vs-ruling-on-votes-needed-to-convict-sara-duterte-remain-pending/story/"),
     ],
     authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "inflacion-pce-subyacente-eu-3-4-noviembre-maximo-tres-anos-fed-enero", kind: "noticia", featured: true,
+    title: "La inflación que vigila la Fed sube a 3.4%, su nivel más alto en tres años, y refuerza la apuesta por otra alza",
+    subtitle: "El índice PCE general se moderó a 3.8% anual en noviembre, pero el componente subyacente volvió a acelerarse.",
+    category: "economia", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["PCE", "inflación", "Reserva Federal", "tasas de interés", "PIB", "Kevin Warsh"],
+    summary: [
+      "El PCE subyacente pasó de 3.3% en octubre a 3.4% en noviembre, a tasa anual.",
+      "El índice general bajó de 3.9% a 3.8%, aunque se esperaba 3.7%.",
+      "La economía de EE. UU. creció 4.3% anualizado en el tercer trimestre, sin cambios frente al primer cálculo.",
+    ],
+    body: `[HECHO] La inflación subyacente de Estados Unidos, medida por el índice de precios PCE, llegó a 3.4% anual en noviembre desde 3.3% en octubre, según los datos oficiales publicados este miércoles 23 de diciembre y recogidos por CNBC, FXStreet y StockAnalysis. Es la lectura más alta en tres años.
+
+[HECHO] El índice general, que sí incluye alimentos y energía, subió 3.8% anual, por debajo del 3.9% revisado de octubre, según CNBC y StockAnalysis.
+
+## Frente a lo esperado
+
+[HECHO] El dato subyacente coincidió con el pronóstico, según Seeking Alpha y FXStreet. En el mes, los precios subyacentes avanzaron 0.2%, de acuerdo con Quartz y Trend & Ticker.
+
+[ANÁLISIS] Los dos índices cuentan historias distintas. El general se modera, pero el subyacente, que excluye lo más volátil, sigue subiendo. Para un banco central, este último pesa más, porque muestra si el encarecimiento se ha extendido al resto de la economía.
+
+## La economía no se enfría
+
+[HECHO] El producto interno bruto creció a una tasa anualizada de 4.3% en el tercer trimestre, igual que en la primera estimación, según FinWire y The Deep Dive.
+
+[ANÁLISIS] Un crecimiento así le quita a la Reserva Federal una razón para esperar. Con la actividad fuerte y los precios lejos de la meta de 2%, el argumento a favor de subir tasas gana peso.
+
+## La mira, en enero
+
+[HECHO] El reporte mantiene sobre la mesa un alza de tasas en la reunión de la Fed de finales de enero, según The Motley Fool y The Deep Dive. La decisión contrasta con lo que pide Donald Trump, que esta semana reclamó un recorte de tres puntos.
+
+[ANÁLISIS] La tensión entre la Casa Blanca y los datos es ahora evidente: el presidente quiere dinero más barato y la inflación apunta en sentido contrario. Lo que haga la Fed en enero también se leerá como una prueba de su independencia.
+
+## Qué sigue
+
+[ANÁLISIS] Antes de esa reunión se conocerán nuevas cifras de empleo y de precios al consumidor. Si confirman la misma tendencia, será difícil defender una pausa; una sorpresa a la baja reabriría la discusión.
+
+${INVEST}`,
+    context: "El PCE es la medida de inflación que prefiere la Reserva Federal, cuya meta es de 2% anual. La versión subyacente excluye alimentos y energía.",
+    whyItMatters: "Las tasas de la Fed influyen en el costo del crédito, el dólar y los flujos de inversión en todo el mundo.",
+    consequences: "Un alza en enero presionaría a las bolsas y al oro, y encarecería la deuda en dólares.",
+    mexicoImpact: "Coincide con el salto de la inflación mexicana a 4.68%. Si la Fed sube su tasa, Banxico tendría menos margen para bajar la suya sin presionar al peso.",
+    heroImage: photo("fed", "Sede de la Reserva Federal en Washington. Foto de archivo, no corresponde a la fecha de la nota."),
+    sources: [
+      src("CNBC — Core inflation accelerated to a three-year high, Fed's preferred measure shows", "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"),
+      src("StockAnalysis — US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%", "https://stockanalysis.com/news/us-pce-inflation-november-2026/"),
+      src("FXStreet — US core PCE inflation rises to 3.4% YoY in November, as expected", "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"),
+      src("Seeking Alpha — Core PCE Price Index rises 3.4% Y/Y in November, as expected", "https://seekingalpha.com/news/4686074-core-pce-price-index-rises-34-yy-in-november-as-expected"),
+      src("Quartz — Core PCE price index rose 0.2% in November from October", "https://qz.com/core-pce-price-index-november-inflation-122326"),
+      src("Trend & Ticker — Core PCE inflation rises to 3.4% in November", "https://trendandticker.com/news/markets/capital-markets/2026-12-23/november-pce-inflation-core-prices-3-4-percent"),
+      src("FinWire — U.S. Core PCE Nov. 2026: Rose to 3.4% Y/Y; Q3 GDP Holds at 4.3%", "https://finwire.io/news/forex-news/us-core-pce-nov-2026-rose-to-34-yy-q3-gdp-holds-at-43"),
+      src("The Deep Dive — Fed's Preferred Inflation Gauge Rises 3.4%, Keeping a January Rate Hike in Play", "https://thedeepdive.ca/feds-preferred-inflation-gauge-rises-3-4-keeping-a-january-rate-hike-in-play/"),
+      src("The Motley Fool — The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High", "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "trump-advierte-guerra-comercial-ley-chips-china-posible-veto", kind: "noticia",
+    title: "Trump advierte que la ley de chips podría provocar una guerra comercial y deja abierta la puerta al veto",
+    subtitle: "El presidente no ha dicho si firmará la norma, aprobada sin votos en contra. Pekín estudiaría más límites a las tierras raras.",
+    category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "China", "chips", "Nvidia", "tierras raras", "veto"],
+    summary: [
+      "Trump dijo a The Wall Street Journal que la ley causaría probablemente una guerra comercial de gran escala.",
+      "Bloomberg y Denver Gazette interpretan sus palabras como una señal de veto.",
+      "Reuters informa que China analiza restringir más la exportación de tierras raras.",
+    ],
+    body: `[HECHO] Donald Trump advirtió que la ley que limita la exportación de chips avanzados a China podría desatar una guerra comercial de gran escala. Lo dijo a The Wall Street Journal, según CNBC, Yahoo News y Denver Gazette en notas publicadas este miércoles 23 de diciembre.
+
+[HECHO] El presidente no ha dicho si firmará o vetará la norma, según CNBC y ABC News. El martes se limitó a responder que ya se vería y que la estaba revisando, de acuerdo con ABC News y The Daily Caller.
+
+## Hacia dónde se inclina
+
+[HECHO] Bloomberg y Denver Gazette interpretan sus declaraciones más recientes como una señal de que podría vetarla.
+
+[HECHO] Un veto no sería necesariamente el final. El Congreso puede anularlo con dos tercios de cada cámara, y la ley se aprobó sin votos en contra, por lo que la norma podría entrar en vigor de todos modos, según Bloomberg y la explicación de Reuters que publica U.S. News.
+
+[EN DESARROLLO] Las fuentes consultadas no coinciden en los plazos ni en si Trump podría dejar morir la ley sin firmarla. Argus Global 360 no da una fecha límite por confirmada.
+
+## La carta de Pekín
+
+[EN DESARROLLO] Reuters publicó, con base en fuentes anónimas, que China analiza ampliar sus restricciones a la exportación de tierras raras, e incluso prohibirla, si la ley entra en vigor. CTV News, HuffPost y Benzinga recogen ese reporte. No hay un anuncio oficial del gobierno chino en las notas consultadas.
+
+[ANÁLISIS] Cada parte apunta a un cuello de botella distinto. Estados Unidos domina el diseño de los chips más avanzados; China domina el procesamiento de minerales que se usan en motores, imanes y armamento. Ninguna puede sustituir a la otra con rapidez, y por eso la amenaza funciona en ambos sentidos.
+
+## Qué sigue
+
+[ANÁLISIS] Trump tiene tres costos por comparar: firmar y arriesgar la tregua con Pekín, vetar y exponerse a que su propio partido lo derrote, o ganar tiempo. Que mida la ley en términos comerciales, y no de seguridad nacional, indica qué le preocupa más. La reacción de Nvidia y de las demás empresas de semiconductores dependerá de esa decisión.`,
+    context: "La Cámara de Representantes aprobó la ley por 331 votos a 0 el 21 de diciembre. La tregua comercial entre Washington y Pekín está vigente hasta el 10 de enero.",
+    whyItMatters: "La decisión puede redefinir el comercio de tecnología entre las dos mayores economías del mundo.",
+    consequences: "Una represalia con tierras raras afectaría a las industrias automotriz, electrónica y de defensa.",
+    mexicoImpact: "Las plantas automotrices y electrónicas en México usan componentes que dependen de tierras raras. Una restricción china podría encarecerlos o retrasarlos.",
+    sources: [
+      src("CNBC — Trump reportedly warns AI chip export curbs risk major trade war", "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"),
+      src("Bloomberg — Trump Signals Veto Threat on US Chip Curbs as China Considers Rare Earth Ban", "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"),
+      src("Denver Gazette — Trump signals veto on chip export controls, warns of trade war", "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"),
+      src("Yahoo News — Trump warns China chip curbs could force trade war, hinting at veto", "https://www.yahoo.com/news/politics/articles/trump-warns-china-chip-curbs-120958159.html"),
+      src("ABC News — 'We'll see': Trump noncommittal on signing chip export control bill", "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"),
+      src("The Daily Caller — Trump Noncommittal About Signing Major AI Chip Export-Control Package", "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress/"),
+      src("U.S. News (Reuters) — Explainer: Trump Must Sign, Veto or Ignore AI Chip Export Restrictions", "https://www.usnews.com/news/politics/articles/2026-12-23/explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"),
+      src("CTV News (Reuters) — China weighs broader rare earth export curbs in showdown over U.S. chip bill", "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"),
+      src("HuffPost (Reuters) — China Weighs Broader Rare Earth Export Curbs", "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"),
+      src("Benzinga — China Reportedly Weighs Sweeping Rare Earth Export Ban in Retaliation", "https://www.benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "iran-buques-tanque-minas-ormuz-incendio-sin-confirmacion-independiente", kind: "noticia",
+    title: "Irán afirma que varios buques tanque ardieron tras chocar con minas cerca de Ormuz; nadie más lo confirma",
+    subtitle: "Los conteos iraníes van de dos a seis barcos. Los reportes consultados no recogen una respuesta de Estados Unidos.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRN", "USA"], tags: ["Irán", "Ormuz", "buques tanque", "minas", "Guardia Revolucionaria", "petróleo"],
+    summary: [
+      "La Guardia Revolucionaria habla de tres o cuatro buques; el ejército regular, de seis desde el martes por la noche.",
+      "Teherán asegura que aviones de Estados Unidos escoltaban a parte de los barcos.",
+      "Reuters no pudo verificar los reportes y el Comando Central estadounidense no había comentado.",
+    ],
+    body: `[DECLARACIÓN: Guardia Revolucionaria de Irán] La fuerza iraní afirmó este miércoles 23 de diciembre que varios buques tanque chocaron con minas marinas y se incendiaron cuando intentaban cruzar la zona del estrecho de Ormuz, según Al Jazeera y The Times of Israel.
+
+[EN DESARROLLO] El número de barcos no está claro. The Times of Israel y Al Jazeera recogen un conteo de cuatro; Euronews y la agencia Anadolu, de tres. El ejército regular iraní, por su parte, habla de seis desde la noche del martes. Pueden ser incidentes distintos o partes que se superponen, por lo que Argus Global 360 no da un total.
+
+## Lo que no se ha comprobado
+
+[HECHO] No hay verificación independiente. Reuters señaló que no podía confirmar de inmediato el reporte, según The Times of Israel, y otras notas subrayan que las afirmaciones iraníes no han sido corroboradas.
+
+[HECHO] El Comando Central de Estados Unidos no había hecho comentarios sobre estas afirmaciones, según TAFS y Unbiased Headlines.
+
+[DECLARACIÓN: Guardia Revolucionaria de Irán] La fuerza asegura además que aviones estadounidenses escoltaban a dos de los buques y que aun así no lograron pasar, según Al Jazeera. Es una versión de parte.
+
+## Por qué importa la palabra "minas"
+
+[ANÁLISIS] Decir que los barcos chocaron con minas no es lo mismo que reconocer un ataque. La versión deja la responsabilidad en quien navegó por una ruta que Teherán no autoriza y, a la vez, avisa a las navieras de que el riesgo es permanente. Una mina, además, no distingue banderas y sigue ahí después de un acuerdo político.
+
+[ANÁLISIS] También conviene la cautela en sentido contrario: que Washington guarde silencio no prueba que los incidentes no ocurrieran. Imágenes satelitales, avisos marítimos y los propios armadores serán la mejor forma de aclararlo.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que vigilar los avisos de las autoridades marítimas, la identidad de los buques y el costo de los seguros. El mercado, por ahora, dio más peso a que Donald Trump descartara una acción inmediata contra Irán: el petróleo bajaba este miércoles.`,
+    context: "Irán restringe el tránsito por Ormuz desde el inicio de la guerra con Estados Unidos e Israel en febrero, y Washington mantiene un bloqueo a los puertos iraníes.",
+    whyItMatters: "Por Ormuz circula una parte decisiva del petróleo y del gas que se comercian por mar en el mundo.",
+    consequences: "Si se confirma la presencia de minas, subirían los seguros y más navieras evitarían la zona.",
+    mexicoImpact: "Un corte prolongado elevaría el precio internacional del crudo y de las gasolinas que México importa.",
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia."),
+    sources: [
+      src("Al Jazeera — Iran war live: Strikes target Yemen's Sanaa as tankers burn in Hormuz", "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"),
+      src("The Times of Israel (Reuters) — IRGC says 4 oil tankers on fire near Strait of Hormuz", "https://timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports"),
+      src("Anadolu — Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz", "https://www.aa.com.tr/en/middle-east/iran-says-3-more-oil-tankers-catch-fire-after-striking-sea-mines-near-strait-of-hormuz/4168617"),
+      src("Newswav (Euronews) — IRGC says three tankers exploded after hitting mines in Hormuz", "https://newswav.com/article/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz-A2612_B6nmWB"),
+      src("Iran International — Iran's army says two oil tankers hit mines and caught fire east of Hormuz", "https://www.iranintl.com/en/202612224271"),
+      src("TAFS — Three tankers explode in the Strait of Hormuz: IRGC blames mines, US remains silent", "https://tafs.uz/en/2026/12/23/three-tankers-explode-in-the-strait-of-hormuz-irgc-blames-mines-us-remains-silent"),
+      src("Unbiased Headlines — IRGC Says Three Tankers Hit Mines in Hormuz, CENTCOM Silent", "https://unbiasedheadlines.com/article/irgc-says-three-tankers-hit-mines-in-hormuz-centcom-silent-brent-falls-2-to-92"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "yemen-ataque-campamento-ahfad-bilal-sana-17-muertos-huties-culpan-riad", kind: "noticia", eventDate: "2026-12-22T12:00:00Z",
+    title: "Un ataque a un campamento cerca de Saná deja al menos 17 muertos; los hutíes y el gobierno yemení se culpan",
+    subtitle: "El sitio alojaba a familias de la minoría muhamashín. Los hutíes acusan a Arabia Saudita; sus rivales hablan de un misil hutí.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["YEM", "SAU"], tags: ["Yemen", "hutíes", "Arabia Saudita", "Saná", "civiles", "muhamashín"],
+    summary: [
+      "Las autoridades de salud hutíes reportan 17 muertos y 30 heridos en el campamento Ahfad Bilal.",
+      "El gobierno yemení respaldado por Riad atribuye la explosión a un misil lanzado por los propios hutíes.",
+      "Un vocero hutí dio después una cifra mayor, de 19 fallecidos.",
+    ],
+    body: `[HECHO] Un ataque contra el campamento Ahfad Bilal, en las afueras de Saná, la capital de Yemen, mató al menos a 17 personas el martes 22 de diciembre, según las autoridades de salud de los hutíes citadas por New Straits Times, 3News y UrduPoint. Los heridos son 30.
+
+[HECHO] El primer balance era de 13 muertos y 18 heridos, según Free Malaysia Today. El lugar alojaba a personas de la minoría muhamashín, una de las comunidades más pobres y marginadas del país.
+
+[EN DESARROLLO] Otros medios publicaron después una cifra de 19 civiles muertos, atribuida también a voceros hutíes. No hay un conteo independiente en los reportes consultados.
+
+## Dos versiones opuestas
+
+[DECLARACIÓN: los hutíes] El grupo responsabiliza a Arabia Saudita y habla de un bombardeo aéreo, según The Times of Israel y New Straits Times.
+
+[DECLARACIÓN: gobierno yemení reconocido] Un vocero militar del gobierno que respalda Riad afirmó que se detectó el lanzamiento de un misil balístico hutí desde la provincia de Dhamar, y que cayó en esa zona, según 3News y War History.
+
+[ANÁLISIS] Ninguna de las dos versiones está probada. Los restos del proyectil, la forma del cráter y los registros de vuelo permitirían distinguir entre una bomba aérea y un misil fallido, pero para eso haría falta el acceso de investigadores independientes, algo poco común en esta guerra.
+
+## Una escalada de cinco meses
+
+[HECHO] Los hutíes y Arabia Saudita intercambian ataques desde que en julio se rompió una tregua de cuatro años. El martes, el grupo reivindicó además ataques contra instalaciones de gas y petróleo saudíes, como informó Argus Global 360.
+
+## Qué sigue
+
+[ANÁLISIS] El riesgo inmediato es una represalia hutí contra ciudades o instalaciones energéticas saudíes. A más largo plazo, el caso muestra el costo para quienes no tienen a dónde ir: los campamentos no cuentan con refugios ni alertas, y quedan expuestos sin importar de dónde venga el proyectil.`,
+    context: "Los hutíes, aliados de Irán, controlan Saná desde 2014. Arabia Saudita encabeza una coalición que apoya al gobierno reconocido internacionalmente.",
+    whyItMatters: "Es uno de los ataques con más víctimas civiles de los últimos días en Yemen y puede acelerar la escalada.",
+    consequences: "Podría motivar nuevos ataques contra territorio saudí y peticiones de una investigación internacional.",
+    mexicoImpact: "La escalada afecta la seguridad del mar Rojo y el precio del petróleo, con efecto en los costos de transporte y combustibles.",
+    mapEvent: { lat: 15.47, lng: 44.22, kind: "conflicto", label: "Bani al Harith, norte de Saná, Yemen (ubicación aproximada)" },
+    sources: [
+      src("New Straits Times — Yemen's Houthis say 17 killed in Saudi strike on Sanaa outskirts", "https://www.nst.com.my/world/world/2026/12/1604354/yemens-houthis-say-17-killed-saudi-strike-sanaa-outskirts"),
+      src("3News — Sanaa camp attack kills 17 as Houthis and Yemen's government trade blame", "https://3news.com/news/world/sanaa-camp-attack-17-killed-houthis-saudi-blame"),
+      src("UrduPoint — 17 Killed, 30 Injured in Camp Attack Near Yemen's Capital Sanaa, Houthi Officials Say", "https://urdupoint.com/en/world/attack-camp-near-sanaa-yemen-17-killed-30-injured-2318366.html"),
+      src("The Times of Israel — 17 reported killed in strike on Sanaa that Houthis blame on Saudi Arabia", "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/"),
+      src("War History — At least 17 killed in a strike on the Ahfad Bilal camp", "https://warhistory.org/maps/yemen/2026-12-22/at-least-17-killed-in-a-strike-on-the-ahfad-bilal-camp-in-bani-al-harith-northern-sanaa-the-houthis-blame-a-saudi-air-strike-yemens-government-a-houthi-missile-fired-from-dhamar"),
+      src("Free Malaysia Today — Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts", "https://www.freemalaysiatoday.com/category/world/2026/12/22/yemen-s-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts"),
+      src("Archyde — Houthis Say Saudi Strike on Ahfad Bilal Camp Kills 19", "https://archyde.com/houthis-saudi-strike-ahfad-bilal-camp-kills-19-group"),
+      src("Memesita — Saudi Strike on Yemen Camp Kills 19 Civilians, Houthis Say", "https://www.memesita.com/saudi-strike-yemen-camp-kills-19-civilians-houthis-tops/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "tren-interoceanico-pasajeros-reabrira-mediados-2027-sheinbaum", kind: "noticia",
+    title: "El Tren Interoceánico volverá a llevar pasajeros a mediados de 2027, estima Sheinbaum",
+    subtitle: "La reapertura depende de mejorar tramos de vía y cumplir recomendaciones de seguridad, casi un año después del accidente con 14 muertos.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Tren Interoceánico", "Sheinbaum", "Oaxaca", "Istmo de Tehuantepec", "trenes de pasajeros", "seguridad ferroviaria"],
+    summary: [
+      "La presidenta calculó que el servicio de pasajeros podría regresar a mediados de 2027, sin fecha exacta.",
+      "Una consultora internacional especializada en seguridad ferroviaria revisó la línea.",
+      "El accidente del 28 de diciembre de 2025 dejó 14 muertos y cerca de cien heridos.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum estimó este miércoles 23 de diciembre que el Tren Interoceánico podría volver a transportar pasajeros a mediados de 2027, según El Universal, Expansión Política e Informador. No dio una fecha exacta.
+
+[HECHO] La reapertura está condicionada a que se cumplan las recomendaciones de una consultora internacional especializada en seguridad ferroviaria, según Capital México y Crónica de Xalapa.
+
+## Qué falta por hacer
+
+[HECHO] El gobierno prevé mejorar la vía y modificar parte del trazo antes de reanudar el servicio, según El Universal y Grupo Animal.
+
+[ANÁLISIS] Cambiar el trazo es más que dar mantenimiento: implica ingeniería, permisos y obra en terreno complicado. Por eso, el plazo de mediados de 2027 debe leerse como una meta y no como un compromiso cerrado.
+
+## El accidente
+
+[HECHO] El 28 de diciembre de 2025, un tren de pasajeros se salió de la vía cerca de Nizanda, en Oaxaca. Murieron 14 personas y unas cien resultaron heridas, según Expansión Política y otros reportes consultados.
+
+[HECHO] El anuncio se dio cinco días antes del primer aniversario, en la última conferencia matutina antes de Navidad. Sheinbaum suspendió las del 24 y 25 de diciembre y las retomará el lunes 28, según Periódico Correo y otros medios.
+
+## Lo que queda pendiente
+
+[ANÁLISIS] Las notas consultadas no detallan qué recomendaciones hizo la consultora ni cuáles se han cumplido. Publicar esa lista, con avances y fechas, sería la manera más directa de recuperar la confianza de quienes usaban el tren. También permitiría comprobar que la fecha responde a criterios técnicos.
+
+## Qué sigue
+
+[ANÁLISIS] Habrá que vigilar el inicio de las obras y si el gobierno difunde el dictamen. El aniversario del día 28 pondrá de nuevo la atención en las víctimas y en las responsabilidades por el accidente.`,
+    context: "La línea une Salina Cruz, Oaxaca, con Coatzacoalcos, Veracruz. Es parte del corredor con el que el gobierno busca conectar por tierra los océanos Pacífico y Atlántico.",
+    whyItMatters: "Es una de las obras emblemáticas del sureste y su seguridad influye en la confianza hacia los nuevos trenes de pasajeros.",
+    consequences: "Las comunidades del Istmo seguirán al menos varios meses más sin este servicio de pasajeros.",
+    mexicoImpact: "La experiencia puede marcar los estándares de seguridad de otros proyectos, como los trenes a Querétaro e Irapuato.",
+    mapEvent: { lat: 16.67, lng: -95.03, kind: "evento", label: "Zona de Nizanda, Oaxaca (ubicación aproximada)" },
+    sources: [
+      src("El Universal — Sheinbaum perfila reapertura del Tren Interoceánico para pasajeros en 2027", "https://www.eluniversal.com.mx/nacion/sheinbaum-perfila-reapertura-del-tren-interoceanico-para-pasajeros-en-2027-tiene-que-mejorarse-la-via-afirma/"),
+      src("Expansión Política — Tren Interoceánico reabrirá para pasajeros en 2027 tras el accidente que dejó 14 muertos", "https://politica.expansion.mx/presidencia/2026/12/23/tren-interoceanico-reabrira-para-pasajeros-2027"),
+      src("Informador — Reapertura del Tren Interoceánico de pasajeros: esta es la fecha estimada por Sheinbaum", "https://www.informador.mx/mexico/reapertura-del-tren-interoceanico-de-pasajeros-esta-es-la-fecha-estimada-por-sheinbaum-20261223-0066.html"),
+      src("Capital México — Tren Interoceánico reabrirá a mediados de 2027 tras revisión de seguridad", "https://www.capitalmexico.com.mx/nacional/tren-interoceanico-reabrira-a-mediados-de-2027-tras-revision-de-seguridad-sheinbaum/"),
+      src("Grupo Animal — Sheinbaum prevé reabrir el Tren Interoceánico a mediados de 2027; modificarán trazo ferroviario", "https://grupoanimal.mx/politica/sheinbaum-tren-interoceanico-reapertura-mediados-2027-trazo-ferroviario"),
+      src("Crónica de Xalapa — Aún se trabaja en adecuaciones y recomendaciones para reanudar el Tren Interoceánico", "https://cronicadexalapa.com.mx/aun-se-trabaja-en-adecuaciones-y-recomendaciones-para-reanudar-el-tren-interoceanico-de-pasajeros-sheinbaum/"),
+      src("24 Horas — Claudia Sheinbaum prevé reapertura del Tren Interoceánico a mediados de 2027", "https://24-horas.mx/mexico/claudia-sheinbaum-preve-reapertura-del-tren-interoceanico-a-mediados-de-2027/"),
+      src("Periódico Correo — Sheinbaum envía mensaje navideño y pausa mañaneras", "https://periodicocorreo.com.mx/nacional/2026/dec/23/sheinbaum-envia-mensaje-navideno-y-pausa-mananeras-cuando-regresan-174604.html"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-23T19:55:00Z", slug: "coatepec-harinas-queman-taxis-27-detenidos-extorsion-halconeo-edomex", kind: "noticia", eventDate: "2026-12-22T18:00:00Z",
+    title: "Queman unos diez taxis en Coatepec Harinas, Edomex, tras acusaciones de extorsión; hay 27 detenidos",
+    subtitle: "Habitantes acusan a taxistas de vigilar para un grupo criminal. La autoridad estatal descarta un enfrentamiento armado.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Coatepec Harinas", "Estado de México", "extorsión", "halconeo", "taxistas", "Guardia Nacional"],
+    summary: [
+      "La Secretaría de Seguridad estatal informó de 27 detenidos por presunta extorsión y halconeo.",
+      "Cerca de diez taxis fueron incendiados y hubo bloqueos en los caminos.",
+      "No está claro cuántos de los detenidos son taxistas ni quién prendió fuego a los vehículos.",
+    ],
+    body: `[HECHO] Unos diez taxis fueron incendiados en Coatepec Harinas, en el sur del Estado de México, en medio de protestas de habitantes contra la extorsión, según La Silla Rota, Quinto Poder y ABC Noticias en notas del martes 22 de diciembre.
+
+[HECHO] La Secretaría de Seguridad estatal informó de la detención de 27 personas por presunta extorsión y "halconeo", como se conoce a la vigilancia para grupos criminales, según La Silla Rota y ABC Noticias. Quedaron a disposición de la Fiscalía mexiquense, que debe definir su situación jurídica.
+
+## Qué denuncian los habitantes
+
+[HECHO] Pobladores retuvieron a varios taxistas, a quienes señalan de vigilar y colaborar en extorsiones, según 24 Horas y SinEmbargo. También hubo bloqueos en los caminos de la zona.
+
+[EN DESARROLLO] Algunos medios vinculan a los detenidos con La Familia Michoacana. Es una acusación que no se ha probado ante un juez, y todas las personas detenidas conservan la presunción de inocencia. Otra versión señala un intento de secuestro como detonante de la protesta.
+
+## Lo que la autoridad no ha aclarado
+
+[HECHO] La dependencia descartó que hubiera un enfrentamiento armado, según Infobae y Quinto Poder.
+
+[EN DESARROLLO] En los reportes consultados no se precisa cuántos de los 27 detenidos son taxistas ni qué relación tienen con el incendio de los vehículos.
+
+## Cuando la comunidad actúa por su cuenta
+
+[ANÁLISIS] Retener personas y quemar vehículos no es justicia, y puede dañar a trabajadores sin relación con ningún delito. Pero suele ocurrir donde la gente siente que denunciar no sirve o que la pone en peligro. El transporte local es un blanco habitual: a los choferes se les puede cobrar cuota y también obligar a informar, de modo que una misma persona puede ser víctima y parecer cómplice.
+
+## Qué sigue
+
+[ANÁLISIS] La clave será si la Fiscalía presenta pruebas individuales contra cada detenido o si los casos se caen.. Mantener presencia policial después de las fiestas será la prueba de fondo.`,
+    context: "Coatepec Harinas es un municipio agrícola y productor de flor en el sur mexiquense.",
+    whyItMatters: "Muestra el hartazgo social ante la extorsión, uno de los delitos que más golpean a comunidades y negocios pequeños.",
+    consequences: "Puede haber más operativos en la zona y afectaciones al transporte público local.",
+    mexicoImpact: "La extorsión encarece alimentos, transporte y servicios, y es una de las prioridades declaradas de la estrategia federal de seguridad.",
+    mapEvent: { lat: 18.92, lng: -99.77, kind: "tension", label: "Coatepec Harinas, Estado de México" },
+    sources: [
+      src("La Silla Rota — Incendian diez taxis en Coatepec Harinas, Edomex; hay 27 detenidos", "https://lasillarota.com/metropoli/2026/12/22/incendian-diez-taxis-en-coatepec-harinas-edomex-hay-27-detenidos-542820.html"),
+      src("ABC Noticias — Quema de taxis y bloqueos en Coatepec de Harinas, Edomex, deja 27 detenidos", "https://abcnoticias.mx/nacional/2026/12/22/quema-de-taxis-y-bloqueos-en-coatepec-de-harinas-27-detenidos-299327.html"),
+      src("Quinto Poder — Coatepec Harinas: 27 detenidos, taxis quemados y bloqueos", "https://quinto-poder.mx/tendencias/2026/12/22/coatepec-harinas-edomex-27-detenidos-taxis-quemados-y-bloqueos-74573.html"),
+      src("24 Horas — Coatepec Harinas: ¿qué pasó con los taxistas retenidos?", "https://24-horas.mx/estados/coatepec-harinas-que-paso-con-los-taxistas-retenidos-y-que-se-sabe-de-los-detenidos-en-edomex"),
+      src("SinEmbargo — Habitantes del Edomex queman taxis por ser \"halcones del narco\"", "https://www.sinembargo.mx/4925647/habitantes-del-edomex-estallan-contra-mana-queman-taxis-por-ser-halcones-del-narco/"),
+      src("Infobae — Coatepec Harinas pide reforzar seguridad", "https://www.infobae.com/mexico/2026/12/23/coatepec-harinas-pide-reforzar-seguridad-tras-intento-de-secuestro-retencion-de-personas-e-incendio-de-vehiculos/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
   },
 ];
 

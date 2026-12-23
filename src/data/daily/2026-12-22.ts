@@ -542,21 +542,23 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-22T19:55:00Z", slug: "peru-huaico-san-gaban-puno-buses-carretera-interoceanica-23-muertos", kind: "noticia", updatedAt: "2026-12-23T01:55:00Z",
-    title: "Un huaico arrastra dos autobuses en Puno, Perú; el gobierno reporta 23 muertos y el municipio, al menos 28",
+    at: "2026-12-22T19:55:00Z", slug: "peru-huaico-san-gaban-puno-buses-carretera-interoceanica-23-muertos", kind: "noticia", updatedAt: "2026-12-23T19:55:00Z",
+    title: "Un huaico arrastra dos autobuses en Puno, Perú; el balance sube a entre 32 y 54 muertos, según la fuente",
     subtitle: "El alud cayó el lunes por la noche sobre la carretera Interoceánica Sur, en San Gabán. Los balances aún difieren y sigue la búsqueda.",
     category: "america-latina", regions: ["america-latina"], countries: ["PER"], tags: ["Perú", "Puno", "San Gabán", "huaico", "lluvias", "desastres"],
     eventDate: "2026-12-22T04:00:00Z",
     summary: [
       "Un alud de lodo y piedras arrastró varios vehículos, entre ellos dos autobuses interprovinciales.",
-      "El ministro Marco Vinelli informó de 23 fallecidos; un balance policial anterior hablaba de tres.",
+      "El alcalde informó de 32 fallecidos; el centro regional de emergencias, de 54 de manera preliminar.",
       "La carretera Interoceánica quedó bloqueada y continúan las labores de búsqueda.",
     ],
     body: `[HECHO] Un huaico, como se llama en Perú a los aludes de lodo y piedras, arrastró el lunes 21 de diciembre por la noche varios vehículos en la carretera Interoceánica Sur, en el distrito de San Gabán, región de Puno, según RPP, La República y la agencia Andina. Entre ellos había dos autobuses interprovinciales.
 
-[HECHO] El ministro peruano Marco Vinelli informó de 23 fallecidos, según RPP y Crónica Viva. Diario Correo y Trome publican la misma cifra de muertes.
+[HECHO] El ministro peruano Marco Vinelli informó el martes de 23 fallecidos, según RPP y Crónica Viva. Diario Correo y Trome publican la misma cifra de muertes.
 
 ## Las cifras no coinciden
+
+[EN DESARROLLO] Actualización del miércoles 23: el alcalde de San Gabán informó de 32 muertos, según El Peruano y Diario Correo. Después, el Centro de Operaciones de Emergencia Regional de Puno dio un saldo preliminar de 54 fallecidos, 60 heridos y 60 desaparecidos, según La República y Diario Correo. Las cifras que siguen son anteriores y se conservan como cronología.
 
 [EN DESARROLLO] Actualización del martes por la noche: autoridades de San Gabán elevaron el saldo. Un reporte municipal citado por la agencia Andina habla de 28 muertos y el alcalde, citado por RPP, de 29. El gobierno nacional había informado de 23. Argus Global 360 no da un total único. También difieren los reportes sobre desaparecidos, que van de unas 30 personas a más de 100.
 
@@ -591,6 +593,10 @@ ${INVEST}`,
       src("Andina — Municipio de San Gabán: se eleva a 28 los muertos por huaico en Tihuni", "https://andina.pe/agencia/noticia-ultimo-reporte-del-municipio-san-gaban-se-eleva-a-28-los-muertos-huaico-tihuni-1104762.aspx"),
       src("Radio Kollasuyo — Huaico deja 23 muertos y más de 100 desaparecidos", "https://radiokollasuyo.bo/2026/12/22/tragedia-en-puno-huaico-deja-23-muertos-y-mas-de-100-desaparecidos-tras-sepultar-10-vehiculos-en-san-gaban/"),
       src("Radio Onda Azul — Huaico en San Gabán deja fallecidos, heridos y desaparecidos", "https://radioondaazul.com/huaico-en-san-gaban-deja-fallecidos-heridos-y-desaparecidos-ronderos-cuestionan-falta-de-apoyo-regional/"),
+      src("La República — Huaico en Puno: asciende a 54 la cifra de fallecidos", "https://larepublica.pe/sociedad/2026/12/23/huaico-en-puno-asciende-a-54-la-cifra-de-fallecidos-y-familias-siguen-buscando-a-desaparecidos-en-san-gaban-1416938"),
+      src("Diario Correo — Huaico en San Gabán deja 54 fallecidos, 60 heridos y 60 desaparecidos", "https://diariocorreo.pe/edicion/puno/puno-huaico-en-san-gaban-deja-54-fallecidos-60-heridos-y-60-desaparecidos-noticia/"),
+      src("El Peruano — Puno: sube a 32 la cifra de víctimas mortales por el huaico en San Gabán", "https://www.elperuano.pe/noticia/311746-puno-sube-a-32-la-cifra-de-victimas-mortales-por-el-devastador-huaico-en-san-gaban"),
+      src("Diario Correo — Puno: asciende a 32 el número de fallecidos tras huaico", "https://diariocorreo.pe/edicion/puno/puno-asciende-a-32-el-numero-de-fallecidos-tras-huaico-de-gran-magnitud-en-san-gaban-noticia/"),
     ],
     developing: true, authorName: DESK, authorRole: "América Latina",
   },
