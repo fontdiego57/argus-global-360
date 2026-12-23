@@ -722,13 +722,13 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T09:30:00Z", slug: "acapulco-disturbios-incendio-penal-las-cruces-operativo-heridos", kind: "noticia", updatedAt: "2026-12-22T19:55:00Z",
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T09:30:00Z", slug: "acapulco-disturbios-incendio-penal-las-cruces-operativo-heridos", kind: "noticia", updatedAt: "2026-12-23T01:55:00Z",
     title: "Un operativo en el penal de Las Cruces, en Acapulco, deja un interno muerto y más de 30 heridos",
-    subtitle: "Fuerzas estatales y federales entraron de madrugada a revisar la cárcel; dos internos no han sido localizados y familiares bloquearon la vialidad para pedir información.",
+    subtitle: "Fuerzas estatales y federales entraron de madrugada a revisar la cárcel; las autoridades confirmaron la fuga de dos internos y familiares bloquearon la vialidad para pedir información.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Acapulco", "Guerrero", "Cereso Las Cruces", "motín", "cárceles"],
     summary: [
       "Un operativo de revisión en el penal de Las Cruces derivó en disturbios e incendios la madrugada del lunes.",
-      "Murió un interno, hay más de 30 heridos y dos reos no fueron localizados tras el pase de lista.",
+      "Murió un interno, hay más de 30 heridos y las autoridades confirmaron la fuga de dos reos.",
       "Las autoridades dicen haber recuperado el control del centro.",
     ],
     body: `[HECHO] Un operativo de revisión en el Centro de Reinserción Social de Las Cruces, en Acapulco, Guerrero, terminó en disturbios e incendios la madrugada del lunes 21 de diciembre, según El Comercio, Publimetro y Tribuna.
@@ -745,7 +745,9 @@ ${INVEST}`,
 
 [HECHO] Cuatro servidores públicos quedaron a disposición del Ministerio Público por la ausencia de los dos internos, según Código San Luis, Proyecto Puente y El Heraldo de México. Conservan la presunción de inocencia.
 
-[EN DESARROLLO] Aristegui Noticias habla de fuga de los dos internos, pero los reportes consultados no recogen una confirmación oficial de ese término. El gobierno estatal sostiene que fue una requisa y no un motín; El Sur atribuye los disturbios al traslado de reos.
+[HECHO] Actualización del martes por la noche: el gobierno de Guerrero confirmó la fuga de los dos internos, que siguen prófugos, según La Plaza Diario y Potosí Noticias. La Fiscalía estatal investiga el caso.
+
+[EN DESARROLLO] El gobierno estatal sostiene que fue una requisa y no un motín; El Sur atribuye los disturbios al traslado de reos.
 
 [HECHO] Algunos medios publicaron 20 policías heridos y 155 internos trasladados. Esas cifras son idénticas a las del motín ocurrido en la misma cárcel en febrero de 2022 y no coinciden con el saldo descrito arriba.
 
@@ -755,7 +757,7 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] La repetición de episodios violentos indica que los operativos recuperan el control por un tiempo, pero no resuelven el problema de fondo: quién manda dentro de la cárcel. La prioridad inmediata es aclarar cómo murió el interno, dónde están los dos reos no localizados y dar información directa a las familias.`,
+[ANÁLISIS] La repetición de episodios violentos indica que los operativos recuperan el control por un tiempo, pero no resuelven el problema de fondo: quién manda dentro de la cárcel. La prioridad inmediata es aclarar cómo murió el interno, quién facilitó la fuga de los dos reos y dar información directa a las familias.`,
     context: "Las Cruces es el principal penal de Acapulco y ha registrado motines y riñas en varias ocasiones durante la última década.",
     whyItMatters: "El control de las cárceles es una pieza clave de la seguridad en Guerrero, donde operan varios grupos criminales.",
     consequences: "Podría haber más traslados y revisiones, además de una investigación sobre la actuación en el operativo.",
@@ -779,11 +781,13 @@ ${INVEST}`,
       src("El Universal — Con motín, reos evitan traslado de 155 internos (2022)", "https://www.eluniversal.com.mx/estados/con-motin-reos-evitan-traslado-de-155-internos/"),
       src("El Heraldo — Motín en cárcel de Acapulco deja 28 muertos (2017)", "https://www.elheraldo.co/mundo/2017/07/06/motin-en-carcel-de-acapulco-deja-28-muertos-379413/"),
       src("Vanguardia — Aumenta a 28 el número de muertos en el penal de Acapulco (2017)", "https://vanguardia.com.mx/articulo/aumenta-28-numero-de-muertos-en-el-penal-de-acapulco"),
+      src("La Plaza Diario — Refuerzan seguridad en penal de Acapulco tras motín; confirman fuga de dos internos", "https://www.laplazadiario.com.mx/refuerzan-seguridad-en-penal-de-acapulco-tras-motin-confirman-fuga-de-dos-internos/"),
+      src("Potosí Noticias — Refuerzan seguridad en penal de Acapulco; siguen prófugos dos internos", "https://potosinoticias.com/2026/12/22/refuerzan-seguridad-en-penal-de-acapulco-tras-motin-siguen-profugos-dos-internos/"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T18:00:00Z", slug: "salamanca-atacan-balazos-gerardo-arredondo-aspirante-pan-alcaldia", kind: "noticia",
+    at: "2026-12-22T01:54:00Z", eventDate: "2026-12-21T18:00:00Z", slug: "salamanca-atacan-balazos-gerardo-arredondo-aspirante-pan-alcaldia", kind: "noticia", updatedAt: "2026-12-23T01:55:00Z",
     title: "Balean en Salamanca a Gerardo Arredondo, aspirante del PAN a la alcaldía; hay un detenido",
     subtitle: "El empresario fue atacado frente a su negocio de materiales de construcción; ya había sido secuestrado en febrero. Las autoridades lo reportan estable.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Salamanca", "Guanajuato", "PAN", "violencia política", "elecciones 2027"],
@@ -802,13 +806,15 @@ ${INVEST}`,
 
 [HECHO] No es el primer ataque en su contra: el 6 de febrero de 2026 hombres armados lo privaron de la libertad, y fue rescatado horas después en un operativo de la Fiscalía, según El Financiero y Tribuna.
 
-## Lo que falta por saber
+## La línea de investigación (actualización del martes 22)
 
-[EN DESARROLLO] No se ha informado de un móvil. Tampoco hay confirmación de que el ataque esté relacionado con su aspiración política o con el secuestro de febrero. Argus Global 360 actualizará la nota cuando la Fiscalía dé más información.
+[HECHO] La Fiscalía de Guanajuato considera el intento de robo como principal línea de investigación, según Milenio, La Silla Rota y La Razón. De acuerdo con esa hipótesis, los agresores buscaban dinero que el empresario acababa de retirar de un banco. El fiscal, Gerardo Vázquez Alatriste, no apunta por ahora a motivos políticos, según La Revista Peninsular y Contramuro.
+
+[EN DESARROLLO] La investigación sigue abierta y no hay una conclusión definitiva. Tampoco se ha informado de un vínculo con el secuestro de febrero.
 
 ## Qué sigue
 
-[ANÁLISIS] El caso llega cuando los partidos definen candidaturas para las elecciones de 2027. Aun sin un móvil establecido, un ataque a un aspirante manda un mensaje de miedo a quienes piensan competir por un cargo local, el nivel de gobierno más expuesto a la presión del crimen. Será clave saber si tendrá protección y si se ofrece a otros aspirantes en riesgo.`,
+[ANÁLISIS] El caso llega cuando los partidos definen candidaturas para las elecciones de 2027. Aunque la Fiscalía apunte a un robo, un ataque a un aspirante manda un mensaje de miedo a quienes piensan competir por un cargo local, el nivel de gobierno más expuesto a la presión del crimen. Será clave saber si tendrá protección y si se ofrece a otros aspirantes en riesgo.`,
     context: "Salamanca, sede de una refinería de Pemex, es uno de los municipios de Guanajuato más golpeados por la violencia en los últimos años.",
     whyItMatters: "La violencia contra aspirantes puede condicionar quién compite y quién gobierna en los municipios.",
     consequences: "Crecerá la presión para activar protocolos de protección a aspirantes antes de las campañas de 2027.",
@@ -822,6 +828,11 @@ ${INVEST}`,
       src("La Razón — Detienen a uno tras ataque armado a aspirante del PAN a la alcaldía de Salamanca", "https://www.razon.com.mx/estados/2026/12/21/detienen-a-uno-tras-ataque-armado-a-aspirante-del-pan-a-la-alcaldia-de-salamanca/"),
       src("Informador — Atacan a balazos a Gerardo Arredondo, aspirante del PAN", "https://www.informador.mx/mexico/guanajuato-atacan-a-balazos-a-gerardo-arredondo-aspirante-del-pan-a-la-alcaldia-de-salamanca-20261221-0153.html"),
       src("Tribuna — Acribillan a Gerardo Arredondo; ya había sufrido secuestro", "https://tribuna.com.mx/seguridad/2026/12/21/acribillan-a-gerardo-arredondo-aspirante-del-pan-a-alcaldia-de-salamanca-ya-habia-sufrido-secuestro_738571/"),
+      src("Milenio — Ataque a precandidato del PAN en Salamanca: investigan intento de robo", "https://www.milenio.com/comunidad/ataque-a-precandidato-del-pan-salamanca-investigan-de-robo"),
+      src("La Silla Rota — Asalto, principal línea de investigación en agresión a Gerardo Arredondo", "https://lasillarota.com/guanajuato/estado/2026/12/22/asalto-principal-linea-de-investigacion-en-agresion-a-gerardo-arredondo-fiscal-542791.html"),
+      src("La Razón — Intento de robo, principal móvil del ataque al aspirante del PAN", "https://www.razon.com.mx/estados/2026/12/21/intento-de-robo-principal-movil-del-ataque-al-aspirante-del-pan-a-la-alcaldia-de-salamanca/"),
+      src("La Revista Peninsular — Fiscalía no apunta a motivos políticos en agresión contra Gerardo Arredondo", "https://larevista.com.mx/nota/fiscalia-no-apunta-a-motivos-politicos-en-agresion-contra-gerardo-arredondo-1797960179268"),
+      src("Contramuro — Por presunto intento de robo, ataque armado contra Gerardo Arredondo", "https://www.contramuro.com/intento-robo-ataque-armado-gerardo-arredondo-salamanca/"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },

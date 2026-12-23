@@ -486,14 +486,14 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-22T19:55:00Z", slug: "huties-reivindican-ataques-uthmaniyah-aramco-riad-brent-sube-3-por-ciento", kind: "noticia",
+    at: "2026-12-22T19:55:00Z", slug: "huties-reivindican-ataques-uthmaniyah-aramco-riad-brent-sube-3-por-ciento", kind: "noticia", updatedAt: "2026-12-23T01:55:00Z",
     title: "Los hutíes dicen haber atacado una planta de gas y a Aramco en Arabia Saudita; el Brent sube cerca de 3%",
     subtitle: "Riad no ha confirmado daños. El crudo de referencia superó los 93 dólares durante la sesión y encadena cinco jornadas de alzas.",
     category: "energia", regions: ["medio-oriente"], countries: ["SAU", "YEM"], tags: ["hutíes", "Arabia Saudita", "Aramco", "Brent", "petróleo", "Uthmaniyah"],
     summary: [
       "Los hutíes reivindicaron ataques contra la planta de gas de Uthmaniyah, instalaciones de Aramco en Riad y el puerto de Jazán.",
       "Las autoridades saudíes no habían respondido a esas afirmaciones en los reportes consultados.",
-      "El Brent subía alrededor de 3% y rebasaba los 93 dólares por barril.",
+      "El Brent cerró en 93.90 dólares por barril, con un alza de 3.6%.",
     ],
     body: `[HECHO] Los hutíes de Yemen reivindicaron el martes 22 de diciembre ataques contra la planta de gas de Uthmaniyah, en el este de Arabia Saudita, instalaciones de la petrolera Aramco en Riad y el puerto de Jazán, según The Jerusalem Post, Middle East Eye y Türkiye Today.
 
@@ -503,7 +503,9 @@ ${INVEST}`,
 
 ## La reacción del petróleo
 
-[HECHO] El Brent subía alrededor de 3% y superaba los 93 dólares por barril durante la sesión, según Herqles y Yahoo Finance. Sería su quinta alza consecutiva, de acuerdo con FXStreet y Herqles. Son precios intradía, no de cierre.
+[HECHO] El Brent subía alrededor de 3% y superaba los 93 dólares por barril durante la sesión, según Herqles y Yahoo Finance. Sería su quinta alza consecutiva, de acuerdo con FXStreet y Herqles. Son precios intradía.
+
+[HECHO] Actualización con el cierre: el Brent terminó en 93.90 dólares por barril, 3.6% arriba, y el WTI rondó los 84.3 dólares, según Global Oil Shock y The Circuitry. Además de los ataques, influyó una caída inesperada de los inventarios de crudo en Estados Unidos, según AsiaOne e InvestingLive.
 
 [HECHO] El movimiento contrasta con la mañana, cuando el crudo se mantenía casi sin cambios, entre 90 y 91 dólares, como informó Argus Global 360 con datos de The Express Tribune y Aktiencheck.
 
@@ -532,12 +534,16 @@ ${INVEST}`,
       src("FXStreet — Attacks on Saudi energy sites lift Crude Oil for a fifth day", "https://www.fxstreet.com/news/attacks-on-saudi-energy-sites-lift-crude-oil-for-a-fifth-day-202612221642"),
       src("The Express Tribune — Oil prices little changed as rising supply in Middle East offsets shipping risks", "https://tribune.com.pk/story/2646842/oil-prices-little-changed-as-rising-supply-in-middle-east-offsets-shipping-risks"),
       src("Aktiencheck — Oil Price: Saudi Exports at Eight-Month High", "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"),
+      src("Global Oil Shock — Brent Crude Price: $93.90 Close as Tanker Attacks Spread", "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"),
+      src("The Circuitry — Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen", "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"),
+      src("AsiaOne — Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks", "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"),
+      src("InvestingLive — Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears", "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/"),
     ],
     developing: true, authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-22T19:55:00Z", slug: "peru-huaico-san-gaban-puno-buses-carretera-interoceanica-23-muertos", kind: "noticia",
-    title: "Un huaico arrastra dos autobuses en Puno, Perú; el gobierno reporta 23 muertos",
+    at: "2026-12-22T19:55:00Z", slug: "peru-huaico-san-gaban-puno-buses-carretera-interoceanica-23-muertos", kind: "noticia", updatedAt: "2026-12-23T01:55:00Z",
+    title: "Un huaico arrastra dos autobuses en Puno, Perú; el gobierno reporta 23 muertos y el municipio, al menos 28",
     subtitle: "El alud cayó el lunes por la noche sobre la carretera Interoceánica Sur, en San Gabán. Los balances aún difieren y sigue la búsqueda.",
     category: "america-latina", regions: ["america-latina"], countries: ["PER"], tags: ["Perú", "Puno", "San Gabán", "huaico", "lluvias", "desastres"],
     eventDate: "2026-12-22T04:00:00Z",
@@ -551,6 +557,8 @@ ${INVEST}`,
 [HECHO] El ministro peruano Marco Vinelli informó de 23 fallecidos, según RPP y Crónica Viva. Diario Correo y Trome publican la misma cifra de muertes.
 
 ## Las cifras no coinciden
+
+[EN DESARROLLO] Actualización del martes por la noche: autoridades de San Gabán elevaron el saldo. Un reporte municipal citado por la agencia Andina habla de 28 muertos y el alcalde, citado por RPP, de 29. El gobierno nacional había informado de 23. Argus Global 360 no da un total único. También difieren los reportes sobre desaparecidos, que van de unas 30 personas a más de 100.
 
 [EN DESARROLLO] El número de heridos varía: 38 según RPP y Crónica Viva, 42 según Diario Correo y Trome, y cerca de 120 según Caretas. Argus Global 360 no da un total único.
 
@@ -579,6 +587,10 @@ ${INVEST}`,
       src("El Nuevo Diario — Deslizamiento de tierra en el sur de Perú", "https://elnuevodiario.com.do/deslizamiento-de-tierra-deja-23-muertos-y-mas-de-100-heridos-en-el-sur-de-peru/"),
       src("Altavoz — Confirman 23 muertos; sigue la búsqueda en la vía", "https://altavoz.pe/locales/puno-confirman-23-muertos-y-mas-de-30-heridos-por-huaico-sigue-la-busqueda-en-la-via/"),
       src("ATV — Puno: continúan las labores de rescate tras deslizamiento", "https://www.atv.pe/noticia/deslizamiento-san-gaban-puno-fallecidos/"),
+      src("RPP — Asciende a 29 la cifra de muertos por huaico en San Gabán, confirma alcalde", "https://rpp.pe/peru/puno/huaico-en-puno-aumenta-cifra-de-muertos-en-san-gaban-noticia-1724007"),
+      src("Andina — Municipio de San Gabán: se eleva a 28 los muertos por huaico en Tihuni", "https://andina.pe/agencia/noticia-ultimo-reporte-del-municipio-san-gaban-se-eleva-a-28-los-muertos-huaico-tihuni-1104762.aspx"),
+      src("Radio Kollasuyo — Huaico deja 23 muertos y más de 100 desaparecidos", "https://radiokollasuyo.bo/2026/12/22/tragedia-en-puno-huaico-deja-23-muertos-y-mas-de-100-desaparecidos-tras-sepultar-10-vehiculos-en-san-gaban/"),
+      src("Radio Onda Azul — Huaico en San Gabán deja fallecidos, heridos y desaparecidos", "https://radioondaazul.com/huaico-en-san-gaban-deja-fallecidos-heridos-y-desaparecidos-ronderos-cuestionan-falta-de-apoyo-regional/"),
     ],
     developing: true, authorName: DESK, authorRole: "América Latina",
   },
@@ -667,6 +679,390 @@ ${INVEST}`,
       src("Democracy Now — Headlines for December 22, 2026", "https://www.democracynow.org/2026/12/22/headlines"),
     ],
     authorName: DESK, authorRole: "Estados Unidos",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "trump-eisenkot-mar-a-lago-sin-plan-inmediato-iran-ayuda-militar-israel", kind: "noticia", featured: true,
+    title: "Trump dice que no hay «plan inmediato» de atacar a Irán tras reunirse con Eisenkot",
+    subtitle: "El presidente de EE. UU. y el nuevo primer ministro israelí hablaron más de una hora en Mar-a-Lago; la ayuda militar a Israel también quedó sobre la mesa.",
+    category: "diplomacia", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["ISR", "USA", "IRN"], tags: ["Donald Trump", "Gadi Eisenkot", "Irán", "Israel", "ayuda militar", "Mar-a-Lago"],
+    summary: [
+      "Trump afirmó que no existe un plan inmediato para nuevas acciones militares contra Irán.",
+      "La reunión fue la primera cara a cara con Gadi Eisenkot, sucesor de Benjamin Netanyahu.",
+      "El presidente sostuvo que Israel ya no espera dinero estadounidense, tras el recorte de la asistencia.",
+    ],
+    body: `[HECHO] El presidente Donald Trump dijo el martes 22 de diciembre que no hay un «plan inmediato» para emprender nuevas acciones militares contra Irán, al terminar su primera reunión con el primer ministro israelí, Gadi Eisenkot, según CBC y 24 Horas.
+
+[HECHO] El encuentro se realizó en Mar-a-Lago, Florida. Además de Irán, hablaron de Hamás y Hezbolá, de acuerdo con NBC News, y de la ayuda militar a Israel, según La Nación e Infobae.
+
+## Irán: pausa, no renuncia
+
+[HECHO] Trump argumentó que Irán está debilitado en lo militar y en lo económico, y que por ahora no hace falta otra acción, según CBC y 24 Horas. Axios había informado el 13 de diciembre que el presidente sopesaba nuevos ataques.
+
+[HECHO] Eisenkot llegó con una postura distinta a la de su antecesor. Su oficina adelantó que diría a Trump que el régimen iraní no puede ser derribado desde el aire y que la prioridad debe ser impedir que obtenga armas nucleares, según The Times of Israel y CBS News.
+
+## El dinero para Israel
+
+[HECHO] Trump aseguró que Israel ya no espera dinero de Estados Unidos, según Infobae y Noticias SIN. Antes de la cita, la oficina de Eisenkot había indicado que pediría mantener la asistencia militar, de acuerdo con CBS News.
+
+[EN DESARROLLO] Las fuentes no coinciden en el monto anual de la ayuda recortada: unas hablan de 3,800 millones de dólares y otras de 4,000 millones. Tampoco se encontró un comunicado conjunto con acuerdos concretos.
+
+## Cronología
+
+El lunes, un dron mató en el sur de Irak a tres iraníes y a un comandante de una milicia aliada, y Teherán culpó a Washington. Argus Global 360 informó de ese ataque el martes por la mañana, con sus fuentes.
+
+## Qué sigue
+
+[ANÁLISIS] «Inmediato» es la palabra clave. Trump no descartó atacar más adelante; dijo que hoy no hay prisa. Eso reduce la probabilidad de una sorpresa durante las fiestas, pero no despeja 2027. Para Eisenkot el resultado es mixto: coincide con Washington en no buscar un cambio de régimen, aunque vuelve a casa sin una garantía pública sobre la asistencia militar.`,
+    context: "Eisenkot asumió este mes tras desplazar a Benjamin Netanyahu después de las elecciones de octubre. Es la primera visita que hace a Trump como jefe de gobierno.",
+    whyItMatters: "La coordinación entre Washington e Israel determina en buena medida si el conflicto con Irán escala o se contiene.",
+    consequences: "La atención pasa a la posible respuesta iraní por el ataque en Irak y a la negociación sobre la asistencia militar.",
+    mexicoImpact: "Menos riesgo de un ataque próximo ayuda a contener el petróleo, que se encareció esta semana y presiona el costo de los combustibles importados por México.",
+    mapEvent: { lat: 26.677, lng: -80.037, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
+    sources: [
+      src("CBC — 'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot", "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss"),
+      src("24 Horas — Trump recibe a Eisenkot en Florida; descarta «plan inmediato» contra Irán", "https://24-horas.mx/mundo/trump-recibe-a-eisenkot-en-florida-descarta-plan-inmediato-contra-iran/"),
+      src("NBC News — Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting", "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864"),
+      src("La Nación — Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países", "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/"),
+      src("Infobae — Trump asegura que Israel ya «no espera dinero» de EE. UU. tras reunión con Eisenkot", "https://www.infobae.com/america/agencias/2026/12/23/trump-asegura-que-israel-ya-no-espera-dinero-de-eeuu-tras-reunion-con-eisenkot/"),
+      src("Noticias SIN — Trump dice que Israel ya no espera dinero de EE. UU.", "https://noticiassin.com/estados-unidos/2026/12/23/trump-dice-que-israel-ya-no-espera-dinero-de-ee-uu-tras-reunion-con-eisenkot-2194489/"),
+      src("CBS News — Israeli leader to pivot away from Iran regime change strategy", "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"),
+      src("The Times of Israel — Eisenkot to tell Trump Iranian regime can't be toppled from the air", "https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/"),
+      src("Axios — Trump to meet Israel's Gadi Eisenkot at Mar-a-Lago as he weighs Iran strikes", "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "wall-street-corta-racha-sp500-7318-nasdaq-ley-chips-trump-ya-veremos", kind: "noticia",
+    title: "Wall Street corta su racha de cuatro alzas; Trump responde «ya veremos» sobre la ley de chips",
+    subtitle: "El S&P 500 cerró en 7,318.07 puntos y el Nasdaq perdió 1.08%, arrastrados por las empresas de semiconductores.",
+    category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "S&P 500", "Nasdaq", "chips", "Donald Trump", "peso"],
+    summary: [
+      "El S&P 500 bajó 0.42% y el Nasdaq 1.08%; el Dow Jones terminó casi sin cambio.",
+      "El sector de los chips cayó por la ley que endurece las exportaciones a China.",
+      "Trump no se comprometió a firmarla; el peso mexicano cerró cerca de 19.95 por dólar.",
+    ],
+    body: `[HECHO] Las bolsas de Estados Unidos cerraron a la baja el martes 22 de diciembre y terminaron una racha de cuatro sesiones con ganancias, según El Tiempo Latino y Virginia Business. El S&P 500 cedió 0.42%, hasta 7,318.07 puntos, y el Nasdaq Composite perdió 1.08%, según CEO Economy y El Tiempo Latino. El Dow Jones quedó casi plano, con una baja de 0.04%.
+
+## La causa: los chips
+
+[HECHO] La presión vino de los fabricantes de semiconductores, después de que el Congreso aprobara endurecer los controles a la exportación de chips avanzados a China, según El Imparcial y Virginia Business. Influyó también la rebaja de la calificación crediticia de Nvidia, cuya acción cerró con una caída de alrededor de 4.6%.
+
+## Trump no se compromete
+
+[DECLARACIÓN: Donald Trump] «Ya veremos», respondió a la prensa cuando le preguntaron si firmará la ley, según ABC News y U.S. News. Explicó que la estaba estudiando y que acababa de recibirla, de acuerdo con La Nación.
+
+[HECHO] La Cámara de Representantes la aprobó el lunes por 331 votos a favor y ninguno en contra, después de que el Senado la respaldara por unanimidad, según Infobae y ABC News.
+
+## El peso
+
+[HECHO] El peso mexicano cerró en torno a 19.95 unidades por dólar, según Milenio e Infobae. Durante el día llegó a rebasar las 20 unidades, según Excélsior y La Razón.
+
+## Qué sigue
+
+[ANÁLISIS] Una votación sin oposición le quita fuerza a un veto, porque el Congreso podría intentar anularlo. Pero el calendario le da margen a la Casa Blanca: la legislatura actual está por terminar. Mientras no haya decisión, las acciones de chips cotizarán según cada declaración. La semana es corta por la Navidad y hay menos operaciones, lo que suele exagerar los movimientos en ambas direcciones.
+
+${INVEST}`,
+    context: "El lunes el S&P 500 había sumado su cuarta alza consecutiva. Argus Global 360 publicó ese cierre y el contenido de la ley de chips.",
+    whyItMatters: "Las empresas ligadas a la inteligencia artificial concentran buena parte del valor de los índices de EE. UU.",
+    consequences: "La firma o el veto de la ley será el siguiente factor de peso para el sector tecnológico.",
+    mexicoImpact: "La aversión al riesgo llevó al dólar por encima de 20 pesos durante la sesión, aunque el peso recuperó terreno antes del cierre.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no corresponde a la jornada descrita."),
+    sources: [
+      src("El Tiempo Latino — Ley de chips corta la racha de Wall Street", "https://eltiempolatino.com/2026/12/22/mercados/ley-de-chips-corta-la-racha-de-wall-street-nasdaq-se-hunde-1-1-s-p-500-cede-0-4-y-dow-jones-cierra-casi-plano-0-04/"),
+      src("CEO Economy — S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops", "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"),
+      src("Virginia Business — S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade", "https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/"),
+      src("El Imparcial — Wall Street cierra con pérdidas por la incertidumbre sobre las exportaciones de chips de IA", "https://www.elimparcial.com/mundo/2026/12/22/wall-street-cierra-con-perdidas-por-la-incertidumbre-sobre-las-exportaciones-de-chips-de-ia/"),
+      src("ABC News — 'We'll see': Trump noncommittal on signing chip export control bill", "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"),
+      src("U.S. News — Trump Says 'We'll See' When Asked if He Will Sign AI Chips Export Control Bill", "https://www.usnews.com/news/top-news/articles/2026-12-22/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"),
+      src("La Nación — Trump pone en duda posible veto a la ley que restringe las exportaciones de chips", "https://www.lanacion.com.ar/estados-unidos/trump-pone-en-duda-posible-veto-a-la-ley-que-restringe-las-exportaciones-de-chips-nid22122026/"),
+      src("Infobae — El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips", "https://www.infobae.com/estados-unidos/2026/12/21/el-congreso-de-estados-unidos-aprobo-nuevas-restricciones-a-la-exportacion-de-chips-para-limitar-el-acceso-de-china/"),
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 22 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-22-diciembre-2026"),
+      src("Infobae — Dólar hoy en México: cotización de cierre del 22 de diciembre", "https://www.infobae.com/mexico/2026/12/22/dolar-hoy-en-mexico-cotizacion-de-cierre-del-22-de-diciembre/"),
+      src("Excélsior — Peso cae y toca las 20 unidades; precio del dólar hoy 22 de diciembre", "https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-22-diciembre-2026"),
+      src("La Razón — Este es el precio del dólar hoy martes 22 de diciembre", "https://www.razon.com.mx/negocios/2026/12/22/este-es-el-precio-del-dolar-hoy-martes-22-de-diciembre-de-2026/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "sp-rebaja-calificacion-nvidia-aa-menos-perspectiva-negativa-gobernanza", kind: "noticia",
+    title: "S&P rebaja la calificación de Nvidia por fallas de control y pesquisas de exportación",
+    subtitle: "La nota baja de AA a AA- con perspectiva negativa. La agencia aclara que las finanzas de la empresa siguen siendo sólidas.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Nvidia", "S&P Global", "calificación crediticia", "Jensen Huang", "chips", "China"],
+    summary: [
+      "S&P Global Ratings redujo un escalón la calificación de largo plazo de Nvidia, a AA-.",
+      "Citó debilidades de supervisión directiva y posibles violaciones a los controles de exportación.",
+      "Las investigaciones siguen abiertas y no han establecido ninguna infracción.",
+    ],
+    body: `[HECHO] S&P Global Ratings rebajó el martes 22 de diciembre la calificación crediticia de largo plazo de Nvidia de AA a AA- y le asignó una perspectiva negativa, según CNBC, Quartz y MarketScreener. Una perspectiva negativa significa que podría haber otra reducción.
+
+[HECHO] La agencia citó deficiencias en la supervisión de los directivos y el riesgo de que se confirmen violaciones a los controles de exportación, según CNBC y MLQ. También señaló debilidades en los controles internos, de acuerdo con Stock Analysis y GSM Global News.
+
+## Lo que no dice la rebaja
+
+[HECHO] S&P mantiene que la posición competitiva y las finanzas de la empresa son sólidas, según Stock Analysis y ByteWire. Las investigaciones no han establecido que Nvidia haya cometido infracciones, de acuerdo con GSM Global News y ByteWire.
+
+[ANÁLISIS] AA- sigue siendo una nota muy alta, lejos de cualquier alerta de impago. Lo relevante es el motivo: no se castiga el negocio, sino la forma en que se dirige y se vigila la compañía.
+
+## Cronología
+
+[HECHO] A finales de noviembre, S&P ya había puesto la calificación en revisión con implicaciones negativas. Lo hizo días después de que Jensen Huang fuera restituido como director general, según Stock Analysis y ByteWire.
+
+[HECHO] El 21 de diciembre el Congreso terminó de aprobar una ley que endurece la venta de chips avanzados a China. Un día después, las acciones de Nvidia cerraron con una baja de alrededor de 4.6%, según Virginia Business y Eurasia Business News.
+
+## Qué sigue
+
+[ANÁLISIS] Hay dos frentes por vigilar. Uno es judicial y regulatorio: si las pesquisas concluyen sin hallazgos graves, la perspectiva podría volver a estable. El otro es interno: la empresa tendrá que demostrar que corrigió sus controles. El efecto inmediato en su costo de financiamiento sería limitado; el daño mayor es de reputación, justo cuando Washington decide cuánto podrá venderle a China.
+
+${INVEST}`,
+    context: "Nvidia domina el mercado de procesadores para inteligencia artificial. En diciembre el Senado realizó audiencias sobre el presunto desvío de sus chips a China a través de Megaspeed, empresa con sede en Singapur.",
+    whyItMatters: "Es una de las compañías con más peso en los índices bursátiles y su gobierno corporativo afecta a millones de inversionistas.",
+    consequences: "Otra rebaja es posible si se comprueban infracciones o si no se corrigen los controles internos.",
+    mexicoImpact: "En México se ensamblan servidores que usan estos procesadores; un cambio en su oferta o en las reglas de exportación llega a esas plantas.",
+    sources: [
+      src("CNBC — Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight", "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"),
+      src("Quartz — S&P cuts Nvidia credit rating, citing governance and export risks", "https://qz.com/sp-nvidia-credit-rating-downgrade-governance-export-122226"),
+      src("MarketScreener — S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny", "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"),
+      src("Stock Analysis — S&P cuts Nvidia from AA to AA- over weak controls and export probes", "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"),
+      src("MLQ — S&P cuts Nvidia to AA- over export-control risks and executive oversight", "https://mlq.ai/news/sp-cuts-nvidia-to-aa-over-export-control-risks-and-executive-oversight/"),
+      src("GSM Global News — S&P Downgrades Nvidia to AA-, Outlook Negative", "https://gsmglobalnews.com/article/d20261222-spnvidia2.html"),
+      src("ByteWire — S&P Downgrades Nvidia to AA- on Governance Concerns", "https://bytewire.news/downgrades-nvidia-aa-governance-concerns/"),
+      src("Virginia Business — S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade", "https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/"),
+      src("Eurasia Business News — Chip Export Curbs and Nvidia Downgrade End Wall Street's Winning Streak", "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "zelenski-fp-7-misil-balistico-ucraniano-primer-ataque-exitoso-jerson", kind: "noticia",
+    title: "Zelenski anuncia el primer ataque plenamente exitoso con un misil balístico ucraniano",
+    subtitle: "El FP-7, de la empresa Fire Point, habría alcanzado un objetivo militar ruso en la zona ocupada de Jersón. No hay verificación independiente ni comentario de Moscú.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "FP-7", "Fire Point", "Volodímir Zelenski", "misiles", "Jersón"],
+    summary: [
+      "Volodímir Zelenski dijo que un misil balístico FP-7, de fabricación ucraniana, dio en un blanco militar ruso.",
+      "El presidente no reveló el lugar; otras fuentes lo ubican en la zona ocupada de Jersón.",
+      "La afirmación no ha podido verificarse de forma independiente.",
+    ],
+    body: `[HECHO] El presidente de Ucrania, Volodímir Zelenski, anunció el martes 22 de diciembre que un misil balístico FP-7, de fabricación nacional, alcanzó un objetivo militar ruso, según The Korea Times, Euronews y RTÉ. Lo presentó como el primer ataque plenamente exitoso con un arma de este tipo hecha en su país.
+
+[EN DESARROLLO] La afirmación no pudo verificarse de manera independiente y Rusia no había hecho comentarios al publicarse los reportes consultados. Zelenski difundió un video en el que se observa un proyectil que cae sobre un blanco, sin precisar el sitio.
+
+## Dónde habría ocurrido
+
+[HECHO] El fabricante, Fire Point, ubicó el objetivo en la región de Jersón, según Fox News. Kyiv Post cita a analistas de fuentes abiertas que también lo sitúan en la parte ocupada de esa región. Ninguna de las dos versiones equivale a una confirmación independiente de los daños.
+
+## ¿De verdad es el primero?
+
+[EN DESARROLLO] Hay un matiz importante. Kyiv Post recuerda que Zelenski ya había hablado el 1 de octubre de un uso exitoso del FP-7 en el frente. La novedad que ahora presume el gobierno sería la efectividad completa del ataque, no el estreno del misil en combate.
+
+## El contexto de la guerra
+
+[HECHO] El anuncio llega a días de las treguas navideñas que ha planteado el Kremlin y mientras continúan los ataques de ambos lados. Argus Global 360 informó esta semana sobre esas treguas y los bombardeos en Zaporiyia, con sus fuentes.
+
+## Qué sigue
+
+[ANÁLISIS] Un misil balístico propio le daría a Kiev algo que hoy le falta: golpear lejos y rápido sin pedir permiso a sus aliados. Pero un acierto no demuestra una capacidad. Lo que contará es cuántos puede fabricar Ucrania, con qué precisión y a qué costo. También hay un mensaje político: mostrar fuerza antes de una pausa y de una eventual negociación. Conviene esperar imágenes satelitales u otra evidencia antes de medir su efecto militar.`,
+    context: "Ucrania ha dependido de armas occidentales para atacar a distancia y ha impulsado una industria propia de drones y misiles, de la que Fire Point es una de las empresas más conocidas.",
+    whyItMatters: "Los misiles balísticos son más difíciles de interceptar que los drones y reducirían la dependencia ucraniana del armamento extranjero.",
+    consequences: "Rusia podría responder con más ataques contra la industria militar ucraniana.",
+    mexicoImpact: "No hay un efecto directo; una escalada de la guerra influiría sobre todo en los precios internacionales de energía, granos y fertilizantes.",
+    mapEvent: { lat: 46.4, lng: 33.3, kind: "conflicto", label: "Región de Jersón, Ucrania (ubicación aproximada)" },
+    sources: [
+      src("The Korea Times — Zelenskyy claims first successful strike using Ukrainian-made ballistic missile", "https://www.koreatimes.co.kr/world/20261222/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile"),
+      src("Euronews — Zelenskyy claims first strike on Russian target using domestically-produced missile", "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"),
+      src("RTÉ — Ukraine hits Russian target with own missiles, Zelensky", "https://www.rte.ie/news/2026/1222/1603791-russia-ukraine/"),
+      src("Kyiv Post — Ukraine's Own FP-7 Ballistic Missile Scores First '100% Effective' Strike", "https://www.kyivpost.com/post/93644"),
+      src("Fox News — Ukraine's FP-7 ballistic missile hits Russian target, Zelenskyy says", "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops"),
+      src("Ukrinform — Ukraine uses FP-7 ballistic missile for first time to strike Russian target", "https://www.ukrinform.net/rubric-ato/4197794-zelensky-ukraine-uses-fp7-ballistic-missile-for-first-time-to-strike-russian-target.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Defensa",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "sheinbaum-ley-seguridad-interior-2027-retiro-ejercito-marzo-2028", kind: "noticia", eventDate: "2026-12-21T15:00:00Z",
+    title: "Sheinbaum prepara una ley para definir dónde seguirá el Ejército después de marzo de 2028",
+    subtitle: "La iniciativa llegaría en el segundo semestre de 2027. La regla sería el regreso a los cuarteles, con excepciones en zonas donde su presencia se considere indispensable.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Claudia Sheinbaum", "Ley de Seguridad Interior", "Fuerzas Armadas", "Guardia Nacional", "militarización"],
+    summary: [
+      "La presidenta adelantó una iniciativa de seguridad interior para el segundo semestre de 2027.",
+      "La Constitución fija marzo de 2028 como límite para el uso de militares en seguridad pública.",
+      "Aún se analiza si será una ley nueva o cambios a la Ley de Seguridad Nacional.",
+    ],
+    body: `[HECHO] La presidenta Claudia Sheinbaum informó el lunes 21 de diciembre que su gobierno prepara una iniciativa de seguridad interior para el segundo semestre de 2027, según Excélsior, La Silla Rota y Noroeste.
+
+[HECHO] El objetivo es ordenar la salida de las Fuerzas Armadas de las tareas de seguridad pública y establecer en qué lugares podrían permanecer porque su presencia sea «indispensable», según Expansión Política y Político MX.
+
+## El límite de 2028
+
+[HECHO] La reforma constitucional de 2022 permite la participación de militares en seguridad pública hasta marzo de 2028, según Excélsior y El Financiero. Sin un marco nuevo, después de esa fecha la tarea correspondería a la Guardia Nacional y a las policías.
+
+## Lo que falta definir
+
+[EN DESARROLLO] No hay un texto de la iniciativa. El gobierno analiza si conviene crear una ley o incorporar las disposiciones en la Ley de Seguridad Nacional, según los reportes consultados. Los medios tampoco coinciden en el énfasis: unos destacan el regreso a los cuarteles y otros, la permanencia en ciertas zonas.
+
+## El antecedente
+
+[HECHO] México ya tuvo una Ley de Seguridad Interior, promulgada en el gobierno de Enrique Peña Nieto. La Suprema Corte la invalidó por completo en noviembre de 2018, según Expansión Política y Animal Político.
+
+## Qué sigue
+
+[ANÁLISIS] Las dos lecturas de la prensa son ciertas a la vez: habría retiro general y permanencia selectiva. La discusión real estará en la letra pequeña. Importa quién decide que una zona es indispensable, por cuánto tiempo, con qué controles civiles y qué ocurre si no se cumplen los plazos. Hay además un problema práctico: para que los militares se vayan, las policías locales deben poder sustituirlos. La iniciativa coincidirá con la nueva Cámara de Diputados que surja de las elecciones de 2027, de modo que su contenido dependerá también de esa votación.`,
+    context: "El Ejército y la Marina participan en labores de seguridad desde hace casi dos décadas. La Guardia Nacional, creada en 2019, depende hoy de la Secretaría de la Defensa.",
+    whyItMatters: "Definirá el papel de los militares en la vida pública después de 2028 y los límites legales de su actuación.",
+    consequences: "Se abrirá un debate con la oposición, los gobernadores y organizaciones de derechos humanos antes de que haya un texto.",
+    mexicoImpact: "Afecta de manera directa a estados con fuerte presencia militar y obliga a los gobiernos locales a fortalecer sus policías.",
+    heroImage: photo("zocalo", "Zócalo y Palacio Nacional, sede de las conferencias presidenciales. Foto de archivo."),
+    sources: [
+      src("Excélsior — Sheinbaum presentará iniciativa de seguridad interior en segundo semestre de 2027", "https://www.excelsior.com.mx/nacional/sheinbaum-ley-seguridad-interior-2027-fuerzas-armadas-guardia-nacional"),
+      src("Expansión Política — ¿El Ejército no se irá en 2028? Sheinbaum prepara una ley para mantenerlo en algunas zonas", "https://politica.expansion.mx/presidencia/2026/12/21/ejercito-en-las-calles-despues-de-2028-sheinbaum-ley"),
+      src("El Financiero — Ejército seguiría en las calles después de 2028", "https://www.elfinanciero.com.mx/nacional/2026/12/21/conferencia-claudia-sheinbaum-21-de-diciembre-ultimas-noticias-en-vivo/"),
+      src("La Silla Rota — Sheinbaum prepara ley de seguridad interior para 2027", "https://lasillarota.com/nacion/2026/12/21/sheinbaum-prepara-ley-de-seguridad-interior-para-2027-542617.html"),
+      src("Político MX — Sheinbaum prepara salida del Ejército de las calles, pero busca mantenerlo en zonas clave", "https://politico.mx/2026/12/21/sheinbaum-prepara-salida-del-ejercito-de-las-calles-pero-busca-mantenerlo-en-zonas-clave/"),
+      src("Noroeste — Sheinbaum prepara Ley de Seguridad Interior; anuncia el regreso del Ejército a sus cuarteles en 2028", "https://www.noroeste.com.mx/nacional/sheinbaum-prepara-ley-de-seguridad-interior-anuncia-el-regreso-del-ejercito-a-sus-cuarteles-en-2028-LZ1272680"),
+      src("Expansión Política — La Suprema Corte invalida la polémica Ley de Seguridad Interior (2018)", "https://politica.expansion.mx/mexico/2018/11/15/la-suprema-corte-invalida-la-polemica-ley-de-seguridad-interior"),
+      src("Animal Político — Corte invalida Ley de Seguridad por el riesgo que implica convertir a militares en policías (2018)", "https://grupoanimal.mx/noticias/corte-ley-seguridad-interior"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "queretaro-tlacote-el-bajo-cinco-detenidos-beltran-leyva-quimicos-metanfetamina", kind: "noticia",
+    title: "Detienen en Querétaro a cinco presuntos integrantes de los Beltrán Leyva con 20 mil litros de químicos",
+    subtitle: "La Defensa calcula en 462 millones de pesos la afectación económica. El caso quedó en manos de la Fiscalía General de la República.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Querétaro", "Beltrán Leyva", "metanfetamina", "Guardia Nacional", "Defensa", "FGR"],
+    summary: [
+      "El operativo se realizó en un inmueble de Tlacote el Bajo, en el municipio de Querétaro.",
+      "Se aseguraron 20 mil litros y mil kilos de sustancias químicas, además de ocho vehículos.",
+      "Los cinco detenidos quedaron a disposición de la FGR y conservan la presunción de inocencia.",
+    ],
+    body: `[HECHO] Fuerzas federales detuvieron en Querétaro a cinco personas señaladas como presuntas integrantes del grupo criminal de los Beltrán Leyva, informó el martes 22 de diciembre la Secretaría de la Defensa Nacional, según Noticias SIN, Diario de México y En Blanco y Negro.
+
+[HECHO] La acción se llevó a cabo en un inmueble de Tlacote el Bajo, en el municipio de Querétaro, después de labores de inteligencia militar. Participó el grupo «Lobos» de la Guardia Nacional, según La Jiribilla y Entorno Informativo.
+
+## Lo asegurado
+
+[HECHO] Las autoridades reportaron 20 mil litros y mil kilogramos de sustancias químicas, presuntamente destinadas a fabricar metanfetamina. También 300 gramos de esa droga y ocho vehículos, según la información oficial que recogen Noticias SIN y UDG TV.
+
+[DECLARACIÓN: Secretaría de la Defensa Nacional] La dependencia calcula una afectación económica de 462 millones de pesos, unos 23 millones de dólares, para la organización, según UDG TV y Diario de México. Es una estimación del gobierno, no una valoración independiente.
+
+## La situación legal
+
+[HECHO] Los detenidos, los químicos y los vehículos quedaron a disposición de la Fiscalía General de la República en Querétaro. Un juez deberá resolver si hay elementos para procesarlos; mientras tanto, conservan la presunción de inocencia.
+
+## Qué sigue
+
+[ANÁLISIS] El dato que más dice no son las detenciones, sino los litros. Un volumen así apunta a un punto de acopio dentro de una cadena más larga, con proveedores, transporte y laboratorios. Querétaro suele aparecer como uno de los estados menos violentos del centro del país, pero también es un cruce de carreteras e industria, condiciones útiles para mover precursores. La prueba del operativo será si la investigación llega a quienes suministraban las sustancias.`,
+    context: "Los Beltrán Leyva se separaron del Cártel de Sinaloa en 2008. La organización perdió a sus líderes históricos, pero las autoridades mexicanas y estadounidenses siguen atribuyéndole actividades de narcotráfico.",
+    whyItMatters: "Los precursores químicos son el eslabón que permite producir drogas sintéticas a gran escala.",
+    consequences: "La FGR deberá presentar el caso ante un juez y rastrear el origen de los químicos.",
+    mexicoImpact: "Muestra que la logística de las drogas sintéticas alcanza estados con baja percepción de violencia. El decomiso ocurre además en plena negociación con Washington sobre seguridad y comercio.",
+    mapEvent: { lat: 20.66, lng: -100.5, kind: "evento", label: "Tlacote el Bajo, Querétaro (ubicación aproximada)" },
+    sources: [
+      src("Noticias SIN — México golpea al cartel Beltrán Leyva y captura a cinco en Querétaro", "https://noticiassin.com/mundo/2026/12/22/mexico-golpea-al-cartel-beltran-leyva-y-captura-a-cinco-en-queretaro-2194290"),
+      src("UDG TV — México golpea a los Beltrán Leyva por 23 millones de dólares", "https://udgtv.com/noticias/en-queretaro-fuerzas-federales-detienen-cartel-beltran-leyva/342190"),
+      src("Diario de México — Golpe de 23 mdd al Cártel de los Beltrán Leyva", "https://www.diariodemexico.com/mi-nacion/golpe-23-mdd-cartel-beltran-leyva-detienen-5-presuntos-integrantes-en-queretaro"),
+      src("En Blanco y Negro — Operativo de los «Lobos» en Querétaro deja cinco detenidos", "https://enblancoynegro.com.mx/2026/12/22/operativo-de-los-lobos-en-queretaro-deja-cinco-detenidos-y-un-decomiso-millonario/"),
+      src("La Jiribilla — «Lobos» de la Guardia Nacional detienen a 5 y aseguran 20 mil litros de químicos", "https://lajiribilla.com.mx/lobos-de-la-guardia-nacional-detienen-a-5-presuntos-integrantes-de-los-beltran-leyva-en-queretaro-y-aseguran-20-mil-litros-de-quimicos"),
+      src("Entorno Informativo — «Lobos» de la Guardia Nacional detienen a cinco en Querétaro", "https://entornoinformativo.com.mx/lobos-de-la-guardia-nacional-detienen-a-cinco-presuntos-integrantes-de-los-beltran-leyva-en-queretaro/"),
+    ],
+    authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "maradona-condenan-seis-profesionales-salud-luque-10-anos-cosachov-9", kind: "noticia",
+    title: "Condenan a seis profesionales de la salud por la muerte de Maradona; Luque recibe 10 años",
+    subtitle: "Un tribunal de San Isidro dictó el fallo por unanimidad. Los condenados seguirán en libertad mientras se resuelven las apelaciones.",
+    category: "america-latina", regions: ["america-latina"], countries: ["ARG"], tags: ["Diego Maradona", "Argentina", "Leopoldo Luque", "Agustina Cosachov", "justicia"],
+    summary: [
+      "El neurocirujano Leopoldo Luque recibió 10 años de prisión y la psiquiatra Agustina Cosachov, 9.",
+      "Los seis acusados fueron declarados culpables, con penas de entre 3 y 10 años.",
+      "Nadie irá a prisión hasta que la sentencia quede firme.",
+    ],
+    body: `[HECHO] Un tribunal de San Isidro, en la provincia de Buenos Aires, condenó el martes 22 de diciembre a seis profesionales de la salud por la muerte de Diego Armando Maradona, según Infobae, Ámbito y Cadena 3. El fallo fue unánime.
+
+## Las penas
+
+[HECHO] La condena más alta fue para el neurocirujano Leopoldo Luque: 10 años de prisión. La psiquiatra Agustina Cosachov recibió 9 y la coordinadora médica Nancy Forlini, 8, según Ámbito, iProfesional y ESPN. Los tres fueron declarados culpables de homicidio simple con dolo eventual.
+
+[HECHO] El psicólogo Carlos Díaz fue sentenciado a 4 años. Los enfermeros Ricardo Almirón y Mariano Perroni recibieron 3 años cada uno, de ejecución condicional. En estos tres casos el delito fue homicidio culposo, según iProfesional y El Destape.
+
+## Qué significa «dolo eventual»
+
+[HECHO] En Argentina, el homicidio simple se castiga con 8 a 25 años de prisión, y el culposo con 1 a 5, según explica iProfesional. El dolo eventual implica que la persona previó la posibilidad de la muerte y siguió adelante; el homicidio culposo se refiere a la negligencia.
+
+## Por qué siguen libres
+
+[HECHO] Los condenados permanecerán en libertad hasta que la sentencia quede firme, según Infobae y A24. Las defensas anunciaron que apelarán, de acuerdo con Periodista Digital y Elonce.
+
+## Cronología
+
+[HECHO] Maradona murió el 25 de noviembre de 2020, a los 60 años. Un primer juicio fue anulado el 29 de mayo de 2025, tras la recusación de la jueza Julieta Makintach por su participación en un documental sobre el caso, según Telemundo y La Capital.
+
+## Qué sigue
+
+[ANÁLISIS] El fallo no cierra el caso: lo traslada a los tribunales de apelación, donde se discutirá sobre todo si hubo dolo o negligencia. De esa diferencia depende que Luque, Cosachov y Forlini enfrenten penas altas o mucho menores. Más allá del nombre de la víctima, la sentencia manda un mensaje sobre la internación domiciliaria: quien acepta coordinarla responde por ella.`,
+    context: "Maradona fue campeón del mundo con Argentina en México 1986 y dirigió a Dorados de Sinaloa entre 2018 y 2019.",
+    whyItMatters: "Es una de las sentencias por responsabilidad médica de mayor visibilidad en América Latina.",
+    consequences: "Se abre la etapa de apelaciones, que puede confirmar, reducir o revocar las condenas.",
+    mexicoImpact: "El caso tiene eco en México, donde ganó el Mundial de 1986 y donde trabajó como entrenador en Culiacán.",
+    mapEvent: { lat: -34.4708, lng: -58.5286, kind: "evento", label: "San Isidro, Buenos Aires" },
+    sources: [
+      src("Infobae — Condenaron a Luque, Cosachov y al resto de los acusados por homicidio, pero no irán presos", "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/"),
+      src("Ámbito — Condenan a Leopoldo Luque a 10 años de prisión y a Agustina Cosachov a 9 años", "https://www.ambito.com/informacion-general/juicio-la-muerte-maradona-este-martes-se-conoce-el-el-veredicto-ocho-meses-proceso-n6358203"),
+      src("Cadena 3 — Luque, Cosachov y los otros cuatro acusados fueron condenados por unanimidad", "https://www.cadena3.com/noticia/juntos/caso-maradona-luque-cosachov-y-los-otros-cuatro-acusados-fueron-condenados-por-unanimidad_623643"),
+      src("iProfesional — Juicio por muerte de Maradona: condenaron a todos los acusados", "https://www.iprofesional.com/legales/473039-juicio-muerte-maradona-penas-durisimas-veredicto-final"),
+      src("iProfesional — Qué es el dolo eventual y qué es el homicidio culposo", "https://iprofesional.com/legales/473046-muerte-diego-maradona-que-es-dolo-eventual-y-que-homicidio-culposo"),
+      src("ESPN — Juicio por la muerte de Diego Maradona: las condenas a los acusados", "https://espndeportes.espn.com/futbol/nota/_/id/17668140/diego-maradona-muerte-juicio-sentencia-veredicto-condena-medico-luque"),
+      src("El Destape — Una por una, las condenas a todos los imputados", "http://www.eldestapeweb.com/sociedad/juicio-muerte-maradona-condenas-todos-imputados-20261222122904"),
+      src("A24 — Por qué Luque y Cosachov seguirán en libertad pese a ser condenados", "https://www.a24.com/policiales/juicio-la-muerte-maradona-que-luque-cosachov-y-forlini-seguiran-libertad-pese-ser-condenados-n1628450"),
+      src("Periodista Digital — Condenas de hasta diez años por su muerte, a la espera de la apelación", "https://www.periodistadigital.com/deportes/20261223/maradona-condenas-diez-anos-muerte-espera-apelacion-noticia-689405279610/"),
+      src("Elonce — Condenaron a los seis acusados con penas de hasta diez años", "https://www.elonce.com/sociedad/juicio-por-la-muerte-de-maradona-condenaron-a-los-seis-acusados-con-penas-de-hasta-diez-anos.htm"),
+      src("Perfil — Quiénes son los seis condenados por la muerte de Maradona y por qué ninguno irá preso por ahora", "https://www.perfil.com/sociedad/quienes-son-los-seis-condenados-por-la-muerte-de-maradona-a4dTv0K6XktG"),
+      src("Telemundo — Una corte de Argentina declara nulo el juicio por la muerte de Maradona (2025)", "https://www.telemundo.com/noticias/noticias-telemundo/internacional/una-corte-de-argentina-declara-nulo-el-juicio-por-la-muerte-de-maradon-rcna209764"),
+      src("La Capital — Declaran nulo el juicio por la muerte de Maradona y recusan a la jueza Makintach (2025)", "https://www.lacapital.com.ar/informacion-general/declaran-nulo-el-juicio-la-muerte-maradona-y-recusan-la-jueza-julieta-makintach-n10198835.html/amp"),
+    ],
+    authorName: DESK, authorRole: "América Latina",
+  },
+  {
+    at: "2026-12-23T01:55:00Z", slug: "spacex-starship-vuelo-16-captura-nave-recuperacion-completa-cohete-orbital", kind: "noticia",
+    title: "SpaceX recupera por primera vez un cohete orbital completo tras el vuelo 16 de Starship",
+    subtitle: "La torre de Starbase atrapó el lunes el propulsor y el martes la nave, que antes puso en órbita 24 satélites Starlink.",
+    category: "tecnologia", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["SpaceX", "Starship", "Starlink", "Starbase", "espacio", "Artemis"],
+    summary: [
+      "La nave Ship 43 regresó de la órbita y fue capturada por la torre de lanzamiento el martes.",
+      "El propulsor Super Heavy había sido atrapado el lunes, minutos después del despegue.",
+      "Es la primera vez que se recuperan ambas etapas en la misma misión.",
+    ],
+    body: `[HECHO] SpaceX capturó el martes 22 de diciembre la nave superior de Starship con los brazos mecánicos de su torre de lanzamiento en Starbase, Texas, y completó la primera recuperación total de un cohete orbital, según Space.com y GSM Global News.
+
+[HECHO] La primera etapa, el propulsor Super Heavy, había vuelto a la misma torre el lunes, unos seis minutos y medio después del despegue, según SpaceQ y Satnews. La nave permaneció en órbita casi un día antes de regresar.
+
+## Qué llevaba
+
+[HECHO] La misión, la número 16 del programa, desplegó 24 satélites Starlink, según Satnews y Spacepolicyonline. Son de la nueva generación V3.
+
+## Por qué es distinto
+
+[HECHO] SpaceX ya había atrapado propulsores en vuelos anteriores, pero era la primera vez que lo lograba con uno de la versión 3, según Spaceflight Now y SpaceQ. Nunca antes se habían recuperado las dos etapas de una misma misión, de acuerdo con Space.com y Compound.
+
+[ANÁLISIS] En los cohetes parcialmente reutilizables, la etapa superior se pierde en cada viaje. Recuperar todo el vehículo abre la puerta a bajar costos, pero recuperar no es lo mismo que reutilizar. Falta saber en qué estado quedó la nave tras el reingreso y cuánto trabajo exige volver a lanzarla.
+
+## Qué sigue
+
+[HECHO] Entre los próximos pasos están los lanzamientos desde Florida y las pruebas de reabastecimiento de combustible en órbita, según Nacionale y Compound.
+
+[ANÁLISIS] Esa última prueba es la que más importa para la Luna: el módulo lunar que la NASA contrató a SpaceX necesita cargar combustible en el espacio. El resultado de esta semana da confianza al programa, pero no resuelve esa parte. La empresa tendrá que demostrar que puede repetir la maniobra con frecuencia y sin incidentes.`,
+    context: "Starship es el cohete más grande y potente construido hasta ahora. La NASA eligió una versión para llevar astronautas a la superficie lunar dentro del programa Artemis.",
+    whyItMatters: "Un cohete totalmente reutilizable podría abaratar el acceso al espacio y ampliar la ventaja de SpaceX sobre sus competidores.",
+    consequences: "Aumentará la presión para que otras empresas y agencias aceleren sus propios sistemas reutilizables.",
+    mexicoImpact: "Starbase está a pocos kilómetros de la frontera con Matamoros, Tamaulipas. Más vuelos significan más ruido, cierres y vigilancia ambiental en esa zona.",
+    mapEvent: { lat: 25.9972, lng: -97.1561, kind: "evento", label: "Starbase, Texas" },
+    sources: [
+      src("Space.com — SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings", "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"),
+      src("GSM Global News — Tower Catches Starship Ship 43 as Flight 16 Completes First Full Recovery", "https://gsmglobalnews.com/article/d20261222-starship16catch1.html"),
+      src("Compound — SpaceX Catches Starship Ship 43: First Full Rocket Recovery Explained", "https://compound.ie/news/spacex-starship-ship-catch-flight-16/"),
+      src("SpaceQ — SpaceX catches its first V3 booster on Starship Flight 16", "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/"),
+      src("Satnews — SpaceX Catches Version 3 Super Heavy Booster, Deploys 24 Starlink Satellites", "https://satnews.com/2026/12/22/spacex-catches-version-3-super-heavy-booster-on-starship-flight-16-deploys-24-starlink-satellites/"),
+      src("Spacepolicyonline — Starship Flight 16 Lifts Off, Booster Returns for a Catch", "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"),
+      src("Spaceflight Now — SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16", "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"),
+      src("Nacionale — What's next for Starship after Flight 16?", "https://www.nacionale.com/en/articles/whats-next-for-starship-after-flight-16-florida-launch-refueling-artemis"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
   },
 ];
 
