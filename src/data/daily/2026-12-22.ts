@@ -238,7 +238,7 @@ const day: NewsSeed[] = [
     summary: [
       "La Fiscalía de Jalisco detuvo al escritor Sergio Jesús Rodríguez Méndez, autor de una novela de vampiros de 2013.",
       "Fue vinculado a proceso por provocación o apología de un delito.",
-      "Sigue su proceso en libertad; Sheinbaum y el gobernador Lemus pidieron explicaciones a la Fiscalía.",
+      "El 23 de diciembre, la propia Fiscalía pidió a un juez cerrar el proceso; falta la resolución.",
     ],
     body: `[HECHO] El escritor Sergio Jesús Rodríguez Méndez, de 59 años, fue detenido en Guadalajara y vinculado a proceso por provocación o apología de un delito, según La Jornada, El Universal, Aristegui Noticias e Infobae. La detención ocurrió el 18 de diciembre y se dio a conocer esta semana.
 
@@ -258,19 +258,33 @@ const day: NewsSeed[] = [
 
 [HECHO] El gobernador de Jalisco, Pablo Lemus, también cuestionó el proceso y pidió información a la Fiscalía, según Publimetro, El Universal y Radio Fórmula.
 
+## La Fiscalía da marcha atrás (actualización del miércoles 23)
+
+[HECHO] La Fiscalía de Jalisco pidió a un juez de control el sobreseimiento del proceso, es decir, darlo por terminado, según Expansión Política, Excélsior y Latinus. También anunció que devolverá los ejemplares de la novela que había asegurado, según Latinus y El Imparcial.
+
+[HECHO] La dependencia basa su petición en una resolución de la Suprema Corte, la acción de inconstitucionalidad 48/2026, según Debate y El Heraldo de México. La solicitud no cierra la investigación por el asesinato.
+
+[EN DESARROLLO] El proceso no ha concluido: falta que el juez resuelva la petición.
+
 ## Las críticas
 
 [HECHO] La detención fue cuestionada por escritores y juristas, que ven un riesgo para la libertad de expresión, según Aristegui Noticias y La Jornada. Entre los críticos está el novelista Antonio Ortuño, según La Jornada.
 
 ## Qué sigue
 
-[ANÁLISIS] El punto jurídico es estrecho pero de gran alcance. La apología castiga, en principio, a quien incita o elogia un delito; retratar un crimen en una ficción es otra cosa. Si se aceptara que un autor responde por lo que un lector haga más de una década después, el criterio podría alcanzar novelas, películas, series y canciones. Es previsible que la defensa lleve el caso a tribunales federales. El debate, sin embargo, no debe hacer olvidar lo central: una mujer fue asesinada, y su familia merece una investigación sólida sobre quien lo cometió.`,
+[ANÁLISIS] El punto jurídico es estrecho pero de gran alcance. La apología castiga, en principio, a quien incita o elogia un delito; retratar un crimen en una ficción es otra cosa. Si se aceptara que un autor responde por lo que un lector haga más de una década después, el criterio podría alcanzar novelas, películas, series y canciones. La petición de cerrar el caso reduce ese riesgo, pero no lo elimina hasta que el juez decida. El debate, sin embargo, no debe hacer olvidar lo central: una mujer fue asesinada, y su familia merece una investigación sólida sobre quien lo cometió.`,
     context: "La apología del delito es una figura penal poco usada en México y suele chocar con la protección constitucional de la libre expresión.",
     whyItMatters: "Puede sentar un precedente sobre los límites penales a la creación artística.",
-    consequences: "Se esperan recursos legales de la defensa y pronunciamientos del gremio literario.",
+    consequences: "Si el juez acepta el sobreseimiento, terminará el proceso contra el autor; la investigación por el asesinato continúa.",
     mexicoImpact: "Toca de lleno la libertad de expresión en el país y la forma en que las fiscalías investigan los asesinatos de mujeres.",
     mapEvent: { lat: 20.6736, lng: -103.344, kind: "evento", label: "Guadalajara, Jalisco" },
     sources: [
+      src("Expansión Política — Fiscalía de Jalisco pide cerrar proceso contra Sergio Jesús Rodríguez", "https://politica.expansion.mx/mexico/2026/12/23/fiscalia-jalisco-sobreseimiento-proceso-contra-escritor"),
+      src("Excélsior — Fiscalía de Jalisco pide cerrar proceso contra el escritor", "https://www.excelsior.com.mx/nacional/fiscalia-jalisco-pide-cerrar-proceso-contra-escritor-sergio-jesus-rodriguez-mendez"),
+      src("Latinus — Fiscalía de Jalisco pide a un juez sobreseer el proceso penal contra escritor", "https://latinus.us/mexico/2026/12/23/fiscalia-de-jalisco-pide-a-un-juez-sobreseer-el-proceso-penal-contra-escritor-por-apologia-del-delito-devolveran-libros-incautados-186131.html"),
+      src("El Imparcial — Fiscalía de Jalisco solicita cerrar el proceso penal y devolverá los libros asegurados", "https://www.elimparcial.com/mexico/2026/12/23/fiscalia-de-jalisco-solicita-cerrar-el-proceso-penal-contra-el-escritor-sergio-jesus-rodriguez-acusado-de-inspirar-un-feminicidio-con-su-novela-y-anuncia-que-devolvera-los-libros-asegurados/"),
+      src("Debate — Da un giro el caso del escritor Sergio Jesús Rodríguez", "https://www.debate.com.mx/guadalajara/da-un-giro-el-caso-del-escritor-sergio-jesus-rodriguez-fiscalia-pide-sobreseerlo-20261223-0078.html"),
+      src("El Heraldo de México — Fiscalía de Jalisco solicita sobreseimiento del proceso penal contra escritor", "https://heraldodemexico.com.mx/nacional/2026/12/23/fiscalia-de-jalisco-solicita-sobreseimiento-del-proceso-penal-contra-escritor-2937237.html"),
       src("La Jornada — Autoridades de Jalisco acusan a escritor de «provocar» con su novela un asesinato", "https://www.jornada.com.mx/noticia/2026/12/21/cultura/autoridades-de-jalisco-acusan-a-escritor-de-provocar-con-su-novela-el-asesinato-de-daniela-julieth"),
       src("El Universal — Por apología del delito en novela de vampiros aprehenden a escritor en Guadalajara", "https://www.eluniversal.com.mx/cultura/vinculan-a-proceso-a-escritor-por-novela-de-vampiros-fiscalia-la-relaciona-con-feminicidio-en-zapopan/"),
       src("Aristegui Noticias — Procesan a escritor en Jalisco por presunta influencia de su novela en un feminicidio", "https://aristeguinoticias.com/2212/mexico/procesan-a-escritor-en-jalisco-por-presunta-influencia-de-su-novela-en-un-feminicidio/"),
@@ -287,7 +301,7 @@ const day: NewsSeed[] = [
       src("Publimetro — Lemus y Máynez rechazan proceso contra escritor", "https://www.publimetro.com.mx/jalisco/2026/12/22/lemus-y-maynez-rechazan-proceso-contra-escritor-sergio-jesus-rodriguez-en-jalisco/"),
       src("El Universal — «Escribir no es asesinar»: gremio cultural rechaza detención", "https://www.eluniversal.com.mx/cultura/escribir-no-es-asesinar-gremio-cultural-rechaza-detencion-de-sergio-jesus-rodriguez/"),
     ],
-    updatedAt: "2026-12-22T19:55:00Z", developing: true, authorName: DESK, authorRole: "México",
+    updatedAt: "2026-12-24T02:05:00Z", developing: true, authorName: DESK, authorRole: "México",
   },
   {
     at: "2026-12-22T12:55:00Z", slug: "oro-baja-3600-dolares-bolsas-asia-chips-petroleo-22-diciembre", kind: "noticia",

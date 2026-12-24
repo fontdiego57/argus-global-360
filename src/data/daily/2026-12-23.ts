@@ -59,9 +59,9 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-23T12:55:00Z", slug: "rusia-ataca-zaporiyia-kiev-14-muertos-horas-antes-tregua-navidad", kind: "noticia", updatedAt: "2026-12-23T19:55:00Z",
+    at: "2026-12-23T12:55:00Z", slug: "rusia-ataca-zaporiyia-kiev-14-muertos-horas-antes-tregua-navidad", kind: "noticia", updatedAt: "2026-12-24T02:05:00Z",
     title: "Rusia bombardea Zaporiyia y Kiev horas antes de la tregua de Navidad; hay al menos 17 muertos",
-    subtitle: "El primer alto el fuego de 48 horas debe comenzar este miércoles a las 15:00, hora del centro de México.",
+    subtitle: "El primer alto el fuego de 48 horas comenzó este miércoles a las 15:01, hora del centro de México.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Zaporiyia", "Kiev", "tregua", "Zelenski"],
     summary: [
       "Misiles y drones rusos golpearon varias ciudades entre la noche del martes y la mañana del miércoles.",
@@ -86,6 +86,8 @@ ${INVEST}`,
 
 [DECLARACIÓN: Volodímir Zelenski] El presidente ucraniano condenó los bombardeos y dijo que Rusia muestra su maldad justo antes de la tregua acordada, según France 24 y NBC News.
 
+[HECHO] Actualización de la noche: la pausa entró en vigor a las 23:01 de Kiev, las 15:01 en el centro de México, según France 24 y The Kyiv Independent.
+
 ## Qué sigue
 
 [ANÁLISIS] Atacar con fuerza hasta el último momento no es extraño antes de una pausa: cada parte busca llegar con ventaja. Pero también encarece la confianza que la tregua necesita. En las fuentes consultadas no se describe un mecanismo independiente de verificación, por lo que lo más probable es que haya acusaciones cruzadas desde las primeras horas. La prueba real será si las armas de largo alcance callan durante las 48 horas completas.`,
@@ -95,6 +97,8 @@ ${INVEST}`,
     mexicoImpact: "La guerra influye en los precios internacionales de granos, fertilizantes y energía que México importa.",
     mapEvent: { lat: 47.8388, lng: 35.1396, kind: "conflicto", label: "Zaporiyia, Ucrania" },
     sources: [
+      src("France 24 — Fragile Christmas truce begins in Ukraine after deadly Russian strikes", "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"),
+      src("The Kyiv Independent — Christmas ceasefire to begin at 11:01 p.m. Kyiv time", "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"),
       src("Al Jazeera — Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire", "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"),
       src("NBC News — Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire", "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"),
       src("News4Jax (AP) — Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire", "https://www.news4jax.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"),
@@ -411,7 +415,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-23T19:55:00Z", slug: "trump-advierte-guerra-comercial-ley-chips-china-posible-veto", kind: "noticia",
+    at: "2026-12-23T19:55:00Z", slug: "trump-advierte-guerra-comercial-ley-chips-china-posible-veto", kind: "noticia", updatedAt: "2026-12-24T02:05:00Z",
     title: "Trump advierte que la ley de chips podría provocar una guerra comercial y deja abierta la puerta al veto",
     subtitle: "El presidente no ha dicho si firmará la norma, aprobada sin votos en contra. Pekín estudiaría más límites a las tierras raras.",
     category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "China", "chips", "Nvidia", "tierras raras", "veto"],
@@ -438,14 +442,20 @@ ${INVEST}`,
 
 [ANÁLISIS] Cada parte apunta a un cuello de botella distinto. Estados Unidos domina el diseño de los chips más avanzados; China domina el procesamiento de minerales que se usan en motores, imanes y armamento. Ninguna puede sustituir a la otra con rapidez, y por eso la amenaza funciona en ambos sentidos.
 
+## Actualización de la noche: seis meses más de tregua
+
+[HECHO] Estados Unidos anunció el miércoles que la tregua comercial con China se extenderá del 10 de enero al 10 de julio de 2027, según CNBC y Al Jazeera. El presidente aún no ha dicho si firmará la ley.
+
 ## Qué sigue
 
 [ANÁLISIS] Trump tiene tres costos por comparar: firmar y arriesgar la tregua con Pekín, vetar y exponerse a que su propio partido lo derrote, o ganar tiempo. Que mida la ley en términos comerciales, y no de seguridad nacional, indica qué le preocupa más. La reacción de Nvidia y de las demás empresas de semiconductores dependerá de esa decisión.`,
-    context: "La Cámara de Representantes aprobó la ley por 331 votos a 0 el 21 de diciembre. La tregua comercial entre Washington y Pekín está vigente hasta el 10 de enero.",
+    context: "La Cámara de Representantes aprobó la ley por 331 votos a 0 el 21 de diciembre. La tregua comercial entre Washington y Pekín vencía el 10 de enero; Washington anunció el 23 de diciembre su extensión hasta el 10 de julio.",
     whyItMatters: "La decisión puede redefinir el comercio de tecnología entre las dos mayores economías del mundo.",
     consequences: "Una represalia con tierras raras afectaría a las industrias automotriz, electrónica y de defensa.",
     mexicoImpact: "Las plantas automotrices y electrónicas en México usan componentes que dependen de tierras raras. Una restricción china podría encarecerlos o retrasarlos.",
     sources: [
+      src("CNBC — Trump's U.S.-China trade truce extended by six months, Bessent says", "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"),
+      src("Al Jazeera — US and China extend trade truce by 6 months, Trump administration says", "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"),
       src("CNBC — Trump reportedly warns AI chip export curbs risk major trade war", "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"),
       src("Bloomberg — Trump Signals Veto Threat on US Chip Curbs as China Considers Rare Earth Ban", "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"),
       src("Denver Gazette — Trump signals veto on chip export controls, warns of trade war", "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"),
@@ -651,6 +661,410 @@ ${INVEST}`,
       src("Infobae — Coatepec Harinas pide reforzar seguridad", "https://www.infobae.com/mexico/2026/12/23/coatepec-harinas-pide-reforzar-seguridad-tras-intento-de-secuestro-retencion-de-personas-e-incendio-de-vehiculos/"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "eu-china-extienden-tregua-comercial-10-julio-2027-bessent-greer", kind: "noticia", featured: true,
+    title: "Estados Unidos anuncia que su tregua comercial con China se extiende hasta el 10 de julio",
+    subtitle: "Bessent y Greer informaron de seis meses más; los reportes consultados no recogen todavía una confirmación de Pekín.",
+    category: "comercio", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["China", "Estados Unidos", "tregua comercial", "Scott Bessent", "Jamieson Greer", "aranceles"],
+    summary: [
+      "El acuerdo vencía el 10 de enero de 2027 y ahora llegaría al 10 de julio.",
+      "Es la segunda prórroga en pocos meses: la anterior se anunció en septiembre.",
+      "El anuncio coincide con la decisión pendiente de Trump sobre la ley de chips.",
+    ],
+    body: `[HECHO] Estados Unidos anunció el miércoles 23 de diciembre que su tregua comercial con China se extenderá seis meses, hasta el 10 de julio de 2027. Lo informaron el secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, según CNBC, Yahoo Finance y Al Jazeera.
+
+[HECHO] El acuerdo vencía el 10 de enero, de acuerdo con CNBC y Al Jazeera.
+
+## Falta la voz de Pekín
+
+[EN DESARROLLO] El anuncio proviene de Washington. Los reportes consultados no recogen todavía una confirmación oficial de China.
+
+[HECHO] Hay, eso sí, un antecedente favorable: el 17 de diciembre, el Ministerio de Comercio chino dijo que ambos países trabajarían para prolongar la tregua, sin precisar por cuánto tiempo, según NBC News y U.S. News.
+
+## Una prórroga tras otra
+
+[HECHO] La tregua nació del encuentro entre Donald Trump y Xi Jinping de octubre de 2025. En septiembre de 2026, durante la visita de Xi a Washington, ya se había extendido, según CNBC y Al Jazeera.
+
+[ANÁLISIS] Extender no es resolver. Cada prórroga evita que suban los aranceles, pero deja intactos los desacuerdos sobre tecnología y minerales. A cambio, da a las empresas un semestre con reglas conocidas para planear compras e inventarios.
+
+## El factor de los chips
+
+[HECHO] El aviso llega mientras Trump decide si firma o veta la ley que endurece los controles a la exportación de chips avanzados, según CNBC y Yahoo News. El presidente advirtió esta semana que la norma podría causar una guerra comercial.
+
+[ANÁLISIS] Las dos decisiones están ligadas. Si la ley entra en vigor, Pekín tendría un motivo para responder y la tregua recién extendida enfrentaría su primera prueba. Si Trump la veta, el Congreso podría intentar anular el veto.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que observar dos cosas: si China confirma la fecha del 10 de julio y si lo hace con condiciones. Hasta entonces, conviene leer el anuncio como la versión de una de las dos partes.`,
+    context: "Washington y Pekín acordaron en octubre de 2025 una pausa en su guerra arancelaria, con límites chinos a las tierras raras también en suspenso.",
+    whyItMatters: "Se trata de las dos mayores economías del mundo: su relación comercial influye en precios, inversión y cadenas de suministro globales.",
+    consequences: "Si se confirma, aleja una escalada arancelaria en enero y traslada la negociación de fondo al primer semestre de 2027.",
+    mexicoImpact: "Una tregua estable reduce el riesgo de interrupciones en los insumos asiáticos que usa la industria mexicana. También resta urgencia a las empresas que pensaban mudar producción de China a México.",
+    heroImage: photo("ustr", "Sede de la Oficina del Representante Comercial de EE. UU. en Washington. Foto de archivo, no corresponde a la fecha de la nota."),
+    sources: [
+      src("CNBC — Trump's U.S.-China trade truce extended by six months, Bessent says", "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"),
+      src("Al Jazeera — US and China extend trade truce by 6 months, Trump administration says", "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"),
+      src("Yahoo Finance — US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says", "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"),
+      src("NBC News — U.S. and China working to extend trade truce, Beijing says", "https://www.nbcnews.com/world/china/us-china-working-extend-trade-truce-beijing-says-rcna615116"),
+      src("U.S. News (Reuters) — China and US Will Work to Extend Trade Truce, Chinese Ministry Says", "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"),
+      src("CNBC — U.S.-China trade truce extended for two months, as Xi begins state visit", "https://www.cnbc.com/2026/09/24/us-china-trade-truce-bessent-trump-xi.html"),
+      src("Al Jazeera — Trump welcomes Xi to Washington as US, China agree to extend trade truce", "https://www.aljazeera.com/news/2026/9/23/trump-meets-chinas-xi-jinping-at-us-airport-on-arrival-for-three-day-trip"),
+      src("CNBC — Trump reportedly warns AI chip export curbs risk major trade war", "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"),
+      src("Yahoo News — Trump warns China chip curbs could force trade war, hinting at veto", "https://www.yahoo.com/news/politics/articles/trump-warns-china-chip-curbs-120958159.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Comercio",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "wall-street-dow-supera-50000-sp500-7378-nvidia-rebota-23-diciembre", kind: "noticia",
+    title: "El Dow vuelve a cerrar sobre los 50,000 puntos y Nvidia rebota más de 4%",
+    subtitle: "El S&P 500 ganó 0.8% y el Nasdaq 1.1% en la última sesión completa antes de Navidad, pese a una inflación todavía alta.",
+    category: "trading", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Wall Street", "Dow Jones", "S&P 500", "Nasdaq", "Nvidia", "PCE"],
+    summary: [
+      "El Dow Jones cerró en 50,106.46 puntos, con un alza de 325.23.",
+      "El S&P 500 terminó en 7,378.44 y el Nasdaq en 25,028.96.",
+      "Este jueves la bolsa cierra temprano y el viernes no abre.",
+    ],
+    body: `[HECHO] La bolsa de Nueva York cerró al alza el miércoles 23 de diciembre. El Dow Jones subió 325.23 puntos, alrededor de 0.7%, y terminó en 50,106.46, según The Company Chronicle, GSM Global News y MLQ. CNBC también destaca que volvió a cerrar por encima de los 50,000.
+
+[HECHO] El S&P 500 avanzó 60.37 puntos, 0.8%, hasta 7,378.44, según The Company Chronicle y Swingfolio. El Nasdaq ganó 1.1% y quedó en 25,028.96, de acuerdo con las mismas tablas de cierre.
+
+## El rebote de los chips
+
+[HECHO] Nvidia recuperó cerca de 4.4%, según The Company Chronicle y Swingfolio. El martes había caído después de que el Congreso aprobara la ley que limita la venta de chips avanzados a China y de que S&P rebajara su calificación.
+
+[HECHO] Hacia el cierre se conoció que Estados Unidos extendería seis meses la tregua comercial con China. CNBC y MLQ vinculan la noticia con el buen tono de la jornada.
+
+[ANÁLISIS] El alza de Nvidia no significa que el riesgo haya desaparecido. Trump aún no decide si firma la ley, y la acción seguirá reaccionando a cada señal. Con poco volumen por las fiestas, los movimientos pueden parecer más grandes de lo que serían en una semana normal.
+
+## La inflación no frenó las compras
+
+[HECHO] El índice PCE subió 3.8% anual en noviembre y su versión subyacente 3.4%, según CNBC y StockAnalysis. Es una cifra que mantiene viva la posibilidad de otra alza de tasas en enero.
+
+[ANÁLISIS] Que la bolsa suba con ese dato indica que los inversionistas dieron más peso al alivio comercial y a la baja del petróleo que a la Reserva Federal. Esa lectura puede cambiar en enero, cuando regrese el volumen y se acerque la reunión.
+
+## Qué sigue
+
+[HECHO] El jueves 24 la bolsa cierra a las 13:00 de Nueva York, las 12:00 en el centro de México, y el viernes 25 no opera, según Quartz y FourWeekMBA.
+
+${INVEST}`,
+    context: "El S&P 500 había cortado el martes una racha de cuatro alzas, con las empresas de semiconductores a la cabeza de las pérdidas.",
+    whyItMatters: "Los índices de Nueva York son la referencia mundial del apetito por riesgo.",
+    consequences: "Deja al mercado cerca de sus niveles más altos del mes a pocos días de terminar el año.",
+    mexicoImpact: "Las Afores y los fondos mexicanos con inversiones en el extranjero siguen de cerca a estos índices. Un mayor apetito por riesgo también suele favorecer al peso.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no corresponde a la jornada descrita."),
+    sources: [
+      src("The Company Chronicle — Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000", "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"),
+      src("GSM Global News — U.S. Stocks Close Higher: Dow Rises 325.23 Points to Reclaim 50,000", "https://gsmglobalnews.com/article/d20261223-mktclose1.html"),
+      src("Swingfolio — US Close 23 Dec 2026: S&P 500 +0.82%, NVDA +4.36%", "https://swingfolio.com/daily/us/2026-12-23/afternoon"),
+      src("MLQ — Dow closes above 50,000 as S&P 500 gains 0.8% on US-China truce", "https://mlq.ai/news/dow-closes-above-50000-as-sp-500-gains-08-on-us-china-truce/"),
+      src("CNBC — Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended", "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"),
+      src("CNBC — Core inflation accelerated to a three-year high", "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"),
+      src("StockAnalysis — US PCE inflation eases from 3.9% to 3.8% in November", "https://stockanalysis.com/news/us-pce-inflation-november-2026/"),
+      src("Quartz — Wall Street's Christmas week brings early closes and key data", "https://qz.com/things-to-know-about-wall-streets-holiday-shortened-christmas-week"),
+      src("FourWeekMBA — Is the Stock Market Open on Christmas and New Year's? 2026-27 Hours", "https://fourweekmba.com/stock-market-holidays-2026-2027/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "peso-cierra-19-88-por-dolar-inflacion-mexico-pce-23-diciembre", kind: "noticia",
+    title: "El peso gana terreno y cierra en 19.88 por dólar tras el salto de la inflación",
+    subtitle: "La moneda mexicana se mantuvo por debajo de las 20 unidades el día en que se conocieron los datos de precios de México y Estados Unidos.",
+    category: "trading", regions: ["mexico"], countries: ["MEX", "USA"], tags: ["peso", "dólar", "tipo de cambio", "Banxico", "inflación"],
+    summary: [
+      "El dólar terminó la jornada del miércoles en torno a 19.88 pesos.",
+      "La apreciación diaria fue de entre 0.3% y 0.4%, según la fuente.",
+      "La inflación mexicana de 4.68% alimenta la idea de tasas altas por más tiempo.",
+    ],
+    body: `[HECHO] El peso mexicano cerró el miércoles 23 de diciembre en alrededor de 19.88 unidades por dólar, según Milenio, Crónica e Infobae. El Financiero, con datos de Banxico, lo ubica en 19.87.
+
+[HECHO] Fue una ganancia moderada. Milenio la calcula en 0.31%, El Financiero en 0.36% e Infobae, con datos de Dow Jones, en 0.43%. La diferencia depende de la hora y del dato del día anterior que toma cada medio.
+
+## Un día de dos inflaciones
+
+[HECHO] Por la mañana se informó que la inflación en México llegó a 4.68% anual en la primera quincena de diciembre, por arriba de lo previsto, según El Financiero y El CEO.
+
+[HECHO] En Estados Unidos, el índice PCE subyacente subió a 3.4% anual en noviembre, su nivel más alto en tres años, según CNBC y FXStreet.
+
+[ANÁLISIS] Los dos datos empujan en direcciones opuestas. Una inflación mexicana más alta hace pensar que Banxico no tendrá prisa por bajar su tasa, lo que ayuda al peso. Una inflación estadounidense más alta acerca otra alza de la Fed, lo que ayuda al dólar. Esta vez el saldo fue ligeramente favorable a la moneda mexicana.
+
+## Qué significa para usted
+
+[ANÁLISIS] El precio que se publica como cierre corresponde al mercado entre instituciones. En las ventanillas de los bancos el dólar se vende más caro, y varía de una institución a otra. Quien reciba remesas o vaya a viajar en estas fechas debe comparar antes de cambiar.
+
+## Qué sigue
+
+[ANÁLISIS] En los próximos días habrá poca operación por las fiestas y cualquier noticia puede mover más de lo normal el tipo de cambio. La prueba de fondo llegará en enero, con la decisión de la Fed y las siguientes cifras de precios en México.
+
+${INVEST}`,
+    context: "El peso cerró el lunes 21 de diciembre en 19.93 por dólar y desde entonces se ha movido en un rango estrecho, cerca de las 20 unidades.",
+    whyItMatters: "El tipo de cambio influye en el precio de las importaciones, los viajes y el valor de las remesas.",
+    consequences: "Un peso estable ayuda a contener el costo de los productos importados cuando la inflación va al alza.",
+    mexicoImpact: "Para las familias que reciben remesas, un dólar más barato significa menos pesos por cada envío. Para quienes compran bienes importados es un alivio.",
+    heroImage: photo("banxico", "Fachada del Banco de México en el Centro Histórico. Foto de archivo, no corresponde a la fecha de la nota."),
+    sources: [
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 23 de diciembre de 2026", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-23-diciembre-2026"),
+      src("Crónica — Peso cierra en 19.88 unidades por dólar tras repunte de inflación", "https://www.cronica.com.mx/negocios/2026/12/23/peso-cierra-en-1988-unidades-por-dolar/"),
+      src("Infobae — Precio del dólar hoy en México: cotización de cierre del 23 de diciembre", "https://www.infobae.com/mexico/2026/12/23/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-23-de-diciembre/"),
+      src("El Financiero — Peso mexicano anda en 'modo navideño': avanza ante el dólar", "https://www.elfinanciero.com.mx/mercados/2026/12/23/peso-dolar-precio-hoy-23-de-diciembre-de-2026/"),
+      src("El CEO — Precio del dólar hoy 23 de diciembre de 2026", "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-23-de-diciembre-de-2026/"),
+      src("CNBC — Core inflation accelerated to a three-year high", "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"),
+      src("FXStreet — US core PCE inflation rises to 3.4% YoY in November, as expected", "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "petroleo-brent-cierra-90-65-trump-descarta-ataque-inmediato-iran", kind: "noticia",
+    title: "El Brent cae 3.5% y cierra en 90.65 dólares tras descartar Trump un ataque inmediato a Irán",
+    subtitle: "El crudo devolvió casi todo lo ganado el martes; también pesó un aumento inesperado de los inventarios en Estados Unidos.",
+    category: "energia", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN"], tags: ["petróleo", "Brent", "WTI", "Irán", "Trump", "inventarios"],
+    summary: [
+      "El Brent perdió 3.25 dólares y el WTI terminó en 81.29.",
+      "Trump dijo que no hay un plan inmediato de acción militar contra Irán.",
+      "Las reservas comerciales de crudo de EE. UU. subieron unos 800 mil barriles.",
+    ],
+    body: `[HECHO] El petróleo Brent, referencia internacional, cerró el miércoles 23 de diciembre en 90.65 dólares por barril, una caída de 3.25 dólares o cerca de 3.5%, según AsiaOne, Global Eye 24 y House of Saud.
+
+[HECHO] El WTI, referencia de Estados Unidos, terminó en 81.29 dólares, con una baja de alrededor de 3.6%, según Global Eye 24 y Rigzone.
+
+## Por qué bajó
+
+[HECHO] El detonante fue una declaración de Donald Trump. Tras reunirse con el primer ministro israelí, Gadi Eisenkot, dijo que no hay un plan inmediato de nuevas acciones militares contra Irán, según AsiaOne, Rigzone y FXEmpire.
+
+[HECHO] También influyó el reporte semanal de inventarios. Las reservas comerciales de crudo de Estados Unidos aumentaron unos 800 mil barriles en la semana que terminó el 18 de diciembre, según Oil & Gas Journal y Oil & Gas 360. Se esperaba una disminución, de acuerdo con EnergyNow.
+
+[ANÁLISIS] Lo que salió del precio fue una parte de la prima de riesgo, es decir, lo que se paga de más por temor a una interrupción. El martes el barril había subido hasta 93.90 dólares por los ataques en el Golfo; un día después volvió casi al punto de partida.
+
+## El riesgo sigue ahí
+
+[HECHO] Los incidentes no han cesado. Irán afirmó esta semana que varios buques tanque se incendiaron tras chocar con minas cerca de Ormuz, según The Times of Israel y Al Jazeera, aunque no hay confirmación independiente.
+
+[ANÁLISIS] Un precio superior a 90 dólares no describe un mercado tranquilo. Lo que cambió es la probabilidad que se asigna a una escalada próxima, no la situación en el mar. Un nuevo ataque contra instalaciones saudíes o un cierre más estricto del estrecho bastaría para revertir la baja.
+
+## Qué sigue
+
+[ANÁLISIS] La semana termina con poca operación, lo que puede exagerar los movimientos. Conviene observar si Washington mantiene el tono y si el tránsito por Ormuz mejora.
+
+${INVEST}`,
+    context: "El Brent se ha movido alrededor de los 90 dólares en los últimos días, entre los ataques a buques y la expectativa de una oferta abundante en 2027.",
+    whyItMatters: "El petróleo influye en los precios de la gasolina, el transporte y los alimentos en todo el mundo.",
+    consequences: "Si la baja se sostiene, ayudaría a moderar la inflación; una escalada con Irán la revertiría con rapidez.",
+    mexicoImpact: "La mezcla mexicana suele seguir la dirección de estas referencias. Un crudo más barato reduce los ingresos petroleros, pero también el costo de la gasolina que el país importa.",
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia."),
+    sources: [
+      src("AsiaOne (Reuters) — Oil prices settle 3% lower after Trump rules out immediate military action against Iran", "https://www.asiaone.com/money/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran"),
+      src("Rigzone (Bloomberg) — Oil Falls as Trump Eases Iran Strike Fears", "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"),
+      src("Global Eye 24 — Oil falls about 3.5% on Wednesday 23 December", "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"),
+      src("House of Saud — Brent crude falls $3.25 to settle at $90.65 a barrel", "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"),
+      src("FXEmpire — Oil Prices Retreat as Iran Escalation Fears Ease", "https://www.fxempire.com/forecasts/article/oil-prices-retreat-as-iran-escalation-fears-ease-1654670"),
+      src("Oil & Gas Journal — EIA: US crude oil inventories up 800,000 bbl", "https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl"),
+      src("Oil & Gas 360 — U.S. crude oil inventories increase by 0.8 million barrels", "https://www.oilandgas360.com/crude-inventories-12-18/"),
+      src("EnergyNow (Reuters) — EIA Says US Crude Stocks, Gasoline and Distillate Inventories Rise", "https://energynow.com/2026/12/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"),
+      src("Al Jazeera — Iran war live: Strikes target Yemen's Sanaa as tankers burn in Hormuz", "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"),
+      src("The Times of Israel (Reuters) — IRGC says 4 oil tankers on fire near Strait of Hormuz", "https://timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports"),
+    ],
+    authorName: DESK, authorRole: "Energía",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "comienza-tregua-navidad-rusia-ucrania-48-horas-23-diciembre", kind: "noticia", featured: true,
+    title: "Comienza la tregua de Navidad entre Rusia y Ucrania tras una jornada de bombardeos",
+    subtitle: "La pausa de 48 horas entró en vigor a las 15:01 del miércoles, hora del centro de México. Ambos gobiernos advierten que responderán a cualquier violación.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "tregua", "Navidad", "Zelenski", "León XIV"],
+    summary: [
+      "Es la primera de tres treguas de 48 horas pactadas para el fin de año.",
+      "Horas antes, un ataque ruso causó al menos 17 muertos en Ucrania.",
+      "El papa León XIV pidió a Zelenski que la pausa abra el camino a un alto el fuego.",
+    ],
+    body: `[HECHO] La tregua navideña entre Rusia y Ucrania comenzó la noche del miércoles 23 de diciembre, a las 23:01 de Kiev, según France 24 y The Kyiv Independent. En el centro de México eran las 15:01.
+
+[HECHO] Durará 48 horas, hasta el final del viernes 25 en Ucrania, y es la primera de tres pausas acordadas, según France 24 y LBC. Las otras dos corresponden al Año Nuevo y a la Navidad ortodoxa.
+
+## Bombardeos hasta el último momento
+
+[HECHO] Rusia lanzó misiles y drones contra Kiev, Zaporiyia y otras ciudades hasta poco antes de la pausa. AP contó al menos 17 muertos y Reuters, al menos 19.
+
+[EN DESARROLLO] El balance de víctimas sigue sin ser definitivo y las cifras difieren según la hora de cada reporte.
+
+## Las advertencias
+
+[DECLARACIÓN: Volodímir Zelenski] El presidente ucraniano dijo que su país responderá de la misma forma si Rusia viola el acuerdo, según France 24 y LBC.
+
+[DECLARACIÓN: Kremlin] Moscú también afirmó que contestará a cualquier incumplimiento de Kiev, según The Standard y APA.
+
+[EN DESARROLLO] En los reportes consultados no hay todavía información verificada sobre violaciones ocurridas después del inicio.
+
+## El mensaje del Papa
+
+[HECHO] León XIV habló por teléfono con Zelenski el miércoles y expresó su deseo de que la tregua facilite un alto el fuego, según Aristegui Noticias, El Comercio y The Objective.
+
+[ANÁLISIS] El reto no es solo que callen las armas de largo alcance. En el frente, donde las tropas están a poca distancia, es más difícil distinguir una respuesta de una agresión, y ahí suelen surgir las acusaciones cruzadas. Una pausa con incidentes menores aún podría servir; un ataque contra una ciudad la dejaría sin sentido.
+
+## Qué sigue
+
+[ANÁLISIS] El viernes por la noche se sabrá si se cumplió el plazo. De ese resultado depende la credibilidad de la segunda pausa, prevista para el Año Nuevo, y el margen de los mediadores estadounidenses para proponer algo más duradero.`,
+    context: "Las treguas se anunciaron a mediados de diciembre con mediación de Estados Unidos. Son periodos separados: entre uno y otro la guerra puede continuar.",
+    whyItMatters: "Es la primera prueba de los acuerdos limitados entre Moscú y Kiev para el fin de año.",
+    consequences: "Si se respeta, daría impulso a la negociación; si fracasa, pondría en duda las dos pausas restantes.",
+    mexicoImpact: "México ha pedido una salida negociada. Una paz duradera ayudaría a estabilizar los precios de granos, fertilizantes y energía que el país importa.",
+    mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
+    sources: [
+      src("France 24 — Fragile Christmas truce begins in Ukraine after deadly Russian strikes", "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"),
+      src("The Kyiv Independent — Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues", "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"),
+      src("LBC — Russia and Ukraine begin first phase of Christmas ceasefire", "https://www.lbc.co.uk/article/russia-ukraine-christmas-ceasefire-5HjdprP_2/"),
+      src("CBC — Christmas ceasefire start time passes after day of deadly Russian bombing", "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"),
+      src("ABC News (AP) — An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine", "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"),
+      src("MLQ (Reuters) — Russian strikes kill at least 19 in Ukraine hours before Christmas truce", "https://mlq.ai/news/russian-strikes-kill-at-least-19-in-ukraine-hours-before-christmas-truce/"),
+      src("The Standard — Kremlin confirms Christmas ceasefire", "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"),
+      src("APA — Kremlin: Russia will respond to any attempts by Kyiv to violate Christmas ceasefire", "https://en.apa.az/cis-countries/kremlin-russia-will-respond-to-any-attempts-by-kyiv-to-violate-christmas-ceasefire-543989"),
+      src("Aristegui Noticias — León XIV pide a Zelenski que la tregua permita un alto al fuego", "https://aristeguinoticias.com/2312/mundo/leon-xiv-pide-a-zelenski-que-la-tregua-permita-un-alto-al-fuego"),
+      src("El Comercio — León XIV traslada a Zelenski su deseo de que la tregua pueda favorecer un alto el fuego", "https://elcomercio.pe/mundo/europa/leon-xiv-traslada-a-zelenski-su-deseo-de-que-la-tregua-pueda-favorecer-un-alto-el-fuego-ultimas-noticia"),
+      src("The Objective — El Papa habla con Zelenski y confía en que la tregua navideña lleve a un alto el fuego definitivo", "https://theobjective.com/internacional/2026-12-23/papa-zelenski-confia-tregua-navidena-alto-fuego"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", slug: "sheinbaum-79-mexicanos-reclutados-enganos-guerra-rusia-sre", kind: "noticia",
+    title: "México registra 79 casos de ciudadanos presuntamente reclutados con engaños para la guerra en Rusia",
+    subtitle: "Sheinbaum pidió a la Cancillería atender a las familias y buscar respuestas en la embajada rusa.",
+    category: "mexico", regions: ["mexico", "rusia-ucrania"], countries: ["MEX", "RUS", "UKR"], tags: ["Sheinbaum", "SRE", "Rusia", "Ucrania", "reclutamiento", "protección consular"],
+    summary: [
+      "La cifra proviene de denuncias de familiares, según la presidenta.",
+      "El tema surgió por el caso de un joven de Tlaxcala.",
+      "No se ha informado dónde están las personas reportadas.",
+    ],
+    body: `[HECHO] El gobierno de México tiene registro de 79 casos de mexicanos presuntamente reclutados con engaños para la guerra de Rusia contra Ucrania. La presidenta Claudia Sheinbaum dio el dato en su conferencia del miércoles 23 de diciembre, según El Universal, Forbes México y Proyecto Puente.
+
+[HECHO] La mandataria habló primero de unos 80 casos y después precisó la cifra, según Milenio y Reto Diario. El conteo se basa en denuncias, por lo que no equivale a un número confirmado de combatientes.
+
+## El caso de Tlaxcala
+
+[HECHO] La pregunta surgió por un joven de Tlaxcala cuya madre pide ayuda para localizarlo. Sheinbaum aseguró que la Secretaría de Relaciones Exteriores (SRE) revisará el caso, según Infobae y El Universal.
+
+## Qué hará la Cancillería
+
+[HECHO] La presidenta instruyó a la SRE a dar seguimiento a los casos y atender a las familias, según El Universal y Milenio. La gestión incluye el contacto con la embajada de Rusia en México, de acuerdo con Forbes México y Reto Diario.
+
+[EN DESARROLLO] No se ha informado dónde están las 79 personas ni en qué condiciones se encuentran. Algunos reportes mencionan ofertas de trabajo falsas en redes sociales como forma de captación, pero el gobierno no ha detallado cómo operan los engaños.
+
+[ANÁLISIS] El margen de México es limitado. La protección consular depende de saber dónde está la persona y de que el país receptor lo permita, algo difícil en una zona de guerra. Si además existe un contrato firmado, aunque haya sido con engaños, Moscú puede alegar que el alistamiento fue voluntario.
+
+## Señales de alerta
+
+[ANÁLISIS] Una oferta de empleo en el extranjero que promete sueldos muy altos, pide viajar de inmediato o entrega contratos en un idioma que el solicitante no entiende debe revisarse con la SRE antes de aceptar. Avisar a la familia y conservar copias de todo también facilita una búsqueda posterior.
+
+## Qué sigue
+
+[ANÁLISIS] Falta conocer la respuesta de la embajada rusa y si las fiscalías abren investigaciones contra quienes captan a los jóvenes en México. Sin eso, el número de casos puede crecer.`,
+    context: "La guerra entre Rusia y Ucrania comenzó a gran escala en febrero de 2022. Mantiene una pausa de 48 horas desde el miércoles por Navidad.",
+    whyItMatters: "Muestra que un conflicto lejano ya alcanza de forma directa a familias mexicanas.",
+    consequences: "Puede derivar en gestiones diplomáticas con Moscú y en alertas oficiales sobre ofertas de trabajo falsas.",
+    mexicoImpact: "Afecta directamente a ciudadanos mexicanos y a sus familias, que dependen de la gestión consular para saber de ellos.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional. Foto de archivo, no corresponde a la fecha de la nota."),
+    sources: [
+      src("El Universal — Sheinbaum reporta 79 casos de mexicanos reclutados con engaños para la guerra en Rusia", "https://www.eluniversal.com.mx/nacion/sheinbaum-reporta-79-casos-de-mexicanos-reclutados-con-enganos-para-la-guerra-en-rusia-sre-da-seguimiento/"),
+      src("Forbes México — Confirman 79 ciudadanos mexicanos reclutados por el ejército ruso", "https://forbes.com.mx/confirman-79-ciudadanos-mexicanos-reclutados-por-el-ejercito-ruso/"),
+      src("Milenio — Sheinbaum habla de 79 casos de presuntos reclutados para Rusia", "https://www.milenio.com/videos/politica/sheinbaum-instruye-cancilleria-atender-madre-reclutado-ejercito-ruso"),
+      src("Infobae — Relaciones Exteriores revisará caso del joven de Tlaxcala reclutado por Rusia", "https://www.infobae.com/mexico/2026/12/23/relaciones-exteriores-revisara-caso-del-joven-de-tlaxcala-reclutado-por-rusia-para-participar-en-la-guerra-contra-ucrania-afirma-sheinbaum/"),
+      src("Proyecto Puente — Suman 79 mexicanos presuntamente reclutados con engaños para la guerra en Rusia", "https://proyectopuente.com.mx/2026/12/23/suman-79-mexicanos-presuntamente-reclutados-con-enganos-para-la-guerra-en-rusia-sheinbaum"),
+      src("Reto Diario — Reporta Sheinbaum hasta 80 casos de mexicanos reclutados para combatir en Rusia", "https://retodiario.com/nacional/2026/12/23/reporta-sheinbaum-hasta-80-casos-de-mexicanos-reclutados-para-combatir-en-rusia"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", eventDate: "2026-12-22T18:00:00Z", slug: "zacatecas-ejercito-libera-estadounidense-secuestrado-tenanguillo-dos-detenidos", kind: "noticia",
+    title: "El Ejército libera a un estadounidense secuestrado en Zacatecas y detiene a dos personas",
+    subtitle: "La Defensa vincula a los detenidos con el CJNG. El hallazgo ocurrió durante un patrullaje en el municipio de Tabasco.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX", "USA"], tags: ["Zacatecas", "secuestro", "Ejército", "CJNG", "FGR", "Defensa"],
+    summary: [
+      "El rescate fue el martes 22 de diciembre en la localidad de Tenanguillo.",
+      "Los militares aseguraron cuatro armas largas y un explosivo improvisado.",
+      "No se ha revelado la identidad de la víctima ni de los detenidos.",
+    ],
+    body: `[HECHO] Militares liberaron a una persona de nacionalidad estadounidense que estaba secuestrada en Zacatecas y detuvieron a dos presuntos integrantes del Cártel Jalisco Nueva Generación (CJNG), según El Universal, Proceso y Aristegui Noticias, que citan a la Secretaría de la Defensa Nacional.
+
+[HECHO] Ocurrió el martes 22 de diciembre en Tenanguillo, una localidad del municipio de Tabasco, en el sur del estado, según NTR Zacatecas y Tribuna. La información se difundió el miércoles.
+
+## Cómo fue
+
+[HECHO] El personal militar realizaba patrullajes y reconocimientos terrestres cuando encontró a la víctima, según Tribuna y NTR Zacatecas.
+
+[HECHO] En el lugar se aseguraron cuatro armas largas, un artefacto explosivo improvisado, cargadores, cartuchos, equipo táctico y un vehículo, según El Universal e Informador.
+
+[HECHO] Los dos detenidos, la persona liberada y lo asegurado quedaron a disposición de la Fiscalía General de la República (FGR) en Zacatecas, según Infobae y Tribuna.
+
+## Lo que no se sabe
+
+[EN DESARROLLO] Las autoridades no han dado a conocer la identidad de la víctima ni cuánto tiempo estuvo privada de la libertad. Tampoco se ha informado si hubo una exigencia de rescate.
+
+[HECHO] La versión disponible procede de la Defensa. La pertenencia de los detenidos al CJNG es una acusación de la autoridad, no un hecho probado ante un juez, y ambos conservan la presunción de inocencia.
+
+[ANÁLISIS] El caso llama la atención por la nacionalidad de la víctima, pero el hallazgo de un explosivo improvisado es igual de relevante. Indica que los grupos que operan en la zona cuentan con medios que van más allá de los necesarios para un secuestro. El sur de Zacatecas colinda con Jalisco, una frontera de interés para las organizaciones criminales.
+
+## Qué sigue
+
+[ANÁLISIS] La FGR debe presentar a los detenidos ante un juez y precisar los delitos. También queda por saber si Estados Unidos hará algún pronunciamiento, en un momento en que la seguridad ocupa un lugar central en la relación bilateral.`,
+    context: "Miles de personas con familia en Estados Unidos viajan a Zacatecas en estas fechas; es uno de los estados con mayor tradición migratoria.",
+    whyItMatters: "Un secuestro que afecta a un ciudadano estadounidense puede tener consecuencias diplomáticas, además de penales.",
+    consequences: "La investigación pasa a la FGR, que deberá aclarar el origen del secuestro y la posible participación de más personas.",
+    mexicoImpact: "Vuelve a poner atención en la seguridad de las carreteras y comunidades del sur de Zacatecas en plena temporada de visitas familiares.",
+    mapEvent: { lat: 21.8636, lng: -102.9128, kind: "evento", label: "Municipio de Tabasco, Zacatecas" },
+    sources: [
+      src("El Universal — Ejército mexicano rescata a estadounidense secuestrado en Zacatecas", "https://www.eluniversal.com.mx/nacion/ejercito-mexicano-rescata-a-estadounidense-secuestrado-en-zacatecas-detiene-a-dos-presuntos-integrantes-del-cjng/"),
+      src("Proceso — Liberan a estadunidense secuestrado por el CJNG en Zacatecas", "https://www.proceso.com.mx/nacional/2026/12/23/liberan-a-estadunidense-secuestrado-por-el-cjng-en-zacatecas-385991.html"),
+      src("Aristegui Noticias — Militares liberan a estadounidense y detienen a dos del CJNG en Zacatecas", "https://aristeguinoticias.com/2312/mexico/militares-liberan-a-estadounidense-y-detienen-a-dos-del-cjng-en-zacatecas"),
+      src("NTR Zacatecas — Liberan a estadounidense secuestrado y detienen a dos en Tenanguillo", "https://ntrzacatecas.com/2026/12/liberan-a-estadounidense-secuestrado-y-detienen-a-dos-en-tenanguillo/"),
+      src("Tribuna — Detienen a dos presuntos miembros del CJNG tras liberar a estadounidense secuestrado", "https://tribuna.com.mx/seguridad/2026/12/23/detienen-a-dos-presuntos-miembros-del-cjng-tras-liberar-a-estadounidense-secuestrado-en-zacatecas_739341/"),
+      src("Informador — CJNG: Ejército rescata a estadounidense secuestrado en Zacatecas", "https://www.informador.mx/mexico/cjng-ejercito-rescata-a-estadounidense-secuestrado-en-zacatecas-y-detiene-a-dos-presuntos-integrantes-del-cartel-20261223-0136.html"),
+      src("Infobae — Ejército libera a un extranjero secuestrado por el CJNG", "https://www.infobae.com/mexico/2026/12/23/ejercito-libera-a-un-extranjero-secuestrado-por-el-cjng-hay-dos-miembros-de-la-organizacion-detenidos/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-24T02:05:00Z", eventDate: "2026-12-22T18:00:00Z", slug: "muere-clint-eastwood-96-anos-carmel-california", kind: "noticia",
+    title: "Muere Clint Eastwood a los 96 años, actor y director ganador del Oscar",
+    subtitle: "Falleció el martes por causas naturales en su rancho de Carmel, California, según su portavoz.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Clint Eastwood", "cine", "Hollywood", "Oscar", "obituario"],
+    summary: [
+      "Su portavoz confirmó la muerte a medios estadounidenses.",
+      "Dirigió «Los imperdonables» y «Million Dollar Baby», que le dieron el Oscar.",
+      "Su última película como director fue «Juror #2», de 2024.",
+    ],
+    body: `[HECHO] El actor y director estadounidense Clint Eastwood murió el martes 22 de diciembre a los 96 años en su rancho de Carmel, California, según NPR, CBS News y Rolling Stone. La causa fue natural, de acuerdo con su portavoz.
+
+[HECHO] La noticia circuló el martes por la noche y también la confirmaron ABC News y NBC News. En años anteriores se habían difundido versiones falsas sobre su muerte; esta vez procede de su entorno.
+
+## De actor a director
+
+[HECHO] Eastwood se hizo famoso con los wésterns italianos, entre ellos «El bueno, el malo y el feo», y con el policía Harry Callahan, conocido como Harry el Sucio, según CBS News y El Español.
+
+[HECHO] Con el tiempo pasó a dirigir. Ganó el Oscar por «Los imperdonables», de 1992, y «Million Dollar Baby», de 2004, según CBS News y NBC News.
+
+[HECHO] Siguió en activo hasta edad muy avanzada. Su último papel fue en «Cry Macho», de 2021, y su última película como director, «Juror #2», se estrenó en 2024, según Legacy.com y Rolling Stone.
+
+## Su legado
+
+[ANÁLISIS] Pocos artistas han tenido dos carreras de ese peso. Como actor fijó una figura: el hombre callado que resuelve por su cuenta. Como director dedicó buena parte de su obra a cuestionarla. «Los imperdonables» es el mejor ejemplo, porque muestra la violencia como una carga y no como una hazaña.
+
+[ANÁLISIS] También fue una figura política incómoda de clasificar. Participó en la Convención Republicana de 2012, pero su cine incluye retratos críticos de la guerra, la justicia y el racismo.
+
+## Qué sigue
+
+[ANÁLISIS] Es de esperar que en los próximos días haya homenajes de la industria y reposiciones de sus películas. En los reportes consultados no se detallan planes de una ceremonia pública.`,
+    context: "Eastwood nació el 31 de mayo de 1930 en San Francisco, California, y trabajó en el cine durante cerca de siete décadas.",
+    whyItMatters: "Fue una de las figuras más influyentes del cine estadounidense, delante y detrás de la cámara.",
+    consequences: "Su muerte reaviva el interés por una filmografía que marcó el wéstern, el cine policiaco y el drama.",
+    mexicoImpact: "Sus películas forman parte de la memoria de varias generaciones en México. «Cry Macho», su último papel, transcurre en buena parte en territorio mexicano.",
+    mapEvent: { lat: 36.5552, lng: -121.9233, kind: "evento", label: "Carmel, California" },
+    sources: [
+      src("CBS News — Clint Eastwood, Oscar-winning icon of cinema, dies at age 96", "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"),
+      src("NPR — Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96", "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96"),
+      src("NBC News — Clint Eastwood, Hollywood icon turned political leading man, dies at 96", "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300"),
+      src("ABC News — Clint Eastwood, film icon and Oscar-winning director, dead at 96", "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"),
+      src("Rolling Stone — Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96", "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/"),
+      src("Legacy.com — Clint Eastwood Obituary", "https://www.legacy.com/legacy/notable-deaths/clint-eastwood"),
+      src("El Español — Clint Eastwood muere a los 96 años", "https://www.elespanol.com/sociedad/20261223/muere-clint-eastwood-anos-ultima-hora-directo-hollywood-da-ultimo-adios-harry-sucio/1003744504851_10.html"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
   },
 ];
 
