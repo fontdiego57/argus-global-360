@@ -415,9 +415,9 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-23T19:55:00Z", slug: "trump-advierte-guerra-comercial-ley-chips-china-posible-veto", kind: "noticia", updatedAt: "2026-12-24T02:05:00Z",
+    at: "2026-12-23T19:55:00Z", slug: "trump-advierte-guerra-comercial-ley-chips-china-posible-veto", updatedAt: "2026-12-24T19:56:00Z", kind: "noticia",
     title: "Trump advierte que la ley de chips podría provocar una guerra comercial y deja abierta la puerta al veto",
-    subtitle: "El presidente no ha dicho si firmará la norma, aprobada sin votos en contra. Pekín estudiaría más límites a las tierras raras.",
+    subtitle: "Un día después, el 24 de diciembre, el presidente anunció que sí firmará la norma. Pekín estudiaría más límites a las tierras raras.",
     category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "China", "chips", "Nvidia", "tierras raras", "veto"],
     summary: [
       "Trump dijo a The Wall Street Journal que la ley causaría probablemente una guerra comercial de gran escala.",
@@ -426,7 +426,7 @@ ${INVEST}`,
     ],
     body: `[HECHO] Donald Trump advirtió que la ley que limita la exportación de chips avanzados a China podría desatar una guerra comercial de gran escala. Lo dijo a The Wall Street Journal, según CNBC, Yahoo News y Denver Gazette en notas publicadas este miércoles 23 de diciembre.
 
-[HECHO] El presidente no ha dicho si firmará o vetará la norma, según CNBC y ABC News. El martes se limitó a responder que ya se vería y que la estaba revisando, de acuerdo con ABC News y The Daily Caller.
+[HECHO] Hasta el miércoles 23, el presidente no había dicho si firmaría o vetaría la norma, según CNBC y ABC News. El martes se limitó a responder que ya se vería y que la estaba revisando, de acuerdo con ABC News y The Daily Caller.
 
 ## Hacia dónde se inclina
 
@@ -444,7 +444,11 @@ ${INVEST}`,
 
 ## Actualización de la noche: seis meses más de tregua
 
-[HECHO] Estados Unidos anunció el miércoles que la tregua comercial con China se extenderá del 10 de enero al 10 de julio de 2027, según CNBC y Al Jazeera. El presidente aún no ha dicho si firmará la ley.
+[HECHO] Estados Unidos anunció el miércoles que la tregua comercial con China se extenderá del 10 de enero al 10 de julio de 2027, según CNBC y Al Jazeera.
+
+## Actualización del 24 de diciembre: habrá firma
+
+[HECHO] Trump dijo el jueves que firmará la ley y que no la vetará, según NBC News y The Hill. Lo que sigue en esta nota describe la situación previa a ese anuncio.
 
 ## Qué sigue
 
@@ -466,6 +470,8 @@ ${INVEST}`,
       src("CTV News (Reuters) — China weighs broader rare earth export curbs in showdown over U.S. chip bill", "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"),
       src("HuffPost (Reuters) — China Weighs Broader Rare Earth Export Curbs", "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"),
       src("Benzinga — China Reportedly Weighs Sweeping Rare Earth Export Ban in Retaliation", "https://www.benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"),
+      src("NBC News — Trump will sign sweeping export controls bill despite reservations", "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"),
+      src("The Hill — Donald Trump says he will sign chip export bill despite warnings of trade war risks", "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"),
     ],
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
@@ -663,9 +669,9 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-24T02:05:00Z", slug: "eu-china-extienden-tregua-comercial-10-julio-2027-bessent-greer", kind: "noticia", featured: true,
+    at: "2026-12-24T02:05:00Z", updatedAt: "2026-12-24T19:56:00Z", slug: "eu-china-extienden-tregua-comercial-10-julio-2027-bessent-greer", kind: "noticia", featured: true,
     title: "Estados Unidos anuncia que su tregua comercial con China se extiende hasta el 10 de julio",
-    subtitle: "Bessent y Greer informaron de seis meses más; los reportes consultados no recogen todavía una confirmación de Pekín.",
+    subtitle: "Bessent y Greer informaron de seis meses más y el Ministerio de Comercio chino lo confirmó el jueves 24.",
     category: "comercio", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["China", "Estados Unidos", "tregua comercial", "Scott Bessent", "Jamieson Greer", "aranceles"],
     summary: [
       "El acuerdo vencía el 10 de enero de 2027 y ahora llegaría al 10 de julio.",
@@ -676,11 +682,13 @@ ${INVEST}`,
 
 [HECHO] El acuerdo vencía el 10 de enero, de acuerdo con CNBC y Al Jazeera.
 
-## Falta la voz de Pekín
+## Pekín lo confirma
 
-[EN DESARROLLO] El anuncio proviene de Washington. Los reportes consultados no recogen todavía una confirmación oficial de China.
+[HECHO] Actualización del 24 de diciembre: el Ministerio de Comercio de China confirmó que los acuerdos alcanzados en Kuala Lumpur se extienden del 10 de enero al 10 de julio de 2027, según China Daily y Global Times. Ambas partes publicarán después los avisos para aplicarlo.
 
-[HECHO] Hay, eso sí, un antecedente favorable: el 17 de diciembre, el Ministerio de Comercio chino dijo que ambos países trabajarían para prolongar la tregua, sin precisar por cuánto tiempo, según NBC News y U.S. News.
+[HECHO] Queda un punto pendiente: la suspensión de los controles chinos más amplios a las tierras raras vence el 10 de enero, según The National, y DigiTimes señala que Pekín no ha publicado un aviso que cambie esa fecha.
+
+[HECHO] Ya había un antecedente: el 17 de diciembre, el Ministerio de Comercio chino dijo que ambos países trabajarían para prolongar la tregua, sin precisar por cuánto tiempo, según NBC News y U.S. News.
 
 ## Una prórroga tras otra
 
@@ -696,7 +704,7 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] Hay que observar dos cosas: si China confirma la fecha del 10 de julio y si lo hace con condiciones. Hasta entonces, conviene leer el anuncio como la versión de una de las dos partes.`,
+[ANÁLISIS] Con la confirmación de ambas partes, la atención pasa a la letra pequeña: si los avisos oficiales incluyen las tierras raras antes del 10 de enero y si la ley de chips, que Trump ya dijo que firmará, provoca una represalia de Pekín.`,
     context: "Washington y Pekín acordaron en octubre de 2025 una pausa en su guerra arancelaria, con límites chinos a las tierras raras también en suspenso.",
     whyItMatters: "Se trata de las dos mayores economías del mundo: su relación comercial influye en precios, inversión y cadenas de suministro globales.",
     consequences: "Si se confirma, aleja una escalada arancelaria en enero y traslada la negociación de fondo al primer semestre de 2027.",
@@ -712,8 +720,12 @@ ${INVEST}`,
       src("Al Jazeera — Trump welcomes Xi to Washington as US, China agree to extend trade truce", "https://www.aljazeera.com/news/2026/9/23/trump-meets-chinas-xi-jinping-at-us-airport-on-arrival-for-three-day-trip"),
       src("CNBC — Trump reportedly warns AI chip export curbs risk major trade war", "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"),
       src("Yahoo News — Trump warns China chip curbs could force trade war, hinting at veto", "https://www.yahoo.com/news/politics/articles/trump-warns-china-chip-curbs-120958159.html"),
+      src("China Daily — China, US agree to extend Kuala Lumpur economic and trade arrangement to July 2027", "https://www.chinadaily.com.cn/a/202612/24/WS6b2ca4dee4b03ebf851a432d.html"),
+      src("Global Times — China, US agree to six-month trade extension", "https://www.globaltimes.cn/page/202612/1376816.shtml"),
+      src("DigiTimes — US-China truce extension leaves China's January 10 rare earth deadline in place", "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html"),
+      src("The National — China extends pause on rare earth export curbs for two months", "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/"),
     ],
-    developing: true, authorName: DESK, authorRole: "Comercio",
+    developing: false, authorName: DESK, authorRole: "Comercio",
   },
   {
     at: "2026-12-24T02:05:00Z", slug: "wall-street-dow-supera-50000-sp500-7378-nvidia-rebota-23-diciembre", kind: "noticia",

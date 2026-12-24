@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-24T12:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
+    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-24T19:56:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
     title: "Primer día de tregua en Ucrania: Rusia alega 346 violaciones y Zelenski pide extenderla dos semanas",
     subtitle: "El Kremlin responde que solo hay tres pausas acordadas. La cifra de incidentes es de Moscú y no tiene verificación independiente.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua", "Ucrania", "Rusia", "Zelenski", "Kremlin", "Navidad"],
@@ -15,7 +15,17 @@ const day: NewsSeed[] = [
 
 [DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú sostiene que Ucrania siguió atacando posiciones de sus tropas con drones y artillería, y que sus propias fuerzas respetan la pausa, según El Debate y HNGN.
 
-[EN DESARROLLO] La cifra proviene solo de la parte rusa y no se ha verificado de forma independiente. También circulan reportes de que Zelenski acusa a Rusia de violar la pausa en el frente, pero en esta revisión no se encontró una segunda fuente que los respalde.
+[EN DESARROLLO] La cifra proviene solo de la parte rusa y no se ha verificado de forma independiente.
+
+## Actualización de la tarde: Kiev también denuncia violaciones
+
+[HECHO] El presidente Volodímir Zelenski acusó a Rusia de violar la tregua con artillería, drones y armas ligeras, y dijo que hay muertos y heridos, según ABC News, CBS News y elDiario.es. El mando militar ucraniano cuenta más de cien infracciones, según NPR (AP) y Yahoo News.
+
+[DECLARACIÓN: Volodímir Zelenski] El mandatario señaló, sin embargo, que la situación es tranquila en la mayor parte del frente y que las violaciones se concentran en la línea de contacto, según ABC News y elDiario.es.
+
+[HECHO] Estados Unidos puso en marcha un mecanismo para vigilar la tregua, según el negociador ucraniano David Arajamia. El Kremlin respondió que no tiene información sobre ese sistema, según NPR (AP) y Yahoo News.
+
+[EN DESARROLLO] La AP señala que no pudo verificar de forma independiente las acusaciones de ninguna de las partes.
 
 ## La propuesta de dos semanas
 
@@ -46,6 +56,11 @@ const day: NewsSeed[] = [
       src("El Debate — Rusia acusa a Ucrania de violar la tregua navideña en 346 ocasiones", "https://www.eldebate.com/internacional/20261224/rusia-acusa-ucrania-violar-tregua-navidena-346-ocasiones_495098.html"),
       src("Noticias SIN — Rusia denuncia 346 violaciones de la tregua por Ucrania", "https://noticiassin.com/mundo/europa/2026/12/24/rusia-denuncia-346-violaciones-de-la-tregua-por-ucrania-2195403"),
       src("HNGN — Christmas Truce Largely Holds as Russia Alleges Hundreds of Violations", "https://www.hngn.com/articles/274230/20261224/christmas-truce-largely-holds-russia-alleges-hundreds-violations.htm"),
+      src("NPR (AP) — Russia and Ukraine accuse each other of violating Christmas ceasefire", "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"),
+      src("ABC News — Ukraine, Russia both allege Christmas ceasefire violations as truce begins", "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"),
+      src("CBS News — Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire", "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"),
+      src("Yahoo News — Ukraine and Russia trade blame over violations as Christmas truce begins", "https://www.yahoo.com/news/articles/us-monitor-christmas-ceasefire-ukraine-075154359.html"),
+      src("elDiario.es — Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad", "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html"),
       src("The Defense Post — 48-Hour Russia-Ukraine Christmas Truce Takes Effect", "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
@@ -391,6 +406,367 @@ ${INVEST}`,
       src("The Local — France to move dates of 2027 presidential election", "https://www.thelocal.fr/20261223/france-to-move-dates-of-2027-presidential-election"),
     ],
     authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", slug: "trump-firmara-ley-control-exportacion-chips-ia-china-sin-veto", kind: "noticia", featured: true,
+    title: "Trump descarta el veto y dice que firmará la ley que limita la venta de chips de IA a China",
+    subtitle: "«Puede causar muchos problemas, pero lo voy a firmar», declaró. La norma se aprobó sin votos en contra y Pekín promete responder.",
+    category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "chips", "China", "Nvidia", "inteligencia artificial", "tierras raras"],
+    summary: [
+      "El presidente lo anunció este jueves en una llamada con NBC News.",
+      "La Cámara de Representantes aprobó la ley por 331 votos a 0 y el Senado, por unanimidad.",
+      "Hasta ahora no hay constancia de que la haya firmado.",
+    ],
+    body: `[HECHO] Donald Trump dijo este jueves 24 de diciembre que firmará la ley que endurece los controles a la exportación de chips avanzados de inteligencia artificial. Con ello puso fin a varios días de dudas sobre un posible veto, según NBC News, CNN (en ABC17 News) y The Hill.
+
+[DECLARACIÓN: Donald Trump] «Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar», afirmó en una llamada con NBC News que también citan The Hill y Noticias SIN.
+
+[EN DESARROLLO] Es un anuncio, no una firma. En los reportes consultados el texto todavía no había sido promulgado, y los medios no coinciden en el plazo: unos hablan del 1 de enero y otros del 2.
+
+## Qué cambia
+
+[HECHO] La norma, llamada Export Controls Modernization Act, limita el margen del gobierno para autorizar ventas de chips avanzados a China, refuerza las medidas contra el contrabando y da al Congreso más vigilancia sobre las licencias, según NBC News y The Hill.
+
+[HECHO] También prevé mecanismos para rastrear la ubicación de los chips una vez exportados, según NBC News y Noticias SIN.
+
+## Por qué no hay veto
+
+[HECHO] La Cámara de Representantes la aprobó por 331 votos a 0 y el Senado por unanimidad, según NBC News y The Hill. Ese respaldo supera los dos tercios necesarios para anular un veto.
+
+[ANÁLISIS] Trump no cambió de opinión sobre el contenido: sigue considerándola innecesaria. Lo que cambió fue el cálculo. Vetar una ley sin un solo voto en contra lo exponía a una derrota ante su propio partido.
+
+## La respuesta de Pekín
+
+[HECHO] La cancillería china calificó la norma de grave desviación del entendimiento común entre los dos presidentes, según CNN y The Hill. El Ministerio de Comercio ya había advertido de contramedidas.
+
+[ANÁLISIS] La firma pondría a prueba la tregua comercial que ambos países acaban de extender hasta el 10 de julio. El punto más delicado son las tierras raras: la suspensión de los controles chinos más amplios vence el 10 de enero.
+
+## Qué sigue
+
+[ANÁLISIS] Hay tres momentos por vigilar: la fecha de la firma, el tipo de represalia que elija China y las reglas con las que el gobierno estadounidense aplique la ley. De esas reglas dependerá el efecto real sobre Nvidia y otros fabricantes.`,
+    context: "El Congreso aprobó la ley entre el 20 y el 21 de diciembre, en medio de un escándalo por contrabando de chips de Nvidia hacia China. Trump había advertido que podría provocar una guerra comercial de gran escala.",
+    whyItMatters: "Fija por ley, y no solo por decisión presidencial, los límites a la tecnología que Estados Unidos vende a su principal rival.",
+    consequences: "China podría responder con restricciones a minerales críticos, y las empresas de semiconductores enfrentarían más requisitos para exportar.",
+    mexicoImpact: "México ensambla servidores y equipo electrónico para Estados Unidos. Nuevas reglas de rastreo o una represalia con tierras raras pueden alcanzar a esas cadenas de suministro.",
+    sources: [
+      src("NBC News — Trump will sign sweeping export controls bill despite reservations", "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"),
+      src("CNN (ABC17 News) — Trump says he'll sign bill restricting export of advanced chips", "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/24/trump-says-hell-sign-bill-restricting-export-of-advanced-chips/"),
+      src("The Hill — Donald Trump says he will sign chip export bill despite warnings of trade war risks", "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"),
+      src("Axios — Trump says he will sign bill cracking down on chip exports", "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"),
+      src("Noticias SIN — Trump firmará la ley de control de exportaciones de chips pese a China", "https://noticiassin.com/estados-unidos/2026/12/24/trump-firmara-la-ley-de-control-de-exportaciones-de-chips-pese-a-china-2195542"),
+      src("DigiTimes — US-China truce extension leaves China's January 10 rare earth deadline in place", "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html"),
+      src("The National — China extends pause on rare earth export curbs for two months", "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", slug: "entra-en-vigor-reforma-seguros-gastos-medicos-24-diciembre-2026-que-cambia", kind: "explicador",
+    title: "Entra en vigor la reforma a los seguros de gastos médicos: qué cambia ya y qué tendrá que esperar",
+    subtitle: "Los hospitales privados deberán publicar sus precios y dar un estado de cuenta diario, pero varias obligaciones dependen de reglas que aún no existen.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["seguros de gastos médicos", "salud", "hospitales privados", "DOF", "Condusef", "CNSF"],
+    summary: [
+      "El decreto se publicó el 23 de diciembre y rige desde este jueves 24.",
+      "Modifica cinco leyes, entre ellas la de Protección al Consumidor y la General de Salud.",
+      "La portabilidad entre aseguradoras necesita regulación secundaria.",
+    ],
+    body: `[HECHO] La reforma a los seguros de gastos médicos entró en vigor este jueves 24 de diciembre, un día después de su publicación en el Diario Oficial de la Federación, según La Jornada, La Silla Rota y Debate.
+
+[HECHO] El decreto modifica cinco leyes: la Federal de Protección al Consumidor, la del Contrato de Seguro, la de Instituciones de Seguros y de Fianzas, la de Protección y Defensa al Usuario de Servicios Financieros y la General de Salud, según La Jornada y Merca2.0.
+
+## Qué deberán hacer hospitales y aseguradoras
+
+[HECHO] Los hospitales privados tendrán que publicar sus precios y entregar cada día un estado de cuenta desglosado al paciente o a su familia, según Revista Fortuna y La Región Tamaulipas.
+
+[HECHO] Las personas aseguradas podrán elegir médico y hospital, según La Región Tamaulipas y otros medios. El alcance dependerá de lo que establezca cada póliza.
+
+[HECHO] La reforma contempla además la portabilidad, es decir, cambiar de compañía, y medidas para personas de 60 años o más, según Tribuna y Debate.
+
+## Lo que no es inmediato
+
+[EN DESARROLLO] La portabilidad requiere reglas de la Comisión Nacional de Seguros y Fianzas (CNSF). Los medios hablan de plazos de 180 días naturales, pero no coinciden en desde cuándo se cuentan ni en a quién se aplican. Argus Global 360 no da una fecha por confirmada; el texto que vale es el del Diario Oficial.
+
+[ANÁLISIS] Para quien tiene una póliza, la conclusión práctica es que el derecho ya está en la ley, pero no todos los trámites existen todavía. Conviene no cancelar un seguro con la idea de cambiarse de inmediato: primero hay que confirmar con la nueva compañía si respeta la antigüedad y los padecimientos declarados.
+
+## La discusión pendiente
+
+[ANÁLISIS] El punto abierto es el precio. Obligar a mostrar costos ayuda a comparar, pero no fija topes. Si los hospitales mantienen sus tarifas y las aseguradoras asumen más obligaciones, parte de la carga podría pasar a las primas.
+
+## Qué puede hacer el asegurado
+
+[ANÁLISIS] Es buen momento para revisar la carátula de la póliza, la fecha de renovación, el deducible y el coaseguro, y para guardar por escrito cualquier respuesta de la compañía. En caso de hospitalización, vale la pena pedir desde el primer día el estado de cuenta desglosado. Las quejas contra aseguradoras se presentan ante la Condusef.`,
+    context: "El Senado pausó la reforma el 2 de diciembre a petición de la presidenta Claudia Sheinbaum, la aprobó el 9 y los diputados avalaron los cambios el 10.",
+    whyItMatters: "Más de 14 millones de personas tienen un seguro de gastos médicos, según las cifras que difundieron legisladores.",
+    consequences: "Aseguradoras y hospitales deberán ajustar contratos y sistemas en 2027, conforme se publiquen las reglas secundarias.",
+    mexicoImpact: "Afecta a hogares que pagan un seguro individual y a trabajadores que lo reciben como prestación.",
+    sources: [
+      src("La Jornada — Entra en vigor reforma de seguros de gastos médicos", "https://www.jornada.com.mx/2026/12/24/politica/011n2pol?partner=rss"),
+      src("La Silla Rota — Seguros de gastos médicos: ¿cuándo entra en vigor la reforma?", "https://lasillarota.com/nacion/2026/12/23/seguros-de-gastos-medicos-cuando-entra-en-vigor-la-reforma-542944.html"),
+      src("Revista Fortuna — Hospitales deberán publicar precios y entregar cuentas diarias", "https://revistafortuna.com.mx/2026/12/23/gobierno-establece-nuevas-reglas-para-seguros-de-gastos-medicos-hospitales-deberan-publicar-precios-y-entregar-cuentas-diarias/"),
+      src("La Región Tamaulipas — Decreto obliga a hospitales privados a transparentar precios", "https://laregiontam.com.mx/2026/12/23/sheinbaum-publica-decreto-que-obliga-a-hospitales-privados-a-transparentar-precios-asegurados-podran-elegir-medico-y-hospital/"),
+      src("Debate — Reforma a seguros de gastos médicos entra en vigor el 24 de diciembre", "https://www.debate.com.mx/politica/reforma-a-seguros-de-gastos-medicos-entra-en-vigor-el-24-de-diciembre-monreal-destaca-nuevos-derechos-20261223-0135.html"),
+      src("Tribuna — Reforma a seguros de gastos médicos ya es ley", "https://tribuna.com.mx/mexico/2026/12/23/reforma-a-seguros-de-gastos-medicos-ya-es-ley-entra-en-vigor-este-24-de-diciembre_739286/"),
+      src("El Universal — Publican decreto sobre seguros de gastos médicos en DOF", "https://www.eluniversal.com.mx/nacion/publican-decreto-sobre-seguros-de-gastos-medicos-en-dof-es-una-buena-noticia-para-mas-de-14-millones-de-usuarios-monreal/"),
+      src("Merca2.0 — DOF publica nuevas reglas para aseguradoras y hospitales privados", "https://www.merca20.com/dof-publica-nuevas-reglas-para-aseguradoras-y-hospitales-privados-sobre-precios-coberturas-y-atencion-medica/"),
+      src("Alegra — Reforma a seguros de gastos médicos y LFPC: ¿qué cambia?", "https://blog.alegra.com/mexico/reforma-seguros-gastos-medicos-lfpc/"),
+    ],
+    authorName: DESK, authorRole: "Política mexicana",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", eventDate: "2026-12-23T18:00:00Z", slug: "union-juarez-chiapas-combi-barranco-13-muertos-cinco-guatemaltecos", kind: "noticia",
+    title: "Suben a 13 los muertos al caer una combi a un barranco en Unión Juárez, Chiapas; cinco eran guatemaltecos",
+    subtitle: "La Fiscalía atribuye el percance, de forma preliminar, al exceso de velocidad. Otra versión habla de una falla en los frenos.",
+    category: "mexico", regions: ["mexico", "america-latina"], countries: ["MEX", "GTM"], tags: ["Chiapas", "Unión Juárez", "accidente", "transporte público", "Guatemala"],
+    summary: [
+      "El vehículo cubría la ruta entre Talquián y Cacahoatán, cerca del volcán Tacaná.",
+      "Once personas murieron en el lugar y dos durante el traslado.",
+      "El conductor también falleció.",
+    ],
+    body: `[HECHO] Trece personas murieron al caer a un barranco una combi de transporte público en Unión Juárez, Chiapas, cerca de la frontera con Guatemala. El accidente ocurrió el miércoles 23 de diciembre, según El Universal, Excélsior y Proceso.
+
+[HECHO] Los primeros reportes hablaban de 11 fallecidos. La Fiscalía de Chiapas precisó después que 11 personas murieron en el lugar y dos más durante el traslado a hospitales, según El Orbe y La Silla Rota.
+
+[HECHO] Las 13 víctimas ya fueron identificadas: ocho eran mexicanas y cinco guatemaltecas, según El Universal y La Silla Rota.
+
+## La ruta
+
+[HECHO] La unidad, de la empresa Transportes Tacaná, viajaba entre la comunidad de Talquián y Cacahoatán, según El Imparcial y Excélsior. Es una zona serrana de caminos con curvas y pendientes.
+
+## Las causas
+
+[DECLARACIÓN: Fiscalía de Chiapas] El fiscal Jorge Luis Llaven Abarca dijo que las primeras investigaciones apuntan al exceso de velocidad y a la falta de pericia del conductor, quien también murió, según El Orbe y XEVT.
+
+[EN DESARROLLO] Una versión inicial de autoridades locales, difundida por la agencia AFP, señalaba que el chofer intentó esquivar un bache y se quedó sin frenos. La investigación sigue abierta.
+
+[EN DESARROLLO] Las fuentes tampoco coinciden en el número de heridos, que va de siete a diez, ni en el de menores fallecidos: tres según la mayoría de las notas y cuatro según la Fiscalía.
+
+## Lo que falta aclarar
+
+[ANÁLISIS] Una explicación centrada en el conductor no agota el caso. También importa el estado mecánico de la unidad, si llevaba más pasajeros de los permitidos y las condiciones del camino. Un peritaje completo debería responder a esas tres preguntas, sobre todo porque quien manejaba ya no puede dar su versión.
+
+## Qué sigue
+
+[ANÁLISIS] Quedan pendientes el dictamen definitivo, la responsabilidad de la empresa y la reparación a las familias. En el caso de las víctimas guatemaltecas, será necesaria la coordinación consular para la repatriación y los trámites.`,
+    context: "Unión Juárez es un municipio serrano al pie del volcán Tacaná, en el límite con Guatemala.",
+    whyItMatters: "Murieron 13 personas en un servicio de transporte de uso cotidiano, en la víspera de Nochebuena.",
+    consequences: "Puede dar lugar a revisiones a concesionarios y a exigencias de reparación del daño.",
+    mexicoImpact: "Vuelve a poner en duda la supervisión del transporte rural en plena temporada de viajes.",
+    mapEvent: { lat: 15.0622, lng: -92.0806, kind: "evento", label: "Unión Juárez, Chiapas" },
+    sources: [
+      src("El Universal — Identifican a las 13 víctimas de accidente en Unión Juárez", "https://www.eluniversal.com.mx/estados/identifican-a-las-13-victimas-de-accidente-en-union-juarez-cinco-eran-guatemaltecas-y-ocho-mexicanas/"),
+      src("La Silla Rota — Accidente en Chiapas deja 13 muertos, cinco guatemaltecos entre ellos", "https://lasillarota.com/estados/2026/12/24/accidente-en-chiapas-deja-13-muertos-cinco-guatemaltecos-entre-ellos-543063.html"),
+      src("El Orbe — Informa Fiscal General avances en la investigación", "https://elorbe.com/al-instante/2026/12/24/informa-fiscal-general-avances-en-la-investigacion-del-percance-vehicular-en-union-juarez.html"),
+      src("XEVT — Exceso de velocidad fue la causa del accidente: FGE Chiapas", "https://www.xevt.com/policiaca/exceso-de-velocidad-fue-la-causa-del-accidente-que-dejo-13-muertos-en-union-juarez-fge-chiapas/457669"),
+      src("Excélsior — Sube a 13 muertos accidente carretero en Unión Juárez", "https://www.excelsior.com.mx/nacional/accidente-union-juarez-chiapas-13-muertos-cordoba-matasanos"),
+      src("Proceso — Al menos 13 muertos y 10 heridos al caer un autobús en barranco de Chiapas", "https://proceso.com.mx/nacional/estados/2026/12/24/al-menos-13-muertos-y-10-heridos-al-caer-un-autobus-en-barranco-de-chiapas-386027.html"),
+      src("El Imparcial — Una combi de Transportes Tacaná cayó a un barranco", "https://www.elimparcial.com/son/sonora/2026/12/23/una-combi-de-transportes-tacana-cayo-a-un-barranco-en-la-zona-serrana-de-union-juarez-chiapas-dejando-un-saldo-preliminar-de-13-muertos-entre-ellos-tres-menores-y-nueve-heridos-graves-trasladados-de-urgencia-a-tapachula/"),
+      src("Unitel (AFP) — Accidente de autobús deja 11 muertos en México", "https://unitel.bo/noticias/agencias/accidente-de-autobus-deja-11-muertos-en-mexico-en-la-vispera-de-nochebuena-DA25706885"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", eventDate: "2026-12-23T14:00:00Z", slug: "choque-autobuses-carretera-veracruz-xalapa-cuatro-muertos-30-heridos", kind: "breve",
+    title: "Un choque de frente entre dos autobuses en la Veracruz–Xalapa deja cuatro muertos y unos 30 heridos",
+    subtitle: "Entre las víctimas hay un bebé. La neblina es una de las hipótesis y uno de los choferes está detenido en el hospital.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["Veracruz", "accidente", "autobuses", "carreteras"],
+    summary: [
+      "El accidente ocurrió la mañana del miércoles 23 a la altura de El Pando.",
+      "Los dos camiones eran de la ruta Vargas.",
+      "No hay todavía un dictamen sobre la causa.",
+    ],
+    body: `[HECHO] Dos autobuses de pasajeros chocaron de frente la mañana del miércoles 23 de diciembre en la carretera Veracruz–Xalapa. Murieron cuatro personas y unas 30 resultaron heridas, según Excélsior, SDP Noticias y Diario de Yucatán.
+
+[HECHO] Uno de los fallecidos es un bebé que murió después de ser llevado a un hospital, según Reporte Índigo y Radio Fórmula. Las notas no coinciden en su edad.
+
+[HECHO] Ambas unidades eran de la ruta Vargas, según La Jornada Veracruz e Imagen de Veracruz.
+
+## La investigación
+
+[HECHO] Uno de los conductores murió. El otro está hospitalizado en calidad de detenido por su presunta responsabilidad, según La Jornada Veracruz e Imagen de Veracruz. Conserva la presunción de inocencia.
+
+[EN DESARROLLO] La densa neblina de esa mañana aparece como posible factor en varios reportes. También se menciona una invasión de carril. Ninguna de las dos hipótesis se ha confirmado con un dictamen.
+
+[ANÁLISIS] El mismo día, la caída de una combi en Chiapas dejó 13 muertos. Son hechos distintos y sin relación, pero coinciden en la víspera de las fiestas, cuando circulan más vehículos y aumenta la presión sobre los servicios de transporte.
+
+## Qué sigue
+
+[ANÁLISIS] El peritaje deberá establecer la velocidad, la posición de cada unidad y la visibilidad. Quienes viajen estos días por el centro de Veracruz deben considerar que la neblina es frecuente por la mañana: conviene salir más tarde, usar luces bajas, guardar más distancia y no rebasar.`,
+    context: "La carretera federal Veracruz–Xalapa une el puerto con la capital del estado y la usan a diario autobuses, transporte de carga y automóviles.",
+    whyItMatters: "Es el segundo accidente grave de transporte público en México en un solo día.",
+    consequences: "La Fiscalía de Veracruz deberá definir responsabilidades y la empresa, responder a las familias.",
+    mexicoImpact: "Ocurre en una de las rutas más transitadas de Veracruz durante las vacaciones.",
+    mapEvent: { lat: 19.1738, lng: -96.1342, kind: "evento", label: "Municipio de Veracruz (ubicación aproximada)" },
+    sources: [
+      src("Excélsior — Sube a cuatro la cifra de muertos por choque de autobuses", "https://www.excelsior.com.mx/nacional/sube-cuatro-cifra-muertos-por-choque-autobuses-veracruz-xalapa"),
+      src("Diario de Yucatán — Choque entre dos autobuses en Veracruz deja cuatro muertos", "https://www.yucatan.com.mx/mexico/2026/12/23/choque-entre-dos-autobuses-en-veracruz-deja-cuatro-muertos-y-30-lesionados.html"),
+      src("SDP Noticias — Carretera Veracruz–Xalapa: accidente entre autobuses", "https://www.sdpnoticias.com/estados/veracruz/carretera-veracruzxalapa-accidente-entre-autobuses-deja-cuatro-muertos-y-30-heridos/"),
+      src("Reporte Índigo — Bebé fallece en hospital tras choque de autobuses en Veracruz", "https://www.reporteindigo.com/estados/sube-a-cuatro-la-cifra-de-muertos-por-choque-de-autobuses-en-veracruz-bebe-fallece-en-hospital-20261223-0079.html"),
+      src("Radio Fórmula — Choque de autobuses en carretera Veracruz-Xalapa deja 4 muertos", "https://www.radioformula.com.mx/seguridad/choque-de-autobuses-en-carretera-veracruz-xalapa-deja-4-muertos-incluido-un-bebe-hay-30-heridos-20261223-0035.html"),
+      src("La Jornada Veracruz — Saldo fatal por choque frontal de autobuses en la ruta Vargas", "https://jornadaveracruz.com.mx/choque-frontal-autobuses-veracruz-xalapa-cuatro-muertos/"),
+      src("Imagen de Veracruz — Así va el caso del accidente de camiones Vargas", "https://imagendeveracruz.mx/veracruz/amarga-nochebuena-en-veracruz-familias-velan-a-muertos-de-choque-de-camiones-vargas-mientras-pasajeros-heridos-siguen-hospitalizados-20261224-0016.html"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", slug: "wall-street-cierre-nochebuena-2026-dow-50539-sp500-7430-segunda-semana-alza", kind: "noticia",
+    title: "Wall Street sube en Nochebuena: el Dow cierra en 50,539 puntos y suma dos semanas de ganancias",
+    subtitle: "La extensión de la tregua con China impulsó una sesión recortada. El S&P 500 terminó en su nivel más alto desde el 13 de noviembre.",
+    category: "trading", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Wall Street", "Dow Jones", "S&P 500", "Nasdaq", "Nvidia", "petróleo"],
+    summary: [
+      "El Dow ganó 432.69 puntos, cerca de 0.9%.",
+      "El S&P 500 avanzó 0.7% y el Nasdaq, 0.6%.",
+      "Los mercados no abren el viernes y vuelven el lunes 28.",
+    ],
+    body: `[HECHO] Wall Street cerró al alza este jueves 24 de diciembre en una sesión de media jornada. El Dow Jones subió 432.69 puntos, hasta 50,539.15, según CNBC y Comercio TV.
+
+[HECHO] El S&P 500 ganó 0.71% y terminó en 7,430.93 puntos. El Nasdaq avanzó 0.63%, a 25,187.15, según CNBC, Yahoo Noticias y Diario Neuquino. Alguna publicación da cifras ligeramente distintas; aquí se usan las que más se repiten.
+
+[HECHO] Fue el cierre más alto del S&P 500 desde el 13 de noviembre, según CNBC y MLQ. El Dow y el S&P 500 completaron su segunda semana consecutiva con ganancias, de acuerdo con El Boletín y Diario Neuquino.
+
+## Qué movió al mercado
+
+[HECHO] Los reportes atribuyen el avance a la extensión de seis meses de la tregua comercial entre Estados Unidos y China, según CNBC y El Boletín.
+
+[HECHO] Durante la jornada, Donald Trump dijo que firmará la ley que restringe la exportación de chips avanzados, según NBC News y Axios.
+
+[ANÁLISIS] Que la bolsa subiera pese a ese anuncio sugiere que los inversionistas ya daban por hecha la ley, dado el respaldo unánime en el Congreso. La reacción de China será una prueba más exigente que la firma.
+
+## El petróleo
+
+[EN DESARROLLO] Los precios de cierre del crudo no coinciden entre medios. EFE sitúa el Brent en 90.80 dólares, con un alza mínima, mientras otros reportes lo ubican algo por debajo. Para el WTI se publican cifras entre 80.6 y 80.9 dólares. No se da un cierre único.
+
+## Cómo leer la jornada
+
+[ANÁLISIS] El volumen suele ser bajo en Nochebuena, y eso exagera los movimientos. El dato más sólido es la racha de dos semanas, que llega a pesar de una inflación alta y de la expectativa de otra alza de tasas.
+
+## Qué sigue
+
+[HECHO] Las bolsas estadounidenses cierran el viernes por Navidad y reabren el lunes 28 de diciembre, según CNBC y Stock Titan.
+
+[ANÁLISIS] El fin de semana largo deja un riesgo: si hay una noticia fuerte en Medio Oriente o una respuesta de Pekín, los inversionistas no podrán reaccionar en Nueva York hasta el lunes.
+
+${INVEST}`,
+    context: "El Dow había vuelto a cerrar por encima de 50,000 puntos el miércoles. La inflación que sigue la Reserva Federal está en 3.4%, su nivel más alto en tres años.",
+    whyItMatters: "Mide la confianza de los inversionistas al final de un año marcado por la guerra con Irán y las tensiones con China.",
+    consequences: "Si el alivio comercial se mantiene, las bolsas podrían llegar a enero cerca de máximos; una represalia china lo complicaría.",
+    mexicoImpact: "Las afores y los fondos mexicanos invierten parte de su cartera en acciones de Estados Unidos, y el ánimo en Nueva York suele influir en el peso.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no corresponde a la jornada descrita."),
+    sources: [
+      src("CNBC — Stocks close higher in shortened session, fueling hopes for Santa Claus rally", "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"),
+      src("Yahoo Noticias — Wall Street cierra en verde la jornada de Nochebuena", "https://es-us.noticias.yahoo.com/wall-street-cierra-verde-jornada-183700770.html"),
+      src("El Boletín — Wall Street encadena dos semanas de ganancias", "https://www.elboletin.com/wall-street-encadena-dos-semanas-de-ganancias-al-calor-de-las-tecnologicas-y-la-tregua-entre-eeuu-y-china/"),
+      src("Comercio TV — Dow sube 0.86% en Nochebuena", "https://www.comercio.tv/p/wall-street-cierre-24-diciembre-nochebuena"),
+      src("Diario Neuquino — Wall Street completó su segunda semana con ganancias", "https://diarioneuquino.com.ar/wall-street-completo-su-segunda-semana-con-ganancias-por-el-impulso-de-las-tecnologicas-y-la-tregua-comercial/"),
+      src("MLQ — S&P 500 hits highest close since Nov. 13", "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"),
+      src("Stock Titan — US Stocks Close Higher on Christmas Eve", "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"),
+      src("NBC News — Trump will sign sweeping export controls bill despite reservations", "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"),
+      src("Axios — Trump says he will sign bill cracking down on chip exports", "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"),
+      src("Infobae (EFE) — El crudo brent se mantiene en los 90 dólares antes del parón de Navidad", "https://infobae.com/america/agencias/2026/12/24/el-crudo-brent-se-mantiene-en-los-90-dolares-antes-del-paron-de-navidad"),
+      src("Prensa Latina — Petróleo extiende pérdidas", "https://www.prensa-latina.cu/2026/12/24/petroleo-extiende-perdidas/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", eventDate: "2026-12-23T16:00:00Z", slug: "drones-tres-buques-tanque-basora-irak-exportaciones-versiones-contradictorias", kind: "noticia",
+    title: "Drones atacan tres buques tanque frente a Basora y Bagdad niega que se detuvieran sus exportaciones",
+    subtitle: "Una fuente de seguridad iraquí habló de un paro; el Ministerio de Petróleo lo desmiente. Nadie ha reivindicado los ataques.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRQ"], tags: ["Irak", "Basora", "petróleo", "drones", "buques tanque"],
+    summary: [
+      "Los ataques ocurrieron el miércoles 23 de diciembre en aguas iraquíes.",
+      "Las autoridades no reportan víctimas; el Floria sufrió daños.",
+      "Las investigaciones apuntan a que los drones no salieron de Irak.",
+    ],
+    body: `[HECHO] Tres buques tanque fueron atacados con drones el miércoles 23 de diciembre en aguas iraquíes, al sur del puerto de Basora, según Al Jazeera, Arab News y Marine Insight.
+
+[HECHO] Uno de ellos, el Floria, sufrió daños materiales, según Al Jazeera y Al Mayadeen. Los primeros reportes, como el de Al Arabiya, hablaban de dos barcos; el tercero se confirmó más tarde.
+
+## ¿Se detuvo la exportación?
+
+[EN DESARROLLO] Hay dos versiones opuestas. Un funcionario de seguridad dijo a Al Jazeera que Irak no pudo exportar petróleo ese día por los ataques. El Ministerio de Petróleo lo niega.
+
+[DECLARACIÓN: Ministerio de Petróleo de Irak] Su portavoz aseguró que no hubo paros y que los embarques continuaban, según SeaNews. Marine Insight también recoge que las terminales del sur operaban con normalidad.
+
+## Quién los lanzó
+
+[HECHO] Las autoridades iraquíes sostienen que los drones no despegaron de su territorio, según la agencia emiratí WAM y Al Mayadeen. No hay una reivindicación en los reportes consultados.
+
+[ANÁLISIS] Esa precisión tiene un propósito político. Al descartar un lanzamiento interno, Bagdad se deslinda de las milicias que operan en el país, pero deja abierta la pregunta sobre el origen. Señalar a un vecino tendría un costo que el gobierno parece querer evitar.
+
+## Una zona cada vez más peligrosa
+
+[HECHO] No es un hecho aislado: el 20 de diciembre otros dos buques fueron alcanzados cerca de Basora y el bombeo de crudo se interrumpió temporalmente, según gCaptain y Euronews.
+
+[ANÁLISIS] Para Irak el riesgo es mayor que para otros productores, porque casi todo su petróleo sale por esas terminales. Aunque los daños sean menores, la repetición de ataques puede bastar para que las navieras pidan primas más altas o eviten la ruta.
+
+## Qué sigue
+
+[ANÁLISIS] Los datos de carga de los próximos días permitirán saber qué versión se ajusta más a los hechos. También habrá que ver si Irak pide escoltas para los petroleros o lleva el caso a instancias internacionales.`,
+    context: "Los ataques a buques en el Golfo aumentaron en diciembre, en medio de la guerra con Irán y de la crisis en el estrecho de Ormuz.",
+    whyItMatters: "Irak es uno de los mayores productores de la OPEP y depende de sus terminales del sur para vender crudo.",
+    consequences: "Una interrupción prolongada reduciría la oferta mundial y presionaría los precios.",
+    mexicoImpact: "Un alza del crudo mejora los ingresos petroleros de México, pero encarece los combustibles que importa.",
+    mapEvent: { lat: 29.68, lng: 48.81, kind: "conflicto", label: "Terminales petroleras al sur de Basora, Irak (ubicación aproximada)" },
+    sources: [
+      src("Al Jazeera — Drone attacks target three oil tankers near Basra, Iraq halts oil exports", "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"),
+      src("Marine Insight — 3 Oil Tankers Hit By Drones Off Iraq's Basra Port In A Single Day", "https://www.marineinsight.com/oil-tankers-drone-attacks-basra-iraq/"),
+      src("SeaNews — Three tankers hit off Basra in a day, export status disputed", "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"),
+      src("Arab News — Three oil tankers attacked off Iraq's Basra port", "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552"),
+      src("WAM — Drones target three oil tankers off Basra; Iraq rules out launches from its territory", "https://www.wam.ae/en/article/17laduj-drones-target-three-oil-tankers-off-basra-iraq"),
+      src("Al Mayadeen — Drones target three oil tankers in Iraqi waters; origin outside Iraq", "https://english.almayadeen.net/news/politics/drones-target-three-oil-tankers-in-iraqi-waters-origin-outsi"),
+      src("Al Arabiya — Two oil tankers attacked off Iraq's Basra port", "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"),
+      src("gCaptain (Reuters) — Two Oil Tankers Struck By Drone At Iraq's Basra Ports", "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"),
+      src("Euronews — Drone strike halts oil pumping in Basra", "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Energía",
+  },
+  {
+    at: "2026-12-24T19:56:00Z", slug: "belen-nochebuena-2026-pizzaballa-gaza-ataque-jan-yunis-pareja", kind: "noticia",
+    title: "Belén celebra la Nochebuena con cautela mientras un ataque israelí mata a una pareja en Gaza",
+    subtitle: "El cardenal Pizzaballa recordó a los cristianos de Gaza desde la plaza del Pesebre. Israel dice que su blanco era un combatiente de Hamás.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["PSE", "ISR"], tags: ["Belén", "Navidad", "Gaza", "Pizzaballa", "Cisjordania"],
+    summary: [
+      "La AP habla de miles de asistentes; Al Jazeera, de cientos a primera hora de la tarde.",
+      "La ciudad depende del turismo y muchos hoteles siguen cerrados.",
+      "El ataque en Jan Yunis dejó también dos heridos, según fuentes médicas.",
+    ],
+    body: `[HECHO] Belén celebró este jueves 24 de diciembre la Nochebuena en la plaza del Pesebre, con más ánimo que en los años de guerra pero lejos de la afluencia de otros tiempos, según PBS (AP), Al Jazeera y Yahoo Noticias.
+
+[HECHO] El patriarca latino de Jerusalén, el cardenal Pierbattista Pizzaballa, encabezó la procesión tradicional desde Jerusalén y se detuvo a rezar junto al muro de separación, según la AP y EFE.
+
+[DECLARACIÓN: Pierbattista Pizzaballa] El cardenal llevó a la plaza el mensaje de los cristianos de Gaza, donde dijo que no hay casas, ni agua, ni electricidad, según EFE, en Infobae, y De Último Minuto.
+
+## Cuánta gente acudió
+
+[EN DESARROLLO] Las versiones no coinciden. La AP informó de miles de personas. Al Jazeera contó unos cientos a primera hora de la tarde y lo atribuyó a los puestos de control israelíes y a la crisis económica. La diferencia puede deberse a la hora de cada reporte.
+
+## Un ataque en Gaza
+
+[HECHO] Horas antes de la celebración, un ataque israelí contra una vivienda en Jan Yunis, en el sur de Gaza, mató a un hombre y a su esposa e hirió a otras dos personas, según fuentes médicas del hospital Nasser citadas por la AP y ua.news (Anadolu).
+
+[DECLARACIÓN: Ejército de Israel] Las fuerzas israelíes dijeron que atacaron a un combatiente de Hamás, según la AP y Social News XYZ. No aclararon si el objetivo murió.
+
+[ANÁLISIS] Las dos escenas ocurrieron a menos de cien kilómetros de distancia y resumen el momento: el alto el fuego de octubre de 2025 redujo la violencia, pero no la terminó. La esperanza que expresan los vecinos de Belén convive con una tregua que se rompe con frecuencia.
+
+[ANÁLISIS] La recuperación de la ciudad depende de algo que no controla. Los peregrinos necesitan sentirse seguros y poder cruzar los puestos de control. Mientras eso no cambie, la Navidad dará un alivio simbólico, pero no sostendrá la economía local.
+
+## Qué sigue
+
+[ANÁLISIS] La asistencia en los próximos días y en las celebraciones ortodoxas de enero mostrará si regresan los visitantes extranjeros.`,
+    context: "Belén suspendió sus festejos públicos en 2023 y 2024 por la guerra en Gaza y los reanudó en 2025.",
+    whyItMatters: "La celebración es un termómetro de la situación en Cisjordania y de la vida de la comunidad cristiana palestina.",
+    consequences: "Nuevos ataques en Gaza debilitarían el alto el fuego y alejarían a los peregrinos.",
+    mexicoImpact: "Tierra Santa es destino habitual de peregrinos mexicanos. Quien planee viajar debe revisar antes las recomendaciones de la Secretaría de Relaciones Exteriores.",
+    mapEvent: { lat: 31.7043, lng: 35.2066, kind: "evento", label: "Plaza del Pesebre, Belén" },
+    sources: [
+      src("PBS (AP) — Thousands gather for Christmas in Bethlehem", "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"),
+      src("Al Jazeera — Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations", "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations"),
+      src("Infobae (EFE) — Pizzaballa lleva a Belén 'la voz' de Gaza", "https://www.infobae.com/america/agencias/2026/12/24/pizzaballa-lleva-a-belen-la-voz-de-gaza-no-hay-casas-ni-agua-ni-electricidad/"),
+      src("De Último Minuto — Cardenal Pizzaballa lleva a Belén la voz de Gaza en Nochebuena", "https://deultimominuto.com/internacionales/gaza-belen-mensaje-nochebuena/"),
+      src("Yahoo Noticias — Belén celebra la Nochebuena en la plaza del Pesebre con menos turistas", "https://es-us.noticias.yahoo.com/bel%C3%A9n-celebra-nochebuena-plaza-pesebre-153115022.html"),
+      src("Houston Chronicle (AP) — Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", "https://www.chron.com/news/article/attacks-hit-gaza-and-saudi-arabia-as-christmas-22596333.php"),
+      src("ua.news (Anadolu) — Israeli strike in Gaza kills couple, wounds two children", "https://ua.news/en/dovkolo-svitu/u-gazi-udar-izrayiliu-vbiv-podruzhzhia-ta-poraniv-dvokh-ditei-anadolu-agency"),
+      src("Social News XYZ — Israeli strike kills couple in Khan Younis home", "https://www.socialnews.xyz/2026/12/24/israeli-strike-kills-couple-in-khan-younis-home-as-gaza-childrens-hospital-loses-power/"),
+    ],
+    authorName: DESK, authorRole: "Medio Oriente",
   },
 ];
 
