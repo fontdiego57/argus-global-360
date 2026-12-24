@@ -15,6 +15,7 @@ import d20261220 from "./2026-12-20";
 import d20261221 from "./2026-12-21";
 import d20261222 from "./2026-12-22";
 import d20261223 from "./2026-12-23";
+import d20261224 from "./2026-12-24";
 
 // ── Registro de días (el más reciente al final) ──
 const DAYS: [string, NewsSeed[]][] = [
@@ -25,6 +26,7 @@ const DAYS: [string, NewsSeed[]][] = [
   ["2026-12-21", d20261221],
   ["2026-12-22", d20261222],
   ["2026-12-23", d20261223],
+  ["2026-12-24", d20261224],
 ];
 
 export function buildDailyArticles(): Article[] {

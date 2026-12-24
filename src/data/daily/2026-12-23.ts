@@ -866,7 +866,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Energía",
   },
   {
-    at: "2026-12-24T02:05:00Z", slug: "comienza-tregua-navidad-rusia-ucrania-48-horas-23-diciembre", kind: "noticia", featured: true,
+    at: "2026-12-24T02:05:00Z", updatedAt: "2026-12-24T12:55:00Z", slug: "comienza-tregua-navidad-rusia-ucrania-48-horas-23-diciembre", kind: "noticia", featured: true,
     title: "Comienza la tregua de Navidad entre Rusia y Ucrania tras una jornada de bombardeos",
     subtitle: "La pausa de 48 horas entró en vigor a las 15:01 del miércoles, hora del centro de México. Ambos gobiernos advierten que responderán a cualquier violación.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "tregua", "Navidad", "Zelenski", "León XIV"],
@@ -891,7 +891,9 @@ ${INVEST}`,
 
 [DECLARACIÓN: Kremlin] Moscú también afirmó que contestará a cualquier incumplimiento de Kiev, según The Standard y APA.
 
-[EN DESARROLLO] En los reportes consultados no hay todavía información verificada sobre violaciones ocurridas después del inicio.
+[HECHO] Actualización del 24 de diciembre: el Ministerio de Defensa ruso acusó a Ucrania de 346 violaciones desde el inicio de la pausa, según El Debate y Noticias SIN. Es una cifra de una de las partes, sin verificación independiente.
+
+[HECHO] Zelenski propuso prolongar la tregua sin interrupción hasta el 7 de enero. El Kremlin respondió que solo hay tres pausas acordadas, según Al Jazeera y RTÉ.
 
 ## El mensaje del Papa
 
@@ -918,6 +920,10 @@ ${INVEST}`,
       src("APA — Kremlin: Russia will respond to any attempts by Kyiv to violate Christmas ceasefire", "https://en.apa.az/cis-countries/kremlin-russia-will-respond-to-any-attempts-by-kyiv-to-violate-christmas-ceasefire-543989"),
       src("Aristegui Noticias — León XIV pide a Zelenski que la tregua permita un alto al fuego", "https://aristeguinoticias.com/2312/mundo/leon-xiv-pide-a-zelenski-que-la-tregua-permita-un-alto-al-fuego"),
       src("El Comercio — León XIV traslada a Zelenski su deseo de que la tregua pueda favorecer un alto el fuego", "https://elcomercio.pe/mundo/europa/leon-xiv-traslada-a-zelenski-su-deseo-de-que-la-tregua-pueda-favorecer-un-alto-el-fuego-ultimas-noticia"),
+      src("Al Jazeera — Ukraine's Zelenskyy calls for truce extension as Russia reports violations", "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"),
+      src("RTÉ — Zelensky in call to extend Christmas truce for two weeks", "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/"),
+      src("El Debate — Rusia acusa a Ucrania de violar la tregua navideña en 346 ocasiones", "https://www.eldebate.com/internacional/20261224/rusia-acusa-ucrania-violar-tregua-navidena-346-ocasiones_495098.html"),
+      src("Noticias SIN — Rusia denuncia 346 violaciones de la tregua por Ucrania", "https://noticiassin.com/mundo/europa/2026/12/24/rusia-denuncia-346-violaciones-de-la-tregua-por-ucrania-2195403"),
       src("The Objective — El Papa habla con Zelenski y confía en que la tregua navideña lleve a un alto el fuego definitivo", "https://theobjective.com/internacional/2026-12-23/papa-zelenski-confia-tregua-navidena-alto-fuego"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
