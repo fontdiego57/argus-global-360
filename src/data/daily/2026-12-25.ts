@@ -164,7 +164,7 @@ const day: NewsSeed[] = [
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-25T12:55:00Z", eventDate: "2026-12-24T12:00:00Z", slug: "mazatlan-nochebuena-balean-autobus-omnibus-de-mexico-asesinan-mujer-marina", kind: "noticia",
+    at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-25T19:55:00Z", eventDate: "2026-12-24T12:00:00Z", slug: "mazatlan-nochebuena-balean-autobus-omnibus-de-mexico-asesinan-mujer-marina", kind: "noticia",
     title: "Mazatlán: balean un autobús que iba de la CDMX a Los Mochis y asesinan a una mujer en Nochebuena",
     subtitle: "Los pasajeros resultaron ilesos. La Marina reforzó la vigilancia por tierra y aire en el puerto.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Mazatlán", "Sinaloa", "autobús", "Marina", "carretera México 15", "violencia"],
@@ -184,6 +184,10 @@ const day: NewsSeed[] = [
 [HECHO] Un exagente de la policía municipal también fue atacado y recibió atención médica, según TV Azteca y Radio Fórmula.
 
 [EN DESARROLLO] Las notas no coinciden en algunos detalles. Ciertos titulares hablan de un conductor herido, pero los reportes sobre el autobús señalan que nadie resultó lesionado a bordo. Tampoco está confirmado que los ataques estén relacionados entre sí.
+
+## Actualización del viernes 25 por la tarde: matan a un policía en Concordia
+
+[HECHO] Un agente en activo de la policía municipal de Concordia, municipio vecino de Mazatlán, fue asesinado a balazos en el centro de esa cabecera la noche del 24 de diciembre, según Infobae y Los Noticieristas. Los reportes no lo identifican, y no hay confirmación de que el caso esté relacionado con los ataques en Mazatlán.
 
 ## La respuesta
 
@@ -214,6 +218,8 @@ const day: NewsSeed[] = [
       src("Línea Directa — Asesinan a balazos a una mujer en la colonia Valle del Ejido", "https://lineadirectaportal.com/policiaca/gabriela-es-asesinada-a-balazos-por-un-motociclista-en-la-colonia-valle-del-ejido-en-mazatlan-2026-12-24__1755397"),
       src("TV Azteca — Rafaguean autobús de pasajeros, atacan a ex policía y Marina despliega operativo", "https://www.tvazteca.com/aztecanoticias/terror-en-sinaloa-durante-nochebuena-rafaguean-autobus-de-pasajeros-atacan-a-ex-policia-y-marina-despliega-intenso-operativo-por-tierra-y-aire/"),
       src("Ovaciones — Marina refuerza seguridad en Mazatlán tras ataques armados", "https://ovaciones.com/noticias/nacional/que-esta-pasando-en-mazatlan-marina-refuerza-seguridad-tras-ataques-armados/1018813"),
+      src("Infobae — Nochebuena sin tregua en Sinaloa: balean un autobús, asesinan a una mujer y a un policía", "https://www.infobae.com/mexico/2026/12/25/nochebuena-sin-tregua-en-sinaloa-balean-un-autobus-asesinan-a-una-mujer-y-a-un-policia/"),
+      src("Los Noticieristas — Asesinan a balazos a un policía activo en pleno centro de Concordia, Sinaloa", "https://losnoticieristas.com/policiaca/2026/12/25/asesinan-a-policia-activo-en-el-centro-de-concordia-en-nochebuena-167328.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
@@ -327,6 +333,267 @@ ${INVEST}`,
       src("Amu TV — UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan", "https://amu.tv/259423/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-25T19:55:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "operacion-sable-culiacan-cuatro-detenidos-los-mayos-el-ministro-arsenal", kind: "noticia",
+    title: "Operación Sable: detienen en Culiacán a cuatro presuntos integrantes de Los Mayos con un arsenal",
+    subtitle: "La Marina y la SSPC los relacionan con «El Ministro», presunto jefe de plaza en El Dorado. El caso quedó en manos de la FGR.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Culiacán", "Sinaloa", "Los Mayos", "Marina", "SSPC", "Cártel de Sinaloa", "armas"],
+    summary: [
+      "Las detenciones ocurrieron cerca de El Dorado, Comanito y San Diego.",
+      "Se aseguraron 10 armas de fuego, una granada, 116 cargadores y más de 2,100 cartuchos.",
+      "La información procede de las autoridades federales; no se han publicado los nombres de los detenidos.",
+    ],
+    body: `[HECHO] La Secretaría de Marina y la Secretaría de Seguridad y Protección Ciudadana (SSPC) informaron de la detención de cuatro personas en Culiacán, Sinaloa, en la llamada Operación Sable. Las señalan como presuntas integrantes de Los Mayos, una facción del Cártel de Sinaloa, según Expansión Política, Infobae y Milenio.
+
+[HECHO] Las capturas se hicieron en las inmediaciones de El Dorado, Comanito y San Diego, comunidades del municipio de Culiacán, según Periódico AM e Infobae.
+
+## Qué se aseguró
+
+[HECHO] El reporte oficial enumera 10 armas de fuego, una granada, 116 cargadores y más de 2,100 cartuchos. También incluye dos camionetas con reporte de robo, según Periódico AM e Infobae.
+
+[DECLARACIÓN: Marina y SSPC] Las dependencias calculan que el golpe representa una afectación económica de unos 5.8 millones de pesos para el grupo, según Periódico AM y El Informador.
+
+## Quién es el objetivo
+
+[HECHO] Las autoridades vinculan a los detenidos con el grupo de un hombre apodado «El Ministro», presunto jefe de plaza en El Dorado, según Milenio y La Razón. En los reportes consultados no figura entre los capturados.
+
+[EN DESARROLLO] Los medios no coinciden en el rango de los detenidos: unos hablan del segundo nivel de la organización y otros del tercero. Tampoco se han difundido sus nombres.
+
+[HECHO] Las cuatro personas y lo asegurado quedaron a disposición de la Fiscalía General de la República (FGR), según Expansión Política e Infobae.
+
+[ANÁLISIS] Todos los datos provienen de la versión oficial, que los medios reproducen. No hay por ahora una verificación externa del vínculo con Los Mayos. Las personas detenidas son presuntas responsables mientras un juez no resuelva otra cosa.
+
+## Por qué importa ahora
+
+[ANÁLISIS] El operativo coincide con una Nochebuena violenta en el sur del estado, con ataques en Mazatlán y el asesinato de un policía en Concordia. Ninguna autoridad ha relacionado esos hechos con las detenciones. Asegurar armas reduce la capacidad de un grupo a corto plazo, pero la disputa interna del cártel sigue abierta desde 2024.
+
+## Qué sigue
+
+[ANÁLISIS] La FGR debe presentar a los detenidos ante un juez de control, que decidirá si la detención fue legal y si hay elementos para procesarlos. Ahí se sabrá qué delitos se les imputan y si el caso alcanza a los mandos del grupo.`,
+    context: "Los Mayos y Los Chapitos, dos facciones del Cártel de Sinaloa, mantienen una disputa desde septiembre de 2024 que ha elevado la violencia en el estado.",
+    whyItMatters: "El Dorado es una zona rural de Culiacán donde las autoridades ubican a un mando de una de las facciones en pugna.",
+    consequences: "Puede haber más operativos en la zona para localizar al presunto jefe de plaza.",
+    mexicoImpact: "Es un golpe federal en el estado con una de las crisis de seguridad más prolongadas del país.",
+    mapEvent: { lat: 24.3231, lng: -107.3625, kind: "evento", label: "El Dorado, Culiacán (Sinaloa)" },
+    sources: [
+      src("Expansión Política — En vísperas de Navidad, la Marina y SSPC detienen a cuatro presuntos integrantes de Los Mayos en Culiacán", "https://politica.expansion.mx/mexico/2026/12/25/detienen-cuatro-presuntos-integrantes-de-los-mayos-culiacan"),
+      src("Infobae — Operación Sable en Culiacán deja cuatro detenidos vinculados a Los Mayos", "https://www.infobae.com/mexico/2026/12/25/operacion-sable-en-culiacan-deja-cuatro-detenidos-vinculados-a-los-mayos-aseguran-armas-y-granadas/"),
+      src("Milenio — Detienen a cuatro integrantes de Los Mayos en Culiacán, Sinaloa", "https://www.milenio.com/policia/detienen-a-integrantes-de-los-mayos-en-culiacan-sinaloa"),
+      src("Periódico AM — Detienen a cuatro ligados a Los Mayos en Culiacán, Sinaloa", "https://www.am.com.mx/nacional/2026/12/25/golpe-a-los-mayos-en-sinaloa-detienen-a-4-aseguran-arsenal-granada-y-vehiculos-robados-1881158.html"),
+      src("La Razón — Detienen a 4 de la facción «Los Mayos» del Cártel de Sinaloa en Culiacán", "https://www.razon.com.mx/mexico/2026/12/25/detienen-a-4-de-la-faccion-los-mayos-del-cartel-de-sinaloa-en-culiacan-aseguran-armamento/"),
+      src("El Informador — Operación Sable en Culiacán: caen cuatro presuntos integrantes de Los Mayos", "https://www.informador.mx/mexico/operacion-sable-en-culiacan-caen-cuatro-presuntos-integrantes-de-los-mayos-y-aseguran-arsenal-millonario-20261225-0028.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-25T19:55:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "mexico-39-homicidios-nochebuena-2026-gabinete-seguridad-edomex-guerrero", kind: "noticia",
+    title: "México registró 39 homicidios en Nochebuena; Edomex y Guerrero encabezan el conteo",
+    subtitle: "La cifra preliminar del Gabinete de Seguridad es menor en tres casos a la de 2025. Diciembre acumula 870 víctimas.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["homicidios", "Nochebuena", "Estado de México", "Guerrero", "Gabinete de Seguridad", "violencia"],
+    summary: [
+      "El Estado de México sumó siete víctimas y Guerrero, cinco.",
+      "En la Nochebuena de 2025 se contaron 42 homicidios.",
+      "El dato es preliminar y puede cambiar cuando las fiscalías clasifiquen los casos.",
+    ],
+    body: `[HECHO] El 24 de diciembre de 2026 hubo 39 homicidios dolosos en México, según el conteo preliminar del Gabinete de Seguridad que difunden Milenio, López-Dóriga Digital y XEVT.
+
+[HECHO] El Estado de México tuvo la cifra más alta, con siete víctimas, seguido de Guerrero, con cinco, según Milenio y XEVT.
+
+[HECHO] Chihuahua reportó tres casos, según Puente Libre y XEVT.
+
+## La comparación con 2025
+
+[HECHO] En la Nochebuena del año pasado se registraron 42 homicidios, tres más que ahora, según Milenio y un reporte de XEVT de aquella fecha.
+
+[HECHO] En lo que va de diciembre suman 870 víctimas, según López-Dóriga Digital y XEVT.
+
+[ANÁLISIS] Repartidas entre 24 días, esas 870 víctimas equivalen a unas 36 diarias. La Nochebuena quedó, por tanto, ligeramente por encima del promedio del mes. La fecha no trajo una pausa en la violencia, pero tampoco un repunte claro.
+
+## Cómo leer el dato
+
+[ANÁLISIS] El conteo diario federal es una herramienta rápida, no una estadística definitiva. Se alimenta de los reportes de fiscalías y dependencias, y puede dejar fuera a personas que mueren después en un hospital o casos que al principio se clasifican de otra manera. Por eso las cifras mensuales oficiales suelen diferir de la suma de los reportes diarios.
+
+[ANÁLISIS] La diferencia de tres casos con 2025 es demasiado pequeña para hablar de una tendencia. Un solo ataque con varias víctimas habría bastado para invertirla. Para medir si la violencia baja conviene comparar meses completos y tasas por habitante.
+
+[ANÁLISIS] El número absoluto también engaña al comparar estados. El Estado de México es la entidad más poblada del país, con unos 17 millones de habitantes, mientras que Guerrero tiene alrededor de 3.5 millones. Con cinco víctimas, la proporción de Guerrero es mucho mayor.
+
+## Qué sigue
+
+[ANÁLISIS] El reporte del 25 de diciembre permitirá completar el balance de las fiestas. El cierre del mes, con los datos de las fiscalías, se conocerá en enero.`,
+    context: "El Gabinete de Seguridad difunde cada día un conteo preliminar de homicidios dolosos por entidad. El dato oficial mensual lo publica el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.",
+    whyItMatters: "Permite ver si la violencia cede en una de las fechas con más reuniones familiares del año.",
+    consequences: "La cifra puede ajustarse conforme las fiscalías revisen los casos.",
+    mexicoImpact: "Los estados con más víctimas son el Estado de México, en el centro del país, y Guerrero, uno de los principales destinos de vacaciones.",
+    sources: [
+      src("Milenio — Asesinatos durante Nochebuena 24 diciembre 2026 en México; estadística", "https://www.milenio.com/policia/asesinatos-homicidios-nochebuena-24-diciembre-2026-mexico-cifra"),
+      src("López-Dóriga Digital — México vivió una Nochebuena con 39 asesinatos", "https://lopezdoriga.com/nacional/mexico-vivio-nochebuena-39-asesinatos/"),
+      src("XEVT — Reportan al menos 39 homicidios durante la Nochebuena; suman 870 en diciembre", "https://www.xevt.com/policiaca/reportan-al-menos-39-homicidios-durante-la-nochebuena-suman-870-en-diciembre/457789"),
+      src("Puente Libre — Tres homicidios en plena Nochebuena en el estado", "https://puentelibre.mx/local/chihuahua-tres-homicidios-dolosos-nochebuena-gabinete-seguridad-gobierno-mexico-39-nacional/"),
+      src("XEVT — Deja Nochebuena 42 homicidios en México (2025)", "https://www.xevt.com/primeraplana/deja-nochebuena-42-homicidios-en-mexico/404806"),
+    ],
+    authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-25T19:55:00Z", eventDate: "2026-12-23T12:00:00Z", slug: "china-segunda-operacion-maritima-este-taiwan-japon-filipinas-frontera", kind: "noticia",
+    title: "China lanza una segunda operación marítima al este de Taiwán por las pláticas entre Japón y Filipinas",
+    subtitle: "Pekín la presenta como aplicación de la ley. Taipéi responde que China no tiene derechos soberanos en esas aguas.",
+    category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["CHN", "TWN", "JPN", "PHL"], tags: ["Taiwán", "China", "Japón", "Filipinas", "guardia costera", "límites marítimos"],
+    summary: [
+      "La operación empezó el miércoles 23 y los medios estatales la anunciaron el jueves.",
+      "Incluye inspección de barcos y un simulacro de búsqueda y rescate.",
+      "Taiwán envió patrullas a vigilar los buques chinos.",
+    ],
+    body: `[HECHO] China inició el miércoles 23 de diciembre una operación especial de «aplicación de la ley marítima» en aguas al este de Taiwán, según U.S. News (Reuters) y The Defense Post. Es la segunda de este tipo, según The Defense Post y Taipei Times.
+
+[HECHO] Pekín la presentó como respuesta al anuncio de Japón y Filipinas de que negociarán sus límites marítimos en esa zona, según South China Morning Post y Jiji Press.
+
+[DECLARACIÓN: Gobierno de China] La televisión estatal CCTV sostiene que esas negociaciones violan la soberanía y los derechos marítimos chinos, según The Defense Post y U.S. News (Reuters).
+
+## En qué consiste
+
+[HECHO] El despliegue incluye la inspección de barcos que pasan por la zona y un simulacro de búsqueda y rescate, según The Defense Post y Marine Insight.
+
+## La respuesta de Taiwán
+
+[DECLARACIÓN: Administración de la Guardia Costera de Taiwán] China no tiene derechos soberanos en las aguas al este de la isla, respondió el organismo, según Focus Taiwan y Taipei Times.
+
+[HECHO] La guardia costera taiwanesa detectó tres buques oficiales chinos que salieron del puerto de Xiamen, escoltados por una patrulla, y envió sus propios barcos a vigilarlos, según Focus Taiwan y Taipei Times.
+
+[EN DESARROLLO] No hay un dato público sobre cuánto durará la operación. En los reportes consultados tampoco se menciona un enfrentamiento ni el abordaje de un barco comercial.
+
+## Por qué no es un ejercicio militar más
+
+[ANÁLISIS] La diferencia está en quién actúa y con qué argumento. Un ejercicio militar es una demostración de fuerza. Una operación «de aplicación de la ley» busca otra cosa: crear el precedente de que China administra esas aguas. Si los barcos extranjeros aceptan ser inspeccionados, Pekín gana un argumento jurídico sin disparar.
+
+[ANÁLISIS] El este de Taiwán es además la salida de la isla hacia el Pacífico abierto y la ruta por la que podría llegar ayuda en una crisis. La presencia regular de buques chinos en ese lado tiene, por eso, un valor estratégico mayor que en el estrecho, donde ya es habitual.
+
+## Qué sigue
+
+[ANÁLISIS] Habrá que ver si Japón y Filipinas mantienen el calendario de sus negociaciones y si China convierte estas operaciones en una rutina. Un incidente con un barco mercante sería la señal más clara de escalada.`,
+    context: "China considera a Taiwán parte de su territorio; el gobierno de Taipéi lo rechaza. Japón y Filipinas, aliados de Estados Unidos, tienen aguas cercanas a la isla.",
+    whyItMatters: "Pekín extiende su presión a una zona por la que pasan rutas comerciales del Pacífico.",
+    consequences: "Puede aumentar la vigilancia de Taiwán y Japón, y con ella el riesgo de roces en el mar.",
+    mexicoImpact: "México importa de Asia componentes electrónicos y chips. Una interrupción del tráfico marítimo alrededor de Taiwán afectaría a la industria automotriz y electrónica.",
+    mapEvent: { lat: 23.5, lng: 122.8, kind: "evento", label: "Aguas al este de Taiwán" },
+    sources: [
+      src("U.S. News (Reuters) — China Launches Maritime Enforcement East of Taiwan", "https://www.usnews.com/news/world/articles/2026-12-23/china-launches-maritime-enforcement-east-of-taiwan"),
+      src("The Defense Post — China Stages Second Maritime 'Law Enforcement' Operation East of Taiwan", "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/"),
+      src("South China Morning Post — Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks", "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks"),
+      src("Jiji Press — China Conducts Maritime Operation East of Taiwan", "https://jen.jiji.com/japan/politics/2026122400917/"),
+      src("Focus Taiwan — China has no sovereign rights in waters east of Taiwan: CGA", "https://focustaiwan.tw/politics/202612240009"),
+      src("Taipei Times — China has no rights over waters east of Taiwan: CGA", "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"),
+      src("Marine Insight — China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill", "https://www.marineinsight.com/china-maritime-law-enforcement-east-taiwan-rescue-drill/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-25T19:55:00Z", slug: "frente-frio-15-fin-de-semana-27-diciembre-lluvias-sureste-norte-heladas", kind: "noticia",
+    title: "Llega el frente frío 15: lluvias intensas en cuatro estados y viento fuerte el domingo 27",
+    subtitle: "Chiapas, Oaxaca, Tabasco y Veracruz son las entidades con mayor riesgo. En las sierras del norte se esperan heladas.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["frente frío 15", "clima", "Veracruz", "Chiapas", "Tabasco", "Oaxaca", "SMN", "heladas"],
+    summary: [
+      "El sistema se acercará a la frontera norte el sábado 26 y sus efectos principales serán el domingo.",
+      "Habrá evento de Norte en el golfo de México y el Istmo de Tehuantepec.",
+      "El pronóstico puede cambiar; hay que consultar el aviso oficial del día.",
+    ],
+    body: `[HECHO] El frente frío número 15 de la temporada llegará a México este fin de semana, según ABC Noticias, Milenio y SDP Noticias, que citan el pronóstico del Servicio Meteorológico Nacional (SMN).
+
+[HECHO] El domingo 27 de diciembre se prevén lluvias intensas en Chiapas, Oaxaca, Tabasco y Veracruz, según Radio Fórmula y El Heraldo de México. Quintana Roo también tendrá lluvias, de menor intensidad, según los mismos medios.
+
+## Viento
+
+[HECHO] El sistema provocará un evento de Norte en la costa del golfo de México, según El Heraldo de México e Imagen de Veracruz.
+
+[EN DESARROLLO] Las rachas previstas para Veracruz varían según la fuente y la zona. Los reportes consultados van de 60 a 110 km/h. Argus Global 360 no da una cifra única.
+
+## Frío
+
+[HECHO] Se esperan heladas en zonas serranas de Chihuahua y Durango, con temperaturas de hasta 10 grados bajo cero, según Radio Fórmula y El Heraldo de México.
+
+## Por qué preocupa el sureste
+
+[ANÁLISIS] Chiapas, Tabasco y el sur de Veracruz ya tuvieron lluvias fuertes en Nochebuena por el frente frío 14. Cuando el suelo está saturado, una segunda tormenta necesita menos agua para causar deslaves o desbordar ríos. El riesgo no depende solo de cuánto llueva el domingo, sino de lo que ya cayó.
+
+## Recomendaciones
+
+[ANÁLISIS] Quien viaje el domingo por carreteras de montaña de Chiapas y Oaxaca, o por el Istmo de Tehuantepec, debe revisar antes el aviso del SMN y el estado de la vía. En el Istmo el viento cruzado es un peligro para camiones con caja vacía, motocicletas y vehículos altos. En la costa, los puertos pueden cerrar a embarcaciones menores.
+
+[ANÁLISIS] En las sierras del norte conviene proteger tuberías y plantas, y no usar anafres ni braseros en cuartos cerrados. La intoxicación por monóxido de carbono es un riesgo habitual en las noches de helada.
+
+## Qué sigue
+
+[HECHO] En Veracruz se prevé otro evento de Norte hacia el martes 29 de diciembre, según Diario del Istmo y Meganoticias.
+
+[ANÁLISIS] A más de tres días, un pronóstico marca una tendencia y no una certeza. Las cantidades de lluvia y las rachas se afinarán en los avisos del sábado y el domingo.`,
+    context: "El frente frío 14 dejó lluvias en el sureste durante la Nochebuena. La temporada de frentes fríos en México va de septiembre a mayo.",
+    whyItMatters: "Coincide con uno de los fines de semana de más tránsito en carreteras.",
+    consequences: "Puede haber deslaves, crecidas de ríos, cierres de puertos y restricciones en carreteras del Istmo.",
+    mexicoImpact: "Afecta sobre todo al sureste, a la costa del golfo y a las sierras de Chihuahua y Durango.",
+    mapEvent: { lat: 17.9892, lng: -92.9475, kind: "evento", label: "Villahermosa, Tabasco" },
+    sources: [
+      src("ABC Noticias — Frente frío 15 ingresará a México este fin de semana", "https://abcnoticias.mx/nacional/2026/12/25/frente-frio-15-ingresara-a-mexico-este-fin-de-semana-provocara-temperaturas-de-un-digito-299515.html"),
+      src("Milenio — Frente frío 15: cómo afectará a México", "https://www.milenio.com/el-clima/como-afectara-frente-frio-15-a-mexico-estados-trayectoria"),
+      src("SDP Noticias — Frente Frío 15 amenaza con lluvias el último fin de semana del año", "https://www.sdpnoticias.com/mexico/frente-frio-15-amenaza-con-lluvias-el-ultimo-fin-de-semana-del-ano/"),
+      src("Radio Fórmula — Nuevo frente frío mantendrá lluvias fuertes este fin de semana", "https://www.radioformula.com.mx/nacional/nuevo-frente-frio-mantendra-lluvias-fuertes-este-fin-de-semana-heladas-seran-de-hasta-15-c-20261224-0034.html"),
+      src("El Heraldo de México — Frente frío 15 llega a México con lluvias intensas en 4 estados", "https://heraldodemexico.com.mx/nacional/2026/12/23/frente-frio-15-llega-a-mexico-con-lluvias-intensas-en-4-estados-y-vientos-de-120-kmh-este-domingo-27-de-diciembre-2937522.html"),
+      src("Imagen de Veracruz — Norte en Veracruz: estas rachas se tendrán por el frente frío 15", "https://imagendeveracruz.mx/veracruz/norte-en-veracruz-estas-rachas-se-tendran-por-el-frente-frio-15-este-domingo-27-de-diciembre-20261225-0035.html"),
+      src("Diario del Istmo — Veracruz prevé dos eventos de Norte antes de Año Nuevo", "https://diariodelistmo.com/estatal/veracruz-preve-dos-eventos-de-norte-antes-de-ano-nuevo-alertan-por-lluvias-en-el-sur-20261224-0006.html"),
+      src("Meganoticias — Frente frío 15 afectaría Veracruz antes de Año Nuevo", "https://www.meganoticias.mx/xalapa/noticia/frente-fr%C3%ADo-15-afectar%C3%ADa-veracruz-antes-de-a%C3%B1o-nuevo/801219"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Clima",
+  },
+  {
+    at: "2026-12-25T19:55:00Z", slug: "bitcoin-vuelve-50-mil-dolares-navidad-2026-etf-281-millones", kind: "noticia",
+    title: "Bitcoin vuelve a tocar los 50,000 dólares en Navidad tras una entrada de 281.7 millones a sus fondos",
+    subtitle: "Es su precio más alto en unas dos semanas. La subida ocurre con las bolsas cerradas y poco volumen.",
+    category: "trading", regions: [], countries: ["USA"], tags: ["bitcoin", "criptomonedas", "ETF", "Fidelity", "mercados"],
+    summary: [
+      "La criptomoneda superó por momentos los 50,000 dólares este viernes.",
+      "Los fondos cotizados de bitcoin en Estados Unidos captaron 281.7 millones de dólares en Nochebuena.",
+      "Las plataformas dan precios distintos según la hora; no hay un cierre oficial.",
+    ],
+    body: `[HECHO] Bitcoin superó por momentos los 50,000 dólares este viernes 25 de diciembre, según CryptoTicker, GazeWire y Crypto Breaking. No alcanzaba ese nivel desde hacía unas dos semanas, según GazeWire y Crypto Breaking.
+
+[EN DESARROLLO] El precio exacto varía según la fuente y la hora: los reportes del día van de unos 49,500 a unos 50,200 dólares. Bitcoin se negocia las 24 horas, por lo que son instantáneas y no precios de cierre.
+
+## Qué impulsó la subida
+
+[HECHO] Los fondos cotizados (ETF) de bitcoin al contado en Estados Unidos recibieron 281.7 millones de dólares netos el 24 de diciembre, según TechNewsReel y GazeWire. Fidelity encabezó las entradas, según TalkMarkets y TechNewsReel.
+
+[ANÁLISIS] Un ETF permite comprar exposición a bitcoin desde una cuenta de bolsa, sin guardar la criptomoneda. Cuando entra dinero a esos fondos, sus gestores suelen tener que comprar bitcoin. Por eso el mercado sigue ese dato como una medida de la demanda institucional.
+
+## De dónde viene
+
+[HECHO] A mediados de diciembre bitcoin había caído por debajo de 44,000 dólares, presionado por un dólar fuerte, según Forklog y FinanceFeeds.
+
+[ANÁLISIS] Desde esa zona hasta los 50,000 dólares el rebote es de cerca de 14%. Es un movimiento amplio en diez días, pero propio de un activo que también puede perderlo con la misma rapidez.
+
+## Por qué tomarlo con cautela
+
+[ANÁLISIS] Un solo día de entradas a los fondos no prueba un cambio de tendencia. Además, en Navidad hay menos operadores activos y las bolsas de Estados Unidos están cerradas. Con poco volumen, compras o ventas relativamente pequeñas mueven más el precio.
+
+[ANÁLISIS] El panorama de fondo tampoco ha cambiado: la inflación en Estados Unidos sigue alta y las tasas elevadas restan atractivo a los activos que no pagan intereses.
+
+## Qué sigue
+
+[ANÁLISIS] La primera prueba será el lunes 28 de diciembre, cuando la actividad de los fondos se normalice tras el fin de semana festivo. Si las entradas continúan, el nivel de 50,000 dólares tendrá más respaldo. Si se revierten, la subida navideña habrá sido un efecto de la baja liquidez.
+
+${INVEST}`,
+    context: "Bitcoin cotizaba en la zona de 44,000 a 45,000 dólares a mediados de diciembre.",
+    whyItMatters: "Los 50,000 dólares son una referencia psicológica muy seguida por inversionistas minoristas.",
+    consequences: "La volatilidad puede ser alta hasta que vuelva el volumen normal en enero.",
+    mexicoImpact: "Las plataformas que operan en México trasladan el movimiento a pesos de inmediato, junto con el efecto del tipo de cambio.",
+    sources: [
+      src("CryptoTicker — Crypto market December 25, 2026: Bitcoin back above $50K", "https://cryptoticker.io/en/crypto-market-december-25-2026/"),
+      src("GazeWire — Bitcoin taps $50,200 as spot ETF inflows hit $281.7M", "https://gazewire.com/economy/fintech-and-crypto/bitcoin-returns-to-50-200-highest-since-dec-10-as-etf-inflows-resume"),
+      src("Crypto Breaking — Bitcoin Holiday Rally Pushes Price to $50K for First Time in Two Weeks", "https://www.cryptobreaking.com/bitcoin-holiday-rally-pushes-price/"),
+      src("TechNewsReel — US Spot Bitcoin ETFs Rebound With $281.7 Million Inflow on Dec. 24", "https://technewsreel.com/crypto-and-fintech/us-spot-bitcoin-etfs-rebound-with-281-7-million-inflow-on-dec-24"),
+      src("TalkMarkets — Bitcoin ETFs Draw $282 Million On Christmas Eve As Fidelity Leads Rebound", "https://talkmarkets.com/article/bitcoin-etfs-draw-282-million-on-christmas-eve-as-fidelity-leads-rebound"),
+      src("Forklog — Bitcoin falls below $44,000 amid dollar strength", "https://forklog.com/en/bitcoin-falls-below-44000-amid-dollar-strength"),
+      src("FinanceFeeds — Bitcoin rebounds from $43,655 low", "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
   },
 ];
 

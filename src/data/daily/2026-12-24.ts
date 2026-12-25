@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-25T12:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
+    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-25T19:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
     title: "Primer día de tregua en Ucrania: Rusia alega 346 violaciones y Zelenski pide extenderla dos semanas",
     subtitle: "El Kremlin responde que solo hay tres pausas acordadas. La cifra de incidentes es de Moscú y no tiene verificación independiente.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua", "Ucrania", "Rusia", "Zelenski", "Kremlin", "Navidad"],
@@ -42,6 +42,10 @@ const day: NewsSeed[] = [
 [EN DESARROLLO] El Ministerio de Defensa ruso elevó su conteo de violaciones ucranianas a más de 3,000, pero los medios no coinciden en la cifra: unos citan 3,210 y otros 3,556. Kiev contabiliza más de cien ataques rusos. Los dos bandos miden cosas distintas y ninguna cifra está verificada.
 
 [HECHO] Alemania, Francia, Italia, Polonia, Reino Unido y la Unión Europea respaldaron una tregua sin interrupciones, según El Universal y The Telegraph.
+
+## Actualización del viernes 25 por la tarde: se cumple en general, sin prórroga
+
+[HECHO] La tregua se mantenía en términos generales en su último día, pese a las denuncias de violaciones a lo largo del frente, según NBC News y Radio Free Europe/Radio Liberty. Ninguno de los dos medios reporta un acuerdo para extenderla.
 
 ## La propuesta de dos semanas
 
@@ -88,6 +92,8 @@ const day: NewsSeed[] = [
       src("TASS — Kremlin comments on ceasefire between Russia, Ukraine", "https://tass.com/politics/2241139"),
       src("Yahoo News (Reuters) — Ukraine and Russia report violations as Christmas truce nears end", "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html"),
       src("El Universal — Rusia y Ucrania viven tregua navideña; Zelensky pide prolongarla", "https://www.eluniversal.com.mx/mundo/rusia-y-ucrania-viven-tregua-navidena-zelensky-pide-prolongarla-hasta-el-7-de-enero/"),
+      src("NBC News — Russia-Ukraine Christmas truce holds, but an extension is elusive", "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"),
+      src("RFE/RL — Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension", "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -999,7 +1005,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-25T01:55:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "tormenta-nochebuena-2026-estados-unidos-vuelos-apagones-nueva-jersey-emergencia", kind: "noticia",
+    at: "2026-12-25T01:55:00Z", updatedAt: "2026-12-25T19:55:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "tormenta-nochebuena-2026-estados-unidos-vuelos-apagones-nueva-jersey-emergencia", kind: "noticia",
     title: "Tormenta de Nochebuena en EE. UU.: dos muertos, más de 6,000 vuelos demorados y cientos de miles sin luz",
     subtitle: "Nueva Jersey está en estado de emergencia. Los aeropuertos de Nueva York y Newark son de los más afectados.",
     category: "estados-unidos-canada", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["tormenta", "Nochebuena", "Nueva Jersey", "Nueva York", "vuelos", "clima"],
@@ -1011,6 +1017,10 @@ ${INVEST}`,
     body: `[HECHO] Una tormenta que cruzó Estados Unidos alteró los viajes de Nochebuena con lluvia intensa, viento, nieve e inundaciones. Más de 6,000 vuelos se demoraron el jueves y cerca de 700 se cancelaron, según CBS News y The Business Journal.
 
 [HECHO] Hay dos muertes atribuidas al temporal, una en Texas y otra en Minnesota, según weather.com y Nacionale. La de Texas ocurrió por un tornado, según Scripps News y Particle.
+
+## Actualización del viernes 25: más de 8,000 retrasos
+
+[HECHO] El balance de Nochebuena subió a más de 8,000 vuelos retrasados, y unos 200,000 usuarios seguían sin luz, según Primicias y Hoy Diario. Las cifras de vuelos del propio día 25 cambian según la hora de cada reporte, por lo que no se da un total.
 
 ## Apagones
 
@@ -1049,6 +1059,8 @@ ${INVEST}`,
       src("TAPinto — Governor Sherrill Declares Statewide State of Emergency Ahead of Christmas Eve Storm", "https://www.tapinto.net/towns/nutley/sections/government/articles/governor-sherrill-declares-statewide-state-of-emergency-ahead-of-christmas-eve-storm"),
       src("Beinsure — New Jersey state of emergency covers all 21 NJ counties", "https://beinsure.com/news/new-jersey-state-of-emergency-covers-all-21-counties/"),
       src("Univision — Aeropuertos hoy 24 de diciembre: tormenta provoca retrasos", "https://www.univision.com/noticias/edicion-digital/aeropuertos-hoy-24-de-diciembre-tormenta-provoca-retrasos-nueva-jersey-y-newark-en-alerta-video"),
+      src("Primicias — Tormenta en Estados Unidos retrasa más de 8.000 vuelos y deja a unos 200.000 usuarios sin luz", "https://www.primicias.ec/internacional/estados-unidos-tormenta-vuelos-cancelados-apagones-navidad-140298/"),
+      src("Hoy Diario — La tormenta de Navidad descoloca a Estados Unidos: más de 8.000 vuelos retrasados", "https://hoydiario.es/noticias/internacional/estados-unidos/tormenta-navidad-eeuu-vuelos-retrasados-200000-hogares-sin-luz.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
