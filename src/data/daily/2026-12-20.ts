@@ -192,7 +192,7 @@ const day: NewsSeed[] = [
   },
   // ───────────── MÉXICO ─────────────
   {
-    at: "2026-12-20T13:02:00Z", eventDate: "2026-12-19T12:00:00Z", slug: "volcadura-autobus-carretera-hermosillo-guaymas-siete-muertos", kind: "noticia",
+    at: "2026-12-20T13:02:00Z", eventDate: "2026-12-19T12:00:00Z", updatedAt: "2026-12-25T12:55:00Z", slug: "volcadura-autobus-carretera-hermosillo-guaymas-siete-muertos", kind: "noticia",
     title: "Vuelca un autobús de pasajeros en la carretera Hermosillo–Guaymas; IMSS-Bienestar eleva a siete los muertos",
     subtitle: "Los primeros reportes hablaban de cinco fallecidos, entre ellos un menor; las cifras de lesionados difieren entre fuentes.",
     category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["Sonora", "Guaymas", "accidente carretero", "autobús", "carretera federal 15"],
@@ -206,6 +206,14 @@ const day: NewsSeed[] = [
 [HECHO] Los primeros reportes, con información de la Guardia Nacional, daban cuenta de cinco personas fallecidas, según Proyecto Puente, Uniradio Informa y Prensa Latina; entre ellas había un menor de edad, de acuerdo con Prensa Latina y Quinto Poder. Más tarde, IMSS-Bienestar elevó la cifra oficial a siete muertos, de acuerdo con Radio Fórmula, La Razón y ABC Noticias.
 
 [EN DESARROLLO] Las fuentes no coinciden en el número de lesionados ni de pasajeros a bordo, ni en el kilómetro exacto del percance, por lo que Argus Global 360 no da cifras únicas. Algunas víctimas no habían sido identificadas. La causa del accidente no ha sido confirmada por las autoridades en los reportes consultados. Argus Global 360 actualizará la nota cuando haya información oficial.
+
+## Actualización del 25 de diciembre: dos órdenes de aprehensión
+
+[HECHO] La Fiscalía de Sonora obtuvo órdenes de aprehensión contra dos personas por este accidente. Una es el chofer del autobús, que huyó del lugar, según N+, El Imparcial y Debate.
+
+[HECHO] La autoridad investiga el exceso de velocidad y posibles fallas mecánicas, y revisa la responsabilidad de la empresa en la reparación del daño a las víctimas, según El Imparcial y Debate.
+
+[EN DESARROLLO] La Fiscalía no ha informado quién es la segunda persona ni qué relación tiene con la empresa. En los reportes consultados no se mencionan detenciones.
 
 ## Un tramo con antecedentes
 
@@ -229,6 +237,9 @@ const day: NewsSeed[] = [
       src("Quinto Poder — Vuelca autobús de pasajeros en carretera Hermosillo-Guaymas; reportan cinco muertos y 36 heridos", "https://quinto-poder.mx/alza-la-voz/2026/12/19/vuelca-autobus-de-pasajeros-en-sonora-reportan-cinco-muertos-y-36-heridos-74464.html"),
       src("Prensa Latina — Cinco muertos y 25 heridos tras accidente en norte de México", "https://prensa-latina.cu/2026/12/19/cinco-muertos-y-25-heridos-tras-accidente-en-norte-de-mexico"),
       src("El Imparcial — Una mujer fallecida y ocho lesionados deja volcadura de autobús en la carretera Hermosillo-Guaymas", "https://www.elimparcial.com/son/hermosillo/2026/07/06/una-mujer-fallecida-y-ocho-lesionados-deja-volcadura-de-autobus-en-la-carretera-hermosillo-guaymas/"),
+      src("N+ — Fiscalía emite órdenes de aprehensión por volcadura de autobús en carretera Hermosillo-Guaymas", "https://www.nmas.com.mx/sonora/seguridad/accidentes/fiscalia-emite-ordenes-de-aprehension-por-volcadura-de-autobus-en-carretera-hermosillo-guaymas/"),
+      src("El Imparcial — Dictan órdenes de aprehensión por accidente carretero en Hermosillo-Guaymas", "https://www.elimparcial.com/son/sonora/2026/12/23/dictan-ordenes-de-aprehension-por-accidente-carretero-en-hermosillo-guaymas-la-empresa-de-autobuses-deberan-responder-por-reparacion-de-danos/"),
+      src("Debate — Buscan al chofer del autobús que volcó y dejó siete muertos", "https://www.debate.com.mx/estados/buscan-al-chofer-del-autobus-que-volco-y-dejo-siete-muertos-en-la-carretera-hermosillo-guaymas-sonora-20261224-0069.html"),
     ],
     authorName: DESK, authorRole: "México",
   },

@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-25T01:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
+    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-25T12:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
     title: "Primer día de tregua en Ucrania: Rusia alega 346 violaciones y Zelenski pide extenderla dos semanas",
     subtitle: "El Kremlin responde que solo hay tres pausas acordadas. La cifra de incidentes es de Moscú y no tiene verificación independiente.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua", "Ucrania", "Rusia", "Zelenski", "Kremlin", "Navidad"],
@@ -32,6 +32,16 @@ const day: NewsSeed[] = [
 [DECLARACIÓN: Oleksandr Honcharenko, jefe de la administración militar de Kramatorsk] Un ataque ruso contra infraestructura crítica dejó a toda la ciudad sin electricidad en el primer día de tregua, según Meduza y The New Voice of Ukraine. Rusia no ha comentado esa acusación, según Meduza.
 
 [HECHO] Kiev no reportó misiles ni ataques masivos con drones de largo alcance durante la jornada, según PBS (AP) y Euromaidan Press. Los incidentes denunciados son sobre todo de artillería y drones cerca del frente.
+
+## Actualización del viernes 25: dos muertos en Donetsk
+
+[HECHO] Las autoridades ucranianas informaron de dos muertos por ataques rusos en la región de Donetsk durante la tregua, según Yahoo News (Reuters) y ABC7 Chicago (AP). La policía ucraniana cuenta además seis heridos, según ABC7 Chicago y Clash Report.
+
+[DECLARACIÓN: Dmitri Peskov, portavoz del Kremlin] Rusia respeta la tregua y piensa seguir haciéndolo, dijo este viernes. Añadió que Moscú no ha recibido propuestas concretas para prolongarla, según TASS y Yahoo News.
+
+[EN DESARROLLO] El Ministerio de Defensa ruso elevó su conteo de violaciones ucranianas a más de 3,000, pero los medios no coinciden en la cifra: unos citan 3,210 y otros 3,556. Kiev contabiliza más de cien ataques rusos. Los dos bandos miden cosas distintas y ninguna cifra está verificada.
+
+[HECHO] Alemania, Francia, Italia, Polonia, Reino Unido y la Unión Europea respaldaron una tregua sin interrupciones, según El Universal y The Telegraph.
 
 ## La propuesta de dos semanas
 
@@ -72,6 +82,12 @@ const day: NewsSeed[] = [
       src("PBS (AP) — Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire", "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"),
       src("Euromaidan Press — On first day of US-backed Christmas ceasefire, Kramatorsk loses all power", "https://euromaidanpress.com/2026/12/24/on-first-day-of-us-backed-christmas-ceasefire-russia-breaks-it-more-than-100-times-kramatorsk-one-of-last-ukrainian-held-cities-in-donetsk-oblast-loses-all-power/"),
       src("The Defense Post — 48-Hour Russia-Ukraine Christmas Truce Takes Effect", "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"),
+      src("ABC7 Chicago (AP) — Donetsk attack kills 2 as Moscow and Kyiv trade accusations of truce violations", "https://abc7chicago.com/post/russia-ukraine-christmas-ceasefire-news-donetsk-attack-kills-2-moscow-kyiv-trade-accusations-truce-violations/20195117/"),
+      src("The Telegraph (AP) — Russian attack kills 2 as Moscow and Kyiv trade accusations", "https://www.thetelegraph.com/news/world/article/russian-attack-kills-2-as-moscow-and-kyiv-trade-22597263.php"),
+      src("Clash Report — Donetsk Strikes Kill Two, Wound Six Despite Christmas Ceasefire", "https://clashreport.com/world/articles/russian-strikes-kill-two-wound-six-in-donetsk-during-christmas-ceasefire-ozg5ejh25m"),
+      src("TASS — Kremlin comments on ceasefire between Russia, Ukraine", "https://tass.com/politics/2241139"),
+      src("Yahoo News (Reuters) — Ukraine and Russia report violations as Christmas truce nears end", "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html"),
+      src("El Universal — Rusia y Ucrania viven tregua navideña; Zelensky pide prolongarla", "https://www.eluniversal.com.mx/mundo/rusia-y-ucrania-viven-tregua-navidena-zelensky-pide-prolongarla-hasta-el-7-de-enero/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
