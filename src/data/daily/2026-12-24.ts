@@ -710,7 +710,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-24T19:56:00Z", eventDate: "2026-12-23T16:00:00Z", slug: "drones-tres-buques-tanque-basora-irak-exportaciones-versiones-contradictorias", kind: "noticia",
+    at: "2026-12-24T19:56:00Z", updatedAt: "2026-12-26T12:56:00Z", eventDate: "2026-12-23T16:00:00Z", slug: "drones-tres-buques-tanque-basora-irak-exportaciones-versiones-contradictorias", kind: "noticia",
     title: "Drones atacan tres buques tanque frente a Basora y Bagdad niega que se detuvieran sus exportaciones",
     subtitle: "Una fuente de seguridad iraquí habló de un paro; el Ministerio de Petróleo lo desmiente. Nadie ha reivindicado los ataques.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRQ"], tags: ["Irak", "Basora", "petróleo", "drones", "buques tanque"],
@@ -741,6 +741,10 @@ ${INVEST}`,
 
 [ANÁLISIS] Para Irak el riesgo es mayor que para otros productores, porque casi todo su petróleo sale por esas terminales. Aunque los daños sean menores, la repetición de ataques puede bastar para que las navieras pidan primas más altas o eviten la ruta.
 
+## Actualización del 26 de diciembre
+
+[HECHO] Una delegación iraquí encabezada por Hadi al-Amiri llegó a Teherán para hablar de los ataques. Bagdad calcula daños por más de 700 millones de dólares y al menos 13 drones utilizados, según The National y Shafaq News.
+
 ## Qué sigue
 
 [ANÁLISIS] Los datos de carga de los próximos días permitirán saber qué versión se ajusta más a los hechos. También habrá que ver si Irak pide escoltas para los petroleros o lleva el caso a instancias internacionales.`,
@@ -750,6 +754,8 @@ ${INVEST}`,
     mexicoImpact: "Un alza del crudo mejora los ingresos petroleros de México, pero encarece los combustibles que importa.",
     mapEvent: { lat: 29.68, lng: 48.81, kind: "conflicto", label: "Terminales petroleras al sur de Basora, Irak (ubicación aproximada)" },
     sources: [
+      src("The National — Iraq sends pro-Iran politician to Tehran talks after ship attacks cause $700m in damage", "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"),
+      src("Shafaq News — Iraqi delegation arrives in Tehran over tanker attacks", "https://shafaq.com/en/Iraq/Iraqi-delegation-arrives-in-Tehran-over-tanker-attacks"),
       src("Al Jazeera — Drone attacks target three oil tankers near Basra, Iraq halts oil exports", "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"),
       src("Marine Insight — 3 Oil Tankers Hit By Drones Off Iraq's Basra Port In A Single Day", "https://www.marineinsight.com/oil-tankers-drone-attacks-basra-iraq/"),
       src("SeaNews — Three tankers hit off Basra in a day, export status disputed", "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"),

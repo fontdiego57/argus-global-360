@@ -55,7 +55,7 @@ const day: NewsSeed[] = [
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-25T12:55:00Z", slug: "finlandia-derriba-misil-crucero-ruso-kh-101-stubb-pyhajarvi", kind: "noticia",
+    at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-26T12:56:00Z", slug: "finlandia-derriba-misil-crucero-ruso-kh-101-stubb-pyhajarvi", kind: "noticia",
     title: "Finlandia cree que el objeto que derribó el miércoles era un misil de crucero ruso con explosivos",
     subtitle: "El presidente Alexander Stubb lo identifica como un Kh-101, pero dice que no hay indicios de un ataque deliberado.",
     category: "defensa", regions: ["europa", "rusia-ucrania"], countries: ["FIN", "RUS"], tags: ["Finlandia", "Rusia", "OTAN", "misil", "Kh-101", "Stubb"],
@@ -82,6 +82,8 @@ const day: NewsSeed[] = [
 
 ## Las reacciones
 
+[HECHO] Actualización: el Ministerio de Exteriores finlandés convocó el viernes 25 al embajador ruso para exigirle una explicación por una violación del espacio aéreo que calificó de «grave y excepcional», según France 24 y AAP.
+
 [HECHO] El secretario general de la OTAN, Mark Rutte, expresó su respaldo a Finlandia y habló de reforzar la defensa del flanco oriental, según LBC y Demócrata.
 
 [HECHO] La guardia fronteriza finlandesa pidió información a su contraparte rusa y no había recibido respuesta, según Helsinki Times y Demócrata.
@@ -97,6 +99,8 @@ const day: NewsSeed[] = [
     mexicoImpact: "No hay un efecto directo. Un choque entre Rusia y la OTAN, sin embargo, movería de inmediato los precios de la energía y los mercados.",
     mapEvent: { lat: 63.68, lng: 25.98, kind: "conflicto", label: "Pyhäjärvi, Finlandia (ubicación aproximada)" }, eventDate: "2026-12-23T09:55:00Z",
     sources: [
+      src("France 24 — Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace", "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"),
+      src("AAP — Finland summons Russian envoy over airspace violation", "https://aapnews.aap.com.au/news/finland-summons-russian-envoy-over-airspace-violation"),
       src("Yle — Stubb: Object shot down by Finland «highly likely» a Russian cruise missile", "https://yle.fi/a/74-20264001"),
       src("NBC News — Object shot down over Finland was likely a Russian cruise missile, president says", "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"),
       src("ABC News (AP) — Finnish president says downed object was likely a Russian cruise missile", "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340"),
@@ -596,9 +600,9 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-26T01:56:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
+    at: "2026-12-26T01:56:00Z", updatedAt: "2026-12-26T12:56:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
     title: "Rusia ataca Kiev con misiles alrededor de una hora después de que terminó la tregua de Navidad",
-    subtitle: "El alcalde Vitali Klitschko reporta daños en infraestructura crítica. Los primeros informes no hablan de víctimas.",
+    subtitle: "El alcalde Vitali Klitschko reporta daños en infraestructura crítica. Hay un muerto y 13 heridos, y parte de la ciudad se quedó sin agua.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "Ucrania", "Rusia", "tregua", "misiles", "Klitschko", "Navidad"],
     summary: [
       "La pausa de 48 horas venció a las 15:01 del viernes, hora del centro de México, sin prórroga.",
@@ -613,7 +617,15 @@ ${INVEST}`,
 
 ## Daños y víctimas
 
-[EN DESARROLLO] Los primeros reportes no dan cifras de muertos ni de heridos. Hay informes de cortes de luz y agua en partes de la ciudad y de daños en un edificio residencial de cinco pisos en el distrito de Desnianskyi. El alcance total de los daños aún no se conoce.
+[HECHO] Actualización del sábado 26 por la mañana: el ataque dejó un muerto y 13 heridos en Kiev, según los servicios de emergencia citados por The Hill (AP) e Infobae (EFE).
+
+[HECHO] La margen izquierda del río Dniéper y algunas zonas de la derecha se quedaron sin suministro de agua, y hubo cortes de electricidad, según The Times of Israel, KRDO (CNN) y The Hill (AP).
+
+[HECHO] También hubo un ataque en la región de Zaporiyia, donde murió una mujer mayor, según ABC News e Infobae. El número de heridos varía según la fuente.
+
+[DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú afirma que golpeó una central de calor y electricidad de Kiev que, según su versión, abastece a la industria militar ucraniana, según The Defense Post y Yahoo Noticias. La afirmación no está verificada de forma independiente.
+
+[HECHO] Los dos países se acusan de haber violado la tregua miles de veces.
 
 ## Cronología
 
@@ -645,8 +657,15 @@ ${INVEST}`,
       src("Investing.com — Russia strikes Kyiv within hours of Christmas ceasefire end", "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122"),
       src("Goa Chronicle — Russia fires missiles at Kyiv an hour after Christmas truce expires, Klitschko says infrastructure hit", "https://goachronicle.com/russia-fires-missiles-at-kyiv-an-hour-after-christmas-truce-expires-klitschko-says-infrastructure-hit/"),
       src("ASEAN Now — Russia strikes Kyiv with missiles an hour after Christmas truce ends", "https://aseannow.com/worldnews/russia-strikes-kyiv-with-missiles-an-hour-after-christmas-truce-ends-r3190"),
+      src("The Hill (AP) — Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13", "https://thehill.com/homenews/ap/ap-international/ap-russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13/"),
+      src("Infobae (EFE) — Un muerto y trece heridos en Kiev en ataque ruso tras terminar la tregua de Navidad", "https://www.infobae.com/america/agencias/2026/12/26/un-muerto-y-trece-heridos-en-kiev-en-ataque-ruso-tras-terminar-la-tregua-de-navidad/"),
+      src("KRDO (CNN) — Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends", "https://krdo.com/news/national-world/cnn-world/2026/12/26/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"),
+      src("The Times of Israel — Russian strikes on Kyiv at end of Christmas truce kill one, cut off water supply", "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say"),
+      src("ABC News — Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach", "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"),
+      src("The Defense Post — Russia Says It Hit Kyiv Power Plant as Christmas Truce Expired", "https://thedefensepost.com/2026/12/26/russia-says-it-hit-kyiv-power-plant-as-christmas-truce-expired/"),
+      src("Yahoo Noticias — Rusia ataca Kiev tras el alto el fuego de Navidad, deja un muerto", "https://es-us.noticias.yahoo.com/rusia-ataca-kiev-alto-fuego-113629686.html"),
     ],
-    developing: true, authorName: DESK, authorRole: "Internacional",
+    developing: false, authorName: DESK, authorRole: "Internacional",
   },
   {
     at: "2026-12-26T01:56:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "kataib-hezbola-reivindica-ataque-drones-base-eu-kuwait-irak", kind: "noticia",
