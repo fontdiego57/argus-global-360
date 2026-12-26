@@ -595,6 +595,339 @@ ${INVEST}`,
     ],
     authorName: DESK, authorRole: "Mercados",
   },
+  {
+    at: "2026-12-26T01:56:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
+    title: "Rusia ataca Kiev con misiles alrededor de una hora después de que terminó la tregua de Navidad",
+    subtitle: "El alcalde Vitali Klitschko reporta daños en infraestructura crítica. Los primeros informes no hablan de víctimas.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "Ucrania", "Rusia", "tregua", "misiles", "Klitschko", "Navidad"],
+    summary: [
+      "La pausa de 48 horas venció a las 15:01 del viernes, hora del centro de México, sin prórroga.",
+      "Las explosiones en Kiev comenzaron poco después de la medianoche local.",
+      "La siguiente tregua acordada es la de Año Nuevo; hasta entonces no hay ningún alto el fuego pactado.",
+    ],
+    body: `[HECHO] Rusia lanzó misiles contra Kiev en los primeros minutos del sábado 26 de diciembre, hora local, alrededor de una hora después de que venciera la tregua navideña de 48 horas, según ABC News de Australia, Kyiv Independent e Infobae.
+
+[DECLARACIÓN: Vitali Klitschko, alcalde de Kiev] Pidió a la población permanecer en los refugios ante la llegada de varios misiles y dijo que fue alcanzada infraestructura crítica, según Goa Chronicle y ASEAN Now.
+
+[HECHO] El ataque fue con misiles balísticos, según Kyiv Independent e Infobae.
+
+## Daños y víctimas
+
+[EN DESARROLLO] Los primeros reportes no dan cifras de muertos ni de heridos. Hay informes de cortes de luz y agua en partes de la ciudad y de daños en un edificio residencial de cinco pisos en el distrito de Desnianskyi. El alcance total de los daños aún no se conoce.
+
+## Cronología
+
+[HECHO] La tregua, mediada por Estados Unidos, comenzó la noche del miércoles 23 y terminó a las 23:01 del viernes en Kiev, las 15:01 en el centro de México, según RTÉ e Investing.com.
+
+[HECHO] Las explosiones se escucharon hacia las 00:05 del sábado en Kiev, es decir, las 16:05 del viernes en el centro de México, según El Tiempo y CBS News.
+
+[HECHO] Rusia rechazó las peticiones de Ucrania y de gobiernos europeos para prolongar la pausa, según RTÉ e Infobae.
+
+[ANÁLISIS] Durante las 48 horas ambos bandos se acusaron de violaciones, sobre todo cerca del frente, pero Kiev no reportó oleadas de misiles contra sus ciudades en el primer día. Que el fuego contra la capital se reanudara tan pronto muestra que Moscú trató la tregua como un paréntesis con hora de salida, no como el inicio de una desescalada.
+
+## Qué sigue
+
+[HECHO] Quedan dos pausas acordadas: una por Año Nuevo y otra por la Navidad ortodoxa, según RTÉ e Infobae. La primera arranca entre el 30 y el 31 de diciembre, según cómo cada medio cuente la hora de inicio; la segunda, entre el 5 y el 6 de enero.
+
+[ANÁLISIS] El riesgo está en los días intermedios. Un ataque con muchas víctimas haría más difícil políticamente que Kiev respete la siguiente pausa. También importará si Ucrania responde con drones contra refinerías o puertos rusos, como hizo antes de la tregua.`,
+    context: "Es la primera de tres treguas cortas acordadas con mediación de Estados Unidos. Horas antes de que empezara, un bombardeo ruso mató al menos a 17 personas en Ucrania.",
+    whyItMatters: "Confirma que la pausa no abrió, por ahora, un camino hacia un alto el fuego más largo.",
+    consequences: "Pueden seguir días de ataques intensos hasta la tregua de Año Nuevo, con más presión sobre la red eléctrica ucraniana en invierno.",
+    mexicoImpact: "La continuación de la guerra mantiene la incertidumbre sobre los precios de granos, fertilizantes y energía que México importa.",
+    mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
+    sources: [
+      src("ABC News (Australia) — Missile strikes reported in Kyiv moments after Christmas ceasefire ends", "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"),
+      src("Kyiv Independent — Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends", "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"),
+      src("CBS News — Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says", "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"),
+      src("RTÉ — Christmas ceasefire between Russia and Ukraine ends", "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"),
+      src("Infobae — Rusia atacó Kiev con misiles balísticos tras el fin de la tregua navideña", "https://www.infobae.com/america/mundo/2026/12/26/rusia-ataco-kiev-con-misiles-balisticos-tras-el-fin-de-la-tregua-navidena/"),
+      src("El Tiempo — Rusia lanza ataque con misiles contra Ucrania minutos después de acabar el alto el fuego navideño", "https://www.eltiempo.com/mundo/europa/rusia-lanza-ataque-con-misiles-contra-ucrania-apenas-minutos-despues-de-acabar-el-alto-al-fuego-navideno-reportan-explosiones-en-kiev-3611935"),
+      src("Investing.com — Russia strikes Kyiv within hours of Christmas ceasefire end", "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122"),
+      src("Goa Chronicle — Russia fires missiles at Kyiv an hour after Christmas truce expires, Klitschko says infrastructure hit", "https://goachronicle.com/russia-fires-missiles-at-kyiv-an-hour-after-christmas-truce-expires-klitschko-says-infrastructure-hit/"),
+      src("ASEAN Now — Russia strikes Kyiv with missiles an hour after Christmas truce ends", "https://aseannow.com/worldnews/russia-strikes-kyiv-with-missiles-an-hour-after-christmas-truce-ends-r3190"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-26T01:56:00Z", eventDate: "2026-12-24T18:00:00Z", slug: "kataib-hezbola-reivindica-ataque-drones-base-eu-kuwait-irak", kind: "noticia",
+    title: "Kataib Hezbolá reivindica un ataque con drones contra una base de EE. UU. en Kuwait",
+    subtitle: "Kuwait afirma que los aparatos salieron de territorio iraquí y pide a Bagdad que lo impida. No hay confirmación de daños en la base.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["KWT", "IRQ", "USA", "IRN"], tags: ["Kuwait", "Irak", "Kataib Hezbolá", "drones", "Estados Unidos", "Irán"],
+    summary: [
+      "El ataque fue la noche del jueves; la milicia proiraní lo reivindicó el viernes.",
+      "Lo presenta como respuesta a la muerte de uno de sus comandantes en el sur de Irak.",
+      "El primer ministro iraquí intenta desarmar al grupo.",
+    ],
+    body: `[HECHO] La milicia iraquí Kataib Hezbolá, aliada de Irán, reivindicó este viernes 25 de diciembre un ataque con drones contra una base estadounidense en Kuwait, realizado la noche del jueves, según Anadolu, The Times of Israel y Al-Monitor (Reuters).
+
+[DECLARACIÓN: Kataib Hezbolá] El grupo dijo que actuó en respuesta a la «reciente agresión estadounidense contra Irak», según Anadolu y Al-Monitor.
+
+[EN DESARROLLO] La reivindicación no está verificada. La milicia no identificó la base ni describió daños, y en los reportes consultados ni Washington ni Kuwait confirman que una instalación estadounidense fuera alcanzada.
+
+## La versión de Kuwait
+
+[HECHO] El ejército kuwaití informó el jueves por la noche que sus defensas aéreas respondían a drones hostiles y que las explosiones escuchadas se debían a las intercepciones, según Al-Monitor y Free Malaysia Today.
+
+[HECHO] El Ministerio de Exteriores de Kuwait condenó los ataques y sostuvo que los lanzaron grupos armados desde territorio iraquí, según Arab News, Iraqi News y Türkiye Today. Reclamó a Bagdad que los detenga.
+
+## El origen
+
+[HECHO] El lunes 21, un dron mató en la provincia iraquí de Dhi Qar a tres iraníes y a un comandante de Kataib Hezbolá, según The Times of Israel y Al Jazeera. La milicia culpa a Estados Unidos. Un funcionario estadounidense citado por Axios también atribuyó el ataque a su país.
+
+## La presión de Bagdad
+
+[HECHO] El primer ministro iraquí, Ali al-Zaidi, fijó este mes un plazo para que Kataib Hezbolá abandone su bastión de Jurf al-Sakhar y se desarme, según The National y The Arab Weekly.
+
+[EN DESARROLLO] Las versiones sobre el resultado son contradictorias: Haaretz informó que el grupo desafió la orden, mientras que The New Arab habló del inicio de una retirada.
+
+[ANÁLISIS] El ataque pone a Al-Zaidi en una posición difícil. Si no actúa, Kuwait puede sostener que Irak no controla su territorio. Si lo hace, se arriesga a un choque abierto con una de las milicias mejor armadas del país. Para el grupo, golpear fuera de Irak es también una forma de mostrar que conserva capacidad militar pese a la orden de disolverse.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que observar tres cosas: si Estados Unidos responde contra la milicia, si Bagdad detiene a los responsables y si Kuwait lleva el caso a la ONU. Una represalia estadounidense en suelo iraquí repetiría el ciclo que empezó el lunes.`,
+    context: "Kuwait aloja tropas de Estados Unidos y ha sido blanco de ataques desde que comenzó la guerra con Irán, en febrero de 2026.",
+    whyItMatters: "Extiende a un tercer país el choque entre Washington y las milicias proiraníes de Irak.",
+    consequences: "Puede provocar represalias y tensar la relación entre Bagdad y Kuwait.",
+    mexicoImpact: "Más inestabilidad en el Golfo puede encarecer el petróleo y, con él, los combustibles que México importa.",
+    mapEvent: { lat: 29.3759, lng: 47.9774, kind: "conflicto", label: "Kuwait (ubicación de referencia; la base atacada no fue identificada)" },
+    sources: [
+      src("Anadolu — Iraq's Kataib Hezbollah claims Thursday attack on US base in Kuwait", "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"),
+      src("Al-Monitor (Reuters) — Iran-backed Iraq militia says it attacked US base in Kuwait", "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait"),
+      src("The Times of Israel — Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait", "https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait"),
+      src("Free Malaysia Today — Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait", "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait"),
+      src("Arab News — Drone attacks on Kuwait were launched from Iraq, says foreign ministry", "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771"),
+      src("Iraqi News — Kuwait condemns drone attacks launched from Iraqi territory", "https://www.iraqinews.com/iraq/kuwait-condemns-drone-attacks-launched-from-iraqi-territory/"),
+      src("Türkiye Today — Kuwait says drone attacks launched from Iraq, blames pro-Iranian militias", "https://www.turkiyetoday.com/region/kuwait-says-drone-attacks-launched-from-iraq-blames-pro-iranian-militias-3235252"),
+      src("Al Jazeera — Iran blames US for Iraq strike that killed three Iranians and an Iraqi", "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"),
+      src("The National — Iraq's Al Zaidi tests militias' resolve with deadline for Jurf Al Sakhar withdrawal", "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/"),
+      src("The Arab Weekly — Kataib Hezbollah challenges Iraqi PM's move to bring militias under state control", "https://thearabweekly.com/kataib-hezbollah-challenges-iraqi-pms-move-bring-militias-under-state-control"),
+      src("Haaretz — Iran-Backed Iraqi Militia Defies Prime Minister's Order to Disarm", "https://www.haaretz.com/middle-east-news/iraq/2026-12-19/ty-article/.premium/iran-backed-iraqi-militia-defies-prime-ministers-order-to-disarm/000001a2-8db7-de99-a1bb-8fffc4a30000"),
+      src("The New Arab — Kataib Hezbollah begins withdrawal as Iraqi army surrounds town", "https://www.newarab.com/news/kataib-hezbollah-begins-withdrawal-iraqi-army-surrounds-town"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-26T01:56:00Z", eventDate: "2026-12-25T10:00:00Z", slug: "leon-guanajuato-incendio-navidad-pirotecnia-muere-pareja-dos-ninas-heridas", kind: "noticia",
+    title: "Muere una pareja en un incendio en León, Guanajuato, la madrugada de Navidad; sus dos hijas sufren quemaduras",
+    subtitle: "Los primeros reportes apuntan a un artefacto de pirotecnia que cayó sobre un árbol. La Fiscalía investiga la causa.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["León", "Guanajuato", "incendio", "pirotecnia", "Navidad", "Protección Civil"],
+    summary: [
+      "El fuego alcanzó una vivienda de la colonia Cañón de la India, al norte de la ciudad.",
+      "Las niñas, de tres y cinco años, fueron llevadas a un hospital.",
+      "La alcaldesa pidió no usar pirotecnia.",
+    ],
+    body: `[HECHO] Una mujer embarazada y su esposo murieron en el incendio de su vivienda en León, Guanajuato, durante la madrugada del viernes 25 de diciembre, según Periódico AM, El Informador y Diario de México.
+
+[HECHO] La casa está en la colonia Cañón de la India, en el norte de la ciudad. Dos hijas de la pareja, de tres y cinco años, sufrieron quemaduras y fueron trasladadas a un hospital, según El Universal y López-Dóriga Digital.
+
+[HECHO] En el inmueble había más integrantes de la familia. Algunos salieron por su cuenta y otros fueron rescatados, según Periódico AM y El Informador.
+
+## Cómo habría comenzado
+
+[HECHO] Las primeras versiones señalan que jóvenes detonaban pirotecnia cerca de la casa y que un artefacto cayó sobre un árbol, desde donde el fuego pasó a la vivienda, según El Universal y López-Dóriga Digital.
+
+[EN DESARROLLO] Esa es una versión preliminar. El Ministerio Público abrió una carpeta de investigación y no hay todavía un dictamen pericial. Los medios tampoco coinciden en la hora: unos la sitúan hacia las 3:00 y otros hacia las 4:00. También se menciona la explosión de un cilindro de gas durante el fuego.
+
+## La respuesta de la ciudad
+
+[HECHO] La alcaldesa Alejandra Gutiérrez Campos lamentó las muertes y pidió a la población evitar la pirotecnia, según reportes de medios nacionales y locales. Protección Civil decomisó 178.1 kilos de estos productos entre el 24 de diciembre y la madrugada del 25, de acuerdo con las mismas notas.
+
+[ANÁLISIS] El decomiso muestra que el riesgo era conocido y que los operativos no bastan. La venta en tianguis y casas particulares es difícil de vigilar, y basta un solo cohete mal dirigido para causar una tragedia. Es además el segundo caso mortal vinculado a pirotecnia que Argus Global 360 reporta en estas fechas, tras la muerte de un joven en San Juan de Aragón, en la Ciudad de México.
+
+## Qué sigue
+
+[ANÁLISIS] El peritaje debe establecer dónde empezó el fuego y si hay responsables. Si se confirma que alguien lanzó el artefacto, la Fiscalía de Guanajuato tendrá que decidir si existe un delito. La noche de Año Nuevo será la próxima prueba para los operativos municipales.
+
+## Si hay un incendio
+
+[ANÁLISIS] Protecciones básicas que recomiendan los cuerpos de emergencia: salir de inmediato, no volver por objetos, cerrar puertas al salir para frenar el humo y llamar al 911. Conviene también alejar los tanques de gas de cualquier fuente de chispas.`,
+    context: "La pirotecnia forma parte de las celebraciones de fin de año en gran parte de México, aunque muchos municipios restringen su venta y su uso.",
+    whyItMatters: "La familia no habría manipulado la pirotecnia, según los primeros reportes: el riesgo alcanza a quienes no la usan.",
+    consequences: "Puede haber una investigación penal y operativos más estrictos antes de Año Nuevo.",
+    mexicoImpact: "El caso renueva el debate sobre la venta de pirotecnia a días de los festejos del 31 de diciembre.",
+    mapEvent: { lat: 21.125, lng: -101.686, kind: "evento", label: "León, Guanajuato (ubicación de referencia de la ciudad)" },
+    sources: [
+      src("Periódico AM — Nueve integrantes de una familia quedan atrapados en incendio navideño en León; muere pareja", "https://www.am.com.mx/leon/2026/12/25/nueve-integrantes-de-una-familia-quedan-atrapados-en-incendio-navideno-en-leon-muere-pareja-1881196.html"),
+      src("El Universal — Incendio por pirotecnia cobra la vida de una pareja en León, Guanajuato", "https://www.eluniversal.com.mx/estados/incendio-por-pirotecnia-cobra-la-vida-de-una-pareja-en-leon-guanajuato-ninas-de-tres-y-cinco-anos-sufren-quemaduras/"),
+      src("El Informador — Incendio por pirotecnia cobra vida de una pareja en León, Guanajuato", "https://www.informador.mx/mexico/incendio-por-pirotecnia-cobra-vida-de-una-pareja-en-leon-guanajuato-20261225-0063.html"),
+      src("López-Dóriga Digital — Jóvenes prenden pirotecnia en Navidad y desatan incendio en León", "https://lopezdoriga.com/nacional/video-jovenes-prenden-pirotecnia-en-navidad-y-desatan-incendio-en-leon-guanajuato-mueren-esposos-y-sus-dos-hijas-quedaron-heridas/"),
+      src("Diario de México — Pirotecnia provoca incendio en vivienda; fallecen mujer embarazada y su esposo en León", "https://www.diariodemexico.com/mi-nacion/pirotecnia-provoca-incendio-en-vivienda-fallecen-mujer-embarazada-su-esposo-en-leon"),
+      src("Debate — Tragedia navideña en León: muere pareja que esperaba un bebé tras incendio", "https://www.debate.com.mx/policiacas/tragedia-navidena-en-leon-muere-pareja-que-esperaba-un-bebe-tras-incendio-20261225-0137.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-26T01:56:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "nigeria-estampida-calabar-reparto-arroz-navidad-19-muertos", kind: "noticia",
+    title: "Una estampida en un presunto reparto de arroz navideño deja al menos 19 muertos en Calabar, Nigeria",
+    subtitle: "La policía interrogó a un senador vinculado a entregas de años anteriores y después lo dejó ir. No está claro si había un reparto programado.",
+    category: "africa", regions: ["africa"], countries: ["NGA"], tags: ["Nigeria", "Calabar", "estampida", "Bola Tinubu", "Asuquo Ekpenyong", "Navidad", "pobreza"],
+    summary: [
+      "Murieron 15 mujeres, tres hombres y un menor, según la policía; hay 12 heridos.",
+      "La multitud se reunió ante la sede de la organización City Boy Movement.",
+      "El presidente Bola Tinubu pidió medidas de seguridad en las entregas de alimentos.",
+    ],
+    body: `[HECHO] Al menos 19 personas murieron y 12 resultaron heridas este viernes 25 de diciembre en una estampida en Calabar, capital del estado de Cross River, en el sur de Nigeria, según TheCable, The Guardian Nigeria y South China Morning Post.
+
+[HECHO] Entre los fallecidos hay 15 mujeres, tres hombres y un menor, de acuerdo con el portavoz policial Sunday Eitokpah, citado por medios nigerianos.
+
+[EN DESARROLLO] El balance puede cambiar. The Whistler publicó, con base en testigos, una cifra de 28 muertos y 33 heridos que la policía no ha confirmado.
+
+## Qué se sabe del reparto
+
+[HECHO] La gente se congregó en la sede del City Boy Movement, en la calle Marian Road, con la expectativa de recibir arroz y otros productos, según TheCable y Pen Agency News.
+
+[EN DESARROLLO] No está claro si el reparto existía. Varias notas hablan de una entrega ligada al senador Asuquo Ekpenyong. Otras, como Saudi Gazette, señalan que la multitud acudió por un rumor falso. El City Boy Movement niega haber organizado el evento.
+
+[HECHO] La policía citó al senador, lo interrogó y lo dejó ir, según BusinessDay y Naija News. No se han reportado arrestos.
+
+## La reacción del gobierno
+
+[HECHO] El presidente Bola Tinubu expresó sus condolencias por medio de su portavoz, según Vanguard y Daily Trust. También pidió que haya medidas de seguridad en este tipo de entregas.
+
+## Por qué se repite
+
+[ANÁLISIS] El patrón es conocido en Nigeria: ofertas de comida gratuita en espacios pequeños, sin control de accesos, en una época en que muchas familias no pueden pagar los alimentos de las fiestas. En diciembre de 2024 hubo varias tragedias similares en distintas ciudades del país.
+
+[ANÁLISIS] Las muertes no se explican solo por la prisa de la multitud. Cuando demasiadas personas presionan hacia una misma entrada, quienes están adelante no pueden retroceder y se asfixian. Por eso importan la planeación, los turnos y las salidas, además del número de policías.
+
+## Qué sigue
+
+[ANÁLISIS] La investigación debe aclarar quién convocó a la gente, o cómo se difundió el rumor, y si alguien tenía la obligación de avisar a las autoridades. De eso dependerá que haya cargos.`,
+    context: "Nigeria es el país más poblado de África. Políticos y organizaciones reparten alimentos con frecuencia durante las fiestas.",
+    whyItMatters: "Muestra el costo humano de la ayuda improvisada en un país con una fuerte crisis de costo de vida.",
+    consequences: "Puede traer reglas más estrictas para los repartos masivos y responsabilidades para quien convocó.",
+    mexicoImpact: "No hay reportes de mexicanos afectados. El caso es una advertencia útil para repartos masivos de juguetes o alimentos, comunes en México hacia el Día de Reyes.",
+    mapEvent: { lat: 4.9757, lng: 8.3417, kind: "evento", label: "Calabar, Cross River (Nigeria)" },
+    sources: [
+      src("TheCable — 19 killed, 12 injured in stampede at Christmas Day rice distribution event in Cross River", "https://www.thecable.ng/19-killed-12-injured-in-stampede-at-christmas-day-rice-distribution-event-in-cross-river/"),
+      src("The Guardian Nigeria — Christmas Horror in Calabar as 19 die, 12 injured in rice distribution stampede", "https://guardian.ng/breakingnews/christmas-horror-in-calabar-as-19-die-12-injured-in-rice-distribution-stampede/"),
+      src("South China Morning Post — Stampede at Christmas charity event in Nigeria leaves at least 19 dead", "https://scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"),
+      src("Saudi Gazette — Stampede kills 19 in Nigeria after rumor spreads about Christmas food handout", "https://saudigazette.com.sa/article/667226/world/stampede-kills-19-in-nigeria-after-false-report-of-christmas-food-handout"),
+      src("BusinessDay — Calabar rice stampede: Police grill senator as 19 feared dead", "https://businessday.ng/news-2/article/calabar-rice-stampede-police-grill-senator-as-19-feared-dead"),
+      src("Naija News — Calabar Rice Stampede: Police Quiz Some Persons, Confirm 19 Dead", "https://www.naijanews.com/2026/12/25/police-quiz-some-persons/"),
+      src("Pen Agency News — Christmas Day Rice Stampede Kills 19, Injures 12 in Calabar", "https://www.penagencynews.com/christmas-day-rice-stampede-kills-19-injures-12-in-calabar/"),
+      src("Vanguard — Tinubu condoles with Cross River over Calabar Christmas stampede", "https://www.vanguardngr.com/2026/12/tinubu-condoles-with-cross-river-over-calabar-christmas-stampede/"),
+      src("Daily Trust — Tinubu condoles with Cross River residents over palliative stampede", "https://dailytrust.com/tinubu-condoles-with-cross-river-residents-over-palliative-stampede/"),
+      src("The Whistler — Cross River Senator Ekpenyong's Christmas Rice Stampede Kills 28, Injures 33", "https://thewhistler.ng/cross-river-senator-ekpenyongs-christmas-rice-stampede-kills-28-injures-33/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-26T01:56:00Z", slug: "trump-cena-escudo-de-las-americas-mar-a-lago-29-diciembre-fujimori-no-ira", kind: "noticia",
+    title: "Trump convoca a presidentes latinoamericanos del Escudo de las Américas a una cena el 29 de diciembre",
+    subtitle: "Panamá, República Dominicana y Honduras confirmaron asistencia; Keiko Fujimori enviará a su vicepresidente. México no pertenece al grupo.",
+    category: "diplomacia", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["USA", "PAN", "DOM", "HND", "PER", "ARG", "MEX"], tags: ["Escudo de las Américas", "Donald Trump", "Mar-a-Lago", "Keiko Fujimori", "Javier Milei", "cárteles", "América Latina"],
+    summary: [
+      "La invitación alcanza a 14 mandatarios, según medios bolivianos.",
+      "La cena será a las 18:00 en Mar-a-Lago, Florida.",
+      "Fujimori se queda en Perú para atender la emergencia por El Niño.",
+    ],
+    body: `[HECHO] El presidente Donald Trump invitó a los mandatarios del Escudo de las Américas a una cena el martes 29 de diciembre en Mar-a-Lago, su residencia en Florida, según Infobae, Bloomberg Línea y El Universo.
+
+[HECHO] La convocatoria alcanza a 14 presidentes, según Opinión y Urgente.bo. Entre los invitados figura el argentino Javier Milei, según La Gaceta y Diario Río Negro.
+
+## Quiénes van y quiénes no
+
+[HECHO] Hasta ahora confirmaron José Raúl Mulino, de Panamá; Luis Abinader, de República Dominicana, y Nasry Asfura, de Honduras, según Ámbito y Bloomberg Línea.
+
+[HECHO] La presidenta de Perú, Keiko Fujimori, declinó por la emergencia del fenómeno de El Niño. Pidió que la represente Luis Galarreta, primer vicepresidente y jefe del gabinete, según RPP y Canal N.
+
+[EN DESARROLLO] La lista no es definitiva. Las notas sobre otros gobiernos provienen de una sola fuente o no coinciden, por lo que aquí se omiten.
+
+## Qué es el Escudo de las Américas
+
+[HECHO] Trump presentó la coalición el 7 de marzo en una cumbre en Doral, Florida, con gobiernos afines de la región y el objetivo declarado de combatir a los cárteles, según CNN en Español y Spectrum Noticias.
+
+[HECHO] México no forma parte del grupo, según Spectrum Noticias, Canal Sur y Expansión Política. En aquella cumbre, Trump llamó al país «epicentro de la violencia de los cárteles», según El Imparcial y El Diario de Madrid.
+
+[HECHO] En septiembre, el grupo acordó medidas contra organizaciones criminales, entre ellas algunas mexicanas, como el congelamiento de cuentas y la cancelación de visas, según Expansión Política.
+
+[ANÁLISIS] La cena sirve a Trump para mostrar respaldo regional al cierre de un año en el que perdió el Congreso y mientras decide, según él mismo dijo, si emprende una acción militar en Cuba. La fecha, entre Navidad y Año Nuevo, juega en contra de la asistencia: enviar a un vicepresidente permite a un gobierno cumplir sin moverse.
+
+## Qué sigue
+
+[ANÁLISIS] Lo que conviene vigilar no es la foto, sino si sale un comunicado conjunto. Tres temas afectarían a México: nuevas sanciones contra cárteles, operaciones militares en la región y una postura común sobre Cuba.`,
+    context: "El Escudo de las Américas reúne a gobiernos latinoamericanos cercanos a la Casa Blanca. Brasil tampoco pertenece a él.",
+    whyItMatters: "El grupo se ha convertido en el principal foro de seguridad de Trump con América Latina, sin las dos mayores economías de la región.",
+    consequences: "Podrían anunciarse medidas nuevas contra el crimen organizado o declaraciones sobre Cuba y Venezuela.",
+    mexicoImpact: "México queda fuera de una mesa donde se discuten acciones contra cárteles mexicanos.",
+    mapEvent: { lat: 26.677, lng: -80.037, kind: "diplomacia", label: "Mar-a-Lago, Palm Beach (Florida)" },
+    sources: [
+      src("Bloomberg Línea — Trump reunirá a presidentes de Latinoamérica en Mar-a-Lago: ¿quiénes asistirán?", "https://www.bloomberglinea.com/latinoamerica/trump-reunira-a-presidentes-de-latinoamerica-en-mar-a-lago-quienes-asistiran-a-la-cena-del-escudo-de-las-americas/"),
+      src("Ámbito — Desplante de presidentes a la convocatoria de Trump para reunión del Escudo de las Américas", "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772"),
+      src("Infobae — Donald Trump invitó a Javier Milei a una cena del Escudo de las Américas", "https://www.infobae.com/politica/2026/12/22/donald-trump-invito-a-javier-milei-a-una-cena-del-escudo-de-las-americas-que-se-servira-en-mar-a-lago/"),
+      src("El Universo — Trump convocó a Daniel Noboa y otros presidentes a una cena el 29 de diciembre", "https://www.eluniverso.com/politica/ejecutivo/donald-trump-convoco-a-daniel-noboa-y-otros-presidentes-a-una-cena-del-escudo-de-las-americas-el-29-de-diciembre-nota/"),
+      src("Opinión (Bolivia) — Trump convoca a 14 presidentes del Escudo de las Américas en Florida", "https://www.opinion.com.bo/pais/trump-convoca-14-presidentes-escudo-americas-florida/202612251532571000998.html"),
+      src("Urgente.bo — Trump convoca a 14 presidentes para una reunión del Escudo de las Américas", "https://www.urgente.bo/noticia/trump-convoca-14-presidentes-para-una-reunion-del-escudo-de-las-americas-en-florida"),
+      src("La Gaceta — Trump invitó a Milei a cenar en Mar-a-Lago", "https://www.lagaceta.com.ar/nota/1168005/politica/trump-invito-milei-cenar-maralago-presidentes-escudo-americas.html"),
+      src("Diario Río Negro — Trump invitó a Milei a otra cena en Mar-a-Lago para cerrar el año", "https://www.rionegro.com.ar/politica/escudo-de-las-americas-donald-trump-invito-a-javier-milei-a-otra-cena-en-mar-a-lago-para-cerrar-el-ano-4844804/"),
+      src("RPP — Keiko Fujimori declina invitación de Trump por emergencia de El Niño", "https://rpp.pe/politica/gobierno/keiko-fujimori-declina-invitacion-de-donald-trump-por-emergencia-de-el-nino-y-delega-representacion-a-luis-galarreta-noticia-1724116"),
+      src("Canal N — Keiko Fujimori no asistirá a cena de líderes en Florida por El Niño", "https://canaln.pe/actualidad/keiko-declina-invitacion-trump-emergencia-ante-nino-n497043"),
+      src("CNN en Español — Resumen de la Cumbre Escudo de las Américas del 7 de marzo de 2026", "https://cnnespanol.cnn.com/eeuu/live-news/noticias-cumbre-escudo-americas-en-vivo-orix"),
+      src("Spectrum Noticias — Trump crea una coalición contra los cárteles, pero sin México", "https://spectrumnoticias.com/ny/nyc/noticias/2026/03/07/trump-crea-una-coalicion-contra-los-carteles-con-la-derecha-latinoamericana-y-sin-mexico"),
+      src("Canal Sur — Trump crea una coalición contra los cárteles con la derecha latinoamericana y sin México", "https://www.canalsur.es/noticias/trump-crea-una-coalicion-contra-los-carteles-con-la-derecha-latinoamericana-y-sin-mexico/2252347.html"),
+      src("Expansión Política — Congelamiento de cuentas y cancelación de visas: EU y 14 países van por sanciones contra los cárteles", "https://politica.expansion.mx/mexico/2026/09/27/el-escudo-de-las-americas-endurece-carteles-mexicanos"),
+      src("El Imparcial — Trump afirma que México es el «epicentro de la violencia de los cárteles»", "https://www.elimparcial.com/mexico/2026/03/07/donald-trump-afirma-en-cumbre-escudo-de-las-americas-que-mexico-es-el-epicentro-de-la-violencia-de-los-carteles-y-advierte-que-estados-unidos-hara-lo-necesario-para-acabar-con-los-lideres-del-narcotrafico/"),
+      src("El Diario de Madrid — Trump acusa a México de ser el epicentro de la violencia de los cárteles", "https://www.eldiariodemadrid.es/articulo/internacional/trump-mexico-epicentro-violencia-carteles-cumbre-escudo-americas/20260308091114123645.html"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-26T01:56:00Z", slug: "trump-mensaje-navidad-2026-migrantes-crimen-democratas-elecciones-intermedias", kind: "noticia",
+    title: "Trump usa su mensaje de Navidad para criticar a migrantes y a ciudades gobernadas por demócratas",
+    subtitle: "En Truth Social habló de criminalidad, deportaciones y la derrota republicana de noviembre. Más tarde publicó un saludo más breve.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Donald Trump", "Navidad", "Truth Social", "migración", "elecciones intermedias", "criminalidad"],
+    summary: [
+      "Deseó feliz Navidad a todos, excepto a quienes cometen crímenes violentos.",
+      "Señaló a Nueva York, Chicago y Los Ángeles.",
+      "Atribuyó la derrota de su partido a que él no estaba en la boleta.",
+    ],
+    body: `[HECHO] El presidente Donald Trump publicó este viernes 25 de diciembre en Truth Social un mensaje navideño centrado en la criminalidad, la migración y las elecciones intermedias, según The Hill, UPI y Milenio.
+
+[DECLARACIÓN: Donald Trump] Deseó feliz Navidad a todos, salvo a quienes cometen crímenes violentos. Llamó «enfermos» y «bárbaros» a personas que, dijo, deben ser expulsadas del país, según 24 Horas y Just the News.
+
+[HECHO] El mensaje criticó a Nueva York, Chicago y Los Ángeles, ciudades gobernadas por demócratas, según UPI y Telemundo.
+
+## Lo que dijo sobre el crimen
+
+[DECLARACIÓN: Donald Trump] Afirmó que la criminalidad está en mínimos históricos y que el homicidio se encuentra en su nivel más bajo desde 1900, según The Hill y El Tiempo de Chihuahua.
+
+[ANÁLISIS] Es una afirmación del presidente, y los reportes consultados no la verifican de forma independiente. Las estadísticas nacionales comparables no se remontan con la misma calidad a 1900, de modo que una comparación tan larga exige cautela. Además, los homicidios ya venían bajando antes de su regreso a la Casa Blanca, en enero de 2025.
+
+## Lo que dijo sobre las elecciones
+
+[DECLARACIÓN: Donald Trump] Sostuvo que los republicanos perdieron en noviembre porque él no aparecía en la boleta, según Just the News y Quartz. Los demócratas ganaron el control del Congreso en esos comicios.
+
+[HECHO] Después publicó un segundo mensaje, más corto y optimista, en el que felicitó a todos y habló de un gran año para el país, según Yahoo News y El Comercio.
+
+## Cómo leerlo
+
+[ANÁLISIS] No hay un anuncio de política en el texto. Su interés está en lo que adelanta: Trump llega a 2027 con un Congreso opositor y parece decidido a mantener la migración y la seguridad como ejes de su discurso. Son dos temas que puede empujar con decisiones ejecutivas, sin depender de los legisladores.
+
+[ANÁLISIS] El uso de fechas religiosas para el mensaje político tampoco es nuevo en él: hizo publicaciones similares en años anteriores.
+
+## Qué sigue
+
+[ANÁLISIS] El nuevo Congreso se instala a principios de enero. Ahí se verá si la Casa Blanca busca acuerdos sobre el presupuesto migratorio o si opta por la confrontación.`,
+    context: "Los demócratas ganaron las elecciones intermedias de noviembre de 2026 y controlarán ambas cámaras del Congreso.",
+    whyItMatters: "Anticipa el tono con el que la Casa Blanca encarará dos años con un Congreso opositor.",
+    consequences: "La migración seguirá en el centro del debate y podría complicar la negociación presupuestaria.",
+    mexicoImpact: "Los mexicanos son el grupo más numeroso de inmigrantes en Estados Unidos. Un discurso más duro suele acompañar a más operativos y deportaciones.",
+    mapEvent: { lat: 38.8977, lng: -77.0365, kind: "evento", label: "Casa Blanca, Washington (ubicación de referencia)" },
+    sources: [
+      src("The Hill — Donald Trump shares Christmas message on crime, midterm losses", "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"),
+      src("UPI — Trump's Christmas message focuses on NYC crime, GOP midterm losses", "https://www.upi.com/Top_News/US/2026/12/25/trump-christmas-message/2471798228003"),
+      src("Just the News — Trump leads Christmas message with hits on crime, midterms, and immigration", "https://justthenews.com/politics-policy/all-things-trump/trump-leads-christmas-message-hits-crime-midterms-and-immigration"),
+      src("Milenio — Trump lanza mensaje de Navidad contra migrantes y demócratas", "https://www.milenio.com/internacional/trump-mensaje-navidad-2026-criticas-migrantes-democratas"),
+      src("24 Horas — Trump critica a migrantes en su mensaje de Navidad", "https://24-horas.mx/mundo/trump-critica-a-migrantes-en-su-mensaje-de-navidad/"),
+      src("Telemundo — Trump mezcla Navidad y política en un mensaje por Truth Social", "https://www.telemundo62.com/noticias/eeuu/trump-centra-mensaje-navideno-crimen-inmigracion-elecciones/2627741/"),
+      src("Quartz — Trump publicó un mensaje de Navidad sobre delincuencia, inmigración y elecciones", "https://es.qz.com/trump-christmas-message-crime-immigration-midterms-122526"),
+      src("El Comercio — Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad", "https://elcomercio.pe/mundo/eeuu/trump-arremete-contra-democratas-e-inmigrantes-en-su-felicitacion-de-navidad-ultimas-noticia"),
+      src("El Tiempo de Chihuahua — «¡Feliz Navidad, excepto…!»: Trump publicó polémico mensaje", "https://www.tiempo.com.mx/internacional/feliz-navidad-excepto-trump-publico-polemico-mensaje/"),
+      src("Yahoo News — Trump Wishes Merry Christmas to Everyone Except Murderers", "https://www.yahoo.com/news/politics/articles/trump-wishes-merry-christmas-everyone-153834314.html"),
+    ],
+    authorName: DESK, authorRole: "Estados Unidos",
+  },
 ];
 
 export default day;

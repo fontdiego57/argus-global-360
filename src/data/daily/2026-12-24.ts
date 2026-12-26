@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-25T19:55:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
+    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-26T01:56:00Z", slug: "tregua-navidad-ucrania-primer-dia-rusia-346-violaciones-zelenski-prorroga", kind: "noticia",
     title: "Primer día de tregua en Ucrania: Rusia alega 346 violaciones y Zelenski pide extenderla dos semanas",
     subtitle: "El Kremlin responde que solo hay tres pausas acordadas. La cifra de incidentes es de Moscú y no tiene verificación independiente.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua", "Ucrania", "Rusia", "Zelenski", "Kremlin", "Navidad"],
@@ -47,6 +47,10 @@ const day: NewsSeed[] = [
 
 [HECHO] La tregua se mantenía en términos generales en su último día, pese a las denuncias de violaciones a lo largo del frente, según NBC News y Radio Free Europe/Radio Liberty. Ninguno de los dos medios reporta un acuerdo para extenderla.
 
+## Actualización del viernes 25 por la noche: termina la tregua y Rusia ataca Kiev
+
+[HECHO] La pausa venció a las 23:01 del viernes, hora de Kiev, sin prórroga, según RTÉ e Investing.com. Alrededor de una hora después, Rusia lanzó misiles contra la capital ucraniana, según Kyiv Independent y CBS News. Argus Global 360 lo cuenta en una nota aparte.
+
 ## La propuesta de dos semanas
 
 [HECHO] El presidente ucraniano propuso que las tres pausas se conviertan en una sola, sin interrupción, hasta la Navidad ortodoxa del 7 de enero, según Al Jazeera y RTÉ.
@@ -63,7 +67,7 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[ANÁLISIS] El viernes por la noche se verá si los combates se reanudan de inmediato. Entre esa hora y el 31 de diciembre no hay ningún alto el fuego pactado.`,
+[ANÁLISIS] Los ataques contra las ciudades se reanudaron el mismo viernes. Hasta la pausa de Año Nuevo no hay ningún alto el fuego pactado.`,
     context: "Estados Unidos medió para acordar tres pausas de 48 horas. La primera comenzó la noche del 23 de diciembre, tras un ataque ruso que dejó al menos 17 muertos.",
     whyItMatters: "Es la prueba de si ambos países pueden cumplir un acuerdo limitado antes de discutir uno mayor.",
     consequences: "Un cumplimiento razonable favorecería la segunda pausa, la de Año Nuevo. Un ataque de gran escala la pondría en riesgo.",
@@ -94,8 +98,12 @@ const day: NewsSeed[] = [
       src("El Universal — Rusia y Ucrania viven tregua navideña; Zelensky pide prolongarla", "https://www.eluniversal.com.mx/mundo/rusia-y-ucrania-viven-tregua-navidena-zelensky-pide-prolongarla-hasta-el-7-de-enero/"),
       src("NBC News — Russia-Ukraine Christmas truce holds, but an extension is elusive", "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"),
       src("RFE/RL — Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension", "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"),
+      src("RTÉ — Christmas ceasefire between Russia and Ukraine ends", "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"),
+      src("Investing.com — Russia strikes Kyiv within hours of Christmas ceasefire end", "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122"),
+      src("Kyiv Independent — Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends", "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"),
+      src("CBS News — Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says", "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"),
     ],
-    developing: true, authorName: DESK, authorRole: "Internacional",
+    developing: false, authorName: DESK, authorRole: "Internacional",
   },
   {
     at: "2026-12-24T12:55:00Z", eventDate: "2026-12-23T21:00:00Z", slug: "onu-catherine-pollard-secretaria-general-interina-primera-mujer", kind: "noticia",
@@ -194,7 +202,7 @@ const day: NewsSeed[] = [
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },
   {
-    at: "2026-12-24T12:55:00Z", slug: "huties-reivindican-ataques-central-electrica-riad-refineria-yanbu-24-diciembre", kind: "noticia",
+    at: "2026-12-24T12:55:00Z", updatedAt: "2026-12-26T01:56:00Z", slug: "huties-reivindican-ataques-central-electrica-riad-refineria-yanbu-24-diciembre", kind: "noticia",
     title: "Los hutíes reivindican ataques a una central eléctrica de Riad y a la refinería de Yanbu",
     subtitle: "La coalición encabezada por Arabia Saudita dice que derribó un misil y cuatro drones. No hay confirmación independiente de daños.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["SAU", "YEM"], tags: ["hutíes", "Arabia Saudita", "Yanbu", "Riad", "petróleo", "Yemen"],
@@ -214,6 +222,8 @@ const day: NewsSeed[] = [
 [DECLARACIÓN: Turki al-Maliki] El portavoz de la coalición señaló también que horas antes se derribaron cuatro drones lanzados contra Riad, según Al Jazeera y Beloud.
 
 [EN DESARROLLO] No hay confirmación independiente de los daños que afirman los hutíes. Los reportes consultados tampoco indican si hubo cortes de luz en Riad o interrupciones en las refinerías.
+
+[HECHO] Actualización del viernes 25: la coalición informó que derribó otro dron hutí dirigido a la región de Riad, según Asharq Al-Awsat y Pakistan Today.
 
 ## Por qué importa Yanbu
 
@@ -235,6 +245,8 @@ const day: NewsSeed[] = [
       src("The Defense Post — Houthis Claim Strikes on Saudi Refineries, Riyadh Power Station", "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"),
       src("The Times of Israel — Saudi-led coalition intercepts Houthi missile fired towards eastern Saudi Arabia", "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-intercepts-houthi-missile-fired-towards-eastern-saudi-arabia"),
       src("Beloud — Iran war live: Houthi drones target Riyadh", "https://www.beloud.com/news/153961720"),
+      src("Asharq Al-Awsat — Coalition: Air Defenses Intercept, Destroy Drone Launched by Houthis at Riyadh Region", "https://english.aawsat.com/gulf/5356756-coalition-air-defenses-intercept-destroy-drone-launched-houthis-riyadh-region"),
+      src("Pakistan Today — Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh", "https://www.pakistantoday.com.pk/2026/12/25/saudi-led-coalition-says-houthi-drone-intercepted-destroyed-near-riyadh"),
       src("CNBC — Oil prices drop as supply fears recede after Trump rules out immediate Iran action", "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"),
       src("HDFC Sky — Oil Prices Today: Brent Falls to $90.2, WTI at $81.1", "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"),
     ],
