@@ -1,8 +1,8 @@
-import { DESK, photo, src, type NewsSeed } from "../news";
+import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-26T12:56:00Z", eventDate: "2026-12-25T23:00:00Z", slug: "brasil-incendio-asilo-porto-belo-santa-catarina-14-muertos-navidad", kind: "noticia", featured: true,
+    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-26T19:55:00Z", eventDate: "2026-12-25T23:00:00Z", slug: "brasil-incendio-asilo-porto-belo-santa-catarina-14-muertos-navidad", kind: "noticia", featured: true,
     title: "Un incendio en una residencia de ancianos deja al menos 14 muertos en Porto Belo, Brasil, la noche de Navidad",
     subtitle: "La alcaldía habló primero de 17 fallecidos; los bomberos confirman 14. Todavía no se conoce la causa.",
     category: "america-latina", regions: ["america-latina"], countries: ["BRA"], tags: ["Brasil", "Porto Belo", "Santa Catarina", "incendio", "adultos mayores", "Navidad"],
@@ -31,7 +31,9 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[EN DESARROLLO] En los reportes consultados no hay información clara sobre los permisos de funcionamiento del lugar ni una lista oficial de víctimas.
+[HECHO] Actualización del sábado 26 por la tarde: la alcaldía afirmó que la casa de reposo tenía sus permisos en regla, según Jornal Razão y Nova Era News.
+
+[EN DESARROLLO] La identificación de los cuerpos avanza, pero los conteos difieren: unos reportes hablan de seis víctimas identificadas y otros de ocho. También varía el número de sobrevivientes. La causa del fuego sigue sin determinarse.
 
 [ANÁLISIS] El peritaje y la identificación de los cuerpos marcarán los próximos días. De ahí saldrá si hay responsabilidades de los dueños o fallas en la supervisión pública.`,
     context: "Porto Belo es un municipio turístico del litoral norte de Santa Catarina, en el sur de Brasil.",
@@ -48,6 +50,9 @@ const day: NewsSeed[] = [
       src("El Conurbano — Incendio en residencia de ancianos en Brasil deja al menos 14 muertos y ocho heridos", "https://elconurbano.com.ar/al-menos-14-muertos-y-ocho-heridos-en-el-incendio-de-una-residencia-de-ancianos-en-el-sur-de-brasil/90838/"),
       src("ND Mais — Jorginho Mello decreta luto oficial em Santa Catarina após incêndio em lar de idosos", "https://ndmais.com.br/politica/jorginho-mello-decreta-luto-oficial-em-santa-catarina-apos-incendio-em-lar-de-idosos-deixar-ao-menos-13-mortos/"),
       src("ND Mais — Após incêndio em lar de idosos, Prefeitura de Porto Belo se manifesta", "https://ndmais.com.br/seguranca/apos-incendio-em-lar-de-idosos-prefeitura-de-porto-belo-se-manifesta/"),
+      src("Jornal Razão — Alvarás em dia e 14 idosos mortos: o que diz o prefeito de Porto Belo", "https://jornalrazao.com/seguranca/prefeito-porto-belo-alvaras-incendio-lar-de-idosos"),
+      src("Nova Era News — Casa de repouso em Porto Belo tinha alvará regular", "https://novaeranews.com.br/casa-de-repouso-em-porto-belo-tinha-alvara-regular/"),
+      src("Metrópoles — Vítimas de incêndio em lar de idosos de SC começam a ser identificadas", "https://www.metropoles.com/brasil/vitimas-de-incendio-em-lar-de-idosos-de-sc-comecam-a-ser-identificadas"),
       src("Brasil 247 — Bombeiros concluem operação de combate a incêndio que deixou 14 mortos em SC", "https://www.brasil247.com/sul/bombeiros-concluemoperacao-de-combate-a-incendio-que-deixou-14-mortos-em-sc/"),
     ],
     developing: true, authorName: DESK, authorRole: "América Latina",
@@ -415,6 +420,382 @@ const day: NewsSeed[] = [
       src("Arab News — Coalition targets Houthi resources at Yemen's Ras Issa port", "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-says-three-ships-breached-inspection-rules-3017104"),
     ],
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", slug: "kataib-hezbola-amenaza-embajada-eu-bagdad-250-metros-irak-alerta-detenciones", kind: "noticia", featured: true,
+    title: "Kataib Hezbolá pide alejarse de la embajada de EE. UU. en Bagdad e Irak despliega fuerzas de seguridad",
+    subtitle: "La milicia fijó un perímetro de 250 metros desde las 18:00 del sábado, después de la detención de varios de sus miembros.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["IRQ", "USA", "IRN"], tags: ["Irak", "Bagdad", "Kataib Hezbolá", "embajada de Estados Unidos", "Ali al-Zaidi", "milicias"],
+    summary: [
+      "El grupo proiraní dice que el gobierno cruzó una «línea roja» al detener a sus integrantes.",
+      "También amenaza a empresas que vincula con el primer ministro Ali al-Zaidi.",
+      "En los reportes consultados no hay constancia de un ataque contra la embajada.",
+    ],
+    body: `[HECHO] La milicia iraquí Kataib Hezbolá, aliada de Irán, advirtió este sábado 26 de diciembre a los vecinos de la embajada de Estados Unidos en Bagdad que se mantengan al menos a 250 metros del edificio a partir de las 18:00, hora local (9:00 en el centro de México), según Al Jazeera, The Times of Israel y Gulf News.
+
+[DECLARACIÓN: Abu Mujahid al-Assaf, jefe de seguridad de Kataib Hezbolá] Sostuvo que las autoridades iraquíes cruzaron una «línea roja» al detener a miembros del grupo, según Al Jazeera y Arab News.
+
+## La respuesta del gobierno
+
+[HECHO] El Ministerio del Interior ordenó un despliegue amplio de fuerzas en la capital, y el Servicio Antiterrorista prometió responder «con puño de hierro» a cualquier amenaza, según Gulf News y The Times of Israel.
+
+[HECHO] Una fuente de seguridad iraquí dijo que las detenciones continuarán hasta arrestar a todos los dirigentes buscados, según The National y Gulf News.
+
+[EN DESARROLLO] No hay una cifra oficial de detenidos. Los reportes hablan de «varios», y un conteo mayor atribuido a fuentes anónimas no está confirmado.
+
+## La presión sobre el primer ministro
+
+[HECHO] El grupo dio además tres días a los depositantes de un banco y a los empleados de compañías que asocia con el primer ministro, Ali al-Zaidi, para cortar su relación con ellas, según Al Jazeera y The National.
+
+[ANÁLISIS] Ese segundo mensaje importa tanto como el de la embajada. Un perímetro de 250 metros amenaza a Washington; un ultimátum a empresas y ahorradores busca que el costo lo pague Al-Zaidi en lo económico y lo personal. La milicia intenta que desarmarla resulte más caro que tolerarla.
+
+## Cómo se llegó aquí
+
+[HECHO] Un día antes, Kataib Hezbolá reivindicó un ataque con drones contra una base estadounidense en Kuwait. El gobierno iraquí le exige dejar su bastión de Jurf al-Sakhar y entregar las armas, algo que el grupo rechaza, según Middle East Eye y The National.
+
+[ANÁLISIS] Bagdad pasó de fijar plazos a detener gente. Es el paso que varios gobiernos iraquíes evitaron por temor a un choque dentro del propio Estado, donde las milicias tienen aliados y cargos.
+
+## Qué sigue
+
+[EN DESARROLLO] En los reportes consultados no aparece un ataque contra la embajada después de la hora señalada, ni una respuesta pública de Washington.
+
+[ANÁLISIS] Las próximas señales serán tres: si siguen las detenciones, si el grupo cumple la amenaza y si los partidos que apoyan a Al-Zaidi lo respaldan. Un ataque a la sede diplomática haría muy probable una represalia estadounidense en suelo iraquí.`,
+    context: "Kataib Hezbolá es una de las milicias proiraníes más fuertes de Irak. La embajada de Estados Unidos está en la Zona Verde de Bagdad y ha sido atacada en otras ocasiones.",
+    whyItMatters: "Es un choque abierto entre el Estado iraquí y una milicia armada, con una sede diplomática estadounidense en medio.",
+    consequences: "Puede derivar en combates en Bagdad o en una represalia de Estados Unidos, y complicar la gestión iraquí ante Teherán.",
+    mexicoImpact: "Una escalada en Irak, gran exportador de crudo, presionaría al alza el petróleo y el costo de los combustibles que México importa.",
+    mapEvent: { lat: 33.2989, lng: 44.3964, kind: "tension", label: "Embajada de EE. UU., Bagdad (ubicación aproximada)" },
+    sources: [
+      src("Al Jazeera — Iraq tightens security across Baghdad as Iran-backed fighters issue threats", "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"),
+      src("The National — Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested", "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"),
+      src("The Times of Israel — Iraq authorities vow to respond 'with iron fist' after pro-Iran group threatens US embassy", "https://www.timesofisrael.com/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threatens-us-embassy/"),
+      src("Gulf News — Iraq Cracks Down on Pro-Iran Militia After US Embassy Threats Escalate", "https://gulfnews.com/world/mena/iraq-moves-against-pro-iran-militia-after-us-embassy-threat-1.500796870"),
+      src("Arab News — Iraq's Kataib Hezbollah warns residents near US embassy to move away", "https://www.arabnews.com/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-security-tightened-in-baghdad-3017846"),
+      src("Middle East Eye — Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave", "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", eventDate: "2026-12-25T18:00:00Z", slug: "marina-asegura-1-2-toneladas-cocaina-chiapas-navidad-39-bultos", kind: "noticia",
+    title: "La Marina asegura 1.2 toneladas de presunta cocaína en el Pacífico, frente a Chiapas",
+    subtitle: "La carga flotaba a unas 340 millas náuticas de Puerto Chiapas. No se reportan detenidos y el peso es preliminar.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Marina", "Chiapas", "cocaína", "Puerto Chiapas", "narcotráfico", "FGR"],
+    summary: [
+      "El hallazgo fue el viernes 25 de diciembre y la Marina lo informó el sábado.",
+      "La dependencia calcula una afectación de 310 millones de pesos al crimen organizado.",
+      "El cargamento quedó a disposición de la Fiscalía General de la República.",
+    ],
+    body: `[HECHO] La Secretaría de Marina aseguró el viernes 25 de diciembre alrededor de 1.2 toneladas de una sustancia con características de cocaína en el océano Pacífico, a unas 340 millas náuticas al suroeste de Puerto Chiapas, según El Universal, UnoTV y El Heraldo de México.
+
+[HECHO] El personal naval encontró los bultos durante un operativo de vigilancia por mar y aire. La mayoría de los medios, entre ellos N+ y El Heraldo de México, cuenta 39 paquetes; El Universal habla de cerca de 40.
+
+## Qué pasó con la carga
+
+[HECHO] El buque Chiapas la llevó al muelle de Puerto Chiapas. Quedó a disposición de la Fiscalía General de la República, con apoyo de la Secretaría de Seguridad y Protección Ciudadana, según Político MX y Noticaribe.
+
+[EN DESARROLLO] El peso es preliminar. La cifra definitiva la dará la autoridad ministerial, según El Universal y UnoTV. Tampoco se informó de personas detenidas ni del origen o destino del cargamento.
+
+## Las cifras oficiales
+
+[DECLARACIÓN: Secretaría de Marina] Estima que la droga equivale a cerca de 1.7 millones de dosis y que el decomiso representa una afectación de unos 310 millones de pesos para la delincuencia organizada, según El Universal y Noticaribe.
+
+[DECLARACIÓN: Secretaría de Marina] Afirma que en el actual gobierno se han asegurado más de 100 toneladas de cocaína en el mar, según Noticaribe y Proyecto Puente. La Razón de México lo resume como cerca de 100 toneladas.
+
+[ANÁLISIS] El valor en pesos y el número de dosis son cálculos de la propia autoridad. Sirven para dar una idea de la escala, pero no equivalen a una pérdida comprobada de un grupo concreto.
+
+## No es el primer caso del año
+
+[HECHO] El 1 de julio, la Marina informó de otro aseguramiento de tamaño parecido frente a Chiapas. En aquel operativo sí hubo ocho detenidos, según La Razón de México y El Universal.
+
+[ANÁLISIS] La diferencia es importante para la investigación. Cuando la carga aparece a la deriva y sin tripulación, se saca droga de circulación, pero queda menos información para llegar a quien la envió. Una hipótesis habitual en estos casos es que los traficantes la arrojen al agua al detectar vigilancia o que la dejen para que otra embarcación la recoja. Aquí no hay datos públicos que permitan saberlo.
+
+## Qué sigue
+
+[ANÁLISIS] Falta el dictamen que confirme la sustancia y su peso. También habrá que ver si la Fiscalía abre una línea sobre la ruta de los bultos.`,
+    context: "El Pacífico sur mexicano es una de las rutas marítimas que usa el tráfico de cocaína procedente de Sudamérica.",
+    whyItMatters: "Muestra que el corredor marítimo frente a Chiapas sigue activo, en un estado donde los grupos criminales se disputan territorio.",
+    consequences: "Puede reforzar la vigilancia naval en la zona y sumarse a las cifras que México presenta ante Estados Unidos.",
+    mexicoImpact: "La seguridad en la frontera sur y la cooperación antidrogas con Washington dependen en parte de estos operativos.",
+    mapEvent: { lat: 14.7, lng: -92.4, kind: "evento", label: "Puerto Chiapas (referencia; el hallazgo fue a unas 340 millas náuticas)" },
+    sources: [
+      src("El Universal — Semar asegura 1.2 toneladas de presunta cocaína en costas de Chiapas", "https://www.eluniversal.com.mx/nacion/semar-asegura-12-toneladas-de-presunta-cocaina-en-costas-de-chiapas-calcula-afectacion-de-310-mdp-al-crimen/"),
+      src("UnoTV — Marina asegura más de 1.2 toneladas de presunta cocaína frente a costas de Chiapas", "https://www.unotv.com/nacional/marina-asegura-mas-de-1-2-toneladas-de-presunta-cocaina-frente-a-costas-de-chiapas/"),
+      src("El Heraldo de México — Marina asegura 1.2 toneladas de presunta cocaína frente a las costas de Chiapas en Navidad", "https://heraldodemexico.com.mx/nacional/2026/12/26/marina-asegura-12-toneladas-de-presunta-cocaina-frente-a-las-costas-de-chiapas-en-navidad-2938856.html"),
+      src("N+ — Marina decomisa más de una tonelada de posible cocaína frente a costas de Chiapas", "https://www.nmas.com.mx/chiapas/seguridad/marina-decomisa-mas-de-una-tonelada-de-posible-cocaina-frente-a-costas-de-chiapas/"),
+      src("Político MX — Marina asegura más de 1.2 toneladas de presunta cocaína en Chiapas", "https://politico.mx/2026/12/26/marina-asegura-mas-de-12-toneladas-de-presunta-cocaina-en-chiapas/"),
+      src("Noticaribe — Marina asegura 1.2 toneladas de presunta cocaína frente a Chiapas durante Navidad", "https://noticaribe.com.mx/2026/12/26/marina-asegura-1-2-toneladas-de-presunta-cocaina-frente-a-chiapas-durante-navidad/"),
+      src("Proyecto Puente — Marina asegura 1.2 toneladas de presunta cocaína durante Navidad", "https://proyectopuente.com.mx/2026/12/26/marina-asegura-1-2-toneladas-de-presunta-cocaina-durante-navidad-frente-a-las-costas-de-chiapas"),
+      src("La Razón de México — Marina asegura más de una tonelada de cocaína frente a costas de Chiapas", "https://www.razon.com.mx/mexico/2026/12/26/marina-asegura-mas-de-una-tonelada-de-cocaina-frente-a-costas-de-chiapas/"),
+      src("La Razón de México — La Marina consigue su sexto mayor decomiso de cocaína (1 jul 2026)", "https://www.razon.com.mx/mexico/2026/07/01/marina-asegura-12-toneladas-de-cocaina-frente-a-costa-de-chiapas-hay-8-detenidos/"),
+      src("El Universal — Marina asegura más de 1 tonelada de cocaína; detiene a ocho personas (julio)", "https://www.eluniversal.com.mx/estados/secretaria-de-marina-asegura-mas-de-1-tonelada-de-cocaina-frente-a-costas-de-chiapas-detiene-a-ocho-personas/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", slug: "hezbola-bloquea-carretera-aeropuerto-beirut-26-diciembre-vuelo-doha-cancelado", kind: "noticia",
+    title: "Simpatizantes de Hezbolá bloquean los accesos al aeropuerto de Beirut tras la pausa de Navidad",
+    subtitle: "Los pasajeros cruzaron a pie entre barricadas de tierra. Middle East Airlines canceló un vuelo a Doha.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN"], tags: ["Líbano", "Hezbolá", "Beirut", "aeropuerto", "protestas", "desarme"],
+    summary: [
+      "El bloqueo empezó alrededor del mediodía del sábado 26 y seguía horas después.",
+      "Es la protesta más larga del grupo ante el aeropuerto, según The Times of Israel.",
+      "El detonante es un caso judicial por explosivos y el plan para desarmar a Hezbolá.",
+    ],
+    body: `[HECHO] Simpatizantes de Hezbolá bloquearon este sábado 26 de diciembre la carretera que lleva al aeropuerto internacional Rafic Hariri de Beirut, con barricadas de tierra y neumáticos encendidos, según Anadolu, Arab News e Infobae (EFE).
+
+[HECHO] La protesta comenzó hacia el mediodía y retomó una campaña que el grupo había suspendido dos días por Navidad. Seis horas más tarde la vía seguía cerrada, según The Times of Israel, que la describe como la más larga ante el aeropuerto.
+
+## Efecto en los vuelos
+
+[HECHO] Los viajeros tuvieron que caminar para llegar a la terminal, con ayuda de soldados libaneses, según The National y Prensa Latina.
+
+[HECHO] Middle East Airlines canceló su vuelo de la noche a Doha «por las circunstancias actuales», según The National y The Times of Israel. Otros vuelos seguían programados.
+
+## Qué reclaman
+
+[HECHO] Las protestas llevan más de tres semanas. Rechazan que el gobierno enviara a una instancia judicial de alto nivel el caso de unos explosivos incautados a Hezbolá, y también las medidas para desarmar al grupo, según Arab News y Prensa Latina.
+
+[DECLARACIÓN: comité organizador de la protesta] Acusó a las autoridades de someterse a «dictados extranjeros», según Anadolu y Prensa Latina.
+
+## La lectura
+
+[ANÁLISIS] El aeropuerto es el punto más sensible que Hezbolá puede tocar sin usar las armas. Es la principal puerta aérea del país y en estas fechas recibe a miles de libaneses que viven fuera. Cerrar su acceso unas horas daña la economía y muestra que el Estado no controla del todo su propia entrada.
+
+[ANÁLISIS] La táctica también tiene un costo para el grupo. Perjudica a viajeros de todas las comunidades y puede reforzar el argumento del gobierno de que solo el Estado debe tener fuerza armada.
+
+## Qué sigue
+
+[EN DESARROLLO] En los reportes consultados no hay confirmación de cuándo se reabrió la carretera. El miércoles 23, el ejército despejó las vías después de otro bloqueo.
+
+[ANÁLISIS] El punto por vigilar es si el ejército retira las barricadas por la fuerza. Hasta ahora ha buscado evitar un choque directo, y un enfrentamiento con heridos cambiaría la crisis.`,
+    context: "El gobierno libanés se comprometió a desarmar a Hezbolá tras la guerra con Israel. El 20 de diciembre, el grupo realizó en Beirut su mayor manifestación contra el gobierno.",
+    whyItMatters: "La disputa por las armas de Hezbolá ya afecta la conexión aérea del país.",
+    consequences: "Nuevos cierres pueden provocar más cancelaciones y aumentar el riesgo de choques con el ejército.",
+    mexicoImpact: "México tiene una comunidad numerosa de origen libanés. Quien viaje a Beirut en estas fechas debe confirmar su vuelo y calcular más tiempo para llegar a la terminal.",
+    mapEvent: { lat: 33.8209, lng: 35.4884, kind: "tension", label: "Aeropuerto Rafic Hariri, Beirut" },
+    sources: [
+      src("The National — Beirut airport road blocked by Hezbollah protesters as airline cancels flight", "https://www.thenationalnews.com/news/mena/2026/12/26/beirut-airport-road-blocked-by-hezbollah-protesters-as-airline-cancels-flight/"),
+      src("Arab News — Hezbollah supporters block Beirut airport as anti-govt protests resume", "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"),
+      src("The Times of Israel — Hezbollah stages longest sit-in yet outside Beirut airport", "https://www.timesofisrael.com/liveblog_entry/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-access/"),
+      src("Anadolu — Hezbollah supporters block Beirut airport road as protests resume", "https://aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-airport-road-as-protests-resume/4171775"),
+      src("Infobae (EFE) — Adeptos de Hizbulá retoman protestas y bloquean la carretera al aeropuerto de Beirut", "https://www.infobae.com/america/agencias/2026/12/26/adeptos-de-hizbula-retoman-protestas-y-bloquean-la-carretera-al-aeropuerto-de-beirut/"),
+      src("Prensa Latina — Protestas de Hezbolá bloquean acceso al aeropuerto de Beirut", "https://www.prensa-latina.cu/2026/12/26/protestas-de-hezbola-bloquean-acceso-al-aeropuerto-de-beirut/"),
+      src("Al Jazeera — Lebanon's army reopens Beirut's roads after Hezbollah protests continue (23 dic)", "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", eventDate: "2026-12-24T08:00:00Z", slug: "cdmx-asesinan-el-dramas-hijo-fundador-union-tepito-barberia-dos-detenidos", kind: "noticia",
+    title: "Asesinan en una barbería de la CDMX a «El Dramas», hijo de un fundador señalado de La Unión Tepito",
+    subtitle: "Hay dos detenidos y dos heridos. Circulan mensajes de represalia contra La Anti-Unión.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Ciudad de México", "La Unión Tepito", "La Anti-Unión", "Venustiano Carranza", "seguridad", "homicidio"],
+    summary: [
+      "El ataque fue la madrugada del jueves 24 de diciembre en la calle San Antonio Tomatlán.",
+      "La policía capitalina detuvo a un hombre y una mujer como probables responsables.",
+      "Las autoridades investigan si el caso forma parte de la disputa entre grupos rivales.",
+    ],
+    body: `[HECHO] Edwin Osvaldo «N», alias «El Dramas», murió después de un ataque a balazos dentro de una barbería de la calle San Antonio Tomatlán, en la Ciudad de México, la madrugada del jueves 24 de diciembre, según Milenio, Infobae y Ovaciones.
+
+[HECHO] Los agresores entraron hacia las 2:00 y dispararon contra los presentes. La víctima fue llevada a un hospital, donde falleció. Otros dos hombres resultaron heridos, según Milenio y Telediario.
+
+[EN DESARROLLO] Los medios no coinciden en la alcaldía. Milenio y Ovaciones sitúan el local en Venustiano Carranza; El Gráfico, en la colonia Centro, alcaldía Cuauhtémoc.
+
+## Los detenidos
+
+[HECHO] Policías capitalinos detuvieron cerca del lugar a dos personas, identificadas como Isaías «N» y Raquel «N», según Milenio y Telediario. Fueron presentadas como probables responsables. Su situación jurídica no se ha dado a conocer y se presume su inocencia mientras un juez no resuelva lo contrario.
+
+## Quién era
+
+[HECHO] Era hijo de Raúl Rojas, alias «Mi Jefe», a quien las autoridades señalan como uno de los fundadores de La Unión Tepito, según Milenio e Infobae.
+
+[EN DESARROLLO] Tras el homicidio circularon mensajes de represalia contra integrantes de La Anti-Unión, atribuidos al padre y a otros presuntos mandos, según Infobae y Telediario. Argus Global 360 no los reproduce.
+
+## Por qué preocupa
+
+[HECHO] Las autoridades investigan si el ataque se relaciona con la disputa entre La Unión Tepito y La Anti-Unión, según Infobae y Ovaciones.
+
+[ANÁLISIS] El parentesco de la víctima eleva el riesgo de venganza, pero no prueba quién ordenó el ataque ni por qué. Conviene separar las dos cosas: hay detenidos por el homicidio, y hay una hipótesis sobre el conflicto entre grupos que todavía nadie ha demostrado.
+
+[ANÁLISIS] El lugar también cuenta. Un ataque en un negocio abierto al público pone en riesgo a clientes y trabajadores que nada tienen que ver con esa disputa. En esa zona hay además una actividad comercial intensa en fin de año.
+
+## Qué sigue
+
+[ANÁLISIS] Lo primero será saber si un juez vincula a proceso a los detenidos y qué móvil sostiene la Fiscalía capitalina. Lo segundo, si la policía refuerza la vigilancia en Venustiano Carranza y Cuauhtémoc, las dos alcaldías que mencionan los reportes.`,
+    context: "La Unión Tepito y su escisión, conocida como La Anti-Unión, se disputan desde hace años la extorsión y la venta de droga en el centro de la capital.",
+    whyItMatters: "Puede abrir un ciclo de represalias en una de las zonas comerciales más concurridas del país.",
+    consequences: "Posibles nuevos ataques y más presencia policial en el centro de la ciudad.",
+    mexicoImpact: "Los comerciantes y habitantes del centro son los más expuestos, tanto por la violencia como por la extorsión que financia a estos grupos.",
+    mapEvent: { lat: 19.4305, lng: -99.1205, kind: "evento", label: "Calle San Antonio Tomatlán, CDMX (ubicación aproximada)" },
+    sources: [
+      src("Milenio — Asesinan a El Dramas, hijo de líder fundador de La Unión Tepito", "https://www.milenio.com/policia/asesinan-el-dramas-hijo-lider-fundador-la-union-tepito"),
+      src("Infobae — Asesinan a 'El Dramas', hijo de fundador de La Unión Tepito, y su padre advierte venganza en CDMX", "https://www.infobae.com/mexico/2026/12/26/asesinan-a-el-dramas-hijo-de-fundador-de-la-union-tepito-y-su-padre-advierte-venganza-en-cdmx/"),
+      src("Ovaciones — Asesinan a \"El Dramas\" en una barbería de CDMX", "https://ovaciones.com/noticias/cdmx/asesinan-a-el-dramas-su-padre-es-uno-de-los-fundadores-de-la-union-tepito/1018853"),
+      src("Telediario — Asesinan a El Dramas, hijo de Mi Jefe, fundador de Unión Tepito", "https://www.telediario.mx/policia/asesinan-a-el-dramas-hijo-de-mi-jefe-fundador-union-tepito-en-cdmx"),
+      src("El Gráfico — Asesinan a El Dramas, hijo de un fundador de La Unión Tepito, en la Cuauhtémoc", "https://www.elgrafico.mx/la-roja/2026/12/26/no-mas-dramas-asesinan-a-el-dramas-hijo-de-un-fundador-de-la-union-tepito-en-la-cuauhtemoc/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", slug: "iran-tercer-buque-tanque-mina-ormuz-26-diciembre-sin-verificar", kind: "noticia",
+    title: "Irán reporta otro buque tanque en llamas por una mina junto a Ormuz; no hay verificación independiente",
+    subtitle: "La marina iraní habla de un tercer barco desde el viernes por la noche, pero los conteos difieren y ningún buque ha sido identificado.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRN", "USA"], tags: ["Irán", "Ormuz", "minas", "buques tanque", "CENTCOM", "petróleo"],
+    summary: [
+      "Teherán dice que el barco entró en una zona prohibida al este del estrecho.",
+      "Reuters no pudo verificar los reportes.",
+      "El 13 de diciembre, Estados Unidos desmintió una afirmación parecida.",
+    ],
+    body: `[DECLARACIÓN: Marina de Irán] Un tercer buque tanque se incendió la madrugada de este sábado 26 de diciembre tras chocar con una mina naval al este del estrecho de Ormuz, según el comunicado iraní recogido por Investing.com, Yeni Şafak y Report. Teherán sostiene que el barco ignoró advertencias y entró en una zona prohibida.
+
+[HECHO] El comunicado no identifica el buque ni informa de víctimas, según Yeni Şafak y Report.
+
+## Los números no cuadran
+
+[EN DESARROLLO] El conteo cambia según el organismo iraní y la hora. La marina habla de tres barcos desde la noche del viernes; otros partes iraníes mencionan cuatro o cinco. Argus Global 360 no da un total.
+
+[HECHO] No hay confirmación externa. Reuters no pudo verificar los reportes y el Comando Central de Estados Unidos (CENTCOM) no había comentado estos últimos incidentes, según MLQ. Los demás reportes consultados atribuyen todo a la versión iraní.
+
+## Lo que dijo antes Washington
+
+[DECLARACIÓN: CENTCOM, 13 de diciembre] Ante una afirmación iraní similar, aseguró que ningún barco ha chocado con minas en las rutas de tránsito reconocidas internacionalmente en Ormuz, según Middle East Eye y National Security Journal.
+
+[ANÁLISIS] Las dos versiones podrían no contradecirse del todo. CENTCOM se refirió a las rutas reconocidas, e Irán dice que los barcos estaban en zonas que él mismo prohíbe. Ese matiz no confirma la versión iraní, pero muestra que ambos eligen con cuidado sus palabras.
+
+## Por qué leerlo con cautela
+
+[ANÁLISIS] A Teherán le conviene que las navieras crean que hay minas. Aunque ninguna estallara, el temor basta para subir el precio de los seguros y alejar barcos. Y hablar de minas, no de un ataque, traslada la culpa a quien navegó por ahí.
+
+[ANÁLISIS] Tampoco hay que descartar los incendios. En la zona se han reportado ataques reales contra buques durante todo el mes. Lo que falta es saber qué barcos fueron, dónde estaban y qué los dañó.
+
+## Qué sigue
+
+[ANÁLISIS] La prueba vendrá de los avisos marítimos, las imágenes satelitales y los dueños de los barcos. El mercado petrolero, cerrado el fin de semana, dará su lectura cuando se reanude la negociación.
+
+${INVEST}`,
+    context: "Irán restringe el paso por Ormuz desde que empezó la guerra con Estados Unidos e Israel, en febrero de 2026. El 23 de diciembre hizo una afirmación parecida que tampoco fue verificada.",
+    whyItMatters: "Por Ormuz pasa una parte importante del petróleo que se transporta por mar en el mundo.",
+    consequences: "Si se confirma, subirían los seguros y los fletes. Si no, queda como parte de la guerra de información en torno al estrecho.",
+    mexicoImpact: "Los sobresaltos en Ormuz mueven el precio internacional del crudo, que influye en los ingresos de Pemex y en el costo de la gasolina importada.",
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia, no muestra el incidente descrito."),
+    mapEvent: { lat: 25.9, lng: 57.0, kind: "tension", label: "Este del estrecho de Ormuz (ubicación de referencia)" },
+    sources: [
+      src("Investing.com — Iran says third tanker on fire after mine strike east of Hormuz", "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"),
+      src("Yeni Şafak — Iran says third oil tanker caught fire after striking naval mine", "https://en.yenisafak.com/world/iran-says-third-oil-tanker-caught-fire-after-striking-naval-mine-3727063"),
+      src("Report — Iranian Navy says third oil tanker catches fire near Strait of Hormuz", "https://report.az/en/other-countries/iranian-navy-says-third-oil-tanker-catches-fire-near-strait-of-hormuz"),
+      src("Al Jazeera — Iran says oil tanker ablaze after sea mine collision in Hormuz", "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz"),
+      src("MLQ — Iran says more tankers hit mines near Hormuz, with no outside confirmation", "https://mlq.ai/news/iran-says-more-tankers-hit-mines-near-hormuz-with-no-outside-confirmation/"),
+      src("Middle East Eye — US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz (13 dic)", "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"),
+      src("National Security Journal — Iran Just Got Handed a Flat Denial From CENTCOM", "https://nationalsecurityjournal.org/iran-just-got-handed-a-flat-denial-from-centcom-no-ships-have-ever-hit-sea-mines-in-the-recognized-shipping-lanes-through-hormuz/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", eventDate: "2026-12-24T12:00:00Z", slug: "tribunal-amsterdam-prohibe-venta-gafas-inteligentes-meta-paises-bajos-privacidad", kind: "noticia",
+    title: "Un tribunal de Ámsterdam ordena a Meta dejar de vender sus gafas con cámara en Países Bajos",
+    subtitle: "También le prohíbe usar grabaciones de residentes para entrenar inteligencia artificial. La empresa anunció que apelará.",
+    category: "tecnologia", regions: ["europa"], countries: ["NLD", "USA"], tags: ["Meta", "gafas inteligentes", "Ray-Ban", "privacidad", "RGPD", "inteligencia artificial"],
+    summary: [
+      "La decisión es del jueves 24 de diciembre y se aplica de inmediato.",
+      "La multa por incumplir es de 100 mil euros al día, con tope de 10 millones, desde el 18 de enero.",
+      "Es una medida provisional: no prohíbe usar las gafas que la gente ya compró.",
+    ],
+    body: `[HECHO] El Tribunal de Distrito de Ámsterdam ordenó el jueves 24 de diciembre a Meta que deje de vender en Países Bajos sus gafas con cámara, según Quartz, PetaPixel y Yahoo News. La orden abarca los modelos de las marcas Ray-Ban, Oakley y Meta.
+
+[HECHO] El tribunal consideró que la empresa no demostró una base legal suficiente para tratar los datos personales de quienes aparecen en las grabaciones, como exige el Reglamento General de Protección de Datos (RGPD) europeo, según CEA y The Firewall, una de las organizaciones demandantes.
+
+## Lo que incluye la orden
+
+[HECHO] Meta tampoco puede procesar grabaciones de residentes en Países Bajos hechas con las gafas, ni usarlas para entrenar inteligencia artificial, mientras no tenga una base legal válida, según Quartz y The Firewall.
+
+[HECHO] Si no cumple, pagará 100 mil euros por día desde el 18 de enero, con un máximo de 10 millones, según International Business Times y The Firewall.
+
+[HECHO] El tribunal rechazó las demandas contra EssilorLuxottica, el fabricante de lentes asociado con Meta, según Quartz y Techaeris.
+
+## Lo que no dice
+
+[HECHO] Es un fallo en un procedimiento urgente, no una sentencia definitiva. No prohíbe tener o usar gafas ya compradas ni afecta la venta en otros países, según Recording Law y Legal Desire.
+
+[DECLARACIÓN: Meta] La compañía dijo que apelará. Afirma que el fallo se basa en una evaluación incorrecta de su producto y que las gafas cumplen el RGPD, según Quartz y Yahoo News.
+
+## Por qué va más allá de un país
+
+[ANÁLISIS] La discusión no es si alguien puede llevar una cámara en la cara. Es quién responde por los datos de las personas grabadas sin haberlo aceptado. Un teléfono se nota cuando graba; unas gafas de aspecto normal, mucho menos.
+
+[ANÁLISIS] El RGPD es el mismo en toda la Unión Europea. El fallo no obliga a tribunales de otros países, pero les da un argumento ya elaborado. Las organizaciones de consumidores pueden intentar repetirlo.
+
+## Qué sigue
+
+[ANÁLISIS] La apelación dirá si la prohibición se mantiene. La fecha por observar es el 18 de enero, cuando empezarían las multas. Antes de eso sabremos si Meta retira el producto o cambia la forma en que trata las grabaciones.`,
+    context: "La demanda fue presentada por las organizaciones Offlimits y The Firewall, junto con la asociación de consumidores Consumentenbond.",
+    whyItMatters: "Es una de las primeras decisiones judiciales que frena la venta de gafas inteligentes por motivos de privacidad.",
+    consequences: "Puede impulsar demandas similares en Europa y obligar a los fabricantes a cambiar cómo avisan que están grabando.",
+    mexicoImpact: "El fallo no se aplica en México. La pregunta de fondo sí: la ley mexicana de datos personales también exige informar y, en muchos casos, pedir consentimiento para tratar la imagen de una persona.",
+    mapEvent: { lat: 52.3676, lng: 4.9041, kind: "evento", label: "Ámsterdam, Países Bajos" },
+    sources: [
+      src("Quartz — Meta will appeal a Dutch court ban on selling its smart glasses over privacy concerns", "https://qz.com/meta-appeal-dutch-court-smart-glasses-ban-122426"),
+      src("PetaPixel — Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears", "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/"),
+      src("Yahoo News — Dutch Court Orders Meta to Pull Smart Glasses From Sale in the Netherlands", "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"),
+      src("The Firewall — Offlimits and The Firewall Win: Judge Bans Meta Glasses Effective Immediately", "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"),
+      src("International Business Times — Meta Smart Glasses Ban in the Netherlands Puts Firm at Risk of €100,000-a-Day Penalty", "https://www.ibtimes.co.uk/dutch-court-meta-smart-glasses-ban-privacy-1840842"),
+      src("CEA — Amsterdam court suspends sales of Meta's smart glasses on privacy grounds", "https://ceadigilaw.org/en/blog/amsterdam-court-suspends-meta-smart-glasses-sales/"),
+      src("Techaeris — Dutch Court Bans Meta Glasses Sales in the Netherlands", "https://techaeris.com/2026/12/26/dutch-court-bans-meta-glasses/"),
+      src("Recording Law — Dutch Court Bans Meta Glasses Sales in Interim Privacy Ruling", "https://www.recordinglaw.com/news/netherlands-court-bans-meta-glasses-sales/"),
+      src("Legal Desire — Meta Smart Glasses Ban: Amsterdam Court Halts Ray-Ban Meta Sales", "https://legaldesire.com/meta-smart-glasses-ban-netherlands/"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-26T19:55:00Z", eventDate: "2026-12-24T12:00:00Z", slug: "google-descubre-puerta-trasera-anacron-linux-debian-ubuntu-26-10-como-actualizar", kind: "noticia",
+    title: "Google descubre una puerta trasera de un año en Anacron, un programa de Linux: a quién afecta y qué hacer",
+    subtitle: "Alcanza a Ubuntu 26.10 y a ramas de prueba de Debian. Las versiones estables más usadas no están afectadas.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Linux", "Debian", "Ubuntu", "Anacron", "Google", "ciberseguridad"],
+    summary: [
+      "El código malicioso se introdujo en diciembre de 2025 y permitía ejecutar programas con permisos de administrador.",
+      "Ya hay versiones corregidas para Debian y Ubuntu.",
+      "No se sabe si alguien llegó a usarlo en un ataque.",
+    ],
+    body: `[HECHO] Google informó del hallazgo de una puerta trasera en Anacron, un programa que ejecuta tareas programadas en sistemas Linux, según The Hacker News, BleepingComputer y LWN. El código llevaba alrededor de un año en los paquetes de Debian: se incorporó en diciembre de 2025.
+
+[HECHO] El fallo permite que alguien que ya tiene acceso limitado a un equipo ejecute código como administrador (root), según BleepingComputer y Tenable. Lleva el identificador CVE-2026-159651.
+
+## A quién afecta
+
+[HECHO] Las versiones comprometidas van de la 2.3-46 a la 2.3-53. Se distribuyeron en las ramas de desarrollo y prueba de Debian y en Ubuntu 26.10, según el registro de seguridad de Debian y Tenable. Kali Linux también figura entre los sistemas afectados, según BleepingComputer y Tenable.
+
+[HECHO] Debian 12 y 13, así como Ubuntu 24.04 LTS y 26.04 LTS, no están afectados, según Tenable y Shattered.
+
+## Qué hacer
+
+[HECHO] La versión corregida es la 2.3-53.1 en Debian y la 2.3-50ubuntu1.1 en Ubuntu 26.10, según Tenable y Corgea.
+
+- Para ver la versión instalada: \`dpkg -s anacron | grep Version\`
+- Para actualizar: \`sudo apt update && sudo apt upgrade\`
+
+[ANÁLISIS] Actualizar cierra la puerta, pero no revela si alguien entró antes. En un equipo con Ubuntu 26.10 que comparten varias personas o que guarda claves importantes, conviene revisar también los accesos recientes.
+
+## Lo que falta saber
+
+[EN DESARROLLO] No está claro si la puerta trasera se usó en ataques reales, según BleepingComputer y Tenable. Tampoco se conoce qué hacía exactamente el programa que debía activar.
+
+[ANÁLISIS] El alcance práctico es menor de lo que sugiere el titular, porque hace falta tener ya acceso al equipo. Lo grave es otra cosa: el código entró disfrazado de una corrección normal y nadie lo notó en un año. El caso recuerda al de XZ Utils, en 2024, cuando otra puerta trasera llegó a versiones de prueba de Linux.
+
+## Qué sigue
+
+[ANÁLISIS] La investigación tendrá que aclarar cómo se aprobó el cambio y si la misma cuenta tocó otros programas. Es probable que se reabra el debate sobre cuánta infraestructura crítica depende de proyectos que mantienen muy pocas personas.`,
+    context: "Debian es la base de muchas otras distribuciones de Linux, entre ellas Ubuntu y Kali. Lo que entra en sus ramas de prueba suele llegar meses después a otros sistemas.",
+    whyItMatters: "Linux mueve buena parte de los servidores del mundo, y un cambio malicioso en una pieza pequeña puede propagarse a millones de equipos.",
+    consequences: "Se esperan auditorías a otros paquetes y controles más estrictos sobre quién puede modificar el código.",
+    mexicoImpact: "Empresas, universidades y dependencias mexicanas usan Debian y Ubuntu. Quien tenga Ubuntu 26.10 o ramas de prueba de Debian debe actualizar cuanto antes.",
+    sources: [
+      src("The Hacker News — Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian", "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"),
+      src("BleepingComputer — Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux", "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"),
+      src("LWN — Anacron backdoor discovered in Debian", "https://lwn.net/Articles/1116500/"),
+      src("Tenable — CVE-2026-159651: anacron backdoor FAQ", "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"),
+      src("Debian Security Tracker — CVE-2026-159651", "https://security-tracker.debian.org/tracker/CVE-2026-159651"),
+      src("Corgea — Anacron root backdoor: which Debian and Ubuntu packages are affected?", "https://corgea.com/research/anacron-root-backdoor-cve-2026-159651-december-2026"),
+      src("Shattered — Anacron Root Backdoor: Ubuntu 26.10 Hit, 26.04 LTS Safe", "https://shattered.io/anacron-root-backdoor-cve-2026-159651-ubuntu-26-10-debian-forky-sid-dec-25/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
   },
 ];
 

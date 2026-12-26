@@ -439,7 +439,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-25T19:55:00Z", eventDate: "2026-12-23T12:00:00Z", slug: "china-segunda-operacion-maritima-este-taiwan-japon-filipinas-frontera", kind: "noticia",
+    at: "2026-12-25T19:55:00Z", updatedAt: "2026-12-26T19:55:00Z", eventDate: "2026-12-23T12:00:00Z", slug: "china-segunda-operacion-maritima-este-taiwan-japon-filipinas-frontera", kind: "noticia",
     title: "China lanza una segunda operación marítima al este de Taiwán por las pláticas entre Japón y Filipinas",
     subtitle: "Pekín la presenta como aplicación de la ley. Taipéi responde que China no tiene derechos soberanos en esas aguas.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["CHN", "TWN", "JPN", "PHL"], tags: ["Taiwán", "China", "Japón", "Filipinas", "guardia costera", "límites marítimos"],
@@ -464,7 +464,9 @@ ${INVEST}`,
 
 [HECHO] La guardia costera taiwanesa detectó tres buques oficiales chinos que salieron del puerto de Xiamen, escoltados por una patrulla, y envió sus propios barcos a vigilarlos, según Focus Taiwan y Taipei Times.
 
-[EN DESARROLLO] No hay un dato público sobre cuánto durará la operación. En los reportes consultados tampoco se menciona un enfrentamiento ni el abordaje de un barco comercial.
+[HECHO] Actualización del sábado 26: China dio por terminada la operación, que duró cuatro días, del 23 al 26 de diciembre, según Xinhua y Domino Theory.
+
+[DECLARACIÓN: Ministerio de Transporte de China] Afirma que recorrió 1,075 millas náuticas y revisó 205 barcos, según Xinhua. «Revisar» no equivale a abordar: en los reportes consultados no se menciona un abordaje ni un enfrentamiento.
 
 ## Por qué no es un ejercicio militar más
 
@@ -487,9 +489,11 @@ ${INVEST}`,
       src("Jiji Press — China Conducts Maritime Operation East of Taiwan", "https://jen.jiji.com/japan/politics/2026122400917/"),
       src("Focus Taiwan — China has no sovereign rights in waters east of Taiwan: CGA", "https://focustaiwan.tw/politics/202612240009"),
       src("Taipei Times — China has no rights over waters east of Taiwan: CGA", "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"),
+      src("Xinhua — China concludes 2nd maritime traffic enforcement operation in waters east of its Taiwan Island", "https://english.news.cn/20261226/64e546ffe0e24566bd1eedfad20b87fb/c.html"),
+      src("Domino Theory — China Concludes 'Special Maritime Law Enforcement Operation' Near Taiwan", "https://dominotheory.com/china-concludes-special-maritime-law-enforcement-operation-near-taiwan/"),
       src("Marine Insight — China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill", "https://www.marineinsight.com/china-maritime-law-enforcement-east-taiwan-rescue-drill/"),
     ],
-    developing: true, authorName: DESK, authorRole: "Internacional",
+    developing: false, authorName: DESK, authorRole: "Internacional",
   },
   {
     at: "2026-12-25T19:55:00Z", slug: "frente-frio-15-fin-de-semana-27-diciembre-lluvias-sureste-norte-heladas", kind: "noticia",
@@ -600,7 +604,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-26T01:56:00Z", updatedAt: "2026-12-26T12:56:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
+    at: "2026-12-26T01:56:00Z", updatedAt: "2026-12-26T19:55:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
     title: "Rusia ataca Kiev con misiles alrededor de una hora después de que terminó la tregua de Navidad",
     subtitle: "El alcalde Vitali Klitschko reporta daños en infraestructura crítica. Hay un muerto y 13 heridos, y parte de la ciudad se quedó sin agua.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "Ucrania", "Rusia", "tregua", "misiles", "Klitschko", "Navidad"],
@@ -620,6 +624,10 @@ ${INVEST}`,
 [HECHO] Actualización del sábado 26 por la mañana: el ataque dejó un muerto y 13 heridos en Kiev, según los servicios de emergencia citados por The Hill (AP) e Infobae (EFE).
 
 [HECHO] La margen izquierda del río Dniéper y algunas zonas de la derecha se quedaron sin suministro de agua, y hubo cortes de electricidad, según The Times of Israel, KRDO (CNN) y The Hill (AP).
+
+[HECHO] Actualización del sábado 26 por la tarde: unos 3,000 edificios de viviendas de Kiev están sin calefacción, según France 24 y UNN. La cifra suma los daños de este ataque y los de bombardeos anteriores a la tregua.
+
+[DECLARACIÓN: Volodímir Zelenski, presidente de Ucrania] Advirtió que Rusia acumula misiles para un ataque masivo en los últimos días del año, según LBC, TVP World y Fox News. Dijo que se basa en información de la inteligencia ucraniana; en los reportes consultados no hay confirmación independiente.
 
 [HECHO] También hubo un ataque en la región de Zaporiyia, donde murió una mujer mayor, según ABC News e Infobae. El número de heridos varía según la fuente.
 
@@ -662,6 +670,11 @@ ${INVEST}`,
       src("KRDO (CNN) — Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends", "https://krdo.com/news/national-world/cnn-world/2026/12/26/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"),
       src("The Times of Israel — Russian strikes on Kyiv at end of Christmas truce kill one, cut off water supply", "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say"),
       src("ABC News — Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach", "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"),
+      src("France 24 — Russian strikes on Kyiv leave more than 3,000 residential buildings without heat", "https://france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"),
+      src("UNN — In Kyiv, up to 3,000 buildings are without heat as a result of enemy strikes", "https://unn.ua/en/news/in-kyiv-up-to-3000-buildings-are-without-heat-as-a-result-of-enemy-strikes"),
+      src("LBC — Zelenskyy warns Russia is 'stockpiling missiles' for 'massive' New Year attack", "https://www.lbc.co.uk/article/zelenskyy-russia-stockpiling-missiles-massive-new-year-attack-5Hjdpwj_2/"),
+      src("TVP World — Russia preparing 'new massive attack' on Ukraine at end of year, says Zelenskyy", "https://tvpworld.com/97234520/zelenskyy-russia-preparing-new-massive-attack-on-ukraine"),
+      src("Fox News — Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year's'", "https://foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"),
       src("The Defense Post — Russia Says It Hit Kyiv Power Plant as Christmas Truce Expired", "https://thedefensepost.com/2026/12/26/russia-says-it-hit-kyiv-power-plant-as-christmas-truce-expired/"),
       src("Yahoo Noticias — Rusia ataca Kiev tras el alto el fuego de Navidad, deja un muerto", "https://es-us.noticias.yahoo.com/rusia-ataca-kiev-alto-fuego-113629686.html"),
     ],
