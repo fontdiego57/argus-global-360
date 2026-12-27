@@ -2,7 +2,7 @@ import { DESK, INVEST, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-27T12:55:00Z", slug: "israel-bombardea-bekaa-nabi-chit-hezbola-confirma-muerte-abu-issa-aoun", kind: "noticia", featured: true,
+    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-27T19:55:00Z", slug: "israel-bombardea-bekaa-nabi-chit-hezbola-confirma-muerte-abu-issa-aoun", kind: "noticia", featured: true,
     title: "Hezbolá confirma la muerte de su jefe militar e Israel bombardea el valle de la Bekaa",
     subtitle: "El presidente libanés habla de una escalada peligrosa. El grupo suspendió el bloqueo del aeropuerto de Beirut para el funeral.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "ISR"], tags: ["Hezbolá", "Israel", "Bilal Abu Issa", "Bekaa", "Nabi Chit", "Joseph Aoun", "alto el fuego"],
@@ -29,6 +29,12 @@ const day: NewsSeed[] = [
 
 [HECHO] Los simpatizantes de Hezbolá suspendieron el bloqueo de los accesos al aeropuerto de Beirut para que la gente asistiera al funeral, según L'Orient Today y Türkiye Today. Los vuelos se reanudaron tras unas 18 horas de cierre. La suspensión es temporal: no significa que las protestas hayan terminado.
 
+## El funeral y la advertencia
+
+[HECHO] Actualización de la tarde del domingo: Hezbolá despidió a su comandante con un funeral público en los suburbios del sur de Beirut, según The Washington Post e Israel National News.
+
+[DECLARACIÓN: Ali Daamoush] El jefe del Consejo Ejecutivo del grupo dijo en la ceremonia que mantienen todas las opciones abiertas, según Israel National News y Arab News (Reuters). No anunció una represalia concreta.
+
 ## Lo que no está claro
 
 [EN DESARROLLO] No hay una cifra única de víctimas del ataque del sábado. Al Jazeera habla del comandante y otras dos personas; elDiario.es, de al menos nueve muertos más. Tampoco hay un balance consolidado de los bombardeos en la Bekaa.
@@ -39,7 +45,7 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[ANÁLISIS] Lo inmediato es ver qué ocurre después del funeral: si vuelve el bloqueo del aeropuerto, si hay disparos contra el norte de Israel y si Washington interviene para contener a las partes.`,
+[ANÁLISIS] Lo inmediato es ver qué ocurre ahora que terminó el funeral: si vuelve el bloqueo del aeropuerto, si hay disparos contra el norte de Israel y si Washington interviene para contener a las partes.`,
     context: "Israel y Líbano pactaron en junio de 2026 un alto el fuego mediado por Estados Unidos. Israel ha seguido atacando a Hezbolá, que mantiene un pulso con el gobierno libanés por su desarme.",
     whyItMatters: "Es la mayor prueba para la tregua desde junio y golpea a la cúpula militar de Hezbolá.",
     consequences: "Aumenta el riesgo de represalias, de nuevos bombardeos y de más interrupciones en el aeropuerto de Beirut.",
@@ -56,6 +62,9 @@ const day: NewsSeed[] = [
       src("Israel National News — IDF issues unusual warning ahead of Hezbollah strike", "https://www.israelnationalnews.com/news/439635"),
       src("L'Orient Today — Hezbollah suspends Beirut airport blockade to allow military chief's funeral", "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html"),
       src("Türkiye Today — Beirut airport resumes flights after Hezbollah suspends 18-hour blockade", "https://www.turkiyetoday.com/region/beirut-airport-resumes-flights-after-hezbollah-suspends-18-hour-blockade-3235335"),
+      src("The Washington Post — Top Hezbollah military commander killed in Israeli strike near Beirut", "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"),
+      src("Israel National News — 'All options on the table': Hezbollah issues warning at Abu Issa's funeral", "https://www.israelnationalnews.com/news/439675"),
+      src("Arab News (Reuters) — Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander", "https://arabnews.com/middle-east/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-3017973"),
       src("elDiario.es — Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut", "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
@@ -261,7 +270,7 @@ ${INVEST}`,
     developing: false, authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-27T12:55:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
+    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-27T19:55:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
     title: "Serbia elige presidente con el candidato del movimiento estudiantil como favorito",
     subtitle: "El partido de Aleksandar Vučić no compite. La votación ocurre dos semanas después de las explosiones de Barič.",
     category: "europa", regions: ["europa"], countries: ["SRB"], tags: ["Serbia", "elecciones", "Radomir Saičić", "Ivica Dačić", "Bogoljub Karić", "Aleksandar Vučić"],
@@ -296,7 +305,11 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[EN DESARROLLO] No hay resultados al momento de publicar esta nota. Se esperan después del cierre de las casillas, a las 13:00 del centro de México. Si nadie obtiene más de la mitad de los votos, los dos primeros irán a una segunda vuelta en un plazo de 15 días.`,
+[HECHO] Actualización de la tarde del domingo: las casillas cerraron a las 20:00, hora local, y comenzó el conteo, según France 24 y B92. La participación fue mucho menor que en las parlamentarias de octubre: rondaba 30% a las 18:00, según la comisión electoral citada por Aaj News, y 31.8% a las 19:00, según la misión de observación Crta citada por medios serbios.
+
+[DECLARACIÓN: Aleksandar Vučić] El expresidente dio por ganador a Saičić en primera vuelta, con datos preliminares de su propio partido, según B92. La organización Kreni-Promeni también felicitó al candidato, según 021.rs.
+
+[EN DESARROLLO] No hay todavía un resultado oficial. Al cierre de esta actualización, Saičić había evitado adelantar una cifra, y la comisión electoral aún no difundía datos en los reportes consultados. Si nadie obtiene más de la mitad de los votos, los dos primeros irán a una segunda vuelta en un plazo de 15 días.`,
     context: "El movimiento estudiantil serbio creció con las protestas contra la corrupción y pasó en 2026 de las calles a ganar la mayoría parlamentaria.",
     whyItMatters: "Puede cerrar el ciclo político que Vučić dominó durante más de una década en un país clave de los Balcanes.",
     consequences: "El resultado influirá en las investigaciones por corrupción y en el equilibrio de Serbia entre la Unión Europea y Rusia.",
@@ -309,6 +322,10 @@ ${INVEST}`,
       src("Al Jazeera — What to expect as Serbia heads to key presidential election?", "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"),
       src("N+ — Votan en Serbia por nuevo presidente y esperan triunfo de movimiento estudiantil", "https://www.nmas.com.mx/internacional/serbia-eleccion-presidencial-votan-hoy-movimiento-estudianttil-universitario-radomir-saicic-rusia/"),
       src("Nacionale — Who is running in Serbia's presidential election?", "https://www.nacionale.com/en/articles/who-is-running-serbia-presidential-election-2026-saicic-dacic-karic-results-runoff"),
+      src("France 24 — Polls close in Serbia's presidential election with student-backed candidate seen as favorite", "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"),
+      src("B92 — Cierran las casillas; el conteo de votos está en curso (en serbio)", "https://www.b92.net/info/politika/296984/predsednicki-izbori-u-srbiji-2026/vest"),
+      src("Aaj News — Serbians vote in presidential election overshadowed by deadly blast", "https://english.aaj.tv/news/330486608/serbians-vote-in-presidential-election-overshadowed-by-deadly-blast"),
+      src("021.rs — Kreni-Promeni felicita a Saičić por la victoria (en serbio)", "https://www.021.rs/info/srbija/466132/kreni-promeni-cestitao-saicicu-na-pobedi-imao-vise-glasova-nego-tomislav-nikolic"),
       src("Albeu — Serbian citizens vote today for a new president, with three candidates in the race", "https://albeu.com/english/serbian-citizens-vote-today-for-a-new-president-with-three-candidates-in-the-race-vucics-party-boycotts-election/1156103/"),
     ],
     developing: true, authorName: DESK, authorRole: "Europa",
@@ -405,6 +422,413 @@ ${INVEST}`,
       src("El Popular — Detienen a «La Cigarra», presunto generador de violencia en Sierra Norte", "https://elpopular.mx/secciones/seguridad/2026/12/26/detienen-a-la-cigarra-presunto-generador-de-violencia-en-sierra-norte"),
     ],
     developing: false, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", slug: "mexico-sre-rechaza-intervencion-militar-cuba-comunicado-27-diciembre-2026", kind: "noticia", featured: true,
+    title: "México rechaza cualquier intervención militar en Cuba y pide diálogo",
+    subtitle: "La Cancillería fijó la postura en un comunicado que no menciona por su nombre a Estados Unidos ni a Donald Trump.",
+    category: "diplomacia", regions: ["mexico", "america-latina", "estados-unidos-canada"], countries: ["MEX", "CUB", "USA"], tags: ["SRE", "Cuba", "Roberto Velasco", "política exterior", "embargo", "ONU"],
+    summary: [
+      "La SRE invocó la Constitución y la Carta de la ONU.",
+      "México respalda el fin del embargo y mantendrá la ayuda humanitaria a la isla.",
+      "Trump dijo el 24 de diciembre que decidirá en las próximas semanas si actúa.",
+    ],
+    body: `[HECHO] La Secretaría de Relaciones Exteriores publicó este domingo 27 de diciembre un comunicado en el que rechaza cualquier intervención militar en Cuba y pide resolver las diferencias por la vía diplomática, según El Universal, Infobae México y La Razón.
+
+[DECLARACIÓN: Secretaría de Relaciones Exteriores] El gobierno expresó su «firme rechazo a la amenaza o al uso de la fuerza, incluida cualquier intervención militar», según La Razón y CiberCuba.
+
+## En qué se apoya
+
+[HECHO] El texto cita el artículo 89, fracción X, de la Constitución, que fija los principios de la política exterior, y la Carta de la ONU, según Radio Fórmula y El Universal. Entre esos principios están la autodeterminación de los pueblos y la no intervención.
+
+[HECHO] México también respaldó el fin del embargo estadounidense, conforme a la resolución 81/7 de la Asamblea General de la ONU, según XEU y El Imparcial. Además, dijo que seguirá enviando asistencia humanitaria a la isla.
+
+## El momento
+
+[HECHO] El comunicado llega tres días después de que Trump dijera que resolverá en las próximas semanas si es necesaria una acción militar contra Cuba. En estos días se ha reportado también la llegada de aviones cisterna a Florida y la presencia de un buque de la Armada estadounidense frente a la costa cubana.
+
+[HECHO] El documento no menciona directamente a Estados Unidos, según La Razón, ni a Trump, de acuerdo con CiberCuba.
+
+## Cómo leerlo
+
+[ANÁLISIS] La postura no es nueva: repite la línea histórica de México sobre Cuba. Lo relevante es que se emita por escrito, en domingo y sin conferencia presidencial, cuando crece la especulación sobre un ataque.
+
+[ANÁLISIS] Omitir a Washington por su nombre parece deliberado. Permite marcar distancia sin abrir un pleito directo con el principal socio comercial del país. El margen es estrecho: si hubiera una acción militar, México tendría que decidir si pasa de los principios a medidas concretas.
+
+## Qué sigue
+
+[ANÁLISIS] La presidenta Claudia Sheinbaum retoma sus conferencias matutinas el lunes 28 de diciembre, y es probable que el tema aparezca. También habrá que ver si otros gobiernos de la región adoptan una posición parecida.`,
+    context: "México ha mantenido relaciones con Cuba sin interrupción y envía a la isla alimentos, medicinas y otros insumos.",
+    whyItMatters: "Fija por escrito la posición mexicana antes de una posible decisión militar de Washington.",
+    consequences: "Puede influir en la postura de otros países de América Latina y agregar un punto de fricción con Estados Unidos.",
+    mexicoImpact: "Un conflicto en Cuba afectaría la migración, el tráfico aéreo y marítimo del Caribe y la relación con Estados Unidos.",
+    mapEvent: { lat: 19.4361, lng: -99.1450, kind: "diplomacia", label: "Secretaría de Relaciones Exteriores, Ciudad de México" },
+    sources: [
+      src("El Universal — México reafirma compromiso con soberanía de Cuba: SRE", "https://www.eluniversal.com.mx/nacion/mexico-reafirma-compromiso-con-soberania-de-cuba-canciller-velasco-rechaza-uso-de-la-fuerza/"),
+      src("La Razón — Gobierno de México reitera su «firme rechazo» a posible intervención militar en Cuba", "https://www.razon.com.mx/mexico/2026/12/27/gobierno-de-mexico-reitera-su-firme-rechazo-a-posible-intervencion-militar-en-cuba/"),
+      src("Infobae México — México reafirma su respaldo a la soberanía de Cuba y a la paz regional", "https://www.infobae.com/mexico/2026/12/27/mexico-reafirma-su-respaldo-a-la-soberania-de-cuba-y-a-la-paz-regional/"),
+      src("Radio Fórmula — México rechaza intervención militar en Cuba y América Latina; respalda fin del bloqueo económico", "https://www.radioformula.com.mx/politica/mexico-rechaza-intervencion-militar-en-cuba-y-america-latina-respalda-fin-del-bloqueo-economico-20261227-0007.html"),
+      src("El Imparcial — México rechaza cualquier amenaza de intervención militar en Cuba y pide resolver las diferencias por la vía diplomática", "https://www.elimparcial.com/mexico/2026/12/27/mexico-rechaza-cualquier-amenaza-de-intervencion-militar-en-cuba-y-pide-resolver-las-diferencias-por-la-via-diplomatica/"),
+      src("XEU — México reitera rechazo a cualquier intervención militar en Cuba: SRE", "https://xeu.mx/internacional/1445098/mexico-reitera-rechazo-a-cualquier-intervencin-militar-en-cuba-sre"),
+      src("CiberCuba — México fija su posición oficial ante una posible intervención militar de EE.UU. en Cuba", "https://www.cibercuba.com/noticias/2026-12-27-u1-e135253-s27061-nid349286-mexico-fija-posicion-oficial-posible-intervencion"),
+      src("24 Horas — Claudia Sheinbaum suspende mañaneras por Navidad; ¿cuándo reanuda actividades?", "https://24-horas.mx/mexico/claudia-sheinbaum-suspende-mananeras-por-navidad-cuando-reanuda-actividades/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", slug: "yemen-ataque-mercado-mafraq-taiz-18-muertos-huties-arabia-saudita-gobierno", kind: "noticia",
+    title: "Un ataque contra un mercado en Taiz, Yemen, deja 18 muertos según los hutíes",
+    subtitle: "El grupo culpa a Arabia Saudita. Las fuerzas del gobierno yemení dicen que cayó un misil hutí. Nadie ha verificado las versiones.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["YEM", "SAU"], tags: ["Yemen", "Taiz", "hutíes", "Arabia Saudita", "asedio", "crisis humanitaria"],
+    summary: [
+      "La cifra viene solo de medios hutíes: primero hablaron de 11 muertos y después de 18.",
+      "También reportan 21 heridos en el mercado de Mafraq.",
+      "Cerca de un millón de personas están atrapadas en la ciudad sitiada.",
+    ],
+    body: `[HECHO] Un mercado de Taiz, en el suroeste de Yemen, fue alcanzado por un ataque este domingo 27 de diciembre, según The Jerusalem Post (Reuters) y The New Arab (AFP). Las dos partes del conflicto se acusan entre sí.
+
+## Las cifras
+
+[EN DESARROLLO] El balance no está verificado de forma independiente. El canal Al Masirah, controlado por los hutíes, informó primero de 11 muertos y 21 heridos, según The Jerusalem Post (Reuters). Más tarde elevó la cifra a 18 muertos, según The New Arab (AFP) y Middle East Eye.
+
+## Dos versiones
+
+[DECLARACIÓN: hutíes] Afirman que aviones sauditas bombardearon el mercado de Mafraq, según The New Arab (AFP) y The Jerusalem Post (Reuters).
+
+[DECLARACIÓN: fuerzas del gobierno yemení] Sostienen que uno de los misiles disparados por los hutíes cayó sobre el mercado, según The New Arab (AFP) y The Standard. No dieron un número de víctimas.
+
+[EN DESARROLLO] En los reportes consultados no aparece una respuesta pública de Arabia Saudita sobre este ataque.
+
+## Una ciudad cercada
+
+[HECHO] Los hutíes mantienen rodeada a Taiz y alrededor de un millón de personas siguen dentro, según The New Arab (AFP) y NewsBytes. La ONU ha advertido que el asedio puede provocar una hambruna, según Al Jazeera.
+
+[HECHO] No es el primer mercado golpeado. A principios de noviembre, otro ataque en Taiz dejó 30 muertos, según el recuento hutí citado por Middle East Eye y Latin Times. También entonces cada bando culpó al otro.
+
+## Cómo leerlo
+
+[ANÁLISIS] Mientras no haya observadores en el terreno, ninguna de las dos versiones puede darse por buena. Los dos bandos tienen motivos para culpar al contrario y ambos han usado armas capaces de causar ese daño.
+
+[ANÁLISIS] Lo que sí está claro es el costo para los civiles. Los mercados son de los pocos lugares donde una población sitiada consigue alimentos, y cada ataque reduce aún más ese acceso.
+
+## Qué sigue
+
+[ANÁLISIS] Habrá que ver si la ONU o la Cruz Roja logran entrar a la ciudad y si alguna organización independiente documenta el ataque.`,
+    context: "Taiz es una de las mayores ciudades de Yemen. La guerra entre los hutíes y el gobierno reconocido, apoyado por Arabia Saudita, se reavivó en 2026.",
+    whyItMatters: "Puede ser uno de los ataques más graves contra civiles en Taiz desde noviembre.",
+    consequences: "Aumenta la presión para abrir un corredor humanitario y el riesgo de represalias entre los hutíes y Arabia Saudita.",
+    mexicoImpact: "Sin efecto directo. La escalada entre los hutíes y Arabia Saudita sí influye en el precio del petróleo y en las rutas del mar Rojo.",
+    mapEvent: { lat: 13.58, lng: 44.02, kind: "conflicto", label: "Taiz, Yemen (ubicación aproximada)" },
+    sources: [
+      src("The Jerusalem Post (Reuters) — Eleven killed in Saudi strike in Yemen, Houthi-run TV reports", "https://www.jpost.com/middle-east/article-919508"),
+      src("The New Arab (AFP) — Houthis say 18 killed in strike on Taiz, Yemen govt denies blame", "https://www.newarab.com/news/houthis-say-18-killed-strike-taiz-yemen-govt-denies-blame"),
+      src("Middle East Eye — Houthis say 18 killed in strike on Taiz, Yemen government denies blame", "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame"),
+      src("The Standard — Houthis say 18 killed in strike on Taiz, Yemen govt denies blame", "https://www.standardmedia.co.ke/world/article/2001564994/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame"),
+      src("NewsBytes — Taiz market strike kills 18, injures 21 amid blame dispute", "https://www.newsbytesapp.com/news/world/taiz-market-strike-kills-18-injures-21-amid-blame-dispute/tldr"),
+      src("Al Jazeera — Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine", "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"),
+      src("Middle East Eye — Houthis and Yemeni government blame each other for Taiz market attack that killed 30 (noviembre)", "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-and-yemeni-government-blame-each-other-taiz-market-attack-killed"),
+      src("Latin Times — 30 Killed at Yemen Market as Houthis and Saudi Forces Trade Blame Over Taiz Strike (noviembre)", "https://www.latintimes.com/yemen-taiz-market-strikes-deaths-601007"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", slug: "ucrania-ataca-planta-elektrodetal-karachev-misiles-nacionales-fp-7-sapsan", kind: "noticia",
+    title: "Ucrania dice que atacó una planta militar rusa solo con misiles propios",
+    subtitle: "El blanco sería Elektrodetal, en Briansk, que fabrica piezas para los misiles Iskander y Kinzhal. Rusia reporta daños en viviendas.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Briansk", "Karachev", "FP-7", "Sapsan", "Flamingo", "misiles"],
+    summary: [
+      "Zelenski afirma que es la primera vez que se usan solo misiles ucranianos contra territorio ruso.",
+      "Se habrían usado cuatro modelos: FP-5, Neptune, Sapsan y FP-7.",
+      "No hay confirmación independiente del daño a la fábrica.",
+    ],
+    body: `[HECHO] La ciudad rusa de Karachev, en la región de Briansk, fue atacada con misiles ucranianos, según informaron este domingo 27 de diciembre Ukrainska Pravda, The Kyiv Independent y Kyiv Post. Allí se encuentra la planta Elektrodetal.
+
+[DECLARACIÓN: Volodímir Zelenski] El presidente ucraniano dijo que fue el primer ataque contra un objetivo en Rusia hecho solo con misiles de crucero y balísticos de fabricación nacional, según The Kyiv Independent y Kyiv Post.
+
+## Qué armas se habrían usado
+
+[DECLARACIÓN: Volodímir Zelenski] Mencionó cuatro modelos: los de crucero FP-5 Flamingo y Neptune, y los balísticos Sapsan y FP-7, según los mismos medios. No hay una confirmación independiente de que se usaran todos.
+
+## Qué fabrica la planta
+
+[HECHO] Elektrodetal produce conectores eléctricos. Según Ukrainska Pravda y The Kyiv Independent, se usan en los misiles rusos Iskander y Kinzhal.
+
+## La versión rusa
+
+[DECLARACIÓN: Yegor Kovalchuk] El gobernador de Briansk confirmó el ataque contra Karachev y habló de daños en viviendas e infraestructura civil, pero no mencionó la fábrica, según The Kyiv Independent y Kyiv Post.
+
+[EN DESARROLLO] El balance ha cambiado. Los primeros reportes hablaban de tres heridos y 15 casas dañadas; después, la agencia estatal rusa TASS citó al gobernador con más de 160. Tampoco se conoce el daño real en la planta: The Kyiv Independent dice que no pudo verificar el resultado.
+
+## Cómo leerlo
+
+[ANÁLISIS] Lo importante es la autonomía. Varios aliados de Ucrania han puesto límites al uso de sus misiles contra territorio ruso. Con armas propias, Kiev no necesita pedir permiso.
+
+[ANÁLISIS] Conviene ser prudentes con el anuncio. Un ataque con cuatro modelos demuestra capacidad, no producción en serie. Lo que cambiaría la guerra es poder repetirlo cada semana, y eso no está probado.
+
+## Qué sigue
+
+[ANÁLISIS] Las imágenes satelitales de los próximos días pueden aclarar si la planta fue alcanzada. También es probable una respuesta rusa contra la industria militar o la red eléctrica de Ucrania.`,
+    context: "El 22 de diciembre, Zelenski anunció que un misil balístico FP-7 había alcanzado un objetivo militar ruso. La tregua de Navidad terminó el día 25.",
+    whyItMatters: "Si se confirma, Ucrania tendría una capacidad de ataque de largo alcance menos dependiente de sus aliados.",
+    consequences: "Puede obligar a Rusia a reforzar la defensa de sus fábricas y elevar la intensidad de los ataques de ambos lados.",
+    mexicoImpact: "El efecto directo es limitado. Una escalada influye en los precios internacionales de energía, granos y fertilizantes.",
+    mapEvent: { lat: 53.12, lng: 34.98, kind: "conflicto", label: "Karachev, región de Briansk, Rusia (ubicación aproximada)" },
+    sources: [
+      src("The Kyiv Independent — Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says", "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"),
+      src("Kyiv Post — Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant", "https://www.kyivpost.com/post/94061"),
+      src("Ukrainska Pravda — Ukrainian missiles strike Russian Elektrodetal plant supplying components for Iskanders and Kinzhals", "https://www.pravda.com.ua/eng/news/2026/12/27/8069589/"),
+      src("NV — FP-7 attack on Elektrodetal plant in Karachev — aftermath unclear", "https://english.nv.ua/nation/fp-7-attack-on-elektrodetal-plant-in-karachev-aftermath-unclear-50671176.html"),
+      src("Euromaidan Press — Ukraine reportedly aims its homemade ballistic missile at a Russian factory that helps build Iskanders and Kinzhals", "https://euromaidanpress.com/2026/12/27/ukraine-reportedly-aims-its-homemade-ballistic-missile-at-a-russian-factory-that-helps-build-iskanders-and-kinzhals/"),
+      src("GMA News — Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says", "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/"),
+      src("TASS — Over 160 houses damaged in Ukrainian missile attack on Bryansk Region", "https://tass.com/defense/2241703"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", eventDate: "2026-12-26T18:00:00Z", slug: "israel-protesta-tel-aviv-netanyahu-eisenkot-37-policias-heridos-tolerancia-cero", kind: "noticia",
+    title: "Eisenkot promete «tolerancia cero» tras una noche de disturbios en Tel Aviv",
+    subtitle: "La protesta convocada por Netanyahu dejó decenas de policías heridos y alrededor de 100 detenidos. Es el tercer sábado seguido.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["ISR"], tags: ["Israel", "Gadi Eisenkot", "Benjamin Netanyahu", "protestas", "Tel Aviv", "Ayalon"],
+    summary: [
+      "Los manifestantes bajaron a la autopista Ayalon, que tardó más de siete horas en reabrir.",
+      "Los servicios de emergencia contaron 123 heridos, 37 de ellos policías.",
+      "Netanyahu acusa al gobierno de querer callar la protesta.",
+    ],
+    body: `[HECHO] Una protesta contra el gobierno israelí terminó en disturbios la noche del sábado 26 de diciembre en Tel Aviv, según Al Jazeera, Haaretz y The Times of Israel. La convocó el ex primer ministro Benjamin Netanyahu. Es el tercer fin de semana consecutivo con violencia.
+
+[HECHO] Los manifestantes rompieron las vallas y bajaron a la autopista Ayalon, una de las principales del país. Encendieron fogatas y lanzaron piedras y pirotecnia, según Haaretz y France 24 (AFP).
+
+## El balance
+
+[HECHO] Hubo 37 policías heridos y cerca de 100 detenidos, según Haaretz, Ynet y el diario Ara. Los servicios de emergencia contaron 123 heridos en total, según Ynet y Clash Report. Los primeros reportes daban cifras menores: 31 agentes heridos y 29 detenidos.
+
+## La respuesta del gobierno
+
+[DECLARACIÓN: Gadi Eisenkot] El primer ministro prometió «tolerancia cero» con la violencia y mano firme contra los responsables, según Al Jazeera y Ynet. También defendió el derecho a protestar.
+
+[DECLARACIÓN: Benjamin Netanyahu] Dijo que no hay lugar para la violencia, pero acusó al gobierno de intentar silenciar una protesta que considera justificada, según The Jerusalem Post y Al Jazeera.
+
+## Por qué protestan
+
+[HECHO] Eisenkot asumió el 10 de diciembre con un gobierno de minoría que cuenta con apoyo externo de diputados árabes. Netanyahu y sus aliados cuestionan esa alianza. Durante la marcha se corearon consignas contra los árabes, según Haaretz y The Times of Israel.
+
+## Cómo leerlo
+
+[ANÁLISIS] La violencia crece cada semana: el sábado anterior hubo 29 agentes heridos. Eso pone a Eisenkot ante un problema delicado. Una respuesta débil anima a los más radicales, y una dura refuerza el discurso de Netanyahu de que lo quieren callar.
+
+[ANÁLISIS] El momento también pesa. El mismo día, Israel mató al jefe militar de Hezbolá, y un frente externo activo coincide con una crisis de orden público dentro del país.
+
+## Qué sigue
+
+[ANÁLISIS] La prueba será el próximo sábado. Habrá que ver si se convoca otra marcha, qué operativo despliega la policía y si los detenidos enfrentan cargos.`,
+    context: "Eisenkot, exjefe del Estado Mayor, desplazó a Netanyahu tras las elecciones de 2026. Su gobierno no alcanza la mayoría de 61 escaños.",
+    whyItMatters: "La transición política en Israel enfrenta una crisis de orden público que se agrava en plena tensión regional.",
+    consequences: "Podría debilitar a un gobierno de minoría y condicionar sus decisiones sobre Líbano, Gaza e Irán.",
+    mexicoImpact: "Sin efecto directo. La estabilidad de Israel influye en el riesgo de la región y, por esa vía, en el precio del petróleo.",
+    mapEvent: { lat: 32.0731, lng: 34.7925, kind: "tension", label: "Tel Aviv, Israel" },
+    sources: [
+      src("Haaretz — Pro-Netanyahu Tel Aviv Rally Erupts Into Riots: Over 100 Arrested, 37 Police Officers Wounded", "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000"),
+      src("Al Jazeera — Israel's Eisenkot vows 'firm hand' after violence at Netanyahu rally", "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"),
+      src("Ynet — About 100 arrested, 123 injured as anti-government protests erupt into violence in Tel Aviv", "https://www.ynetnews.com/article/rkydett117x"),
+      src("The Times of Israel — Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship", "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/"),
+      src("The Jerusalem Post — Anti-Eisenkot protests resume in Israel amid fears of anti-Arab violence", "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389"),
+      src("France 24 (AFP) — Thousands rally against Israel's new government, sparking clashes with police", "https://www.france24.com/en/live-news/20261226-thousands-rally-in-tel-aviv-against-israel-s-new-govt"),
+      src("The Times of Israel — Dec. 26: Right-wing rioters chant anti-Arab slogans, block Tel Aviv roads, clash with cops", "https://timesofisrael.com/liveblog-december-26-2026"),
+      src("Ara — 37 police officers injured and a hundred arrested in the violent protests by Netanyahu's supporters", "https://en.ara.cat/international/37-police-officers-injured-and-hundred-arrested-in-the-violent-protests-by-netanyahu-s-supporters-in-israel_1_5954765.html"),
+      src("Clash Report — Tel Aviv Protests: Eisenkot Vows \"Firm Hand\" After 123 Are Injured", "https://clashreport.com/world/articles/eisenkot-vows-firm-hand-after-protests-leave-123-hurt-about-100-arrested-3einh5y4hr1"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", slug: "bolsas-golfo-caen-27-diciembre-2026-tadawul-9765-buque-tanque-jubail", kind: "noticia",
+    title: "La bolsa saudita cae 0.66% tras dos ataques a buques tanque cerca de Jubail",
+    subtitle: "El índice Tadawul cerró en 9,765 puntos el domingo. Aramco perdió 0.8%. Es la primera señal de los mercados antes de la apertura del lunes.",
+    category: "trading", regions: ["medio-oriente"], countries: ["SAU", "QAT", "KWT"], tags: ["Tadawul", "Arabia Saudita", "Aramco", "Jubail", "petróleo", "bolsas", "UKMTO"],
+    summary: [
+      "La mayoría de las bolsas del Golfo Pérsico terminó a la baja.",
+      "Dos buques tanque fueron alcanzados por proyectiles en dos días; las tripulaciones están a salvo.",
+      "Nadie ha sido señalado de manera oficial como responsable.",
+    ],
+    body: `[HECHO] El índice general de la bolsa saudita bajó 0.66% este domingo 27 de diciembre y cerró en 9,765 puntos, según Arab News e Investing.com. Las bolsas de la región operan en domingo, cuando los grandes mercados están cerrados.
+
+[HECHO] Aramco, la petrolera estatal, perdió 0.8% y la minera Maaden, 1.5%, según Daily Pioneer (Reuters) y GSM Global News. Catar retrocedió 0.1% y Kuwait, 0.2%. Baréin y Omán subieron.
+
+## Los ataques en el mar
+
+[HECHO] Un buque tanque fue alcanzado por un proyectil no identificado la noche del 26 de diciembre, a 69 millas náuticas al noreste de Jubail, según la agencia británica de seguridad marítima UKMTO, citada por The Intelligent y Business Upturn. El impacto en el cuarto de máquinas provocó un incendio.
+
+[HECHO] El día 25 hubo un caso parecido a 66 millas del mismo puerto, según Iran International y Oil & Gas Middle East. En ambos, la tripulación quedó a salvo. UKMTO no ha identificado a los responsables.
+
+## La tensión con los hutíes
+
+[HECHO] Dos mujeres murieron y 24 personas resultaron heridas en Riad por los restos de un misil hutí interceptado, informó el sábado la Defensa Civil saudita, según Arab News, Gulf News y The Defense Post.
+
+## Cómo leerlo
+
+[ANÁLISIS] La caída es moderada. Los inversionistas reaccionan al riesgo, pero no descuentan una interrupción grave de las exportaciones. Con poco volumen por las fiestas, además, los movimientos dicen menos de lo habitual.
+
+[ANÁLISIS] El punto por vigilar es la ubicación. Jubail es un gran centro industrial y petrolero saudita dentro del Golfo Pérsico, lejos del estrecho de Ormuz. Si los ataques se vuelven frecuentes ahí, subirían los seguros y los fletes aunque el estrecho siga transitable.
+
+## Qué sigue
+
+[ANÁLISIS] El petróleo reanuda operaciones la noche del domingo en América. Esa apertura mostrará si el mercado considera estos ataques un hecho aislado o el inicio de otra fase.
+
+${INVEST}`,
+    context: "Desde el 22 de diciembre se han multiplicado los ataques contra buques en el Golfo Pérsico y cerca de Omán, en el marco de la guerra con Irán.",
+    whyItMatters: "Es el primer termómetro financiero después de un fin de semana de ataques en el mar, en Riad y en Líbano.",
+    consequences: "Puede presionar al alza el petróleo, los fletes y los seguros marítimos cuando abran los mercados.",
+    mexicoImpact: "Un petróleo más caro eleva los ingresos por exportación de crudo, pero también encarece los combustibles que México importa.",
+    mapEvent: { lat: 27.80, lng: 50.60, kind: "tension", label: "Golfo Pérsico, al noreste de Jubail (ubicación aproximada)" },
+    sources: [
+      src("Arab News — Closing Bell: Saudi main index slips 0.66% to 9,765", "https://arabnews.com/business/closing-bell-saudi-main-index-slips-066-to-9765-3017937"),
+      src("Investing.com — Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%", "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"),
+      src("Daily Pioneer (Reuters) — Gulf markets fall as tanker attacks, Saudi-Houthi tensions weigh", "https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh"),
+      src("GSM Global News — Most Gulf Stock Markets Fall on Sunday", "https://gsmglobalnews.com/article/d20261227-sub15405-gulfmarkets1.html"),
+      src("The Intelligent — Unknown projectile strikes tanker off Jubail", "https://theintelligent.co.uk/international/2026/unknown-projectile-strikes-tanker-jubail"),
+      src("Business Upturn — Two tanker strikes in two days: Saudi Arabia's Gulf shipping corridor faces fresh security alert", "https://businessupturn.com/asia/middle-east-asia/saudi-arabia/two-tanker-strikes-in-two-days-saudi-arabias-gulf-shipping-corridor-faces-fresh-security-alert/"),
+      src("Iran International — Tanker hit by projectile off Saudi Arabia catches fire, UKMTO says", "https://www.iranintl.com/en/202612251455"),
+      src("Oil & Gas Middle East — Jubail attack hits tanker 122km out", "https://oilandgasmiddleeast.com/news/jubail-tanker-strike"),
+      src("Arab News — Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense", "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"),
+      src("Gulf News — Two women killed, 24 injured by falling Houthi missile debris in Riyadh", "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910"),
+      src("The Defense Post — Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh", "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", eventDate: "2026-12-23T12:00:00Z", slug: "mexico-exportaciones-noviembre-2026-crecen-44-3-electronica-ia-superavit-inegi", kind: "analisis",
+    title: "Las exportaciones de México crecen 44.3% en noviembre, pero casi todo el impulso viene de la electrónica",
+    subtitle: "Los equipos eléctricos y electrónicos se dispararon 119.9% por la demanda de centros de datos. Las automotrices avanzaron 0.7%.",
+    category: "comercio", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["Inegi", "exportaciones", "balanza comercial", "inteligencia artificial", "electrónica", "industria automotriz"],
+    summary: [
+      "El país exportó 81,321 millones de dólares en el mes.",
+      "La balanza tuvo un superávit de 1,258 millones, el segundo mes seguido con saldo positivo.",
+      "Entre enero y noviembre el superávit suma 10,810 millones de dólares.",
+    ],
+    body: `[HECHO] México exportó mercancías por 81,321.3 millones de dólares en noviembre, un aumento anual de 44.3%, según las cifras oportunas que el Inegi publicó el 23 de diciembre y que recogen La Jornada, Debate y Mundo Ejecutivo.
+
+[HECHO] La balanza comercial registró un superávit de 1,258 millones de dólares, según Debate y PyMEnoticias. En los primeros once meses del año, el saldo a favor llegó a 10,810 millones; en el mismo periodo de 2025 había un déficit.
+
+## De dónde sale el crecimiento
+
+[HECHO] Las exportaciones de equipos y aparatos eléctricos y electrónicos subieron 119.9% anual, según La Jornada y Mundo Ejecutivo. El impulso se atribuye a la demanda de equipo para centros de datos de inteligencia artificial en Estados Unidos, de acuerdo con La Jornada de Oriente e International Business Times México.
+
+[HECHO] En contraste, las exportaciones automotrices crecieron apenas 0.7%, según Transporte.mx, que cita la tabla del Inegi.
+
+## Cómo leerlo
+
+[ANÁLISIS] El titular es muy bueno, pero el crecimiento está concentrado. Una sola familia de productos explica la mayor parte del salto, mientras que el sector automotriz, el que más empleo industrial genera, está casi estancado.
+
+[ANÁLISIS] También importa cuánto valor se queda en el país. Muchos de los componentes de un servidor son importados y aquí se ensamblan y prueban. Por eso un aumento de 44% en las exportaciones no equivale a un aumento parecido en salarios, proveedores o recaudación.
+
+[ANÁLISIS] El riesgo es la dependencia. Si las empresas tecnológicas de Estados Unidos recortan la inversión en centros de datos, o si Washington cambia las reglas arancelarias para estos equipos, el efecto en las cifras mexicanas sería rápido.
+
+## Qué sigue
+
+[ANÁLISIS] Hay tres cosas por vigilar en 2027: el ritmo de inversión en inteligencia artificial, la relación comercial con Estados Unidos y si la industria automotriz recupera impulso. Atraer a más proveedores de componentes ayudaría a que el auge deje más dentro del país.`,
+    context: "Las cifras oportunas del Inegi son preliminares y pueden revisarse. México vende la mayor parte de sus exportaciones a Estados Unidos.",
+    whyItMatters: "Muestra que México se volvió proveedor clave del auge de la inteligencia artificial y también cuánto depende de él.",
+    consequences: "Da soporte a la economía a corto plazo, con el riesgo de una caída si se enfría la inversión tecnológica en Estados Unidos.",
+    mexicoImpact: "Beneficia sobre todo a los estados que ensamblan equipo electrónico. Las regiones automotrices no ven el mismo impulso.",
+    sources: [
+      src("La Jornada — Las exportaciones de equipos y aparatos eléctricos y electrónicos se dispararon 120 por ciento anual en noviembre", "https://www.jornada.com.mx/noticia/2026/12/23/economia/las-exportaciones-de-equipos-y-aparatos-electricos-y-electronicos-se-dispararon-120-por-ciento-anual-en-noviembre"),
+      src("Debate — Exportaciones de México suben 44.3% en noviembre y amplían superávit comercial a 1,258 mdd", "https://www.debate.com.mx/economia/exportaciones-de-mexico-suben-44.3-en-noviembre-y-amplian-superavit-comercial-a-1258-mdd-20261223-0024.html"),
+      src("Mundo Ejecutivo — Exportaciones de México crecieron 44.3% en noviembre, impulsadas por los equipos electrónicos", "https://www.mundoejecutivo.com.mx/actualidad/exportaciones-de-mexico-crecieron-44-3-en-noviembre-impulsadas-por-los-equipos-electronicos/"),
+      src("Transporte.mx — Exportaciones de noviembre: +44.3% a US$81,321 millones, pero las automotrices solo crecen 0.7%", "https://transporte.mx/exportaciones-mexico-noviembre-2026-suben-44-por-ciento-automotrices-0-7/"),
+      src("PyMEnoticias — Superávit comercial de México: 10,810 mdd a noviembre", "https://www.pymenoticias.com/post/mexico-superavit-comercial-noviembre-exportaciones-manufactura"),
+      src("La Jornada de Oriente — México mantiene exportación récord para centros de IA de Estados Unidos", "https://www.lajornadadeoriente.com.mx/puebla/mexico-exportacion-record-para-centros-de-ia-de-estados-unidos/"),
+      src("International Business Times México — Mexico's Electronic Exports Surge 119.9% on AI Demand", "https://mx.ibtimes.com/mexico-electronic-exports-ai-demand-8683"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", eventDate: "2026-12-26T12:00:00Z", slug: "paribu-robo-13-58-millones-dolares-inyeccion-sql-herramienta-terceros-ia", kind: "noticia",
+    title: "Paribu explica el robo de 13.58 millones de dólares: el fallo estaba en una herramienta de seguridad",
+    subtitle: "La casa de criptomonedas turca perdió el dinero en 39 retiros y 12 minutos. Su director sospecha que los atacantes usaron inteligencia artificial.",
+    category: "tecnologia", regions: ["europa", "medio-oriente"], countries: ["TUR"], tags: ["Paribu", "ciberseguridad", "criptomonedas", "Turquía", "inteligencia artificial", "GitHub"],
+    summary: [
+      "La entrada fue una inyección SQL en un programa de un proveedor externo.",
+      "Los atacantes robaron la sesión de GitHub de un empleado.",
+      "La empresa dice que los saldos de los clientes no se vieron afectados.",
+    ],
+    body: `[HECHO] La plataforma turca de criptomonedas Paribu publicó el 26 de diciembre un informe preliminar sobre el robo de unos 13.58 millones de dólares de una de sus billeteras conectadas a internet, según ShiftDelete, CoinReporter y Phemex.
+
+## Cómo ocurrió
+
+[HECHO] La empresa atribuye la entrada a una inyección SQL en una herramienta de seguridad de un tercero, según ShiftDelete y Phemex. Es una técnica conocida: consiste en introducir instrucciones en un programa que no filtra bien los datos que recibe.
+
+[HECHO] Con ese acceso, los atacantes obtuvieron la sesión de GitHub de un empleado y llegaron a repositorios de código. El dinero salió en 39 operaciones, entre las 22:24 y las 22:36 del 22 de diciembre, según los reportes que citan el informe.
+
+## El papel de la inteligencia artificial
+
+[DECLARACIÓN: Yasin Oral] El director general señaló que la velocidad y la precisión del ataque sugieren el uso de herramientas avanzadas de inteligencia artificial, según ShiftDelete y CoinGabbar.
+
+[EN DESARROLLO] Es una sospecha de la empresa, no un hecho demostrado. El informe tampoco identifica al proveedor de la herramienta vulnerable, según los medios consultados.
+
+## Qué pasa con los clientes
+
+[DECLARACIÓN: Paribu] La empresa asegura que las cuentas y los saldos de los usuarios no fueron comprometidos y que repuso con recursos propios parte de lo perdido, según los medios que citan el informe. No hay una auditoría externa publicada que lo confirme.
+
+## Cómo leerlo
+
+[ANÁLISIS] La lección va más allá de las criptomonedas. El punto débil no fue la billetera, sino un programa contratado para proteger a la empresa. Cada proveedor con acceso interno es otra puerta de entrada.
+
+[ANÁLISIS] También muestra el valor de una sesión abierta. Quien roba esa llave digital puede entrar sin contraseña. Limitar su duración y separar los permisos para mover dinero reduce el daño.
+
+## Qué sigue
+
+[ANÁLISIS] Falta el informe definitivo, el nombre del proveedor y saber si otras empresas usan la misma herramienta. Ese último dato es el más urgente.
+
+${INVEST}`,
+    context: "Las billeteras conectadas a internet, o «calientes», permiten retiros rápidos, pero son más vulnerables que las que se guardan sin conexión.",
+    whyItMatters: "Ilustra cómo un proveedor externo puede abrir la puerta a un robo millonario en minutos.",
+    consequences: "Puede haber demandas contra el proveedor y más exigencias de seguridad para las casas de cambio digitales.",
+    mexicoImpact: "Quien use plataformas de criptomonedas en México debería activar la verificación en dos pasos y no dejar en ellas grandes cantidades.",
+    sources: [
+      src("ShiftDelete — Paribu says AI-assisted hacker took $13.58M via a security tool", "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie"),
+      src("CoinReporter — Paribu Links $13.6 Million Hot Wallet Theft to Third-Party Security Flaw", "https://www.coinreporter.io/2026/12/turkey-paribu-links-13-6-million-theft-security-tool-flaw/"),
+      src("Phemex — Paribu Hack Report: $13.58M Stolen via SQL Injection", "https://phemex.com/news/article/paribu-releases-preliminary-report-on-1358-million-theft-thirdparty-sql-injection-led-to-key-theft-containment-took-37-minutes-107761"),
+      src("CoinGabbar — Paribu AI Attack Report: Yasin Oral Shares Preliminary Findings", "https://www.coingabbar.com/en/paribu-ai-attack-report"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-27T19:55:00Z", eventDate: "2026-12-26T04:00:00Z", slug: "xalapa-balacera-colonia-plan-de-ayala-navidad-un-muerto-seis-heridos", kind: "breve",
+    title: "Una riña vecinal termina en balacera en Xalapa: muere un joven de 24 años",
+    subtitle: "Ocurrió la noche de Navidad en la colonia Plan de Ayala. La mayoría de los reportes habla de seis heridos.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Xalapa", "Veracruz", "violencia", "Fiscalía de Veracruz", "Navidad"],
+    summary: [
+      "El ataque ocurrió la noche del 25 de diciembre.",
+      "Los reportes consultados no hablan de detenidos.",
+      "La Fiscalía de Veracruz abrió una investigación.",
+    ],
+    body: `[HECHO] Un joven de 24 años murió en un ataque a balazos la noche del viernes 25 de diciembre en la colonia Plan de Ayala de Xalapa, Veracruz, según López-Dóriga Digital, La Jornada Veracruz e Imagen del Golfo.
+
+[HECHO] La agresión habría comenzado con un pleito entre vecinos. Policías estatales y de la Guardia Nacional acordonaron la zona, y la Fiscalía de Veracruz abrió una carpeta de investigación, según los reportes.
+
+## Lo que falta aclarar
+
+[EN DESARROLLO] El número de heridos no coincide. La Jornada Veracruz, SDP Noticias e Imagen del Golfo hablan de seis; Excélsior, de tres. Tampoco se conoce el motivo exacto de la pelea.
+
+[EN DESARROLLO] Hasta los reportes consultados no había personas detenidas.
+
+## Cómo leerlo
+
+[ANÁLISIS] A diferencia de otros hechos violentos del fin de semana, en este caso no se ha señalado a un grupo criminal. Si se confirma el origen vecinal, el problema de fondo sería otro: la facilidad con la que un pleito cotidiano termina a balazos cuando hay armas a la mano.
+
+[ANÁLISIS] El siguiente paso es saber si la Fiscalía identifica a los agresores y de dónde salió el arma.`,
+    context: "El gabinete de seguridad reportó 39 homicidios en el país durante la Nochebuena de 2026.",
+    whyItMatters: "Es un caso de violencia armada entre particulares en la capital de Veracruz.",
+    consequences: "La Fiscalía deberá identificar a los responsables y aclarar el número de víctimas.",
+    mexicoImpact: "Ante una pelea con armas, lo recomendable es resguardarse y llamar al 911. La denuncia anónima se puede hacer al 089.",
+    mapEvent: { lat: 19.54, lng: -96.91, kind: "evento", label: "Xalapa, Veracruz (ubicación aproximada)" },
+    sources: [
+      src("López-Dóriga Digital — Riña vecinal termina en balacera en Xalapa; un joven murió y hay varios heridos", "https://lopezdoriga.com/nacional/rina-vecinal-termina-en-balacera-en-xalapa-un-joven-murio-y-hay-varios-heridos/"),
+      src("La Jornada Veracruz — Pleito vecinal en Xalapa termina a balazos y con saldo de un muerto y seis lesionados", "https://jornadaveracruz.com.mx/pleito-vecinal-en-xalapa-termina-a-balazos-y-con-saldo-de-un-muerto-y-seis-lesionados/"),
+      src("Excélsior — Riña vecinal deriva en ataque armado que deja un muerto y tres heridos en Xalapa", "https://www.excelsior.com.mx/nacional/rina-vecinal-ataque-armado-xalapa"),
+      src("SDP Noticias — Xalapa: balacera deja un muerto y seis heridos tras presunta riña vecinal", "https://www.sdpnoticias.com/estados/veracruz/xalapa-balacera-deja-un-muerto-y-seis-heridos-tras-presunta-rina-vecinal/"),
+      src("Imagen del Golfo — Identifican a joven asesinado durante balacera en Xalapa en Navidad; suman seis heridos", "https://imagendelgolfo.mx/xalapa/identifican-a-joven-asesinado-durante-balacera-en-xalapa-en-navidad-suman-seis-heridos-20261226-0011.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
   },
 ];
 
