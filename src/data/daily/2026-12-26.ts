@@ -323,7 +323,7 @@ const day: NewsSeed[] = [
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-26T12:56:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
+    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-27T12:55:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
     title: "Sheikh Hasina anuncia su regreso a Bangladesh para el lunes 28 y el gobierno blinda la frontera",
     subtitle: "La ex primera ministra está condenada a muerte en ausencia. Su partido llama a sus seguidores a reunirse en el paso de Benapole.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["BGD", "IND"], tags: ["Bangladesh", "Sheikh Hasina", "Liga Awami", "India", "Benapole", "Asia del Sur"],
@@ -341,6 +341,8 @@ const day: NewsSeed[] = [
 [HECHO] Bangladesh reforzó el cruce con barricadas de sacos de arena, guardias armados y vigilancia, según Al Jazeera, Khaleej Times y Yahoo News (AFP).
 
 [HECHO] La representación de Bangladesh en Nueva Delhi restó credibilidad al anuncio y señaló que Hasina no tiene un pasaporte válido, según The Wire y The Tribune. El gobierno quiere que vuelva por medio de una extradición y enfrente a la justicia, según Al Jazeera.
+
+[HECHO] Actualización del domingo 27: Bangladesh suspendió las operaciones comerciales en el puerto terrestre de Benapole los días 27 y 28, según The Statesman y Business Standard.
 
 ## Qué arriesga
 
@@ -370,6 +372,8 @@ const day: NewsSeed[] = [
       src("Yahoo News (AFP) — Bangladesh fortifies Benapole land port as Awami League names Hasina return date", "https://www.yahoo.com/news/politics/articles/bangladesh-fortifies-benapole-land-port-002124911.html"),
       src("Khaleej Times — Bangladesh residents fear new violence as Hasina plans return on Dec 28", "https://www.khaleejtimes.com/world/asia/bangladesh-residents-new-violence-hasina-return-dec-28"),
       src("The Wire — Awami League Sets December 28 for Hasina Return; Dhaka Brands It 'Deception'", "https://m.thewire.in/article/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception"),
+      src("The Statesman — Bangladesh suspends operations at Benapole Port amid speculation over Sheikh Hasina's return", "https://www.thestatesman.com/world/bangladesh-suspends-operations-at-benapole-port-amid-speculation-over-sheikh-hasinas-return-from-india-1503678978.html"),
+      src("Business Standard — Bangladesh agents halt trade at Petrapole amid Hasina's planned return", "https://www.business-standard.com/amp/world-news/trade-at-petrapole-border-closed-as-agents-refuse-goods-amid-hasina-return-126122700307_1.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -536,7 +540,7 @@ const day: NewsSeed[] = [
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-26T19:55:00Z", slug: "hezbola-bloquea-carretera-aeropuerto-beirut-26-diciembre-vuelo-doha-cancelado", kind: "noticia",
+    at: "2026-12-26T19:55:00Z", updatedAt: "2026-12-27T12:55:00Z", slug: "hezbola-bloquea-carretera-aeropuerto-beirut-26-diciembre-vuelo-doha-cancelado", kind: "noticia",
     title: "Simpatizantes de Hezbolá bloquean los accesos al aeropuerto de Beirut tras la pausa de Navidad",
     subtitle: "Los pasajeros cruzaron a pie entre barricadas de tierra. Middle East Airlines canceló un vuelo a Doha.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN"], tags: ["Líbano", "Hezbolá", "Beirut", "aeropuerto", "protestas", "desarme"],
@@ -569,7 +573,7 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[EN DESARROLLO] En los reportes consultados no hay confirmación de cuándo se reabrió la carretera. El miércoles 23, el ejército despejó las vías después de otro bloqueo.
+[HECHO] Actualización del domingo 27: los manifestantes suspendieron el bloqueo tras unas 18 horas para que la gente asistiera al funeral del jefe militar de Hezbolá, y el aeropuerto reanudó los vuelos, según L'Orient Today y Türkiye Today. La suspensión es temporal. El miércoles 23, el ejército despejó las vías después de otro bloqueo.
 
 [ANÁLISIS] El punto por vigilar es si el ejército retira las barricadas por la fuerza. Hasta ahora ha buscado evitar un choque directo, y un enfrentamiento con heridos cambiaría la crisis.`,
     context: "El gobierno libanés se comprometió a desarmar a Hezbolá tras la guerra con Israel. El 20 de diciembre, el grupo realizó en Beirut su mayor manifestación contra el gobierno.",
@@ -585,8 +589,10 @@ const day: NewsSeed[] = [
       src("Infobae (EFE) — Adeptos de Hizbulá retoman protestas y bloquean la carretera al aeropuerto de Beirut", "https://www.infobae.com/america/agencias/2026/12/26/adeptos-de-hizbula-retoman-protestas-y-bloquean-la-carretera-al-aeropuerto-de-beirut/"),
       src("Prensa Latina — Protestas de Hezbolá bloquean acceso al aeropuerto de Beirut", "https://www.prensa-latina.cu/2026/12/26/protestas-de-hezbola-bloquean-acceso-al-aeropuerto-de-beirut/"),
       src("Al Jazeera — Lebanon's army reopens Beirut's roads after Hezbollah protests continue (23 dic)", "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"),
+      src("L'Orient Today — Hezbollah suspends Beirut airport blockade to allow military chief's funeral", "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html"),
+      src("Türkiye Today — Beirut airport resumes flights after Hezbollah suspends 18-hour blockade", "https://www.turkiyetoday.com/region/beirut-airport-resumes-flights-after-hezbollah-suspends-18-hour-blockade-3235335"),
     ],
-    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+    developing: false, authorName: DESK, authorRole: "Medio Oriente",
   },
   {
     at: "2026-12-26T19:55:00Z", eventDate: "2026-12-24T08:00:00Z", slug: "cdmx-asesinan-el-dramas-hijo-fundador-union-tepito-barberia-dos-detenidos", kind: "noticia",
@@ -802,13 +808,13 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-27T01:56:00Z", slug: "israel-ataca-bilal-abu-issa-jefe-estado-mayor-hezbola-sur-beirut", kind: "noticia", featured: true,
-    title: "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut y cree que lo mató; el grupo no lo confirma",
+    at: "2026-12-27T01:56:00Z", updatedAt: "2026-12-27T12:55:00Z", slug: "israel-ataca-bilal-abu-issa-jefe-estado-mayor-hezbola-sur-beirut", kind: "noticia", featured: true,
+    title: "Israel mata al jefe del Estado Mayor de Hezbolá cerca de Beirut; el grupo lo confirma",
     subtitle: "El objetivo fue Bilal Abu Issa. Es el bombardeo más cercano a la capital libanesa desde el alto el fuego de junio.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "ISR"], tags: ["Israel", "Hezbolá", "Bilal Abu Issa", "Beirut", "Líbano", "alto el fuego"],
     summary: [
       "El ataque alcanzó un edificio en Dohat al-Hoss, al sur de Beirut, el sábado 26.",
-      "El ejército israelí dice que Abu Issa probablemente murió, pero espera la confirmación final.",
+      "Hezbolá confirmó el domingo 27 la muerte de Abu Issa.",
       "Estados Unidos recibió aviso previo, según medios israelíes.",
     ],
     body: `[HECHO] El ejército de Israel informó este sábado 26 de diciembre que atacó a Bilal Abu Issa, a quien identifica como jefe del Estado Mayor de Hezbolá, en Dohat al-Hoss, una zona residencial al sur de Beirut, según CBS News, The Jerusalem Post e Ynet.
@@ -817,9 +823,9 @@ ${INVEST}`,
 
 ## ¿Murió Abu Issa?
 
-[EN DESARROLLO] No está confirmado. Un portavoz militar israelí dijo que probablemente murió, y algunos titulares ya lo dan por hecho, pero el propio ejército esperaba la verificación final. Hezbolá no había informado sobre su suerte en los reportes consultados.
+[HECHO] Actualización del domingo 27: Hezbolá confirmó su muerte, según i24NEWS, Axios y Middle East Eye. El grupo lo identifica como Mohammad Ali Sharaf, conocido como Hajj Abu Issa. Cuando se publicó esta nota, el ejército israelí solo decía que probablemente había muerto.
 
-[EN DESARROLLO] Tampoco hay un balance oficial de víctimas. Los medios hablan de al menos un muerto y varios heridos, y un vecino citado por la prensa dijo haber visto dos cuerpos. Argus Global 360 no da una cifra única.
+[EN DESARROLLO] Tampoco hay un balance oficial de víctimas. Al Jazeera habla del comandante y otras dos personas muertas; elDiario.es, de al menos nueve víctimas más. Argus Global 360 no da una cifra única.
 
 ## Quién es
 
@@ -839,7 +845,7 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] Hay tres señales por vigilar: si Hezbolá confirma la muerte, si responde y qué dice Washington, que medió en la tregua. El tono del grupo en las próximas horas indicará si lo trata como un golpe aislado o como el fin del acuerdo.`,
+[ANÁLISIS] Con la muerte ya confirmada, hay dos señales por vigilar: si Hezbolá responde y qué dice Washington, que medió en la tregua. El tono del grupo en las próximas horas indicará si lo trata como un golpe aislado o como el fin del acuerdo.`,
     context: "Israel y Hezbolá pactaron un alto el fuego en junio de 2026. Israel ha seguido atacando el sur de Líbano y mantiene tropas en parte de esa zona.",
     whyItMatters: "Golpea a la cúpula militar de Hezbolá y pone a prueba la tregua en plena crisis política libanesa.",
     consequences: "Puede provocar represalias, nuevos bombardeos cerca de Beirut y más tensión entre Hezbolá y el gobierno.",
@@ -855,6 +861,11 @@ ${INVEST}`,
       src("Israel National News — From Radwan deputy to Hezbollah chief of staff: Who is Bilal Abu Issa?", "https://www.israelnationalnews.com/news/439610"),
       src("Türkiye Today — Israeli army strikes Hezbollah figure near Beirut in first attack since ceasefire", "https://www.turkiyetoday.com/region/israeli-army-strikes-hezbollah-figure-near-beirut-in-first-attack-since-ceasefire-3235317"),
       src("France 24 — Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut", "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut"),
+      src("i24NEWS — Hezbollah confirms chief of staff killed in Israeli strike south of Beirut", "https://www.i24news.tv/en/news/israel/defense/artc-hezbollah-confirms-chief-of-staff-killed-in-israeli-strike-south-of-beirut"),
+      src("Axios — Hezbollah confirms its top military commander was assassinated by Israel", "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"),
+      src("Middle East Eye — Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike", "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike"),
+      src("Al Jazeera — Israel pounds Lebanon's Bekaa after killing top Hezbollah commander", "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"),
+      src("elDiario.es — Hizbulá confirma el asesinato de su jefe del Estado Mayor", "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },

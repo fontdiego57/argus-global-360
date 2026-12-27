@@ -519,16 +519,18 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-21T19:55:00Z", eventDate: "2026-12-20T22:00:00Z", slug: "kinshasa-deslaves-mont-ngafula-lluvias-veinte-muertos", kind: "noticia",
-    title: "Deslaves por lluvias torrenciales dejan al menos 20 muertos en Kinshasa, ocho de ellos niños",
-    subtitle: "La tierra cedió en la noche del domingo al lunes en Mont-Ngafula, una zona de colinas de la capital congoleña; el balance es preliminar.",
+    at: "2026-12-21T19:55:00Z", updatedAt: "2026-12-27T12:55:00Z", eventDate: "2026-12-20T22:00:00Z", slug: "kinshasa-deslaves-mont-ngafula-lluvias-veinte-muertos", kind: "noticia",
+    title: "Suben a 115 los muertos por las lluvias en Kinshasa; hay 12 desaparecidos",
+    subtitle: "El primer balance, del 21 de diciembre, era de 20 muertos por deslaves en Mont-Ngafula. Las lluvias siguieron hasta el día 24.",
     category: "africa", regions: ["africa"], countries: ["COD"], tags: ["República Democrática del Congo", "Kinshasa", "deslaves", "lluvias", "desastres"],
     summary: [
-      "Al menos 20 personas murieron por deslaves en la comuna de Mont-Ngafula, en Kinshasa.",
-      "Entre las víctimas hay ocho niños, cinco mujeres y siete hombres, según las autoridades locales.",
-      "El balance es preliminar: había reportes de personas bajo los escombros.",
+      "El balance provisional de las autoridades es de 115 muertos y 12 desaparecidos.",
+      "Los primeros 20 murieron por deslaves en la comuna de Mont-Ngafula.",
+      "Entre esas primeras víctimas hay ocho niños, cinco mujeres y siete hombres, según las autoridades locales.",
     ],
-    body: `[HECHO] Al menos 20 personas murieron en Kinshasa, capital de la República Democrática del Congo, por deslaves que provocaron las lluvias torrenciales de la noche del domingo 20 al lunes 21 de diciembre, según AP, Xinhua y el medio africano Afreeque.
+    body: `[HECHO] Actualización del domingo 27: las lluvias del 21 al 24 de diciembre dejaron al menos 115 muertos y 12 desaparecidos en Kinshasa, según el balance provisional de las autoridades recogido por France 24 y Actualite.cd. Lo que sigue es la nota original, con las cifras del 21 de diciembre.
+
+[HECHO] Al menos 20 personas murieron en Kinshasa, capital de la República Democrática del Congo, por deslaves que provocaron las lluvias torrenciales de la noche del domingo 20 al lunes 21 de diciembre, según AP, Xinhua y el medio africano Afreeque.
 
 [HECHO] La tragedia ocurrió en Mont-Ngafula, una comuna de colinas en el oeste de la ciudad. Entre las víctimas hay ocho niños, cinco mujeres y siete hombres, de acuerdo con las autoridades locales citadas por esos medios. Zeze Selemani, que ocupa la vicealcaldía de la comuna, confirmó las muertes y las atribuyó a la intensidad de las lluvias.
 
@@ -553,6 +555,8 @@ ${INVEST}`,
       src("Afreeque — Nine bodies recovered after landslides in Kinshasa", "https://afreeque.com/en/news/nine-bodies-recovered-after-landslides-in-kinshasa"),
       src("Xinhua — Nearly 100 killed by heavy rains in DR Congo's capital (2022)", "https://english.news.cn/20221214/15474a48bcfc44e9a6ea0902ddfd4b8a/c.html"),
       src("The Tribune — At least 100 people killed by floods in capital of Congo (2022)", "https://www.tribuneindia.com/news/world/at-least-100-people-killed-by-floods-in-capital-of-congo-460664"),
+      src("France 24 — RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa", "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique"),
+      src("Actualite.cd — Kinshasa : 115 morts et 12 disparus après quatre jours de pluies diluviennes", "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes"),
     ],
     authorName: DESK, authorRole: "Internacional",
   },

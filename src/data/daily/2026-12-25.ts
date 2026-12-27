@@ -114,7 +114,7 @@ const day: NewsSeed[] = [
     developing: true, authorName: DESK, authorRole: "Defensa",
   },
   {
-    at: "2026-12-25T12:55:00Z", eventDate: "2026-12-24T20:00:00Z", slug: "trump-decidira-proximas-semanas-accion-militar-cuba-nbc-diaz-canel", kind: "noticia",
+    at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-27T12:55:00Z", eventDate: "2026-12-24T20:00:00Z", slug: "trump-decidira-proximas-semanas-accion-militar-cuba-nbc-diaz-canel", kind: "noticia",
     title: "Trump dice que en las próximas semanas decidirá si hay una acción militar contra Cuba",
     subtitle: "El presidente habló con NBC News en Nochebuena y no dio una fecha. Díaz-Canel pidió reforzar la preparación defensiva.",
     category: "geopolitica", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["USA", "CUB", "MEX"], tags: ["Cuba", "Trump", "Díaz-Canel", "Marco Rubio", "Guantánamo", "NBC News"],
@@ -128,6 +128,8 @@ const day: NewsSeed[] = [
 [DECLARACIÓN: Donald Trump] El mandatario señaló que Cuba está todavía «un poco temprano en la agenda», según The Hill y Türkiye Today. Sobre si una intervención haría caer al gobierno de La Habana, respondió que «nadie sabe», según Unitel (AFP) y The Hill.
 
 [EN DESARROLLO] El plazo no es firme. Unos medios traducen la frase como «las próximas dos semanas» y otros como «las próximas semanas». Argus Global 360 no da una fecha.
+
+[HECHO] Actualización del domingo 27: Estados Unidos trasladó a Florida al menos 16 aviones cisterna, según el conteo del Miami Herald citado por WPBF; AFP cuenta 22. El Pentágono habla de rutina y no hay una operación anunciada.
 
 ## Dudas dentro de la Casa Blanca
 
@@ -164,6 +166,9 @@ const day: NewsSeed[] = [
       src("CiberCuba — The Wall Street Journal revela qué preocupa a Marco Rubio", "https://cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349086-wall-street-journal-revela-preocupa-marco-rubio"),
       src("WORLD — Friday morning news: December 25, 2026", "https://wng.org/podcasts/friday-morning-news-december-25-2026-1798152307"),
       src("Semana — «Va a entrar en un verdadero infierno»: la advertencia de Miguel Díaz-Canel", "https://www.semana.com/mundo/articulo/va-a-entrar-en-un-verdadero-infierno-miguel-diaz-canel-hizo-advertencia-a-donald-trump/202648/"),
+      src("WPBF (Miami Herald) — U.S. Navy ship spotted off Cuba's coast as Trump weighs military options", "https://www.wpbf.com/article/us-navy-ship-spotted-cuba-coast-trump-weighs-military-options/74796253"),
+      src("France 24 (AFP) — Wave of US military aircraft positioning near Cuba: AFP analysis", "https://www.france24.com/en/live-news/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"),
+      src("Diario de Cuba — El Pentágono llama «rutina» al despliegue de EEUU cerca de Cuba", "https://diariodecuba.com/cuba/1798316540_70430.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
