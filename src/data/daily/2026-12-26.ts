@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-26T19:55:00Z", eventDate: "2026-12-25T23:00:00Z", slug: "brasil-incendio-asilo-porto-belo-santa-catarina-14-muertos-navidad", kind: "noticia", featured: true,
+    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-27T01:56:00Z", eventDate: "2026-12-25T23:00:00Z", slug: "brasil-incendio-asilo-porto-belo-santa-catarina-14-muertos-navidad", kind: "noticia", featured: true,
     title: "Un incendio en una residencia de ancianos deja al menos 14 muertos en Porto Belo, Brasil, la noche de Navidad",
     subtitle: "La alcaldía habló primero de 17 fallecidos; los bomberos confirman 14. Todavía no se conoce la causa.",
     category: "america-latina", regions: ["america-latina"], countries: ["BRA"], tags: ["Brasil", "Porto Belo", "Santa Catarina", "incendio", "adultos mayores", "Navidad"],
@@ -35,6 +35,8 @@ const day: NewsSeed[] = [
 
 [EN DESARROLLO] La identificación de los cuerpos avanza, pero los conteos difieren: unos reportes hablan de seis víctimas identificadas y otros de ocho. También varía el número de sobrevivientes. La causa del fuego sigue sin determinarse.
 
+[HECHO] Actualización del sábado 26 por la noche: los peritos estudian si los cilindros de oxígeno que usaban algunos residentes aceleraron el fuego, según ND Mais y Plantão Brasil. Es una hipótesis; no se ha determinado cómo empezó.
+
 [ANÁLISIS] El peritaje y la identificación de los cuerpos marcarán los próximos días. De ahí saldrá si hay responsabilidades de los dueños o fallas en la supervisión pública.`,
     context: "Porto Belo es un municipio turístico del litoral norte de Santa Catarina, en el sur de Brasil.",
     whyItMatters: "Es una de las peores tragedias de esta Navidad en América Latina y afectó a personas que dependían de otros para ponerse a salvo.",
@@ -53,6 +55,8 @@ const day: NewsSeed[] = [
       src("Jornal Razão — Alvarás em dia e 14 idosos mortos: o que diz o prefeito de Porto Belo", "https://jornalrazao.com/seguranca/prefeito-porto-belo-alvaras-incendio-lar-de-idosos"),
       src("Nova Era News — Casa de repouso em Porto Belo tinha alvará regular", "https://novaeranews.com.br/casa-de-repouso-em-porto-belo-tinha-alvara-regular/"),
       src("Metrópoles — Vítimas de incêndio em lar de idosos de SC começam a ser identificadas", "https://www.metropoles.com/brasil/vitimas-de-incendio-em-lar-de-idosos-de-sc-comecam-a-ser-identificadas"),
+      src("ND Mais — Cilindros de oxigênio podem ter acelerado propagação de incêndio que matou 14", "https://ndmais.com.br/seguranca/cilindros-de-oxigenio-podem-ter-acelerado-propagacao-de-incendio-que-matou-14-em-lar-de-idosos-em-porto-belo/"),
+      src("Plantão Brasil — Tragédia em asilo de Santa Catarina: oxigênio pode ter acelerado chamas", "https://www.plantaobrasil.net/noticias/171210-tragedia-em-asilo-de-santa-catarina-oxigenio-pode-ter-acelerado-chamas-que-mataram-14"),
       src("Brasil 247 — Bombeiros concluem operação de combate a incêndio que deixou 14 mortos em SC", "https://www.brasil247.com/sul/bombeiros-concluemoperacao-de-combate-a-incendio-que-deixou-14-mortos-em-sc/"),
     ],
     developing: true, authorName: DESK, authorRole: "América Latina",
@@ -796,6 +800,405 @@ ${INVEST}`,
       src("Shattered — Anacron Root Backdoor: Ubuntu 26.10 Hit, 26.04 LTS Safe", "https://shattered.io/anacron-root-backdoor-cve-2026-159651-ubuntu-26-10-debian-forky-sid-dec-25/"),
     ],
     developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", slug: "israel-ataca-bilal-abu-issa-jefe-estado-mayor-hezbola-sur-beirut", kind: "noticia", featured: true,
+    title: "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut y cree que lo mató; el grupo no lo confirma",
+    subtitle: "El objetivo fue Bilal Abu Issa. Es el bombardeo más cercano a la capital libanesa desde el alto el fuego de junio.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "ISR"], tags: ["Israel", "Hezbolá", "Bilal Abu Issa", "Beirut", "Líbano", "alto el fuego"],
+    summary: [
+      "El ataque alcanzó un edificio en Dohat al-Hoss, al sur de Beirut, el sábado 26.",
+      "El ejército israelí dice que Abu Issa probablemente murió, pero espera la confirmación final.",
+      "Estados Unidos recibió aviso previo, según medios israelíes.",
+    ],
+    body: `[HECHO] El ejército de Israel informó este sábado 26 de diciembre que atacó a Bilal Abu Issa, a quien identifica como jefe del Estado Mayor de Hezbolá, en Dohat al-Hoss, una zona residencial al sur de Beirut, según CBS News, The Jerusalem Post e Ynet.
+
+[HECHO] Es el ataque israelí más cercano a la capital libanesa desde el alto el fuego de junio, según AP (vía CTV News) y Türkiye Today.
+
+## ¿Murió Abu Issa?
+
+[EN DESARROLLO] No está confirmado. Un portavoz militar israelí dijo que probablemente murió, y algunos titulares ya lo dan por hecho, pero el propio ejército esperaba la verificación final. Hezbolá no había informado sobre su suerte en los reportes consultados.
+
+[EN DESARROLLO] Tampoco hay un balance oficial de víctimas. Los medios hablan de al menos un muerto y varios heridos, y un vecino citado por la prensa dijo haber visto dos cuerpos. Argus Global 360 no da una cifra única.
+
+## Quién es
+
+[HECHO] Abu Issa ocupa el cargo desde noviembre de 2025. Sustituyó a Haytham Ali Tabatabai, a quien Israel mató ese mes en otro bombardeo en Beirut, según El Informador (EFE) e Israel National News.
+
+[DECLARACIÓN: ejército de Israel] Sostiene que dirigía la reconstrucción militar del grupo y que planeaba ataques, según The Times of Israel y El Informador (EFE). Es la versión de una de las partes y no está verificada de forma independiente.
+
+## El momento
+
+[HECHO] El ataque llegó el mismo día en que simpatizantes de Hezbolá bloquearon los accesos al aeropuerto de Beirut en protesta contra el gobierno libanés y su plan de desarme.
+
+[HECHO] Israel avisó a Estados Unidos antes de actuar, según The Jerusalem Post e Israel National News. Un funcionario israelí dijo al primero de esos medios que fue una notificación, no una petición de permiso.
+
+[ANÁLISIS] La coincidencia complica al gobierno de Líbano. Intenta convencer a Hezbolá de entregar las armas con el argumento de que el Estado puede proteger al país. Un bombardeo a las puertas de la capital da al grupo la razón contraria para conservarlas, aunque también muestra que su mando sigue expuesto.
+
+[ANÁLISIS] Para Israel, el cálculo parece ser que Hezbolá está demasiado ocupado en su pulso interno para responder con fuerza. Es una apuesta: una represalia contra el norte israelí pondría en riesgo lo que queda del alto el fuego.
+
+## Qué sigue
+
+[ANÁLISIS] Hay tres señales por vigilar: si Hezbolá confirma la muerte, si responde y qué dice Washington, que medió en la tregua. El tono del grupo en las próximas horas indicará si lo trata como un golpe aislado o como el fin del acuerdo.`,
+    context: "Israel y Hezbolá pactaron un alto el fuego en junio de 2026. Israel ha seguido atacando el sur de Líbano y mantiene tropas en parte de esa zona.",
+    whyItMatters: "Golpea a la cúpula militar de Hezbolá y pone a prueba la tregua en plena crisis política libanesa.",
+    consequences: "Puede provocar represalias, nuevos bombardeos cerca de Beirut y más tensión entre Hezbolá y el gobierno.",
+    mexicoImpact: "México tiene una comunidad numerosa de origen libanés. Una escalada afectaría los viajes de fin de año y sumaría presión a los precios del petróleo.",
+    mapEvent: { lat: 33.79, lng: 35.48, kind: "conflicto", label: "Dohat al-Hoss, al sur de Beirut (ubicación aproximada)" },
+    sources: [
+      src("CBS News — Israel says it targeted Hezbollah's chief of staff in strike south of Beirut", "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"),
+      src("The Jerusalem Post — IDF strikes Hezbollah chief of staff near Beirut, notified US in advance", "https://www.jpost.com/israel-news/defense-news/article-919420"),
+      src("Ynet — IDF targets Hezbollah chief of staff in rare strike near Beirut", "https://www.ynetnews.com/article/sjgds5azql"),
+      src("CTV News (AP) — Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months", "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"),
+      src("The Times of Israel — Hezbollah military chief was target of Beirut-area strike, was likely killed", "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"),
+      src("El Informador — Israel ataca al jefe de Estado Mayor de Hezbolá en la periferia sur de Beirut", "https://www.informador.mx/internacional/israel-ataca-al-jefe-de-estado-mayor-de-hezbola-en-la-periferia-sur-de-beirut-20261226-0048.html"),
+      src("Israel National News — From Radwan deputy to Hezbollah chief of staff: Who is Bilal Abu Issa?", "https://www.israelnationalnews.com/news/439610"),
+      src("Türkiye Today — Israeli army strikes Hezbollah figure near Beirut in first attack since ceasefire", "https://www.turkiyetoday.com/region/israeli-army-strikes-hezbollah-figure-near-beirut-in-first-attack-since-ceasefire-3235317"),
+      src("France 24 — Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut", "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", slug: "polonia-dron-probablemente-ruso-cae-mietkie-kolonia-hrubieszow", kind: "noticia",
+    title: "Un dron probablemente ruso cae en Polonia; Varsovia cree que lo desvió la defensa ucraniana",
+    subtitle: "El aparato voló unos dos minutos y medio en espacio aéreo polaco y cayó en un campo cerca de Hrubieszów, sin heridos.",
+    category: "europa", regions: ["europa", "rusia-ucrania"], countries: ["POL", "RUS", "UKR"], tags: ["Polonia", "dron", "Rusia", "OTAN", "Donald Tusk", "Hrubieszów"],
+    summary: [
+      "El mando polaco informó de la violación de su espacio aéreo a las 19:24, hora local, del sábado 26.",
+      "El ministro de Defensa dice que todo apunta a que fuerzas ucranianas interrumpieron su vuelo.",
+      "Dos días antes, Finlandia derribó un objeto que considera un misil de crucero ruso.",
+    ],
+    body: `[HECHO] Un dron que las autoridades consideran probablemente ruso entró este sábado 26 de diciembre en el espacio aéreo de Polonia y se estrelló en Miętkie-Kolonia, unos 13 kilómetros al sur de Hrubieszów, cerca de la frontera con Ucrania, según Rzeczpospolita, Interia y Anadolu.
+
+[HECHO] El Mando Operativo polaco informó de la incursión a las 19:24, hora local (12:24 en el centro de México). El aparato estuvo unos dos minutos y medio en territorio polaco y recorrió cerca de 20 kilómetros, según Lublin112 e Inquisitr.
+
+[HECHO] Cayó en un campo, lejos de viviendas. No hubo heridos ni daños, según Infobae y Portal Samorządowy.
+
+## Por qué entró
+
+[DECLARACIÓN: Władysław Kosiniak-Kamysz, ministro de Defensa de Polonia] Dijo que todo indica que el vuelo fue interrumpido por el ejército ucraniano, según wMeritum e Infobae.
+
+[EN DESARROLLO] El Mando Operativo apunta a la guerra electrónica de Ucrania como la causa más probable, es decir, a interferencias que hacen perder el rumbo al dron. Es una conclusión preliminar, igual que el origen ruso del aparato. Las autoridades revisan los restos.
+
+[HECHO] El primer ministro, Donald Tusk, confirmó que un dron «probablemente ruso» violó el espacio aéreo del país, según Anadolu y LaPresse.
+
+## Los antecedentes
+
+[HECHO] Hace unas semanas, en noviembre, tres misiles rusos Kh-101 cayeron en el sureste de Polonia, según la fiscalía de Lublin citada por The New Voice of Ukraine e IBTimes UK. Tampoco hubo heridos.
+
+[HECHO] El jueves, Finlandia derribó en su espacio aéreo un objeto que describe como un misil de crucero ruso con alta probabilidad, según The Moscow Times y Arab News.
+
+[ANÁLISIS] Conviene no mezclar los casos. Si se confirma que el dron fue desviado por interferencias, no sería un ataque ni una prueba deliberada contra la OTAN, sino un efecto de la guerra junto a la frontera. El riesgo existe de todos modos: un aparato con explosivos que pierde el rumbo puede caer sobre una casa sin que nadie lo haya decidido.
+
+[ANÁLISIS] También llama la atención el tono de Varsovia. El gobierno dio desde el principio una explicación que reduce la tensión con Moscú, a pesar de que incomoda a Kiev. Eso indica que, por ahora, no busca convertir el incidente en una crisis de la alianza.
+
+## Qué sigue
+
+[ANÁLISIS] El examen de los restos dirá qué modelo era y si llevaba carga explosiva. Con más bombardeos previstos antes de la tregua de Año Nuevo, el riesgo de otro incidente parecido seguirá alto.`,
+    context: "Polonia es miembro de la OTAN y tiene una frontera larga con Ucrania. En los últimos meses ha registrado varias entradas de drones y misiles rusos.",
+    whyItMatters: "Es el segundo incidente en territorio de la OTAN en tres días y muestra lo fácil que puede extenderse la guerra por accidente.",
+    consequences: "Puede acelerar el refuerzo de la defensa antiaérea en el este de Polonia y la coordinación con Kiev sobre interferencias.",
+    mexicoImpact: "No hay un efecto directo. Un choque entre Rusia y la OTAN afectaría a los mercados de energía y al peso, por lo que México sigue de cerca estos episodios.",
+    mapEvent: { lat: 50.69, lng: 23.89, kind: "tension", label: "Zona de Hrubieszów, Polonia (ubicación aproximada)" },
+    sources: [
+      src("Rzeczpospolita — Naruszenie przestrzeni powietrznej Polski. To prawdopodobnie rosyjski dron", "https://www.rp.pl/konflikty-zbrojne/art45684321-przestrzen-powietrzna-polski-naruszona-kosiniak-kamysz-znaleziono-dron"),
+      src("Interia — Upadek drona w Polsce. Wicepremier potwierdza, wskazał lokalizację", "https://wydarzenia.interia.pl/kraj/news-upadek-drona-w-polsce-wicepremier-potwierdza-wskazal-lokaliz,nId,23592977"),
+      src("Lublin112 — Dron spadł w miejscowości Miętkie Kolonia", "https://www.lublin112.pl/dron-spadl-w-miejscowosci-mietkie-kolonia-kosiniak-kamysz-ujawnil-szczegoly-lotu-nad-polska/"),
+      src("Portal Samorządowy — Kosiniak-Kamysz: prawdopodobnie rosyjski dron spadł pod Hrubieszowem", "https://www.portalsamorzadowy.pl/wydarzenia-lokalne/kosiniak-kamysz-prawdopodobnie-rosyjski-dron-spadl-pod-hrubieszowem-w-polskiej-przestrzeni-byl-2-5-minuty,689830.html"),
+      src("wMeritum — Kosiniak-Kamysz wskazuje ws. drona: «Lot został zakłócony przez ukraińskie wojsko»", "https://wmeritum.pl/kosiniak-kamysz-dron-rosyjski-ukrainskie-wojsko/442118"),
+      src("Anadolu — Likely Russian drone violates Polish airspace near Hrubieszow, Tusk says", "https://www.aa.com.tr/en/europe/likely-russian-drone-violates-polish-airspace-near-hrubieszow-tusk-says/4172106"),
+      src("LaPresse — Poland, Tusk: «The drone likely violated our airspace»", "https://uk.lapresse.it/world-en/2026/12/26/poland-tusk-the-drone-likely-violated-our-airspace/"),
+      src("Infobae — Polonia afirma que un dron ruso violó su espacio aéreo al ser desviado por Ucrania", "https://www.infobae.com/america/agencias/2026/12/26/polonia-afirma-que-un-dron-ruso-violo-su-espacio-aereo-al-ser-desviado-por-ucrania/"),
+      src("Inquisitr — Russian drone flies about 20 km through Poland before crashing", "https://www.inquisitr.com/russian-drone-crashes-poland-ukraine-border/"),
+      src("The Moscow Times — Polish Army Says Airspace Breached by Russian Drone", "https://themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621"),
+      src("Arab News — Polish army says airspace breached by Russian drone", "https://arabnews.com/world/polish-army-says-airspace-breached-by-russian-drone-3017876"),
+      src("The New Voice of Ukraine — All three 'flying objects' that crashed in Poland were Russian Kh-101 missiles", "https://english.nv.ua/nation/all-three-flying-objects-that-crashed-in-poland-were-russian-kh-101-missiles-50661596.html"),
+      src("IBTimes UK — Russia Sends Three Kh-101 Cruise Missiles Into Polish Airspace", "https://www.ibtimes.co.uk/three-russian-missiles-crashed-poland-1834029"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", slug: "roberto-sandoval-exgobernador-nayarit-siete-anos-seis-meses-lavado-dinero-fgr-apelara", kind: "noticia",
+    title: "Condenan al exgobernador de Nayarit Roberto Sandoval a siete años y medio por lavado de dinero; la FGR apelará",
+    subtitle: "Es su segunda condena. La Fiscalía considera baja la pena y pedirá que aumente.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Roberto Sandoval", "Nayarit", "FGR", "lavado de dinero", "corrupción", "San Blas"],
+    summary: [
+      "La sentencia federal es de siete años y seis meses de prisión.",
+      "El caso trata de inmuebles por 156.5 millones de pesos comprados entre 2009 y 2015.",
+      "En 2025 ya había recibido otra condena, por falsificación de documentos.",
+    ],
+    body: `[HECHO] Un juez federal condenó a Roberto Sandoval Castañeda, exgobernador de Nayarit, a siete años y seis meses de prisión por operaciones con recursos de procedencia ilícita, según La Jornada, El Universal y Milenio. La sentencia se conoció este sábado 26 de diciembre.
+
+[HECHO] La Fiscalía General de la República (FGR) anunció que apelará para que la pena aumente, según Expansión Política y Debate. La sentencia, por tanto, no es definitiva.
+
+## Qué se le probó
+
+[HECHO] El caso trata de inmuebles comprados entre 2009 y 2015 por medio de terceras personas. Su valor es de 156 millones 576 mil pesos, según La Jornada y otros medios que citan a la FGR.
+
+[HECHO] En ese periodo Sandoval fue alcalde de Tepic y después gobernador del estado.
+
+[HECHO] Es la segunda condena en su contra. En 2025 recibió otra de siete años por falsificación de documentos, relacionada con un terreno en el municipio de San Blas. Entre las dos suman unos 14 años y medio, según Imagen de Veracruz y Tribuna.
+
+## Su situación
+
+[HECHO] Sandoval está preso desde junio de 2021, así que la nueva sentencia no supone un ingreso a prisión.
+
+[EN DESARROLLO] Los medios no coinciden en el penal. Varios lo sitúan en el Cefereso 4, El Rincón, en Tepic; otro menciona el Cefereso 1. Tampoco está claro en los reportes si las dos penas se cumplirán una después de otra ni si el juez ordenó decomisar los bienes.
+
+## La lectura
+
+[ANÁLISIS] El dato por seguir es la apelación. Si la pena queda como está y se le descuenta el tiempo que lleva en prisión, el efecto práctico de esta condena sería limitado, porque ya pasó más de cinco años recluido. Eso ayuda a entender por qué la FGR no la da por buena, aunque ganó el juicio.
+
+[ANÁLISIS] El caso tiene además un valor de precedente. En México abundan las acusaciones contra exgobernadores y escasean las sentencias por lavado después de un juicio completo. Que aquí se haya llegado a dos condenas muestra que es posible, pero también que toma años: los hechos ocurrieron hace más de una década.
+
+## Qué sigue
+
+[ANÁLISIS] Un tribunal federal deberá revisar la pena. La defensa también puede impugnar la condena. Para Nayarit queda pendiente la pregunta de fondo: si los inmuebles volverán al patrimonio público.`,
+    context: "Roberto Sandoval gobernó Nayarit de 2011 a 2017. Fue detenido en 2021, después de permanecer prófugo.",
+    whyItMatters: "Es una de las pocas condenas por lavado de dinero contra un exgobernador mexicano.",
+    consequences: "La apelación puede aumentar la pena, confirmarla o abrir una nueva revisión del caso.",
+    mexicoImpact: "Es una prueba de la capacidad de la FGR para sostener casos de corrupción en juicio y recuperar bienes.",
+    mapEvent: { lat: 21.5042, lng: -104.8946, kind: "evento", label: "Tepic, Nayarit" },
+    sources: [
+      src("La Jornada — Roberto Sandoval, ex gobernador de Nayarit, es sentenciado a 7 años y medio de prisión por lavado de dinero", "https://www.jornada.com.mx/noticia/2026/12/26/politica/roberto-sandoval-ex-gobernador-de-nayarit-es-sentenciado-a-7-anos-y-medio-de-prision-por-lavado-de-dinero"),
+      src("El Universal — Condenan a siete años de prisión a Roberto Sandoval, exgobernador de Nayarit", "https://www.eluniversal.com.mx/nacion/condenan-a-siete-anos-de-prision-a-roberto-sandoval-exgobernador-de-nayarit-lo-acusan-de-lavado-de-dinero/"),
+      src("Milenio — Roberto Sandoval recibe sentencia por lavado de dinero en Nayarit", "https://www.milenio.com/policia/roberto-sandoval-recibe-sentencia-lavado-dinero-nayarit"),
+      src("Expansión Política — Roberto Sandoval: FGR apelará condena de siete años por lavado de dinero", "https://politica.expansion.mx/mexico/2026/12/26/la-fgr-obtiene-sentencia-de-siete-anos-contra-roberto-sandoval-ex-gobernador-de-nayarit"),
+      src("Debate — Roberto Sandoval recibe segunda sentencia: FGR apelará condena de 7 años y medio", "https://www.debate.com.mx/politica/roberto-sandoval-recibe-segunda-sentencia-fgr-apelara-condena-de-7-anos-y-medio-por-lavado-de-dinero-20261226-0100.html"),
+      src("Imagen de Veracruz — Sentencian a Roberto Sandoval por lavado de dinero; acumula 14 años de cárcel", "https://imagendeveracruz.mx/nacional/sentencian-a-roberto-sandoval-exgobernador-de-nayarit-por-lavado-de-dinero-acumula-14-anos-de-carcel-20261226-0035.html"),
+      src("Tribuna — Segunda condena a Roberto Sandoval", "https://tribuna.com.mx/seguridad/2026/12/26/segunda-condena-a-roberto-sandoval-el-exgobernador-de-nayarit-ira-7-anos-preso-por-lavado-de-dinero_739809/"),
+      src("Publimetro — Roberto Sandoval recibe 7 años y 6 meses de prisión por lavado de dinero", "https://www.publimetro.com.mx/noticias/2026/12/26/condenan-a-roberto-sandoval-a-7-anos-y-6-meses-de-carcel-por-lavado-de-dinero/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", eventDate: "2026-12-21T18:00:00Z", slug: "vinculan-a-proceso-el-preciso-presunto-lider-anti-union-tepito-prision-preventiva", kind: "noticia",
+    title: "Vinculan a proceso a «El Preciso», presunto fundador de La Anti-Unión, y seguirá en prisión",
+    subtitle: "Se le imputan narcomenudeo, cohecho y portación de un arma de uso exclusivo de las Fuerzas Armadas.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Ciudad de México", "La Anti-Unión", "La Unión Tepito", "El Preciso", "Fiscalía CDMX", "narcomenudeo"],
+    summary: [
+      "Edwin «N» fue detenido el 13 de diciembre junto con el conductor del vehículo en que viajaba.",
+      "El juez dictó la vinculación el 21 de diciembre; la Fiscalía capitalina la difundió el sábado 26.",
+      "El caso por el arma pasará a las autoridades federales.",
+    ],
+    body: `[HECHO] Un juez de control vinculó a proceso a Edwin «N», alias «El Preciso», señalado por la Fiscalía de la Ciudad de México como probable fundador y líder de La Anti-Unión, según El Universal, Milenio y Crónica. Permanecerá en prisión preventiva.
+
+[HECHO] Los delitos que se le imputan son narcomenudeo, cohecho y portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, según Crónica y Proyecto Puente.
+
+## La detención
+
+[HECHO] Fue arrestado el 13 de diciembre, cuando viajaba como copiloto en un automóvil que conducía Edison «N». Policías que vigilaban Circuito Interior lo vieron, según la Fiscalía, manipulando un arma, de acuerdo con SinEmbargo y Proyecto Puente.
+
+[DECLARACIÓN: Fiscalía de la Ciudad de México] Afirma que el detenido ofreció 30 mil pesos a los agentes, según El Universal y 24 Horas. De ahí la imputación por cohecho.
+
+[HECHO] Edison «N» también quedó vinculado a proceso, en su caso por narcomenudeo.
+
+## Lo que decidió el juez
+
+[HECHO] La resolución se dictó el 21 de diciembre, en la continuación de la audiencia inicial. El juez se declaró incompetente en el delito de portación del arma y lo remitió a la autoridad federal, según Proyecto Puente y Tribuna.
+
+[EN DESARROLLO] Los medios difieren en el plazo de la investigación complementaria: unos hablan de tres meses y otros de un mes y 15 días. La vinculación a proceso no es una condena. Los dos acusados conservan la presunción de inocencia.
+
+## La coincidencia con otro caso
+
+[HECHO] La noticia se difundió dos días después del asesinato de «El Dramas», hijo de un hombre señalado como fundador de La Unión Tepito, el grupo rival. Argus Global 360 informó del caso el sábado.
+
+[ANÁLISIS] No hay ningún dato público que vincule los dos expedientes. Cuando mataron a «El Dramas», «El Preciso» llevaba 11 días detenido. Lo que sí existe es un contexto común: la disputa por el centro de la capital, con un grupo que pierde a un presunto líder y otro que acaba de sufrir un homicidio.
+
+[ANÁLISIS] La captura de un mando no siempre reduce la violencia. A veces abre una pelea por sustituirlo. Por eso cuenta más lo que pase con las denuncias por extorsión de los comerciantes en las próximas semanas que el alias del detenido.
+
+## Qué sigue
+
+[ANÁLISIS] Falta saber qué hará la autoridad federal con el caso del arma y si la Fiscalía capitalina suma acusaciones por extorsión u homicidio, delitos que atribuye al grupo pero que no forman parte de esta imputación.`,
+    context: "La Anti-Unión surgió como rival de La Unión Tepito. La Fiscalía relaciona al grupo con extorsiones, homicidios y narcomenudeo en el centro de la ciudad.",
+    whyItMatters: "Mantiene en prisión a un presunto jefe criminal en un momento de tensión entre los dos grupos.",
+    consequences: "Puede haber un relevo en el mando del grupo y más vigilancia en el centro.",
+    mexicoImpact: "Los comerciantes del centro de la capital, que son el blanco habitual de la extorsión, serán los primeros en notar si algo cambia.",
+    sources: [
+      src("El Universal — Vinculan a proceso a «El Preciso», presunto líder de La Anti-Unión; permanecerá en prisión preventiva", "https://www.eluniversal.com.mx/metropoli/vinculan-a-proceso-a-el-preciso-presunto-lider-de-la-anti-union-permanecera-en-prision-preventiva/"),
+      src("Milenio — Vinculan a proceso a 'El Lucas' o 'El Preciso', líder de La Anti-Unión", "https://www.milenio.com/policia/vinculan-a-proceso-lucas-preciso-lider-la-anti-union"),
+      src("Crónica — Vinculan a proceso a «El Preciso», fundador de la Anti Unión Tepito", "https://www.cronica.com.mx/metropoli/2026/12/26/vinculan-a-proceso-a-el-preciso-fundador-de-la-anti-union-tepito/"),
+      src("Proyecto Puente — Vinculan a proceso a 'El Preciso', presunto fundador de La Anti-Unión, por tres delitos", "https://proyectopuente.com.mx/2026/12/26/vinculan-a-proceso-a-el-preciso-presunto-fundador-de-la-anti-union-por-tres-delitos"),
+      src("SinEmbargo — La FGJ-CdMx obtiene vinculación a proceso contra «El Preciso»", "https://www.sinembargo.mx/4927506/la-fgj-cdmx-obtiene-vinculacion-a-proceso-contra-el-preciso-lider-de-la-anti-union/"),
+      src("24 Horas — Se queda en prisión líder de la Anti-Unión, Edwin «N», alias 'El Preciso'", "https://24-horas.mx/cdmx/se-queda-en-prision-lider-de-la-anti-union-edwin-n-alias-el-preciso/"),
+      src("Tribuna — 'El Preciso' seguirá en prisión de CDMX", "https://tribuna.com.mx/seguridad/2026/12/26/el-preciso-seguira-en-prision-de-cdmx-vinculan-a-proceso-al-presunto-fundador-de-la-anti-union_739815/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", eventDate: "2026-12-22T18:00:00Z", slug: "volaris-viva-fusion-cna-condiciones-45-rutas-tarifas-grupo-mas-vuelos", kind: "noticia",
+    title: "Volaris y Viva pueden fusionarse, pero con condiciones: 45 rutas nuevas y boletos al costo",
+    subtitle: "La autoridad antimonopolio aprobó la operación el 22 de diciembre. Las dos aerolíneas subieron sus tarifas base este año.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["Volaris", "Viva Aerobus", "Comisión Nacional Antimonopolio", "aerolíneas", "tarifas aéreas", "Grupo Más Vuelos"],
+    summary: [
+      "La Comisión Nacional Antimonopolio (CNA) impuso cinco bloques de condiciones.",
+      "La fusión todavía no se cierra: las empresas deben aceptar todo sin reservas.",
+      "La tarifa base promedio de Volaris subió 21% anual hasta septiembre; la de Viva, alrededor de 6%.",
+    ],
+    body: `[HECHO] La Comisión Nacional Antimonopolio (CNA) autorizó el 22 de diciembre la fusión de Volaris y Viva Aerobus, sujeta a cinco bloques de condiciones, según el comunicado de la propia comisión, El Universal y El Financiero.
+
+[HECHO] La operación no está cerrada. Las empresas deben aceptar las condiciones de forma expresa y sin reservas. Si lo hacen, se prevé concretarla a principios de 2027.
+
+## Qué les exige la autoridad
+
+[HECHO] Estas son las obligaciones principales, según El Universal, Imagen Radio, El Imparcial y Correo:
+
+- Vender al menos la mitad de los boletos de sus rutas a un precio igual al costo.
+- Subir las tarifas de equipaje solo al ritmo de la inflación.
+- No eliminar rutas y abrir al menos 45 nuevas en un máximo de cinco años.
+- Transportar ocho millones de pasajeros adicionales en cinco años.
+- Mantener, como mínimo, las condiciones laborales actuales de pilotos y tripulación.
+
+[HECHO] Si incumplen, la autoridad puede ordenar que se deshaga la unión, según los mismos reportes.
+
+## Cómo quedaría
+
+[HECHO] Las dos compañías tendrían una sola matriz, Grupo Más Vuelos, repartida a la mitad entre los accionistas de cada una. Conservarían sus marcas y operarían por separado, según Excélsior y El Universal.
+
+## Las tarifas ya subieron
+
+[HECHO] En los primeros nueve meses de 2026, la tarifa base promedio de Volaris creció 21% anual, de 40 a 48 dólares, y la de Viva pasó de 39.3 a 41.7 dólares, según una nota de Reforma basada en los reportes de las empresas, que recogieron Luces del Siglo y MVS Noticias.
+
+[ANÁLISIS] El titular de «21%» que circula esta semana corresponde a una sola aerolínea y a la tarifa base, sin extras. Tampoco prueba que la subida se deba a la fusión: el precio del combustible y la demanda también influyen. Pero deja una pregunta práctica: si el límite se calcula sobre precios que ya aumentaron, protege menos de lo que parece.
+
+[ANÁLISIS] El punto débil es la vigilancia. «Precio igual al costo» depende de cómo se midan los costos, y eso lo informan las propias empresas. El pasajero lo notará sobre todo en las rutas donde hoy solo compiten Volaris y Viva.
+
+## Qué sigue
+
+[HECHO] Organizaciones de pilotos advirtieron de una posible pérdida de empleos, según Animal Político y otros reportes.
+
+[ANÁLISIS] Lo inmediato es la respuesta de las empresas a las condiciones. Después habrá que mirar qué rutas abren primero y cuánto cuestan en Semana Santa, la primera temporada alta tras el cierre previsto.
+
+${INVEST}`,
+    context: "Volaris y Viva son las dos grandes aerolíneas de bajo costo de México. Anunciaron su plan de unirse bajo una misma matriz en diciembre de 2025.",
+    whyItMatters: "Une a los dos principales competidores en vuelos baratos, el segmento que más influye en el precio de los boletos nacionales.",
+    consequences: "Puede traer más rutas y ahorros de operación, o menos competencia si las condiciones no se vigilan bien.",
+    mexicoImpact: "Afecta a millones de pasajeros que viajan por precio, en especial en ciudades medianas con pocas alternativas aéreas.",
+    sources: [
+      src("Comisión Nacional Antimonopolio — El Pleno de la CNA sujeta fusión entre Viva Aerobus y Volaris al cumplimiento de condiciones", "https://www.gob.mx/antimonopolio/prensa/el-pleno-de-la-cna-sujeta-fusion-entre-viva-aerobus-y-volaris-al-cumplimiento-de-condiciones?state=published"),
+      src("El Universal — Autorizan fusión de Volaris y Viva Aerobus; CNA fija condiciones para proteger a pasajeros", "https://www.eluniversal.com.mx/cartera/autorizan-fusion-de-volaris-y-viva-aerobus-cna-fija-condiciones-para-proteger-a-pasajeros-y-preservar-la-conectividad/"),
+      src("El Financiero — México aprueba fusión de Viva Aerobus y Volaris", "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/"),
+      src("Imagen Radio — Fusión Volaris y Viva Aerobus: CNA autoriza la unión, pero impone 5 condiciones", "https://www.imagenradio.com.mx/finanzas/fusion-volaris-viva-aerobus-cna-autoriza-union-impone-5-condiciones"),
+      src("El Imparcial — Comisión Nacional Antimonopolio impone 5 condiciones para la fusión de Viva Aerobus y Volaris", "https://www.elimparcial.com/mexico/2026/12/22/comision-nacional-antimonopolios-impone-5-condiciones-para-la-fusion-de-viva-aerobus-y-volaris-asi-deberan-operar-las-aerolineas/"),
+      src("Correo — CNA autoriza fusión de Volaris y Viva Aerobus con condiciones: boletos baratos y 45 nuevas rutas", "https://periodicocorreo.com.mx/nacional/2026/dec/22/cna-autoriza-fusion-de-volaris-y-viva-aerobus-con-condiciones-boletos-baratos-y-45-nuevas-rutas-174534.html"),
+      src("Excélsior — Volaris y Viva Aerobus se fusionan: crean Grupo Más Vuelos, pero con condiciones", "https://www.excelsior.com.mx/finanzas/volaris-y-viva-aerobus-fusionan-crean-grupo-mas-vuelos-con-condiciones"),
+      src("Luces del Siglo (Reforma) — Suben Viva-Volaris precios hasta 21% antes de fusión", "https://lucesdelsiglo.com/2026/12/23/suben-viva-volaris-precios-hasta-21-antes-de-fusion-negocios/"),
+      src("MVS Noticias — Suben Viva-Volaris precios hasta 21% antes de fusión", "https://mvsnoticias.com/economia/2026/12/23/suben-viva-volaris-precios-hasta-21-antes-de-fusion-757866.html"),
+      src("Animal Político — Comisión Antimonopolio aprueba fusión entre Volaris y Viva Aerobus; pilotos temen pérdida de empleos", "https://grupoanimal.mx/economia/comision-nacional-antimonopolio-aprueba-fusion-volaris-viva-aerobus-condiciones"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", slug: "nigeria-estampida-bauchi-sede-gobierno-navidad-20-muertos-tinubu-investigacion", kind: "noticia",
+    title: "Segunda estampida navideña en Nigeria: al menos 20 muertos en la sede del gobierno de Bauchi",
+    subtitle: "La mayoría eran mujeres que acudían a un acto de Navidad. El presidente Tinubu ordenó investigar esta tragedia y la de Calabar.",
+    category: "africa", regions: ["africa"], countries: ["NGA"], tags: ["Nigeria", "Bauchi", "estampida", "Bola Tinubu", "Bala Mohammed", "Navidad"],
+    summary: [
+      "La multitud empujó la puerta de entrada, que cedió, y varias personas cayeron.",
+      "El gobernador habla de unas 20 víctimas; otros reportes citan a la policía con 21.",
+      "El estado decretó tres días de luto y suspendió el reparto.",
+    ],
+    body: `[HECHO] Al menos 20 personas murieron este sábado 26 de diciembre en una estampida en la sede del gobierno del estado de Bauchi, en el norte de Nigeria, según Arab News, US News (Reuters) y Blueprint.
+
+[HECHO] La mayoría de las víctimas eran mujeres, muchas de ellas cristianas, que se habían reunido para un acto de Navidad con el gobernador, Bala Mohammed, en el que se repartían regalos.
+
+[EN DESARROLLO] La cifra no es definitiva. El gobernador habló de unas 20 fallecidas y reportes posteriores que citan a la policía elevan la cuenta a 21. No hay un número oficial de heridos en los reportes consultados.
+
+## Cómo ocurrió
+
+[HECHO] La gente presionó contra la puerta de entrada hasta que cedió. Varias personas cayeron y fueron pisoteadas, según la policía estatal citada por varios medios.
+
+[HECHO] El gobernador suspendió la distribución, declaró tres días de luto y dijo que el estado pagará los entierros.
+
+## La segunda en dos días
+
+[HECHO] El viernes 25, otra estampida dejó al menos 19 muertos en Calabar, en el sur del país, donde la gente esperaba un reparto de arroz. Entre las dos suman cerca de 40 víctimas.
+
+[HECHO] El presidente Bola Tinubu lamentó las muertes y ordenó investigar los dos casos, según TheCable y QNC News.
+
+[ANÁLISIS] Las dos tragedias se parecen en lo esencial, pero hay una diferencia importante. En Calabar no está claro si el reparto existía ni quién lo convocó. En Bauchi el acto era oficial y se celebraba en la sede del gobierno estatal, un recinto público. Eso hace más directa la pregunta sobre quién era responsable de la seguridad.
+
+[ANÁLISIS] El presidente había pedido el viernes medidas de seguridad en las entregas de alimentos. Que ocurriera otra tragedia al día siguiente indica que un llamado general no cambia un evento ya organizado. Hacen falta reglas concretas: registro previo, turnos, varias entradas y un límite de asistentes.
+
+## Qué sigue
+
+[ANÁLISIS] La investigación en Bauchi tendrá que examinar al propio gobierno estatal, así que importará quién la dirige. También queda por ver si otros estados cancelan actos parecidos antes de Año Nuevo.`,
+    context: "Nigeria ya vivió varias estampidas mortales en repartos navideños en diciembre de 2024. La inflación de los alimentos ha aumentado la demanda de este tipo de ayuda.",
+    whyItMatters: "Dos tragedias en dos días exponen la falta de control en los repartos masivos del país más poblado de África.",
+    consequences: "Puede haber sanciones, reglas para los repartos y presión política sobre el gobernador de Bauchi.",
+    mexicoImpact: "No hay reportes de mexicanos afectados. La lección sirve para los repartos de juguetes y roscas del Día de Reyes: accesos amplios, turnos y un límite de asistentes.",
+    mapEvent: { lat: 10.3103, lng: 9.8439, kind: "evento", label: "Bauchi (Nigeria)" },
+    sources: [
+      src("Arab News — 20 women killed in second Nigeria stampede during Christmas food distribution", "https://www.arabnews.com/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-3017853"),
+      src("US News (Reuters) — Christmas Crowd Crush Kills at Least 20 in Northern Nigeria, Governor Says", "https://www.usnews.com/news/world/articles/2026-12-26/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says"),
+      src("Blueprint — After Calabar, another Christmas stampede leaves many dead inside Bauchi government house", "https://blueprint.ng/after-calabar-another-christmas-stampede-leaves-many-dead-inside-bauchi-government-house/"),
+      src("TheCable — 'One death is one too many': Tinubu mourns Bauchi stampede victims, orders probe", "https://www.thecable.ng/one-death-is-one-too-many-tinubu-mourns-bauchi-stampede-victims-orders-probe/"),
+      src("QNC News — Tinubu Orders Full Investigation Into Bauchi And Calabar Crushes As Bauchi Toll Rises To 21", "https://qncnews.com/2026/12/26/tinubu-orders-full-investigation-into-bauchi-and-calabar-crushes-as-bauchi-toll-rises-to-21-and-mourning-begins/"),
+      src("Pen Agency News — Around 20 Killed in Bauchi Government House Christmas Stampede", "https://www.penagencynews.com/around-20-killed-in-bauchi-government-house-christmas-stampede/"),
+      src("Dukagjini — Bauchi crowd crush kills at least 21 in northern Nigeria", "https://www.dukagjini.com/en/2026/12/bauchi-crowd-crush-kills-21-northern-nigeria/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-27T01:56:00Z", slug: "ayotzinapa-familias-43-marchan-basilica-guadalupe-26-diciembre-2026", kind: "noticia",
+    title: "Familias de los 43 de Ayotzinapa marchan a la Basílica y reclaman que no hay sentenciados tras 12 años",
+    subtitle: "El vocero Melitón Ortega dice que el año termina sin avances significativos en la búsqueda de los estudiantes.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["Ayotzinapa", "43 normalistas", "desaparecidos", "Basílica de Guadalupe", "Ciudad de México", "derechos humanos"],
+    summary: [
+      "La caminata salió de la zona de Peralvillo y terminó con una misa.",
+      "Las familias prometen seguir en las calles.",
+      "Reclaman al Ejército cientos de documentos que, según ellas, no ha entregado.",
+    ],
+    body: `[HECHO] Madres, padres y otros familiares de los 43 normalistas de Ayotzinapa marcharon este sábado 26 de diciembre a la Basílica de Guadalupe, en la Ciudad de México, para exigir justicia y la localización de los estudiantes, según El Universal, Infobae y Proyecto Puente.
+
+[HECHO] La caminata partió de la glorieta de Peralvillo y terminó con una misa que cada año se dedica al caso, a cargo del obispo emérito Raúl Vera, según El Universal y La Jornada San Luis.
+
+## El reclamo
+
+[DECLARACIÓN: Melitón Ortega, vocero de las familias] «Al día de hoy no hay ni un sentenciado», afirmó, según La Jornada San Luis y Zócalo. También dijo que no hay avances significativos para saber dónde están los jóvenes.
+
+[DECLARACIÓN: Melitón Ortega] «No bajaremos la guardia, seguiremos en las calles», agregó. Es tío de Mauricio Ortega, uno de los desaparecidos.
+
+[HECHO] La frase necesita contexto. En noviembre de 2026, un juez federal condenó a 60 años de prisión al exalcalde de Iguala José Luis Abarca y a otras personas por homicidios relacionados con el caso, según Zeta Tijuana, Animal Político y Mexico News Daily. La defensa apeló. En 2025, un tribunal había confirmado su absolución por el secuestro de los 43, según UnoTV y El Imparcial.
+
+[ANÁLISIS] Las dos cosas son compatibles si se distingue el delito. Hay una condena reciente por muertes ligadas a esa noche, todavía impugnada, pero en los reportes consultados no aparece una sentencia firme por la desaparición de los 43 estudiantes, que es lo que las familias reclaman.
+
+## Los documentos militares
+
+[HECHO] A lo largo de 2026, las familias han pedido a la presidenta Claudia Sheinbaum que el Ejército entregue los folios de inteligencia que consideran pendientes. Los reportes hablan de más de 800; algunos precisan 853, según ZonaDocs y Somos el Medio.
+
+[ANÁLISIS] Ese punto explica por qué el caso no avanza al ritmo que piden. Las familias creen que esos papeles contienen datos sobre lo que supieron los militares aquella noche. Mientras no se conozcan, o no se demuestre que no existen, cualquier versión oficial seguirá en duda.
+
+## Por qué en diciembre
+
+[HECHO] La marcha a la Basílica se repite cada 26 de diciembre y forma parte de las protestas que se hacen el día 26 de cada mes. Esta fue la acción global número 147, según El Universal y Amexi.
+
+[ANÁLISIS] La fecha tiene un sentido práctico. En plenas fiestas la atención pública baja, y las familias aprovechan un lugar muy concurrido para recordar que ellas pasan otra Navidad sin respuesta.
+
+## Qué sigue
+
+[ANÁLISIS] En 2027 habrá que ver si se reanuda el diálogo con la Presidencia, si aparecen los documentos militares y si alguien es condenado por la desaparición. Sin al menos uno de esos tres pasos, es probable que la distancia entre las familias y el gobierno crezca.`,
+    context: "Los 43 estudiantes de la Normal Rural de Ayotzinapa desaparecieron la noche del 26 al 27 de septiembre de 2014 en Iguala, Guerrero.",
+    whyItMatters: "Es el caso de desaparición más conocido de México y una medida de la capacidad del Estado para investigar a sus propias instituciones.",
+    consequences: "Las familias anuncian más movilizaciones, y el reclamo por los archivos militares seguirá sobre el gobierno federal.",
+    mexicoImpact: "Lo que ocurra con este caso influye en la confianza de miles de familias que buscan a personas desaparecidas en el país.",
+    mapEvent: { lat: 19.4847, lng: -99.1177, kind: "evento", label: "Basílica de Guadalupe, Ciudad de México" },
+    sources: [
+      src("El Universal — Familiares de los 43 normalistas de Ayotzinapa peregrinan a la Basílica de Guadalupe", "https://www.eluniversal.com.mx/nacion/familiares-de-los-43-normalistas-de-ayotzinapa-peregrinan-a-la-basilica-de-guadalupe-exigen-justicia-a-mas-de-12-anos/"),
+      src("Infobae — Familiares de los 43 normalistas de Ayotzinapa encabezan marcha hacia la Basílica de Guadalupe", "https://www.infobae.com/mexico/2026/12/26/familiares-de-los-43-normalistas-de-ayotzinapa-encabezan-marcha-hacia-la-basilica-de-guadalupe/"),
+      src("Proyecto Puente — Familias de los 43 normalistas de Ayotzinapa exigen justicia desde la Basílica de Guadalupe", "https://proyectopuente.com.mx/2026/12/26/familias-de-los-43-normalistas-de-ayotzinapa-exigen-justicia-desde-la-basilica-de-guadalupe"),
+      src("La Jornada San Luis — Familiares de los 43 normalistas marchan a la Basílica; acusan falta de sentenciados a 12 años", "https://lajornadasanluis.com.mx/familiares-de-los-43-normalistas-de-ayotzinapa-marchan-a-la-basilica-acusan-falta-de-sentenciados-a-12-anos/"),
+      src("Zócalo — Familiares de los 43 normalistas de Ayotzinapa marchan a la Basílica", "https://www.zocalo.com.mx/familiares-de-los-43-normalistas-de-ayotzinapa-marchan-a-la-basilica-acusan-falta-de-sentenciados-a-12-anos"),
+      src("Amexi — Padres de los 43 de Ayotzinapa se reúnen con el EZLN en CDMX", "https://amexi.com.mx/nacional/padres-43-ayotzinapa-reunion-ezln-diciembre-2026/"),
+      src("ZonaDocs — Ayotzinapa, 12 años sin justicia: exigen a Sheinbaum abrir los 800 folios del Ejército (27 sep)", "https://www.zonadocs.mx/2026/09/27/ayotzinapa-12-anos-sin-justicia-madres-y-padres-de-los-43-exigen-a-sheinbaum-abrir-los-800-folios-del-ejercito/"),
+      src("Somos el Medio — Familias de Ayotzinapa exigen al Ejército entregar 853 folios a 12 años", "https://www.somoselmedio.com/ayotzinapa-ejercito-853-folios-12-anos/"),
+      src("Zeta Tijuana — Juez condena a 60 años de prisión a José Luis Abarca y 25 implicados por Ayotzinapa (nov)", "https://zetatijuana.com/2026/11/juez-condena-a-60-anos-de-prision-a-jose-luis-abarca-y-25-implicados-por-ayotzinapa/"),
+      src("Animal Político — Dan 60 años de prisión a José Luis Abarca, exalcalde de Iguala, por homicidios", "https://grupoanimal.mx/estados/jose-luis-abarca-60-anos-prision-iguala-ayotzinapa"),
+      src("Mexico News Daily — Former Iguala mayor sentenced to 60 years for Ayotzinapa-related crimes", "https://mexiconewsdaily.com/news/former-iguala-mayor-sentenced-t60-years-fayotzinapa-related-crimes/"),
+      src("UnoTV — Tribunal absuelve a José Luis Abarca por el caso Ayotzinapa; seguirá preso por otros delitos", "https://www.unotv.com/nacional/tribunal-absuelve-a-jose-luis-abarca-por-el-caso-ayotzinapa-seguira-preso-por-otros-delitos/"),
+      src("El Imparcial — Tribunal federal confirma exoneración de exalcalde de Iguala en caso Ayotzinapa (jun 2025)", "https://www.elimparcial.com/mexico/2025/06/04/tribunal-federal-confirma-exoneracion-de-exalcalde-de-iguala-en-caso-ayotzinapa/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "México",
   },
 ];
 

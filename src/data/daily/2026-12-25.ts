@@ -604,7 +604,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-26T01:56:00Z", updatedAt: "2026-12-26T19:55:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
+    at: "2026-12-26T01:56:00Z", updatedAt: "2026-12-27T01:56:00Z", eventDate: "2026-12-25T22:05:00Z", slug: "rusia-ataca-kiev-misiles-una-hora-despues-fin-tregua-navidad", kind: "noticia", featured: true,
     title: "Rusia ataca Kiev con misiles alrededor de una hora después de que terminó la tregua de Navidad",
     subtitle: "El alcalde Vitali Klitschko reporta daños en infraestructura crítica. Hay un muerto y 13 heridos, y parte de la ciudad se quedó sin agua.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "Ucrania", "Rusia", "tregua", "misiles", "Klitschko", "Navidad"],
@@ -628,6 +628,12 @@ ${INVEST}`,
 [HECHO] Actualización del sábado 26 por la tarde: unos 3,000 edificios de viviendas de Kiev están sin calefacción, según France 24 y UNN. La cifra suma los daños de este ataque y los de bombardeos anteriores a la tregua.
 
 [DECLARACIÓN: Volodímir Zelenski, presidente de Ucrania] Advirtió que Rusia acumula misiles para un ataque masivo en los últimos días del año, según LBC, TVP World y Fox News. Dijo que se basa en información de la inteligencia ucraniana; en los reportes consultados no hay confirmación independiente.
+
+[DECLARACIÓN: Volodímir Zelenski] Actualización del sábado 26 por la noche: afirmó que Rusia usó misiles balísticos de Corea del Norte contra una central eléctrica de Kiev, según Al Jazeera y Arab News. Un mes antes, la inteligencia militar ucraniana había dicho que Pyongyang pausó esos envíos. El origen de los misiles no está verificado de forma independiente.
+
+[HECHO] Durante el sábado hubo una nueva oleada de drones sobre Kiev. Cayeron restos en tres distritos y una mujer resultó herida, según LB.ua y UNN.
+
+[EN DESARROLLO] El balance de todo el país difiere según el medio: ABC7 (AP) habla de al menos dos muertos y 20 heridos; CNN, de al menos cuatro muertos y 22 heridos.
 
 [HECHO] También hubo un ataque en la región de Zaporiyia, donde murió una mujer mayor, según ABC News e Infobae. El número de heridos varía según la fuente.
 
@@ -676,6 +682,12 @@ ${INVEST}`,
       src("TVP World — Russia preparing 'new massive attack' on Ukraine at end of year, says Zelenskyy", "https://tvpworld.com/97234520/zelenskyy-russia-preparing-new-massive-attack-on-ukraine"),
       src("Fox News — Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year's'", "https://foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"),
       src("The Defense Post — Russia Says It Hit Kyiv Power Plant as Christmas Truce Expired", "https://thedefensepost.com/2026/12/26/russia-says-it-hit-kyiv-power-plant-as-christmas-truce-expired/"),
+      src("Al Jazeera — Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant", "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"),
+      src("Arab News — Zelensky says Russia used North Korean missiles on Kyiv power plant", "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"),
+      src("LB.ua — Woman injured as drone debris falls in three Kyiv districts", "https://en.lb.ua/news/2026/12/26/56316_woman_injured_drone_debris_falls.html"),
+      src("UNN — A new wave of Russia's drone attack on Kyiv", "https://unn.ua/en/news/a-new-wave-of-russias-drone-attack-on-kyiv-debris-fell-near-the-southern-bridge-a-woman-was-injured"),
+      src("ABC7 New York — Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires", "https://abc7ny.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/"),
+      src("Yahoo News (CNN) — Zelensky warns of more Russian attacks after strikes on Kyiv", "https://sg.news.yahoo.com/russian-missiles-drones-pummel-ukraine-034305338.html"),
       src("Yahoo Noticias — Rusia ataca Kiev tras el alto el fuego de Navidad, deja un muerto", "https://es-us.noticias.yahoo.com/rusia-ataca-kiev-alto-fuego-113629686.html"),
     ],
     developing: false, authorName: DESK, authorRole: "Internacional",
