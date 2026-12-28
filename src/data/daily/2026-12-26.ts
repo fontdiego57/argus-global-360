@@ -323,18 +323,28 @@ const day: NewsSeed[] = [
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-28T01:57:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
-    title: "Sheikh Hasina anuncia su regreso a Bangladesh para el lunes 28 y el gobierno blinda la frontera",
-    subtitle: "La ex primera ministra está condenada a muerte en ausencia. Su partido llama a sus seguidores a reunirse en el paso de Benapole.",
+    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-28T12:56:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
+    title: "Sheikh Hasina llega a la frontera de Bangladesh, no logra entrar y promete volver a intentarlo",
+    subtitle: "La ex primera ministra, condenada a muerte en ausencia, dio media vuelta en el paso de Benapole. Hubo choques con muertos y periodistas heridos.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["BGD", "IND"], tags: ["Bangladesh", "Sheikh Hasina", "Liga Awami", "India", "Benapole", "Asia del Sur"],
     summary: [
-      "La Liga Awami dice que cruzará por tierra desde la India la mañana del lunes.",
+      "Hasina llegó el lunes 28 a la línea fronteriza y regresó a territorio indio.",
       "Las autoridades sostienen que no tiene pasaporte vigente ni permiso de viaje.",
-      "La fecha ya cambió antes; no es seguro que el cruce ocurra.",
+      "Al menos 10 periodistas resultaron heridos en Benapole.",
     ],
-    body: `[HECHO] La ex primera ministra de Bangladesh Sheikh Hasina volverá a su país el lunes 28 de diciembre, según anunció el viernes su partido, la Liga Awami. Lo reportan Business Standard, The Tribune e India TV.
+    body: `[HECHO] La ex primera ministra Sheikh Hasina llegó este lunes 28 de diciembre a la línea fronteriza entre la India y Bangladesh, no pudo entrar y regresó, según The Diplomat y Prothom Alo. Dijo que lo intentará otra vez, según Nation Press y Rozana Spokesman. (Nota actualizada el lunes con el resultado del viaje.)
 
-[HECHO] El plan es entrar por tierra desde la India por el paso de Benapole. El partido pidió a sus seguidores concentrarse esa mañana en Sharsha, en el distrito de Jashore, según Business Standard y Yahoo News (AFP).
+[EN DESARROLLO] Las versiones difieren. Hasina afirma que las autoridades cerraron la reja y le negaron la entrada. Prothom Alo informa que estuvo unos cinco minutos en la línea y no avanzó hacia la oficina de migración bangladesí.
+
+[HECHO] Al menos 10 periodistas resultaron heridos en un ataque en Benapole, según bdnews24 y The Business Standard de Bangladesh.
+
+[EN DESARROLLO] No hay una cifra única de muertos en los choques de estos días: The Hawk habló de tres y Anewz, de al menos siete.
+
+## El anuncio
+
+[HECHO] Hasina iba a volver a su país el lunes 28 de diciembre, según anunció el viernes su partido, la Liga Awami. Lo reportan Business Standard, The Tribune e India TV.
+
+[HECHO] El plan era entrar por tierra desde la India por el paso de Benapole. El partido pidió a sus seguidores concentrarse esa mañana en Sharsha, en el distrito de Jashore, según Business Standard y Yahoo News (AFP).
 
 ## La respuesta del gobierno
 
@@ -346,23 +356,21 @@ const day: NewsSeed[] = [
 
 [HECHO] Actualización de la noche del domingo 27 (mañana del lunes en Bangladesh): un subinspector de policía, Babla Das, murió a tiros el domingo en Jashore durante un choque con simpatizantes de la Liga Awami, según Prothom Alo, bdnews24 y Dhaka Tribune.
 
-[EN DESARROLLO] Medios indios, con base en dirigentes del partido, dicen que Hasina llegó a Calcuta, pero ni el gobierno de la India ni el de Bengala Occidental lo confirman. La fuerza fronteriza india instaló un retén en el camino al cruce, según ANI y Deccan Chronicle. Al cierre de esta actualización no hay reportes de que haya cruzado.
+[EN DESARROLLO] Medios indios, con base en dirigentes del partido, dicen que Hasina llegó a Calcuta, pero ni el gobierno de la India ni el de Bengala Occidental lo habían confirmado el domingo. La fuerza fronteriza india instaló un retén en el camino al cruce, según ANI y Deccan Chronicle.
 
 ## Qué arriesga
 
 [HECHO] Un tribunal de su país la condenó a muerte en ausencia. Ella rechaza la sentencia, según Khaleej Times y Al Jazeera.
 
-[EN DESARROLLO] No está confirmado que el cruce se vaya a producir. La fecha se ha movido varias veces, el partido no explica cómo entraría sin documentos y no hay constancia de que la India vaya a permitirle salir por ese punto.
-
-[ANÁLISIS] El anuncio le sirve a Hasina aunque no cruce. Obliga al gobierno a desplegar tropas, moviliza a una base que perdió el poder y la mantiene en el centro de la política. El costo lo pagan sus seguidores, que ya han muerto en choques durante este mes.
+[ANÁLISIS] El intento le sirve a Hasina aunque no haya cruzado. Obliga al gobierno a desplegar tropas, moviliza a una base que perdió el poder y la mantiene en el centro de la política. El costo lo pagan sus seguidores, que ya han muerto en choques durante este mes.
 
 ## El dilema de la India
 
-[ANÁLISIS] Nueva Delhi le ha dado refugio desde 2024. Si la deja llegar a la frontera, Daca lo verá como una provocación. Si la detiene, abandona a una aliada histórica. Lo más cómodo para la India sería que la fecha volviera a aplazarse.
+[ANÁLISIS] Nueva Delhi le ha dado refugio desde 2024. Que haya podido llegar hasta la línea fronteriza puede interpretarse en Daca como una provocación. Detenerla habría significado abandonar a una aliada histórica.
 
 ## Qué sigue
 
-[ANÁLISIS] El lunes por la mañana, hora de Bangladesh, será todavía la noche del domingo en México. Lo primero que habrá que confirmar es si Hasina se acerca a Benapole; lo segundo, si la concentración en Sharsha transcurre sin violencia.`,
+[ANÁLISIS] Hay dos asuntos por seguir: la nueva fecha que anuncie Hasina y el balance definitivo de la violencia. También importa si Daca presenta una protesta formal ante la India.`,
     context: "Hasina gobernó 15 años hasta agosto de 2024, cuando una revuelta encabezada por estudiantes la obligó a huir a la India. El sábado 19 de diciembre hubo muertos en choques entre sus seguidores y las fuerzas de seguridad.",
     whyItMatters: "Bangladesh tiene más de 170 millones de habitantes y es uno de los mayores exportadores de ropa del mundo.",
     consequences: "Puede haber detenciones, nuevos choques y una crisis diplomática entre Daca y Nueva Delhi.",
@@ -384,6 +392,14 @@ const day: NewsSeed[] = [
       src("ANI — BSF sets up temporary security checkpoint on route to Petrapole border", "https://www.aninews.in/news/national/general-news/bsf-sets-up-temporary-security-checkpoint-on-route-to-petrapole-border-ahead-of-sheikh-hasinas-planned-return-to-bangladesh20261228063150/"),
       src("Deccan Chronicle — BSF Sets Up Security Checkpoint Near Petrapole Ahead of Hasina's Planned Return", "https://www.deccanchronicle.com/nation/current-affairs/bsf-tightens-security-at-petrapole-ahead-of-hasinas-planned-return-2017952"),
       src("Oneindia — Sheikh Hasina Reaches West Bengal, Set To Enter Bangladesh Via Petrapole On Monday", "https://www.oneindia.com/india/sheikh-hasina-reaches-west-bengal-set-to-enter-bangladesh-via-petrapole-on-monday-8301597.html"),
+      src("The Diplomat — Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry", "https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/"),
+      src("Prothom Alo — 5 minutes at zero line: Sheikh Hasina doesn't advance toward Bangladesh immigration", "https://en.prothomalo.com/bangladesh/es9djy84z9"),
+      src("Rozana Spokesman — 'I Will Try Again': Hasina Turned Back at Bangladesh Border", "https://www.rozanaspokesman.com/news/281226/i-will-try-again-hasina-turned-back-at-bangladesh-border.html"),
+      src("Nation Press — Sheikh Hasina turned back at Benapole, vows to retry in January", "https://www.nationpress.com/national/hasina-turned-back-at-benapole-border"),
+      src("bdnews24 — 10 journalists injured in attack at Benapole port", "https://bdnews24.com/bangladesh/w42pt2t9j8"),
+      src("The Business Standard (Bangladesh) — At least 10 journalists injured in attack in Jashore", "https://tbsnews.net/bangladesh/least-10-journalists-injured-bnp-activists-attack-jashore-1645176"),
+      src("Anewz — Hasina denied entry to Bangladesh; at least seven killed", "https://anewz.tv/world/world-news/28570/hasina-denied-entry-to-bangladesh-at-least-seven-killed/news"),
+      src("The Hawk — Three killed, 25 injured as violence erupts amid Hasina's planned return", "https://www.thehawk.in/news/world/south-asia/bangladesh-three-killed-25-injured-as-violence-erupts-amid-hasinas-planned-return"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },

@@ -270,18 +270,20 @@ ${INVEST}`,
     developing: false, authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-28T01:57:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
+    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-28T12:56:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
     title: "Radomir Saičić, candidato del movimiento estudiantil, gana la presidencia de Serbia",
-    subtitle: "Supera 82% de los votos en el conteo parcial, con la participación más baja en unas presidenciales serbias. El partido de Vučić no compitió.",
+    subtitle: "Obtiene cerca de 85% de los votos en los resultados preliminares, con la participación más baja en unas presidenciales serbias. El partido de Vučić no compitió.",
     category: "europa", regions: ["europa"], countries: ["SRB"], tags: ["Serbia", "elecciones", "Radomir Saičić", "Ivica Dačić", "Bogoljub Karić", "Aleksandar Vučić"],
     summary: [
-      "Con cerca de la mitad de las casillas contadas, Saičić sumaba 82.75% de los votos.",
+      "Los resultados oficiales preliminares le dan cerca de 85% de los votos.",
       "Votó alrededor de un tercio del padrón.",
       "No habrá segunda vuelta; falta el resultado oficial definitivo.",
     ],
     body: `[HECHO] Radomir Saičić, candidato del movimiento estudiantil, ganó este domingo 27 de diciembre la elección presidencial de Serbia en primera vuelta, según RTÉ, PBS y la agencia BTA. (Nota actualizada la noche del domingo con los resultados.)
 
-[HECHO] Con 50.39% de las casillas procesadas, la comisión electoral le daba 82.75% de los votos, frente a 9.68% de Ivica Dačić y 4.65% de Bogoljub Karić, según Tanjug y Mondo. La organización de observadores Crta proyectó 83.7%. El movimiento estudiantil habla de 86.6%, una cifra propia y más alta que las otras dos.
+[HECHO] Actualización del lunes 28: los primeros resultados oficiales confirman la victoria, según WTOP (AP) y Euronews. Saičić obtiene cerca de 85% de los votos, según Kyiv Post y 112.ua, que precisa 84.7%.
+
+[HECHO] La noche del domingo, con 50.39% de las casillas procesadas, la comisión electoral le daba 82.75% de los votos, frente a 9.68% de Ivica Dačić y 4.65% de Bogoljub Karić, según Tanjug y Mondo. La organización de observadores Crta proyectó 83.7%. El movimiento estudiantil habla de 86.6%, una cifra propia y más alta que las otras dos.
 
 [HECHO] La participación rondó 33%, según RTÉ y Crta: la más baja en unas presidenciales serbias desde que hay elecciones con varios partidos. Había unos 6.4 millones de personas convocadas.
 
@@ -339,6 +341,10 @@ ${INVEST}`,
       src("BTA — Student Movement Candidate Saicic Wins Serbia's Presidential Election by Landslide, Preliminary Results Show", "https://www.bta.bg/en/news/balkans/1274098-polling-stations-close-in-serbia-s-early-presidential-election-amid-low-turnout"),
       src("PBS — Serbia's student movement says its candidate Radomir Saicic won the presidential election", "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"),
       src("Time News — Student List Says Saicic Won Serbia Election With 86.6 Percent", "https://time.news/student-list-saicic-won-serbia-election-86-6-percent"),
+      src("WTOP (AP) — Early official tally confirms student candidate Saicic won Serbia presidency", "https://wtop.com/national/2026/12/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"),
+      src("Euronews — Radomir Saičić vows to be president for all after election win", "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"),
+      src("Kyiv Post — Chemistry Professor Wins 85% to Become Serbia's President", "https://www.kyivpost.com/post/94092"),
+      src("112.ua — Radomir Saičić wins with record 84.7%", "https://112.ua/en/radomir-saicic-zdobuv-peremogu-na-prezidentskih-viborah-u-serbii-z-rekordnimi-847-golosiv-207581"),
     ],
     developing: false, authorName: DESK, authorRole: "Europa",
   },
@@ -902,16 +908,18 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-28T01:57:00Z", slug: "trump-oportunidad-liberar-cuba-misiles-drones-bruno-rodriguez-responde", kind: "noticia", featured: true,
+    at: "2026-12-28T01:57:00Z", updatedAt: "2026-12-28T12:56:00Z", slug: "trump-oportunidad-liberar-cuba-misiles-drones-bruno-rodriguez-responde", kind: "noticia", featured: true,
     title: "Trump dice que hay una «oportunidad de liberar a Cuba»; La Habana niega ser una amenaza",
-    subtitle: "Acusó a la isla de acumular misiles y drones. No explicó qué haría ni cuándo, y el canciller cubano lo acusa de buscar pretextos.",
+    subtitle: "Acusó a la isla de acumular misiles y drones, y el canciller cubano lo negó. Horas después, Estados Unidos atacó el puerto de La Habana.",
     category: "geopolitica", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["USA", "CUB", "MEX"], tags: ["Trump", "Cuba", "Bruno Rodríguez", "Díaz-Canel", "Fox News", "drones"],
     summary: [
       "Trump habló el domingo por teléfono con un corresponsal de Fox News.",
       "El canciller Bruno Rodríguez llamó «cínica» la acusación.",
-      "No se ha anunciado una operación militar.",
+      "Horas después, en la madrugada del lunes 28, Estados Unidos atacó el puerto de La Habana.",
     ],
-    body: `[HECHO] Donald Trump dijo este domingo 27 de diciembre que Estados Unidos tiene una oportunidad de liberar a Cuba, en una entrevista telefónica con el corresponsal de Fox News Trey Yingst. La recogen también Perfil y Diario Red.
+    body: `[HECHO] Actualización del lunes 28 de diciembre: Estados Unidos atacó en la madrugada instalaciones en el puerto de La Habana, según NBC News e Infobae. Lo que sigue describe la situación previa al ataque. Los detalles están en la nota más reciente de Argus Global 360.
+
+[HECHO] Donald Trump dijo este domingo 27 de diciembre que Estados Unidos tiene una oportunidad de liberar a Cuba, en una entrevista telefónica con el corresponsal de Fox News Trey Yingst. La recogen también Perfil y Diario Red.
 
 [DECLARACIÓN: Donald Trump] Afirmó que el gobierno cubano fabrica y acumula misiles y drones, y que no está contento con esa situación, según Fox News y Perfil.
 
@@ -950,8 +958,10 @@ ${INVEST}`,
       src("CiberCuba — Bruno Rodríguez afirma que Cuba no representa una amenaza militar para EE.UU.", "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349305-bruno-rodriguez-afirma-cuba-representa-amenaza"),
       src("24 Horas — «No tememos a la guerra»: Díaz-Canel responde a las tensiones con Estados Unidos", "https://24-horas.mx/mundo/no-tememos-a-la-guerra-diaz-canel-responde-a-las-tensiones-con-estados-unidos/"),
       src("Noticiero en Línea — Trump habla de liberar la isla y Díaz-Canel advierte que se defenderá", "https://noticierosenlinea.com/internacional/2026/dec/27/cuba-y-estados-unidos-tensan-la-cuerda-trump-habla-de-liberar-la-isla-y-diaz-canel-advierte-que-se-defendera-56836.html"),
+      src("NBC News — Live updates: U.S. launches 'precision' strike against Cuba, Trump says", "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"),
+      src("Infobae — Díaz-Canel dijo que el ataque de EEUU en La Habana dejó un herido", "https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/"),
     ],
-    developing: true, authorName: DESK, authorRole: "Internacional",
+    developing: false, authorName: DESK, authorRole: "Internacional",
   },
   {
     at: "2026-12-28T01:57:00Z", slug: "iran-programa-nuclear-mas-fuerte-que-antes-eslami-trump-territorio-peligroso", kind: "noticia",
@@ -1168,24 +1178,30 @@ ${INVEST}`,
     developing: false, authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-28T01:57:00Z", slug: "eslovaquia-fico-viaja-moscu-putin-simecka-dennik-n-28-diciembre", kind: "noticia",
-    title: "El primer ministro eslovaco, Robert Fico, viaja a Moscú para ver a Putin, según la oposición",
-    subtitle: "Un avión del gobierno aterrizó en Moscú el domingo. Bratislava no ha confirmado el viaje ni la reunión.",
+    at: "2026-12-28T01:57:00Z", updatedAt: "2026-12-28T12:56:00Z", slug: "eslovaquia-fico-viaja-moscu-putin-simecka-dennik-n-28-diciembre", kind: "noticia",
+    title: "Putin recibe en el Kremlin al primer ministro eslovaco, Robert Fico",
+    subtitle: "La reunión, que la oposición había revelado el domingo, trató la guerra en Ucrania, la relación con Europa y la energía.",
     category: "europa", regions: ["europa", "rusia-ucrania"], countries: ["SVK", "RUS"], tags: ["Robert Fico", "Vladimir Putin", "Eslovaquia", "Rusia", "Unión Europea", "Michal Šimečka"],
     summary: [
       "El líder opositor Michal Šimečka hizo público el viaje.",
-      "Las reuniones se esperan para el lunes 28 de diciembre.",
-      "Sería su quinto encuentro con Putin desde la invasión de Ucrania en 2022.",
+      "El Kremlin confirmó la reunión el lunes 28 de diciembre.",
+      "Es su quinto encuentro con Putin desde la invasión de Ucrania en 2022.",
     ],
-    body: `[HECHO] El líder de la oposición eslovaca, Michal Šimečka, afirmó este domingo 27 de diciembre que el primer ministro Robert Fico viajó a Moscú para reunirse con Vladimir Putin, según U.S. News (Reuters) y Ekonomický deník.
+    body: `[HECHO] Vladimir Putin recibió este lunes 28 de diciembre en el Kremlin al primer ministro de Eslovaquia, Robert Fico, según TASS, Meduza y TVP World. (Nota actualizada el lunes con la confirmación de la reunión.)
+
+[HECHO] El asesor del Kremlin Yuri Ushakov dijo que se hablaría de la guerra en Ucrania y de la relación entre Rusia y la Unión Europea, según TASS y Meduza. Fico criticó además el plan europeo de dejar de comprar energía rusa, según Khanlist y Brussels Signal.
+
+## Cómo se supo del viaje
+
+[HECHO] El líder de la oposición eslovaca, Michal Šimečka, afirmó este domingo 27 de diciembre que el primer ministro Robert Fico viajó a Moscú para reunirse con Vladimir Putin, según U.S. News (Reuters) y Ekonomický deník.
 
 [HECHO] El diario eslovaco Denník N informó por su cuenta, con base en dos fuentes diplomáticas, de los preparativos del viaje y de reuniones previstas para el lunes, según Deník y Aktuálně.
 
 [HECHO] Los datos públicos de vuelo muestran que un avión del gobierno eslovaco aterrizó el domingo por la tarde en el aeropuerto moscovita de Vnúkovo, según Denník N, citado por Blesk y otros medios checos.
 
-## Lo que no está confirmado
+## Lo que falta por saber
 
-[EN DESARROLLO] El gobierno eslovaco no había respondido a las preguntas de la prensa. Tampoco se sabe con certeza si Fico iba a bordo, si la visita es oficial o privada, ni si Putin participará en las reuniones.
+[EN DESARROLLO] En los reportes consultados no se anuncian acuerdos concretos. El viaje no se había informado de antemano.
 
 ## La crítica interna
 
@@ -1193,7 +1209,7 @@ ${INVEST}`,
 
 ## Por qué importa
 
-[HECHO] De confirmarse, sería el quinto encuentro de Fico con Putin desde que Rusia invadió Ucrania en 2022, según The Moscow Times (Reuters) y medios checos.
+[HECHO] Es el quinto encuentro de Fico con Putin desde que Rusia invadió Ucrania en 2022, según The Moscow Times (Reuters) y medios checos.
 
 [ANÁLISIS] El momento es incómodo para la Unión Europea. Rusia volvió a bombardear Kiev al terminar la tregua de Navidad, y una visita de un jefe de gobierno del bloque le permite al Kremlin mostrar que no está aislado.
 
@@ -1201,7 +1217,7 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] El lunes habrá que ver si el Kremlin o Bratislava confirman la reunión y qué temas se anuncian. La energía y una posible prórroga de la tregua serían los asuntos con más repercusión fuera de Eslovaquia.`,
+[ANÁLISIS] Falta ver qué informan las dos partes sobre el resultado y cómo reaccionan los socios de la Unión Europea. La energía es el asunto con más repercusión fuera de Eslovaquia.`,
     context: "Fico es uno de los líderes de la Unión Europea más críticos de la ayuda militar a Ucrania y ha defendido mantener contactos con Moscú.",
     whyItMatters: "Muestra las diferencias dentro de la Unión Europea y la OTAN sobre cómo tratar con Rusia.",
     consequences: "Puede aumentar la tensión de Eslovaquia con sus socios y con Ucrania, y complicar decisiones que requieren unanimidad en Bruselas.",
@@ -1215,8 +1231,14 @@ ${INVEST}`,
       src("Blesk — Fico v Moskvě: vládní speciál přistál ve Vnukovu (en checo)", "https://www.blesk.cz/clanek/zpravy-politika/855664/fico-pristal-v-moskve-sejit-se-ma-i-s-putinem-vanoce-u-diktatora-tepe-ho-opozice.html"),
       src("Ekonomický deník — Fico míří do Moskvy; critica de Šimečka (en checo)", "https://ekonomickydenik.cz/simecka-fico-putin-moskva/"),
       src("Noviny.sk — Fico sa opäť chystá do Moskvy. Šimečka ho vyzýva, aby cestu zrušil (en eslovaco)", "https://www.noviny.sk/politika/1305863-robert-fico-moskva-putin-michal-simecka-kritika-cesta-rusko"),
+      src("TASS — Putin meets with Slovak PM at Kremlin", "https://tass.com/politics/2242021"),
+      src("TASS — Putin, Fico to discuss Russia-EU relations — Kremlin aide", "https://tass.com/politics/2242115"),
+      src("Meduza — Putin hosts Slovak Prime Minister Robert Fico at Kremlin during his second visit to Russia this year", "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year"),
+      src("TVP World — Slovak PM Fico meets Putin in Moscow", "https://tvpworld.com/97253766/russia-slovak-pm-robert-fico-meets-putin-in-moscow"),
+      src("Brussels Signal — Slovak Prime Minister meets Putin in Kremlin for talks on Ukraine and energy", "https://brusselssignal.eu/2026/12/slovak-prime-minister-meets-putin-in-kremlin-for-talks-on-ukraine-and-energy/"),
+      src("Khanlist — Slovakia's Fico Meets Putin in Kremlin, Criticizes EU Ban on Russian Energy", "https://khanlist.com/story/slovakias-fico-meets-putin-in-kremlin-criticizes-eu-ban-on-60ed7326"),
     ],
-    developing: true, authorName: DESK, authorRole: "Europa",
+    developing: false, authorName: DESK, authorRole: "Europa",
   },
   {
     at: "2026-12-28T01:57:00Z", eventDate: "2026-12-26T12:00:00Z", slug: "avalanchas-cachemira-ladakh-gurez-drass-nevada-al-menos-nueve-muertos", kind: "noticia",
