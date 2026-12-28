@@ -452,7 +452,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-24T19:56:00Z", slug: "trump-firmara-ley-control-exportacion-chips-ia-china-sin-veto", kind: "noticia", featured: true,
+    at: "2026-12-24T19:56:00Z", updatedAt: "2026-12-28T01:57:00Z", slug: "trump-firmara-ley-control-exportacion-chips-ia-china-sin-veto", kind: "noticia", featured: true,
     title: "Trump descarta el veto y dice que firmará la ley que limita la venta de chips de IA a China",
     subtitle: "«Puede causar muchos problemas, pero lo voy a firmar», declaró. La norma se aprobó sin votos en contra y Pekín promete responder.",
     category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "chips", "China", "Nvidia", "inteligencia artificial", "tierras raras"],
@@ -461,7 +461,9 @@ ${INVEST}`,
       "La Cámara de Representantes aprobó la ley por 331 votos a 0 y el Senado, por unanimidad.",
       "Hasta ahora no hay constancia de que la haya firmado.",
     ],
-    body: `[HECHO] Donald Trump dijo este jueves 24 de diciembre que firmará la ley que endurece los controles a la exportación de chips avanzados de inteligencia artificial. Con ello puso fin a varios días de dudas sobre un posible veto, según NBC News, CNN (en ABC17 News) y The Hill.
+    body: `[HECHO] Actualización del domingo 27: Trump cambió de postura. Anunció que no firmará la ley, aunque permitirá que entre en vigor sin su firma, según The Washington Post, ABC News y NBC News. El texto que sigue recoge lo que declaró el jueves 24.
+
+[HECHO] Donald Trump dijo este jueves 24 de diciembre que firmará la ley que endurece los controles a la exportación de chips avanzados de inteligencia artificial. Con ello puso fin a varios días de dudas sobre un posible veto, según NBC News, CNN (en ABC17 News) y The Hill.
 
 [DECLARACIÓN: Donald Trump] «Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar», afirmó en una llamada con NBC News que también citan The Hill y Noticias SIN.
 
@@ -500,6 +502,9 @@ ${INVEST}`,
       src("Noticias SIN — Trump firmará la ley de control de exportaciones de chips pese a China", "https://noticiassin.com/estados-unidos/2026/12/24/trump-firmara-la-ley-de-control-de-exportaciones-de-chips-pese-a-china-2195542"),
       src("DigiTimes — US-China truce extension leaves China's January 10 rare earth deadline in place", "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html"),
       src("The National — China extends pause on rare earth export curbs for two months", "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/"),
+      src("The Washington Post — Trump to let chip export restrictions become law without his signature", "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"),
+      src("ABC News — Trump says he won't sign chip export control bill but will let it become law", "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"),
+      src("NBC News — In a reversal, Trump says he will not sign export control bill but will allow it to become law", "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"),
     ],
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },

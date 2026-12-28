@@ -323,7 +323,7 @@ const day: NewsSeed[] = [
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-27T12:55:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
+    at: "2026-12-26T12:56:00Z", updatedAt: "2026-12-28T01:57:00Z", eventDate: "2026-12-25T12:00:00Z", slug: "bangladesh-hasina-regreso-28-diciembre-benapole-frontera-condena-muerte", kind: "noticia",
     title: "Sheikh Hasina anuncia su regreso a Bangladesh para el lunes 28 y el gobierno blinda la frontera",
     subtitle: "La ex primera ministra está condenada a muerte en ausencia. Su partido llama a sus seguidores a reunirse en el paso de Benapole.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["BGD", "IND"], tags: ["Bangladesh", "Sheikh Hasina", "Liga Awami", "India", "Benapole", "Asia del Sur"],
@@ -343,6 +343,10 @@ const day: NewsSeed[] = [
 [HECHO] La representación de Bangladesh en Nueva Delhi restó credibilidad al anuncio y señaló que Hasina no tiene un pasaporte válido, según The Wire y The Tribune. El gobierno quiere que vuelva por medio de una extradición y enfrente a la justicia, según Al Jazeera.
 
 [HECHO] Actualización del domingo 27: Bangladesh suspendió las operaciones comerciales en el puerto terrestre de Benapole los días 27 y 28, según The Statesman y Business Standard.
+
+[HECHO] Actualización de la noche del domingo 27 (mañana del lunes en Bangladesh): un subinspector de policía, Babla Das, murió a tiros el domingo en Jashore durante un choque con simpatizantes de la Liga Awami, según Prothom Alo, bdnews24 y Dhaka Tribune.
+
+[EN DESARROLLO] Medios indios, con base en dirigentes del partido, dicen que Hasina llegó a Calcuta, pero ni el gobierno de la India ni el de Bengala Occidental lo confirman. La fuerza fronteriza india instaló un retén en el camino al cruce, según ANI y Deccan Chronicle. Al cierre de esta actualización no hay reportes de que haya cruzado.
 
 ## Qué arriesga
 
@@ -374,6 +378,12 @@ const day: NewsSeed[] = [
       src("The Wire — Awami League Sets December 28 for Hasina Return; Dhaka Brands It 'Deception'", "https://m.thewire.in/article/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception"),
       src("The Statesman — Bangladesh suspends operations at Benapole Port amid speculation over Sheikh Hasina's return", "https://www.thestatesman.com/world/bangladesh-suspends-operations-at-benapole-port-amid-speculation-over-sheikh-hasinas-return-from-india-1503678978.html"),
       src("Business Standard — Bangladesh agents halt trade at Petrapole amid Hasina's planned return", "https://www.business-standard.com/amp/world-news/trade-at-petrapole-border-closed-as-agents-refuse-goods-amid-hasina-return-126122700307_1.html"),
+      src("Prothom Alo — Police sub-inspector killed after being shot in clash with activities-banned Awami League in Jashore", "https://en.prothomalo.com/bangladesh/local-news/s1q1duwzkc"),
+      src("bdnews24 — Police officer killed in clash with Awami League in Jashore", "https://bdnews24.com/bangladesh/tgfyc1u1lz"),
+      src("Dhaka Tribune — Police officer killed in attack in Jessore, 5 injured", "https://www.dhakatribune.com/bangladesh/428775/police-officer-killed-in-attack-in-jessore-5"),
+      src("ANI — BSF sets up temporary security checkpoint on route to Petrapole border", "https://www.aninews.in/news/national/general-news/bsf-sets-up-temporary-security-checkpoint-on-route-to-petrapole-border-ahead-of-sheikh-hasinas-planned-return-to-bangladesh20261228063150/"),
+      src("Deccan Chronicle — BSF Sets Up Security Checkpoint Near Petrapole Ahead of Hasina's Planned Return", "https://www.deccanchronicle.com/nation/current-affairs/bsf-tightens-security-at-petrapole-ahead-of-hasinas-planned-return-2017952"),
+      src("Oneindia — Sheikh Hasina Reaches West Bengal, Set To Enter Bangladesh Via Petrapole On Monday", "https://www.oneindia.com/india/sheikh-hasina-reaches-west-bengal-set-to-enter-bangladesh-via-petrapole-on-monday-8301597.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },

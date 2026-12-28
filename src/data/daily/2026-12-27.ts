@@ -270,22 +270,26 @@ ${INVEST}`,
     developing: false, authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-27T19:55:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
-    title: "Serbia elige presidente con el candidato del movimiento estudiantil como favorito",
-    subtitle: "El partido de Aleksandar Vučić no compite. La votación ocurre dos semanas después de las explosiones de Barič.",
+    at: "2026-12-27T12:55:00Z", updatedAt: "2026-12-28T01:57:00Z", slug: "serbia-elecciones-presidenciales-27-diciembre-2026-saicic-dacic-karic", kind: "noticia",
+    title: "Radomir Saičić, candidato del movimiento estudiantil, gana la presidencia de Serbia",
+    subtitle: "Supera 82% de los votos en el conteo parcial, con la participación más baja en unas presidenciales serbias. El partido de Vučić no compitió.",
     category: "europa", regions: ["europa"], countries: ["SRB"], tags: ["Serbia", "elecciones", "Radomir Saičić", "Ivica Dačić", "Bogoljub Karić", "Aleksandar Vučić"],
     summary: [
-      "Compiten el académico Radomir Saičić, el socialista Ivica Dačić y el empresario Bogoljub Karić.",
-      "Hay cerca de 6.4 millones de votantes convocados.",
-      "Si nadie supera la mitad de los votos, habrá segunda vuelta.",
+      "Con cerca de la mitad de las casillas contadas, Saičić sumaba 82.75% de los votos.",
+      "Votó alrededor de un tercio del padrón.",
+      "No habrá segunda vuelta; falta el resultado oficial definitivo.",
     ],
-    body: `[HECHO] Serbia vota este domingo 27 de diciembre para elegir presidente, según Euronews, RFE/RL y N+. Las casillas abren de 7:00 a 20:00, hora local, y hay unos 6.4 millones de personas convocadas.
+    body: `[HECHO] Radomir Saičić, candidato del movimiento estudiantil, ganó este domingo 27 de diciembre la elección presidencial de Serbia en primera vuelta, según RTÉ, PBS y la agencia BTA. (Nota actualizada la noche del domingo con los resultados.)
 
-## Quiénes compiten
+[HECHO] Con 50.39% de las casillas procesadas, la comisión electoral le daba 82.75% de los votos, frente a 9.68% de Ivica Dačić y 4.65% de Bogoljub Karić, según Tanjug y Mondo. La organización de observadores Crta proyectó 83.7%. El movimiento estudiantil habla de 86.6%, una cifra propia y más alta que las otras dos.
 
-[HECHO] Hay tres candidatos, de acuerdo con Nacionale y Albeu:
+[HECHO] La participación rondó 33%, según RTÉ y Crta: la más baja en unas presidenciales serbias desde que hay elecciones con varios partidos. Había unos 6.4 millones de personas convocadas.
 
-- **Radomir Saičić**, profesor de química, respaldado por el movimiento estudiantil. Es considerado el favorito.
+## Quiénes compitieron
+
+[HECHO] Hubo tres candidatos, de acuerdo con Nacionale y Albeu:
+
+- **Radomir Saičić**, profesor de química, respaldado por el movimiento estudiantil. Llegó como favorito.
 - **Ivica Dačić**, líder del Partido Socialista y ministro del Interior saliente.
 - **Bogoljub Karić**, empresario.
 
@@ -299,17 +303,19 @@ ${INVEST}`,
 
 ## Qué está en juego
 
-[ANÁLISIS] La presidencia serbia tiene funciones sobre todo ceremoniales, aunque Vučić la convirtió en el centro del poder. Una victoria de Saičić completaría el relevo: el movimiento que nació en las calles controlaría el Parlamento y la jefatura del Estado.
+[ANÁLISIS] La presidencia serbia tiene funciones sobre todo ceremoniales, aunque Vučić la convirtió en el centro del poder. La victoria de Saičić completa el relevo: el movimiento que nació en las calles controlará el Parlamento y la jefatura del Estado.
 
-[ANÁLISIS] La participación será el dato por vigilar. Sin un candidato del partido de Vučić, muchos de sus votantes pueden quedarse en casa, y una asistencia muy baja daría a sus críticos un argumento contra el ganador.
+[ANÁLISIS] La baja participación es el punto débil del triunfo. Sin un candidato del partido de Vučić, muchos de sus votantes se quedaron en casa, y eso da a sus críticos un argumento contra el ganador.
+
+## La reacción de Vučić
+
+[DECLARACIÓN: Aleksandar Vučić] El expresidente dio por ganador a Saičić, según B92 y Time News, y subrayó que la participación fue la más baja en la historia de Serbia. Antes había llamado a sus seguidores a no votar.
 
 ## Qué sigue
 
-[HECHO] Actualización de la tarde del domingo: las casillas cerraron a las 20:00, hora local, y comenzó el conteo, según France 24 y B92. La participación fue mucho menor que en las parlamentarias de octubre: rondaba 30% a las 18:00, según la comisión electoral citada por Aaj News, y 31.8% a las 19:00, según la misión de observación Crta citada por medios serbios.
+[HECHO] El conteo oficial no ha terminado: la comisión electoral aún debe publicar el resultado definitivo. Como Saičić supera con amplitud la mitad de los votos, no se espera una segunda vuelta.
 
-[DECLARACIÓN: Aleksandar Vučić] El expresidente dio por ganador a Saičić en primera vuelta, con datos preliminares de su propio partido, según B92. La organización Kreni-Promeni también felicitó al candidato, según 021.rs.
-
-[EN DESARROLLO] No hay todavía un resultado oficial. Al cierre de esta actualización, Saičić había evitado adelantar una cifra, y la comisión electoral aún no difundía datos en los reportes consultados. Si nadie obtiene más de la mitad de los votos, los dos primeros irán a una segunda vuelta en un plazo de 15 días.`,
+[ANÁLISIS] Con el Parlamento y la presidencia en sus manos, el movimiento estudiantil pasa de protestar a responder por los resultados. La primera prueba será esclarecer las explosiones de Barič.`,
     context: "El movimiento estudiantil serbio creció con las protestas contra la corrupción y pasó en 2026 de las calles a ganar la mayoría parlamentaria.",
     whyItMatters: "Puede cerrar el ciclo político que Vučić dominó durante más de una década en un país clave de los Balcanes.",
     consequences: "El resultado influirá en las investigaciones por corrupción y en el equilibrio de Serbia entre la Unión Europea y Rusia.",
@@ -327,8 +333,14 @@ ${INVEST}`,
       src("Aaj News — Serbians vote in presidential election overshadowed by deadly blast", "https://english.aaj.tv/news/330486608/serbians-vote-in-presidential-election-overshadowed-by-deadly-blast"),
       src("021.rs — Kreni-Promeni felicita a Saičić por la victoria (en serbio)", "https://www.021.rs/info/srbija/466132/kreni-promeni-cestitao-saicicu-na-pobedi-imao-vise-glasova-nego-tomislav-nikolic"),
       src("Albeu — Serbian citizens vote today for a new president, with three candidates in the race", "https://albeu.com/english/serbian-citizens-vote-today-for-a-new-president-with-three-candidates-in-the-race-vucics-party-boycotts-election/1156103/"),
+      src("Tanjug — RIK: con 50.39% de las casillas procesadas, Saičić obtiene 82.75% (en serbio)", "https://www.tanjug.rs/srbija/politika/309808/rik-na-osnovu-5039-odsto-obradenih-birackih-mesta-saicic-osvojio-8275-odsto/vest"),
+      src("Mondo — Resultados de la RIK con la mitad de las casillas (en serbio)", "https://mondo.rs/Info/Politika/a2332794/rik-o-rezultatima-predsednickih-izbora-na-osnovu-50-odsto-obradjenih-birackih-mesta.html"),
+      src("RTÉ — Saicic wins Serbian presidential election in low turnout", "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"),
+      src("BTA — Student Movement Candidate Saicic Wins Serbia's Presidential Election by Landslide, Preliminary Results Show", "https://www.bta.bg/en/news/balkans/1274098-polling-stations-close-in-serbia-s-early-presidential-election-amid-low-turnout"),
+      src("PBS — Serbia's student movement says its candidate Radomir Saicic won the presidential election", "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"),
+      src("Time News — Student List Says Saicic Won Serbia Election With 86.6 Percent", "https://time.news/student-list-saicic-won-serbia-election-86-6-percent"),
     ],
-    developing: true, authorName: DESK, authorRole: "Europa",
+    developing: false, authorName: DESK, authorRole: "Europa",
   },
   {
     at: "2026-12-27T12:55:00Z", eventDate: "2026-12-26T04:00:00Z", slug: "palmarito-tochapan-puebla-explosion-pirotecnia-navidad-34-puestos-tres-heridos", kind: "noticia",
@@ -829,6 +841,435 @@ ${INVEST}`,
       src("Imagen del Golfo — Identifican a joven asesinado durante balacera en Xalapa en Navidad; suman seis heridos", "https://imagendelgolfo.mx/xalapa/identifican-a-joven-asesinado-durante-balacera-en-xalapa-en-navidad-suman-seis-heridos-20261226-0011.html"),
     ],
     developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "trump-no-firmara-ley-chips-china-entrara-en-vigor-sin-su-firma", kind: "noticia", featured: true,
+    title: "Trump da marcha atrás: no firmará la ley de chips contra China, pero dejará que entre en vigor",
+    subtitle: "Tres días antes había prometido firmarla. Ahora dice que es innecesaria y que arruinó una gran compra agrícola china, sin presentar pruebas.",
+    category: "tecnologia", regions: ["estados-unidos-canada", "china-asia-pacifico"], countries: ["USA", "CHN"], tags: ["Trump", "chips", "China", "Nvidia", "inteligencia artificial", "exportaciones"],
+    summary: [
+      "La norma se convertirá en ley sin la firma presidencial al vencer el plazo constitucional.",
+      "Los medios sitúan la entrada en vigor el 1 o el 2 de enero.",
+      "Pekín había prometido responder si la ley se concretaba.",
+    ],
+    body: `[HECHO] Donald Trump anunció este domingo 27 de diciembre que no firmará la ley que endurece los controles a la exportación de chips avanzados, pero que permitirá que entre en vigor sin su firma, según The Washington Post, ABC News y Axios.
+
+[HECHO] Es un cambio de postura. El jueves había dicho que la firmaría, según NBC News y SiliconANGLE.
+
+## Qué argumenta
+
+[DECLARACIÓN: Donald Trump] Sostiene que la norma no es necesaria y que causa un daño serio a la relación con China, según Yahoo Finance y The Hill.
+
+[DECLARACIÓN: Donald Trump] También afirma que China se preparaba para duplicar sus compras de productos agrícolas estadounidenses y que la ley acabó con ese pedido, según Fox Business y The Storm Media. No presentó pruebas de ese compromiso.
+
+## Cómo puede ser ley sin firma
+
+[HECHO] El presidente tiene 10 días, sin contar domingos, para firmar o vetar un texto aprobado por el Congreso. Si no hace nada y el Congreso sigue en sesiones, se convierte en ley. El Congreso se lo envió el 21 de diciembre.
+
+[EN DESARROLLO] La fecha exacta no coincide entre los medios: la mayoría habla del 1 de enero y otros, del 2.
+
+## Qué cambia
+
+[HECHO] La ley impide al Departamento de Comercio autorizar la venta a China de los chips de inteligencia artificial más avanzados, como los Blackwell de Nvidia, según Arab News y El Plural. Para otros chips, el gobierno tendrá que avisar antes al Congreso.
+
+[HECHO] La Cámara de Representantes la aprobó por 331 votos a 0 y el Senado, por unanimidad.
+
+[ANÁLISIS] No firmar es un gesto político, no jurídico: la ley tendrá la misma fuerza. Trump evita un veto que el Congreso podía anular y, al mismo tiempo, le dice a Pekín que la decisión no fue suya.
+
+## Qué sigue
+
+[HECHO] El Ministerio de Comercio chino advirtió el 25 de diciembre de caos en las cadenas de suministro y prometió represalias. En los reportes consultados no aparece todavía una reacción al anuncio del domingo.
+
+[ANÁLISIS] El punto por vigilar son las tierras raras. La suspensión de los controles chinos más amplios vence el 10 de enero, pocos días después de que la ley entre en vigor.`,
+    context: "La Export Controls Modernization Act se aprobó entre el 20 y el 21 de diciembre, en medio de investigaciones por contrabando de chips de Nvidia hacia China. Trump había advertido que podía provocar una guerra comercial.",
+    whyItMatters: "Los límites a la venta de tecnología a China quedan fijados por ley, y no solo por decisión del presidente en turno.",
+    consequences: "Puede haber represalias chinas con minerales críticos y más requisitos para los fabricantes de semiconductores.",
+    mexicoImpact: "México ensambla servidores y equipo electrónico para Estados Unidos. Una represalia con tierras raras o nuevas reglas de rastreo alcanzarían a esas cadenas.",
+    sources: [
+      src("The Washington Post — Trump to let chip export restrictions become law without his signature", "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"),
+      src("ABC News — Trump says he won't sign chip export control bill but will let it become law", "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"),
+      src("Axios — Trump says he'll let chip export bill \"move forward\" but won't sign it", "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"),
+      src("NBC News — In a reversal, Trump says he will not sign export control bill but will allow it to become law", "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"),
+      src("SiliconANGLE — Trump flip-flops on chip export bill", "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"),
+      src("Yahoo Finance — Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations", "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"),
+      src("The Hill — Trump says he will not sign chip export control bill because it's 'not necessary'", "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"),
+      src("Fox Business — Trump says he won't sign AI chip export bill, cites damage to farmers and China ties", "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"),
+      src("The Storm Media — Trump Lets US Chip Curbs Become Law, Says China Farm Deal Is Now Dead", "https://world.storm.mg/articles/1194894"),
+      src("Arab News — Trump says he won't sign chips export control bill, but it can become law without him", "https://www.arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990"),
+      src("El Plural — Trump da luz verde a una ley para restringir la venta de chips de inteligencia artificial", "https://elplural.com/politica/internacional/trump-da-luz-verde-ley-restringir-venta-chips-inteligencia-artificial_808279102"),
+      src("The Storm Media — China Warns of Chaos as Trump Vows to Sign US Chip Curbs", "https://world.storm.mg/articles/1194597"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "trump-oportunidad-liberar-cuba-misiles-drones-bruno-rodriguez-responde", kind: "noticia", featured: true,
+    title: "Trump dice que hay una «oportunidad de liberar a Cuba»; La Habana niega ser una amenaza",
+    subtitle: "Acusó a la isla de acumular misiles y drones. No explicó qué haría ni cuándo, y el canciller cubano lo acusa de buscar pretextos.",
+    category: "geopolitica", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["USA", "CUB", "MEX"], tags: ["Trump", "Cuba", "Bruno Rodríguez", "Díaz-Canel", "Fox News", "drones"],
+    summary: [
+      "Trump habló el domingo por teléfono con un corresponsal de Fox News.",
+      "El canciller Bruno Rodríguez llamó «cínica» la acusación.",
+      "No se ha anunciado una operación militar.",
+    ],
+    body: `[HECHO] Donald Trump dijo este domingo 27 de diciembre que Estados Unidos tiene una oportunidad de liberar a Cuba, en una entrevista telefónica con el corresponsal de Fox News Trey Yingst. La recogen también Perfil y Diario Red.
+
+[DECLARACIÓN: Donald Trump] Afirmó que el gobierno cubano fabrica y acumula misiles y drones, y que no está contento con esa situación, según Fox News y Perfil.
+
+[HECHO] El presidente no detalló en qué consistiría una posible operación ni cuándo ocurriría, según los mismos medios.
+
+## La respuesta de La Habana
+
+[DECLARACIÓN: Bruno Rodríguez] El canciller cubano rechazó en la red X que su país sea una amenaza militar para Estados Unidos. Calificó la acusación de cínica y peligrosa, y dijo que Cuba tiene el derecho legítimo a defenderse, según CiberCuba y Diario Red.
+
+[DECLARACIÓN: Miguel Díaz-Canel] El presidente cubano sostuvo que no quieren la guerra, pero no le temen, según 24 Horas y Noticiero en Línea.
+
+## Lo que no está claro
+
+[EN DESARROLLO] En los reportes consultados no hay pruebas públicas que respalden la acusación sobre los misiles y drones, ni una verificación independiente.
+
+[ANÁLISIS] El cambio está en el argumento. Hablar de armas en la isla presenta el caso como un asunto de defensa propia, una base distinta de la presión económica que Washington ejerce desde enero. Eso no prueba que haya una decisión tomada.
+
+## El momento
+
+[HECHO] Las palabras llegan después de que varios reportes documentaran la llegada de aviones cisterna a Florida. También el domingo, la cancillería mexicana rechazó cualquier intervención militar en la isla y pidió diálogo.
+
+## Qué sigue
+
+[HECHO] Trump había dicho a NBC News que decidiría en las próximas semanas si hay una acción militar. El martes 29 recibe a mandatarios latinoamericanos del Escudo de las Américas.
+
+[ANÁLISIS] Esa cena será la primera ocasión para medir cuánto respaldo tendría en la región, y si los gobiernos aliados aceptan hablar de Cuba en público.`,
+    context: "La tensión creció en diciembre con ejercicios militares cerca de Guantánamo, el envío de aviones a Florida y la advertencia de Trump de que decidiría pronto sobre una acción militar.",
+    whyItMatters: "Es la formulación más directa de Trump sobre un cambio de gobierno en Cuba desde que comenzó el despliegue.",
+    consequences: "Aumenta la presión sobre los gobiernos de la región para fijar postura y el riesgo de un incidente en el Caribe.",
+    mexicoImpact: "México rechazó oficialmente una intervención. Un conflicto a unos 200 kilómetros de Quintana Roo afectaría la migración, el turismo y la relación con Washington.",
+    mapEvent: { lat: 23.1136, lng: -82.3666, kind: "tension", label: "La Habana, Cuba" },
+    sources: [
+      src("Fox News — Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'", "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"),
+      src("Perfil — Trump acusó a Cuba de producir misiles y drones y dijo que EE.UU. tiene una oportunidad de «liberarla»", "https://perfil.com/internacional/trump-acuso-a-cuba-de-producir-misiles-y-drones-y-dijo-que-ee.uu.-tiene-una-oportunidad-de-liberarla-aqNrb2V2B8Q5"),
+      src("Diario Red — Trump acusa a Cuba de fabricar misiles y drones; responde el canciller cubano", "https://www.diario-red.com/america-latina/cuba/trump-acusa-cuba-fabricar-misiles-drones-nos-acusan-cinicamente-representar-amenaza-responde-canciller-cubano/20261228000820082706.html"),
+      src("CiberCuba — Bruno Rodríguez afirma que Cuba no representa una amenaza militar para EE.UU.", "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349305-bruno-rodriguez-afirma-cuba-representa-amenaza"),
+      src("24 Horas — «No tememos a la guerra»: Díaz-Canel responde a las tensiones con Estados Unidos", "https://24-horas.mx/mundo/no-tememos-a-la-guerra-diaz-canel-responde-a-las-tensiones-con-estados-unidos/"),
+      src("Noticiero en Línea — Trump habla de liberar la isla y Díaz-Canel advierte que se defenderá", "https://noticierosenlinea.com/internacional/2026/dec/27/cuba-y-estados-unidos-tensan-la-cuerda-trump-habla-de-liberar-la-isla-y-diaz-canel-advierte-que-se-defendera-56836.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "iran-programa-nuclear-mas-fuerte-que-antes-eslami-trump-territorio-peligroso", kind: "noticia",
+    title: "Irán dice que su programa nuclear sigue «más fuerte que antes» y Trump le advierte",
+    subtitle: "El jefe nuclear iraní pone condiciones a los inspectores. No hay confirmación independiente de que haya recuperado su capacidad.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["IRN", "USA"], tags: ["Irán", "programa nuclear", "Mohammad Eslami", "Trump", "OIEA", "Araghchi"],
+    summary: [
+      "Mohammad Eslami afirmó que no ha bajado el ritmo de las actividades nucleares.",
+      "Trump dijo que Teherán entra en un terreno muy peligroso.",
+      "Las versiones sobre las negociaciones se contradicen.",
+    ],
+    body: `[HECHO] El jefe de la Organización de Energía Atómica de Irán, Mohammad Eslami, afirmó este domingo 27 de diciembre que las actividades nucleares del país continuarán con más fuerza que antes, según CNBC, Arab News y AAP.
+
+[DECLARACIÓN: Mohammad Eslami] Aseguró que no se ha reducido el ritmo ni la escala de los trabajos. También puso condiciones para que los inspectores internacionales entren a los sitios bombardeados, según Latin Times y Clash Report.
+
+[EN DESARROLLO] No hay confirmación independiente de que Irán haya recuperado su capacidad de enriquecer uranio. La afirmación procede solo de su gobierno.
+
+## La respuesta de Trump
+
+[DECLARACIÓN: Donald Trump] En una entrevista con Fox News el mismo domingo, dijo que Irán pisa un terreno muy peligroso y que está sobrestimando sus cartas, según esa cadena y Breitbart.
+
+## ¿Hay negociación o no?
+
+[HECHO] Las dos partes dan versiones opuestas. Trump sostiene que las conversaciones indirectas continúan, aunque llama poco confiables a los iraníes.
+
+[DECLARACIÓN: Abbas Araghchi] El canciller iraní dijo el sábado que no hay en marcha ninguna negociación seria con Washington para un alto el fuego, según Asharq Al-Awsat, Bernama y Türkiye Today, que citan una entrevista con la agencia rusa TASS.
+
+[ANÁLISIS] Las dos versiones pueden convivir: intercambiar mensajes por medio de terceros no equivale a negociar. La diferencia importa porque los mercados y los países del Golfo reaccionan a la palabra «conversaciones», aunque no haya avances detrás.
+
+[ANÁLISIS] El mensaje de Eslami parece dirigido a dos públicos. Hacia dentro, muestra que los bombardeos no quebraron el programa. Hacia fuera, eleva el precio de cualquier acuerdo. El riesgo es que Washington lo use como argumento para atacar de nuevo.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que vigilar tres señales: si el organismo nuclear de la ONU recibe acceso a los sitios dañados, si siguen los ataques a buques tanque cerca de Ormuz y si Trump mantiene lo que dijo la semana pasada, cuando descartó un plan inmediato de acción contra Irán.`,
+    context: "Estados Unidos mantiene un bloqueo naval sobre los puertos iraníes. Durante diciembre se multiplicaron los ataques contra buques tanque en torno al estrecho de Ormuz.",
+    whyItMatters: "El programa nuclear es el centro del conflicto entre Washington y Teherán, y de él depende buena parte del riesgo sobre el petróleo.",
+    consequences: "Se alejan las inspecciones internacionales y crece la posibilidad de un nuevo ciclo de ataques.",
+    mexicoImpact: "Una escalada encarecería el petróleo y las gasolinas. México exporta crudo, pero importa buena parte de los combustibles que consume.",
+    mapEvent: { lat: 35.6892, lng: 51.389, kind: "tension", label: "Teherán, Irán" },
+    sources: [
+      src("CNBC — Iran's nuclear activities are 'stronger than before,' atomic energy chief says", "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"),
+      src("Arab News — Iran says it will continue nuclear activities 'stronger than before'", "https://arabnews.com/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-3017909"),
+      src("AAP — Iran to continue nuclear program 'stronger than before'", "https://aapnews.aap.com.au/news/iran-to-continue-nuclear-program-stronger-than-before"),
+      src("Latin Times — Iran says its nuclear program will continue \"stronger than before\" and demands new rules before inspectors can examine bombed sites", "https://www.latintimes.com/iran-nuclear-chief-rejects-uranium-transfer-iaea-inspections-603497"),
+      src("Clash Report — Iran Nuclear Chief Says Program Stronger, Sets IAEA Inspection Terms", "https://clashreport.com/world/articles/iran-nuclear-chief-says-program-is-stronger-than-before-despite-strikes-vsw67pvfln"),
+      src("Fox News — Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'", "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"),
+      src("Breitbart — Trump: Iran in 'Dangerous Territory,' Tehran Vows 'Stronger' Nuclear Work", "https://www.breitbart.com/politics/2026/12/27/trump-iran-is-treading-on-very-dangerous-territory-tehran-vows-to-continue-nuclear-activity/"),
+      src("Asharq Al-Awsat — Araghchi: No Serious Talks with Washington, No Rush to Resume Them", "https://english.aawsat.com/world/5354176-araghchi-no-serious-talks-washington-no-rush-resume-them"),
+      src("Bernama — No Serious US-Iran Ceasefire Talks Currently Underway", "https://bernama.com/en/world/news.php?id=2652093"),
+      src("Türkiye Today — No serious ceasefire talks underway with US, Iran says", "https://www.turkiyetoday.com/region/no-serious-ceasefire-talks-underway-with-us-iran-says-3235259"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", eventDate: "2026-12-26T18:00:00Z", slug: "mexico-deuda-publica-56-4-pib-hacienda-grado-inversion-banco-base-57-4", kind: "analisis",
+    title: "Hacienda defiende la deuda: 56.4% del PIB y grado de inversión. Por qué Banco Base ve 57.4%",
+    subtitle: "Las ocho calificadoras mantienen la nota de México, pero S&P conserva la perspectiva negativa. La diferencia está en cómo se mide.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["deuda pública", "Hacienda", "PIB", "grado de inversión", "S&P", "Banco Base", "SHRFSP"],
+    summary: [
+      "La deuda bruta federal fue de 56.4% del PIB al cierre de octubre, según Hacienda.",
+      "La medida oficial más amplia, el SHRFSP, se ubicó en 51.7%.",
+      "Grupo Financiero Base calcula una deuda bruta de 57.4%.",
+    ],
+    body: `[HECHO] La deuda bruta del sector público federal equivalía a 56.4% del PIB al cierre de octubre de 2026, según la Secretaría de Hacienda. La dependencia la considera sostenible, de acuerdo con N+, Aristegui Noticias y Por Esto.
+
+[HECHO] El saldo histórico de los requerimientos financieros del sector público (SHRFSP), la medida oficial de la deuda, se ubicó en 51.7% del PIB. Es menor porque descuenta activos financieros disponibles.
+
+## Por qué hay dos cifras
+
+[HECHO] Grupo Financiero Base estima que la deuda bruta pasó de 54.9% del PIB en 2025 a 57.4% en 2026, según AM y El Sol de Chiapas.
+
+[DECLARACIÓN: Hacienda] Atribuye la diferencia a que ese cálculo usa un nivel del PIB anterior a la última revisión del Inegi.
+
+[ANÁLISIS] Una razón deuda-PIB puede cambiar sin que se pida un peso más: basta con que se corrija el tamaño de la economía. Por eso conviene comparar la misma medida, con la misma fecha y el mismo PIB. Un punto de diferencia no altera el diagnóstico de fondo, que es la tendencia.
+
+## Qué dicen las calificadoras
+
+[HECHO] Las ocho agencias que evalúan a México mantienen el grado de inversión, según Hacienda, citada por Debate y N+. Siete tienen perspectiva estable. S&P la mantiene negativa, aunque ratificó la nota en BBB el 9 de diciembre.
+
+[ANÁLISIS] Una perspectiva negativa no es una rebaja, pero sí un aviso de que puede llegar. Conservar el grado de inversión permite que ciertos fondos sigan comprando bonos mexicanos y ayuda a contener la tasa que paga el gobierno.
+
+## Qué significa para usted
+
+[ANÁLISIS] La deuda no se siente de un día para otro. Se nota en el presupuesto: cada peso destinado a intereses es un peso menos para salud, seguridad u obra pública. Si la nota bajara, también podrían encarecerse los créditos de empresas y bancos.
+
+## Qué sigue
+
+[ANÁLISIS] La prueba será 2027. Habrá que ver si el déficit baja, cuánto apoyo adicional requiere Pemex y si la economía crece lo suficiente para que la deuda deje de subir como proporción del PIB.`,
+    context: "S&P cambió a negativa la perspectiva de México en mayo de 2026. El grado de inversión es la categoría que distingue a los emisores con menor riesgo de impago.",
+    whyItMatters: "De la confianza en las finanzas públicas dependen el costo del crédito, el tipo de cambio y el margen del gobierno para gastar.",
+    consequences: "Si la deuda sigue creciendo más rápido que la economía, aumentará la presión para recortar gasto o elevar ingresos.",
+    mexicoImpact: "Es un tema central para México: influye en el presupuesto de 2027, las tasas de interés y la inversión.",
+    sources: [
+      src("N+ — Deuda Bruta de México Llega a 56.4% del PIB; Hacienda la ve Sostenible", "https://www.nmas.com.mx/economia/deuda-bruta-de-mexico-llega-a-564-del-pib-hacienda-la-ve-sostenible/"),
+      src("Aristegui Noticias — Hacienda defiende sostenibilidad de la deuda pública y ratifica grado de inversión de México", "https://aristeguinoticias.com/2712/dinero-y-economia/hacienda-defiende-sostenibilidad-de-la-deuda-publica-y-ratifica-grado-de-inversion-de-mexico/"),
+      src("Por Esto — Hacienda defiende la deuda pública de México: representa 56.4% del PIB", "https://www.poresto.com/mexico/2026/12/26/hacienda-defiende-deuda-publica-mexico-representa-pib-conserva-grado-inversion.html"),
+      src("Debate — México conserva grado de inversión con ocho calificadoras; Hacienda defiende deuda pública", "https://www.debate.com.mx/economia/mexico-conserva-grado-de-inversion-con-ocho-calificadoras-hacienda-defiende-deuda-publica-20261226-0199.html"),
+      src("AM — Crece deuda pública de México y aumenta riesgo de perder grado de inversión", "https://www.am.com.mx/nacional/2026/12/26/crece-deuda-publica-de-mexico-y-aumenta-riesgo-de-perder-grado-de-inversion-1881380.html"),
+      src("El Sol de Chiapas — Deuda pública de México: por qué difieren Base y Hacienda", "https://elsoldechiapas.com/deuda-publica-mexico-pib-hacienda-base/"),
+      src("AM — Baja S&P a negativa perspectiva de México, también a Pemex y CFE", "https://www.am.com.mx/economia/2026/05/13/baja-sp-a-negativa-perspectiva-de-mexico-tambien-a-pemex-y-cfe-confia-hacienda-en-revertir-calificacion-1793637.html"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "fgr-200-testigos-farias-laguna-huachicol-fiscal-audiencia-abril-2027", kind: "noticia",
+    title: "La FGR pide que más de 200 servidores públicos declaren contra Farías Laguna por huachicol fiscal",
+    subtitle: "La fiscalía solicita hasta 60 años de prisión para el exvicealmirante. Un juez decidirá en abril qué testimonios admite.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["FGR", "huachicol fiscal", "Manuel Roberto Farías Laguna", "Marina", "aduanas", "Altiplano"],
+    summary: [
+      "Los testigos vendrían de la Marina, Aduanas, el SAT y la UIF, entre otras dependencias.",
+      "La acusación también alcanza a dos excapitanes.",
+      "La solicitud no garantiza que todos lleguen a declarar.",
+    ],
+    body: `[HECHO] La Fiscalía General de la República (FGR) pidió a un juez federal admitir los testimonios de más de 200 servidores públicos en el proceso contra el exvicealmirante Manuel Roberto Farías Laguna, según Infobae, SDP Noticias y Quadratín.
+
+[HECHO] La fiscalía lo acusa de encabezar una red de huachicol fiscal, es decir, de introducir combustible al país con documentos falsos o declarado como otro producto para no pagar impuestos.
+
+## Quiénes declararían
+
+[HECHO] Los testigos provendrían de la Secretaría de Marina, la Agencia Nacional de Aduanas, el SAT y la Unidad de Inteligencia Financiera, entre otras dependencias, según Infobae y Quadratín.
+
+[HECHO] La FGR también incorporó a dos testigos protegidos, identificados con las claves «Santo» y «Raco», según los reportes consultados.
+
+## Qué penas pide
+
+[HECHO] La acusación solicita hasta 60 años de prisión para Farías Laguna y para los excapitanes Clímaco Aldape Utrera y Humberto Enrique López Arellano, según Grupo Marmor y Sol Yucatán.
+
+[HECHO] Es una petición de la fiscalía, no una sentencia. Los acusados conservan la presunción de inocencia.
+
+## Qué falta
+
+[HECHO] La audiencia intermedia está prevista para abril de 2027, según Serpientes y Escaleras y Quadratín. En ella, el juez decidirá qué pruebas y testimonios pasan al juicio.
+
+[ANÁLISIS] Una lista de 200 nombres impresiona, pero el número no mide la solidez del caso. Muchos pueden ser funcionarios que solo acrediten documentos o trámites. Lo decisivo será si algún testimonio conecta directamente a los acusados con las decisiones de la red.
+
+[ANÁLISIS] El caso también pone a prueba a la Marina. Cuando se le entregó el control de puertos y aduanas, el argumento fue que ayudaría a cerrar el paso a la corrupción. Un juicio con marinos en ambos lados de la sala expondrá cómo funcionaban esos controles.
+
+## Qué sigue
+
+[ANÁLISIS] De aquí a abril, la defensa puede impugnar testigos y proponer los suyos. También habrá que ver si la investigación sube a otros mandos o a funcionarios civiles, o si se queda en los actuales imputados.`,
+    context: "El huachicol fiscal es una de las mayores investigaciones por corrupción de los últimos años en México. Farías Laguna está preso en el penal del Altiplano, Estado de México.",
+    whyItMatters: "Es uno de los procesos de más alto nivel contra un exmando de la Marina, institución con amplio control sobre puertos y aduanas.",
+    consequences: "La decisión del juez en abril definirá el alcance del juicio y si salen a la luz otros nombres.",
+    mexicoImpact: "El contrabando de combustible resta ingresos al erario y compite de forma desleal con gasolineros que pagan impuestos.",
+    sources: [
+      src("Infobae — FGR prepara más de 200 testimonios contra Farías Laguna por el caso de huachicol fiscal", "https://www.infobae.com/mexico/2026/12/27/fgr-prepara-mas-de-200-testimonios-contra-farias-laguna-por-el-caso-de-huachicol-fiscal/"),
+      src("SDP Noticias — FGR busca que 200 funcionarios declaren en el caso de Roberto Farías Laguna", "https://www.sdpnoticias.com/mexico/fgr-busca-que-200-funcionarios-declaren-en-el-caso-de-roberto-farias-laguna/"),
+      src("Quadratín México — Pide FGR más de 200 testigos contra Farías Laguna por huachicol fiscal", "https://mexico.quadratin.com.mx/pide-fgr-mas-de-200-testigos-contra-farias-laguna-por-huachicol-fiscal/"),
+      src("Serpientes y Escaleras — FGR busca que más de 200 funcionarios declaren contra Roberto Farías", "https://serpientesyescaleras.mx/fgr-busca-que-mas-de-200-funcionarios-declaren-contra-roberto-farias-por-huachicol-fiscal/"),
+      src("Grupo Marmor — FGR prepara más de 200 testimonios contra el exvicealmirante; pide hasta 60 años de prisión", "https://grupomarmor.com.mx/2026/12/27/fgr-prepara-mas-de-200-testimonios-contra-el-exvicealmirante-farias-laguna-por-red-de-huachicol-fiscal-pide-hasta-60-anos-de-prision/"),
+      src("Sol Yucatán — Farías Laguna enfrenta acusación que podría llevarlo 60 años a prisión", "https://solyucatan.mx/farias-laguna-enfrenta-acusacion-que-podria-llevarlo-60-anos-a-prision"),
+      src("Debate — El juicio que sacudiría a la Marina: FGR alista más de 200 testigos", "https://www.debate.com.mx/politica/el-juicio-que-sacudiria-a-la-marina-fgr-alista-mas-de-200-testigos-para-caso-farias-laguna-20261227-0121.html"),
+    ],
+    developing: false, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "asia-abre-baja-28-diciembre-nikkei-kospi-chips-brent-90-oro-3630", kind: "noticia",
+    title: "Las bolsas de Asia abren la semana a la baja por los chips; el Brent cae de 90 dólares",
+    subtitle: "El Nikkei perdió 143 puntos en la apertura del lunes y el Kospi bajó más de 1%. El oro ronda 3,630 dólares.",
+    category: "trading", regions: ["china-asia-pacifico", "mexico"], countries: ["JPN", "KOR", "MEX"], tags: ["Nikkei", "Kospi", "chips", "Brent", "oro", "Samsung", "SK Hynix"],
+    summary: [
+      "El Nikkei abrió en 60,102.01 puntos y después llegó a perder el nivel de 60,000.",
+      "En Seúl bajaron Samsung Electronics y SK Hynix.",
+      "Son datos de las primeras operaciones, no de cierre.",
+    ],
+    body: `[HECHO] Las bolsas de Tokio y Seúl comenzaron a la baja la sesión del lunes 28 de diciembre, que en México es todavía la noche del domingo. Las empresas de chips encabezaron las pérdidas.
+
+## Los números de la apertura
+
+[HECHO] El Nikkei 225 abrió con una baja de 143.03 puntos, en 60,102.01, según Zai y Kabutan. Más tarde perdió por momentos los 60,000 puntos, según Nikkei y Matrix News (ANSA).
+
+[HECHO] En Corea del Sur, el Kospi cedió más de 1% al inicio, según TradingKey y Phemex. Samsung Electronics y SK Hynix estuvieron entre las acciones que más pesaron.
+
+[HECHO] En Tokio también retrocedieron Kioxia y SoftBank.
+
+## Qué mueve al mercado
+
+[HECHO] Los operadores digieren el anuncio de Donald Trump: no firmará la ley que limita la venta de chips avanzados a China, pero la dejará entrar en vigor, según MarketScreener y Nikkei.
+
+[ANÁLISIS] La falta de firma no alivia al sector, porque la restricción será la misma. Lo que preocupa a los fabricantes asiáticos es la segunda parte: cómo responderá China y si la represalia alcanza a sus propias cadenas.
+
+[ANÁLISIS] También conviene leer estos movimientos con cautela. Es la última semana del año, hay menos operaciones y eso puede exagerar las variaciones.
+
+## Petróleo y oro
+
+[HECHO] El Brent bajó cerca de 1% y se ubicó ligeramente por debajo de 90 dólares por barril, según Investing.com y Global Eye 24. El retroceso ocurre a pesar de que siguen los ataques a buques tanque cerca de Ormuz.
+
+[HECHO] El oro al contado cotizaba alrededor de 3,630 dólares por onza, con una baja ligera, según Kitco y JM Bullion.
+
+## Qué sigue
+
+[ANÁLISIS] Tres cosas pueden mover la semana: una respuesta formal de Pekín a la ley de chips, cualquier incidente en Ormuz y las declaraciones de Trump sobre Irán y Cuba. Con poco volumen, una sola noticia puede pesar más de lo normal.
+
+[EN DESARROLLO] Las cotizaciones cambian minuto a minuto. Las cifras de esta nota corresponden a las primeras operaciones y pueden diferir del cierre.
+
+${INVEST}`,
+    context: "El viernes, el Nikkei cayó 0.61% por la debilidad de los fabricantes de chips. El Congreso de Estados Unidos aprobó la ley de control de exportaciones sin votos en contra.",
+    whyItMatters: "Asia fabrica la mayor parte de los chips avanzados del mundo y su apertura suele anticipar el ánimo de los mercados occidentales.",
+    consequences: "Si la presión sobre las tecnológicas continúa, puede trasladarse a Wall Street y a otros mercados.",
+    mexicoImpact: "Un Brent más bajo reduce la presión sobre los combustibles, pero también los ingresos petroleros. El ánimo global influye en el peso y en la Bolsa Mexicana.",
+    sources: [
+      src("Zai FX! — Nikkei abre en 60,102.01, con baja de 143.03 puntos (en japonés)", "https://zai.diamond.jp/articles/-/501448"),
+      src("Kabutan — Nikkei inicia con baja de 143 puntos; retroceden Kioxia y SoftBank (en japonés)", "https://kabutan.jp/news/marketnews/?b=n202612280221"),
+      src("Nikkei — Apertura de Tokio: el índice pierde por momentos los 60,000 puntos (en japonés)", "https://www.nikkei.com/article/DGXZQOFL2809W0Y6A221C2000000/"),
+      src("Matrix News (ANSA) — Tokyo stocks open 0.41% lower as technology shares weaken", "https://web.matrixnews.in/news/i6jwl7zetf4pq/tokyo-stocks-open-0-41-percent-lower-as-technology-shares-weaken"),
+      src("MarketScreener — Japanese Shares Open Lower as Trump Allows Chip Export Bill to Take Effect", "https://www.marketscreener.com/news/japanese-shares-open-lower-as-trump-allows-chip-export-bill-to-take-effect-ce7959dbdc8cf620"),
+      src("TradingKey — Japan, South Korea Stocks Weaken as Kospi Drops Over 1%", "https://www.tradingkey.com/analysis/stocks/more/262362265-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-tradingkey"),
+      src("Phemex — Nikkei 225 Down 0.31%, KOSPI Slides 1.47% as Chip Stocks Weaken", "https://phemex.com/news/article/nikkei-225-opens-down-031-kospi-falls-147-as-chip-stocks-slide-107797"),
+      src("Investing.com — Oil slips below $90 as Iran rules out talks, Hormuz attacks persist", "https://uk.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5052293"),
+      src("Global Eye 24 — Oil slips as Hormuz tanker attacks continue", "https://globaleye24.com/news/oil-slips-as-hormuz-tanker-attacks-continue-7319"),
+      src("Kitco — Gold price, 27 dic 2026", "https://www.kitco.com/charts/gold"),
+      src("JM Bullion — Gold spot price, 27 dic 2026", "https://www.jmbullion.com/charts/gold-price/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", slug: "eslovaquia-fico-viaja-moscu-putin-simecka-dennik-n-28-diciembre", kind: "noticia",
+    title: "El primer ministro eslovaco, Robert Fico, viaja a Moscú para ver a Putin, según la oposición",
+    subtitle: "Un avión del gobierno aterrizó en Moscú el domingo. Bratislava no ha confirmado el viaje ni la reunión.",
+    category: "europa", regions: ["europa", "rusia-ucrania"], countries: ["SVK", "RUS"], tags: ["Robert Fico", "Vladimir Putin", "Eslovaquia", "Rusia", "Unión Europea", "Michal Šimečka"],
+    summary: [
+      "El líder opositor Michal Šimečka hizo público el viaje.",
+      "Las reuniones se esperan para el lunes 28 de diciembre.",
+      "Sería su quinto encuentro con Putin desde la invasión de Ucrania en 2022.",
+    ],
+    body: `[HECHO] El líder de la oposición eslovaca, Michal Šimečka, afirmó este domingo 27 de diciembre que el primer ministro Robert Fico viajó a Moscú para reunirse con Vladimir Putin, según U.S. News (Reuters) y Ekonomický deník.
+
+[HECHO] El diario eslovaco Denník N informó por su cuenta, con base en dos fuentes diplomáticas, de los preparativos del viaje y de reuniones previstas para el lunes, según Deník y Aktuálně.
+
+[HECHO] Los datos públicos de vuelo muestran que un avión del gobierno eslovaco aterrizó el domingo por la tarde en el aeropuerto moscovita de Vnúkovo, según Denník N, citado por Blesk y otros medios checos.
+
+## Lo que no está confirmado
+
+[EN DESARROLLO] El gobierno eslovaco no había respondido a las preguntas de la prensa. Tampoco se sabe con certeza si Fico iba a bordo, si la visita es oficial o privada, ni si Putin participará en las reuniones.
+
+## La crítica interna
+
+[DECLARACIÓN: Michal Šimečka] El dirigente de Eslovaquia Progresista pidió a Fico cancelar el viaje y sostiene que no tiene mandato para esa visita, según Noviny.sk y Ekonomický deník.
+
+## Por qué importa
+
+[HECHO] De confirmarse, sería el quinto encuentro de Fico con Putin desde que Rusia invadió Ucrania en 2022, según The Moscow Times (Reuters) y medios checos.
+
+[ANÁLISIS] El momento es incómodo para la Unión Europea. Rusia volvió a bombardear Kiev al terminar la tregua de Navidad, y una visita de un jefe de gobierno del bloque le permite al Kremlin mostrar que no está aislado.
+
+[ANÁLISIS] Para Fico, el cálculo es sobre todo interno y energético. Eslovaquia dependió durante décadas del gas y el petróleo rusos, y su cercanía con Moscú moviliza a sus votantes tanto como irrita a sus rivales.
+
+## Qué sigue
+
+[ANÁLISIS] El lunes habrá que ver si el Kremlin o Bratislava confirman la reunión y qué temas se anuncian. La energía y una posible prórroga de la tregua serían los asuntos con más repercusión fuera de Eslovaquia.`,
+    context: "Fico es uno de los líderes de la Unión Europea más críticos de la ayuda militar a Ucrania y ha defendido mantener contactos con Moscú.",
+    whyItMatters: "Muestra las diferencias dentro de la Unión Europea y la OTAN sobre cómo tratar con Rusia.",
+    consequences: "Puede aumentar la tensión de Eslovaquia con sus socios y con Ucrania, y complicar decisiones que requieren unanimidad en Bruselas.",
+    mexicoImpact: "Sin efecto directo. Importa por su influencia en la política europea hacia la guerra y en el mercado de la energía.",
+    mapEvent: { lat: 55.7558, lng: 37.6173, kind: "diplomacia", label: "Moscú, Rusia" },
+    sources: [
+      src("U.S. News (Reuters) — Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says", "https://www.usnews.com/news/world/articles/2026-12-27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says"),
+      src("The Moscow Times (Reuters) — Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says", "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623"),
+      src("Deník — Znovu za Putinem. Fico je na cestě do Moskvy, píše Denník N (en checo)", "https://denik.cz/evropa/fico-putin-moskva-cesta/"),
+      src("Aktuálně — Fico podle slovenského deníku míří do Moskvy (en checo)", "https://zpravy.aktualne.cz/zahranici/fico-podle-slovenskeho-deniku-miri-do-moskvy-ma-se-setkat-s-putinem/r~aaa297b7ac537508224ac6d06b06ffe6/"),
+      src("Blesk — Fico v Moskvě: vládní speciál přistál ve Vnukovu (en checo)", "https://www.blesk.cz/clanek/zpravy-politika/855664/fico-pristal-v-moskve-sejit-se-ma-i-s-putinem-vanoce-u-diktatora-tepe-ho-opozice.html"),
+      src("Ekonomický deník — Fico míří do Moskvy; critica de Šimečka (en checo)", "https://ekonomickydenik.cz/simecka-fico-putin-moskva/"),
+      src("Noviny.sk — Fico sa opäť chystá do Moskvy. Šimečka ho vyzýva, aby cestu zrušil (en eslovaco)", "https://www.noviny.sk/politika/1305863-robert-fico-moskva-putin-michal-simecka-kritika-cesta-rusko"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Europa",
+  },
+  {
+    at: "2026-12-28T01:57:00Z", eventDate: "2026-12-26T12:00:00Z", slug: "avalanchas-cachemira-ladakh-gurez-drass-nevada-al-menos-nueve-muertos", kind: "noticia",
+    title: "Avalanchas en Cachemira y Ladakh dejan al menos nueve muertos tras una nevada extraordinaria",
+    subtitle: "Hay personas desaparecidas y más de 60 rescatadas. Carreteras, trenes y vuelos quedaron interrumpidos.",
+    category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["IND"], tags: ["India", "Cachemira", "Ladakh", "avalanchas", "Himalaya", "El Niño", "clima"],
+    summary: [
+      "Los aludes más graves ocurrieron el sábado 26 en Gurez y cerca de Drass.",
+      "El balance va de nueve a 12 muertos, según la fuente y la hora.",
+      "Hay alerta por nuevos aludes.",
+    ],
+    body: `[HECHO] Una serie de avalanchas y desprendimientos causó al menos nueve muertos en los territorios de Jammu y Cachemira y de Ladakh, en el norte de la India, según The Tribune, India TV y Rising Kashmir. La mayoría de los hechos ocurrió el sábado 26 de diciembre.
+
+## Dónde ocurrieron
+
+[HECHO] En la zona de Gurez, distrito de Bandipora, murieron tres personas, entre ellas un menor, según The Tribune e India TV.
+
+[HECHO] En Ladakh, un alud cayó cerca de Minamarg, en el área de Drass. Dejó dos muertos y 63 personas fueron rescatadas con vida, según India TV y The Open Press.
+
+[HECHO] Otras víctimas murieron por caída de rocas, entre ellas turistas, según Oneindia y Blaze Trends.
+
+## Un balance que cambia
+
+[EN DESARROLLO] Las cifras no coinciden. Nation Press habla de 10 muertos y nueve desaparecidos; un recuento posterior difundido por Yahoo News eleva los fallecidos a por lo menos 12. Argus Global 360 usa el mínimo confirmado por varias fuentes.
+
+## Qué provocó la emergencia
+
+[HECHO] Un sistema invernal descargó lluvia y nieve en cantidades poco comunes. El mal tiempo cerró carreteras e interrumpió vuelos y trenes, según India TV y Oneindia.
+
+[HECHO] Los expertos citados por Yahoo News relacionan la intensidad de las tormentas con El Niño de este año.
+
+[ANÁLISIS] Una nevada muy intensa en poco tiempo es la receta clásica de una avalancha: la nieve nueva no alcanza a asentarse sobre la anterior. Si además llueve, el peso aumenta y la capa se vuelve más inestable. Por eso el peligro no termina cuando deja de nevar.
+
+## Qué sigue
+
+[ANÁLISIS] Lo urgente es encontrar a los desaparecidos y llegar a los pueblos aislados, donde el número de víctimas puede aumentar. También habrá que revisar cómo se avisa a conductores y visitantes, porque varios de los afectados estaban en rutas de montaña.`,
+    context: "Gurez y Drass son zonas de alta montaña cercanas a la línea que separa a la India y Pakistán en Cachemira. Quedan incomunicadas con frecuencia durante el invierno.",
+    whyItMatters: "Es una de las emergencias invernales más graves de la temporada en el Himalaya y coincide con días de alto turismo.",
+    consequences: "Puede haber más aludes, comunidades aisladas durante días y pérdidas para el turismo local.",
+    mexicoImpact: "Sin efecto directo. Quien viaje a Cachemira o Ladakh debe consultar el estado de vuelos y carreteras y las alertas de avalancha.",
+    mapEvent: { lat: 34.63, lng: 74.83, kind: "evento", label: "Gurez, Bandipora (ubicación aproximada)" },
+    sources: [
+      src("The Tribune — Weather fury kills nine in J&K, Ladakh; several missing", "https://www.tribuneindia.com/news/j-k/weather-fury-kills-nine-in-j-several-missing"),
+      src("India TV — 9 dead in Jammu and Kashmir-Ladakh avalanches; flight and train ops hit", "https://www.indiatvnews.com/jammu-and-kashmir/jammu-and-kashmir-ladakh-avalanches-drass-gurez-weather-forecast-flight-operations-live-updates-2026-12-27-1062948"),
+      src("Rising Kashmir — Nine dead in snow fury across J&K", "https://risingkashmir.com/top-stories/nine-dead-in-snow-fury-across-jk-12952427"),
+      src("The Tribune — Fresh avalanche hits J-K's Gurez hours after multiple snow slides claim 3 lives", "https://www.tribuneindia.com/news/j-k/fresh-avalanche-hits-j-ks-gurez-hours-after-multiple-snow-slides-claim-3-lives-several-feared-trapped/"),
+      src("The Open Press — Jammu Kashmir Ladakh Avalanche: 9 Dead, 63 Rescued", "https://theopenpress.in/article/jk-ladakh-avalanche-9-dead"),
+      src("Oneindia — Kashmir Snowfall Turns Deadly: 9 Killed, Tourists Among Victims", "https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html"),
+      src("Blaze Trends — Kashmir and Ladakh Avalanches and Rockfall Kill 9 as Flights Halt", "https://blazetrends.com/kashmir-and-ladakh-avalanches-and-rockfall-kill-9-as-flights-halt/"),
+      src("Nation Press — J&K, Ladakh snow fury: 10 dead, 9 missing as red alert issued", "https://www.nationpress.com/national/jandk-snow-fury-10-dead-nine-missing"),
+      src("Yahoo News — Record Himalayan snow and rain raises threat of avalanches and landslides", "https://www.yahoo.com/news/weather-news/articles/record-himalayan-snow-rain-raises-150433254.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
   },
 ];
 
