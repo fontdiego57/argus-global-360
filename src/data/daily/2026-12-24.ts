@@ -875,16 +875,22 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-25T01:55:00Z", eventDate: "2026-12-23T20:30:00Z", slug: "explosion-pirotecnia-san-juan-de-aragon-gam-muere-joven-cortejo-funebre", kind: "noticia",
-    title: "Muere un joven de 21 años tras la explosión de un auto con pirotecnia en San Juan de Aragón",
-    subtitle: "Tres heridos siguen muy graves y una recién nacida está en cuidados intensivos. La muerte se había desmentido la noche del miércoles.",
+    at: "2026-12-25T01:55:00Z", eventDate: "2026-12-23T20:30:00Z", updatedAt: "2026-12-28T19:56:00Z", slug: "explosion-pirotecnia-san-juan-de-aragon-gam-muere-joven-cortejo-funebre", kind: "noticia",
+    title: "Suben a dos los muertos por la explosión de un auto con pirotecnia en San Juan de Aragón",
+    subtitle: "La segunda víctima es una joven de 17 años que había dado a luz tras la explosión. El gobierno federal analiza cambios a la regulación.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["CDMX", "Gustavo A. Madero", "San Juan de Aragón", "pirotecnia", "explosión", "IMSS Bienestar"],
     summary: [
       "El auto formaba parte de un cortejo fúnebre en la avenida 608.",
-      "IMSS Bienestar confirmó el jueves la muerte de un joven de 21 años.",
-      "Una de las heridas, de 17 años, dio a luz por cesárea de emergencia.",
+      "Un joven de 21 años murió el 24 de diciembre y una adolescente de 17, el 28.",
+      "La bebé de la joven, nacida por cesárea de emergencia, sigue hospitalizada.",
     ],
-    body: `[HECHO] Un joven de 21 años murió por las quemaduras que sufrió cuando estalló un automóvil cargado con pirotecnia en San Juan de Aragón, alcaldía Gustavo A. Madero. La muerte fue confirmada por IMSS Bienestar, según Excélsior y Aristegui Noticias.
+    body: `[HECHO] Actualización del 28 de diciembre: murió la joven de 17 años que resultó herida cuando estaba embarazada. Con ella suman dos víctimas mortales, según La Jornada y Proceso. Su bebé sigue hospitalizada, según El Buen Tono y Carlos Martín Huerta.
+
+[DECLARACIÓN: Claudia Sheinbaum] La presidenta lamentó lo ocurrido y dijo que se analiza reforzar la regulación de la pirotecnia, según Posta y El Horizonte. No adelantó medidas ni fechas.
+
+Lo que sigue es la información publicada originalmente el 24 de diciembre.
+
+[HECHO] Un joven de 21 años murió por las quemaduras que sufrió cuando estalló un automóvil cargado con pirotecnia en San Juan de Aragón, alcaldía Gustavo A. Madero. La muerte fue confirmada por IMSS Bienestar, según Excélsior y Aristegui Noticias.
 
 [HECHO] La explosión ocurrió la tarde del miércoles 23 de diciembre en la avenida 608. El vehículo formaba parte de un cortejo fúnebre, según Proceso y El Universal.
 
@@ -928,6 +934,12 @@ ${INVEST}`,
       src("El Universal — Da a luz joven de 17 años herida en explosión de la GAM", "https://www.eluniversal.com.mx/metropoli/da-a-luz-joven-de-17-anos-herida-en-explosion-de-la-gam-imss-bienestar-reporta-como-grave-a-cuatro-personas/"),
       src("El Universal — Fiscalía CDMX investiga explosión por auto con pirotecnia en GAM", "https://www.eluniversal.com.mx/metropoli/fiscalia-cdmx-investiga-explosion-por-auto-con-pirotecnia-en-gam-abre-oficio-por-lesiones-culposas-y-dano-a-la-propiedad/"),
       src("Proceso — Fiscalía CDMX investiga explosión de pirotecnia en cortejo fúnebre", "https://www.proceso.com.mx/nacional/cdmx/2026/12/23/fiscalia-cdmx-investiga-explosion-de-pirotecnia-en-cortejo-funebre-386018.html"),
+      src("La Jornada — Suman dos muertos por explosión de pirotecnia en marcha fúnebre de la GAM", "https://www.jornada.com.mx/noticia/2026/12/28/capital/imss-confirma-muerte-de-sofia-tras-explosion-en-aragon-gustavo-a-madero-cdmx"),
+      src("Proceso — Muere joven herida en explosión de pirotecnia en un auto sobre la avenida 608", "https://www.proceso.com.mx/nacional/cdmx/2026/12/28/muere-joven-herida-en-explosion-de-pirotecnia-en-un-auto-sobre-la-avenida-608-386234.html"),
+      src("El Buen Tono — Muere adolescente de 17 años tras explosión de pirotecnia en CDMX", "https://www.elbuentono.com.mx/muere-adolescente-de-17-anos-tras-explosion-de-pirotecnia-en-cdmx-su-bebe-sigue-hospitalizada/"),
+      src("Carlos Martín Huerta — Muere víctima de explosión de pirotecnia en CDMX; su bebé sigue delicada", "https://carlosmartinhuerta.com.mx/muere-sofia-victima-de-explosion-de-pirotecnia-en-cdmx-su-bebe-sigue-delicada"),
+      src("Posta — Sheinbaum analiza endurecer regulación de pirotecnia", "https://www.posta.com.mx/mexico/sheinbaum-analiza-endurecer-regulacion-de-pirotecnia-tras-explosion-que-dejo-dos-muertos-en-cdmx/vl2296218"),
+      src("El Horizonte — CSP analiza endurecer regulación de pirotecnia tras accidente", "https://www.elhorizonte.mx/nacional/csp-analiza-endurecer-regulacion-de-pirotecnia-tras-accidente/v3471224726"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
