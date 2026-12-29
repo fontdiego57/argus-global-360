@@ -840,22 +840,24 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T12:55:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
-    title: "Se derrumba un edificio de viviendas en Leverkusen, Alemania: hay al menos dos muertos",
-    subtitle: "La cifra de desaparecidos baja a unos seis. La policía investiga si la explosión fue provocada o por negligencia.",
+    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T19:56:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
+    title: "Se derrumba un edificio de viviendas en Leverkusen, Alemania: hay al menos cuatro muertos",
+    subtitle: "Quedan cuatro personas por localizar. La fiscalía investiga a un residente de 56 años por una posible explosión provocada.",
     category: "ultima-hora", regions: ["europa"], countries: ["DEU"], tags: ["Alemania", "Leverkusen", "derrumbe", "explosión", "rescate", "Herbert Reul"],
     summary: [
       "El edificio de cuatro pisos cayó hacia las 3:33 de la madrugada, hora local.",
-      "Los desaparecidos serían seis y no 10, tras corregir los registros de residentes.",
-      "La policía examina una acción intencional o negligente; la causa no está confirmada.",
+      "Los equipos recuperaron otros dos cuerpos el martes; faltan cuatro personas.",
+      "Un residente es investigado; la causa y el motivo no están confirmados.",
     ],
-    body: `[HECHO] Un edificio de viviendas de cuatro pisos se derrumbó la madrugada de este lunes 28 de diciembre en Leverkusen, en el oeste de Alemania. Hay al menos dos muertos, según The Local y Euronews.
+    body: `[HECHO] Un edificio de viviendas de cuatro pisos se derrumbó la madrugada de este lunes 28 de diciembre en Leverkusen, en el oeste de Alemania. Hay al menos cuatro muertos, según Tagesspiegel y Hasepost. El primer balance, del lunes, era de dos.
 
 [HECHO] El colapso ocurrió hacia las 3:33, hora local, en el barrio de Alkenrath, según LBC y el sitio alemán Nacionale. Unas 300 personas participan en la búsqueda, según LBC y TVP World.
 
 ## Cuántas personas faltan
 
-[HECHO] Actualización del martes 29: los equipos buscan a seis personas, según Berliner Zeitung y t-online. El lunes la mayoría de los reportes hablaba de 10 desaparecidos y el ayuntamiento llegó a informar de 11. La cifra bajó al revisar los registros: algunos datos de residentes no estaban al día.
+[HECHO] Actualización de la tarde del martes 29: los equipos recuperaron otros dos cuerpos y buscan a cuatro personas, según Tagesspiegel y Yahoo Nachrichten.
+
+[HECHO] Por la mañana buscaban a seis, según Berliner Zeitung y t-online. El lunes la mayoría de los reportes hablaba de 10 desaparecidos y el ayuntamiento llegó a informar de 11. La cifra bajó al revisar los registros: algunos datos de residentes no estaban al día.
 
 [HECHO] Hay sobrevivientes. Los primeros reportes hablaban de cuatro heridos, según LBC y Yahoo News.
 
@@ -866,6 +868,8 @@ ${INVEST}`,
 [HECHO] La causa oficial sigue sin determinarse y la policía investiga, según Bluewin y Nacionale.
 
 [HECHO] Actualización del martes 29: los investigadores examinan si hubo una acción intencional o negligente de alguna persona, según Berliner Zeitung y t-online. La policía pidió no especular, porque la indagatoria apenas empieza.
+
+[HECHO] Por la tarde, la fiscalía y la policía de Colonia informaron que investigan a un residente de 56 años por la sospecha inicial de provocar una explosión con resultado de muerte, según ZDF y Tagesspiegel. Las autoridades recuerdan que rige la presunción de inocencia y que la causa y el motivo siguen sin aclararse.
 
 [ANÁLISIS] El lugar de una explosión ayuda a los peritos a saber qué la provocó. Pero mientras haya personas bajo los escombros, la prioridad es el rescate y las pruebas tardarán. Cualquier explicación definitiva en estas horas debe tomarse con cautela.
 
@@ -896,6 +900,10 @@ ${INVEST}`,
       src("Nacionale — Warum ist das Haus in Leverkusen eingestürzt? (en alemán)", "https://www.nacionale.com/de/articles/warum-ist-haus-in-leverkusen-eingestuerzt-ursache-explosion-alkenrath-angehoerige-telefon"),
       src("Bluewin — House Collapse in Leverkusen: No Clues Yet as to the Cause", "https://bluewin.ch/en/news/house-collapse-in-leverkusen-no-clues-yet-as-to-the-cause-li.3733038"),
       src("20 Minuten — Hauseinsturz in Leverkusen: Zwei Tote geborgen, Suche nach Verschütteten (en alemán)", "https://www.20min.ch/story/fakten-zum-unglueck-hauseinsturz-in-leverkusen-was-wir-wissen-und-was-nicht-103693220"),
+      src("ZDF — Hauseinsturz in Leverkusen: Ermittlungen gegen Bewohner (en alemán)", "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"),
+      src("Tagesspiegel — Vier Tote nach Hauseinsturz in Leverkusen (en alemán)", "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-nach-hauseinsturz-in-leverkusen-ermittlungen-gegen-56-jahrigen-bewohner--vier-tote-geborgen-16464008.html"),
+      src("Yahoo Nachrichten — Nach Hauseinsturz in Leverkusen: Vier Tote geborgen (en alemán)", "https://de.nachrichten.yahoo.com/hauseinsturz-leverkusen-vier-tote-geborgen-184028814.html"),
+      src("Hasepost — Hauseinsturz in Leverkusen: Vier Tote, Ermittlungen laufen (en alemán)", "https://hasepost.de/hauseinsturz-in-leverkusen-vier-tote-ermittlungen-laufen-792422/"),
       src("Berliner Zeitung — Hauseinsturz in Leverkusen: Sechs Vermisste (en alemán)", "https://www.berliner-zeitung.de/article/hauseinsturz-leverkusen-alkenrath-vermisste-polizei-ermittlungen-10742029"),
       src("t-online — Explosion in Leverkusen: Sechs Personen vermisst (en alemán)", "https://koeln.t-online.de/region/koeln/id_101595822/explosion-in-leverkusen-sechs-personen-vermisst-polizei-aeussert-sich.html"),
       src("Ayuntamiento de Leverkusen — Update Gebäudeeinsturz Alkenrath (en alemán)", "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"),
@@ -975,7 +983,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2026-12-29T01:58:00Z", slug: "trump-no-hemos-terminado-cuba-rubio-llamadas-diaz-canel-tribuna-consejo-seguridad-29-diciembre", kind: "noticia", featured: true,
+    at: "2026-12-29T01:58:00Z", updatedAt: "2026-12-29T19:56:00Z", slug: "trump-no-hemos-terminado-cuba-rubio-llamadas-diaz-canel-tribuna-consejo-seguridad-29-diciembre", kind: "noticia", featured: true,
     title: "Trump sobre Cuba: «No hemos terminado»; Díaz-Canel niega haber pedido diálogo",
     subtitle: "El presidente condiciona nuevos ataques a las respuestas de La Habana. El Consejo de Seguridad se reúne este martes a las 9:00, hora del centro de México.",
     category: "ultima-hora", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX"], tags: ["Cuba", "Trump", "Marco Rubio", "Díaz-Canel", "Consejo de Seguridad", "ONU", "FAA"],
@@ -1008,7 +1016,9 @@ ${INVEST}`,
 
 [HECHO] La ONU tendrá una reunión de emergencia sobre Cuba este martes 29 a las 10:00 de Nueva York, 9:00 en el centro de México. La pidieron Rusia y China, según Arab News, TASS y Xinhua.
 
-[ANÁLISIS] Estados Unidos tiene derecho de veto, así que una resolución en su contra no prosperaría. La sesión servirá para medir apoyos.
+[HECHO] Actualización del martes 29: la reunión terminó sin medidas, según la cobertura de AP en KSAT y A Diario.
+
+[ANÁLISIS] Estados Unidos tiene derecho de veto, así que una resolución en su contra no prosperaría.
 
 ## Vuelos
 
@@ -1039,6 +1049,8 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
       src("Arab News — UN Security Council to hold emergency meeting on Cuba on Tuesday at 1500 GMT", "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"),
       src("TASS — UN Security Council to hold emergency session on Cuba on December 29", "https://tass.com/world/2242491"),
       src("Xinhua — UN Security Council to hold emergency meeting on Cuba", "https://english.news.cn/20261229/dc92cc83dc6940138b042faa1afa1235/c.html"),
+      src("KSAT (AP) — The Latest: UN holds emergency meeting over US attack on Cuba", "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"),
+      src("A Diario — Consejo de Seguridad cierra reunión sobre Cuba sin medidas", "https://www.adiario.mx/orbe/consejo-de-seguridad-cuba-sin-medidas/"),
       src("Aviacionline — Flight restrictions in Cuban airspace extended until Tuesday", "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flight-restrictions-in-cuban-airspace-extended-until-tuesday_a6b32b9ad5854ea63b1598777"),
       src("Florida's Voice — FAA extends ban on U.S. flights over Cuba until Tuesday morning", "https://flvoicenews.com/faa-extends-ban-on-u-s-flights-over-cuba-until-tuesday-morning/"),
     ],

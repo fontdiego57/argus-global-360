@@ -1,9 +1,9 @@
-import { DESK, INVEST, src, type NewsSeed } from "../news";
+import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 // Notas del 29 de diciembre de 2026 (centro de México). Agregar siempre al final.
 const day: NewsSeed[] = [
   {
-    at: "2026-12-29T12:55:00Z", eventDate: "2026-12-28T20:00:00Z", slug: "trump-responde-sheinbaum-carteles-por-tierra-mexico-descarta-intervencion", kind: "noticia", featured: true,
+    at: "2026-12-29T12:55:00Z", eventDate: "2026-12-28T20:00:00Z", updatedAt: "2026-12-29T19:56:00Z", slug: "trump-responde-sheinbaum-carteles-por-tierra-mexico-descarta-intervencion", kind: "noticia", featured: true,
     title: "Trump responde a Sheinbaum por Cuba: «México está totalmente controlado por los cárteles»",
     subtitle: "También dijo que su gobierno empezará a actuar «por tierra» contra el narcotráfico, sin precisar dónde. Horas antes, Sheinbaum había descartado señales de una intervención.",
     category: "politica-mexicana", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA", "CUB"], tags: ["Trump", "Sheinbaum", "cárteles", "Cuba", "soberanía", "seguridad"],
@@ -46,7 +46,9 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[ANÁLISIS] Hay que ver si la presidenta contesta en su conferencia de este martes y si Washington aclara a qué se refiere con «por tierra». Si no hay detalles oficiales, conviene tratar el anuncio como una advertencia política.`,
+[HECHO] Actualización del martes 29: Sheinbaum contestó que su gobierno hace su trabajo contra los cárteles y que México tiene derecho a discrepar sobre Cuba, según Swissinfo y Forbes México.
+
+[ANÁLISIS] Falta que Washington aclare a qué se refiere con «por tierra». Si no hay detalles oficiales, conviene tratar el anuncio como una advertencia política.`,
     context: "México condenó el ataque a Cuba y se ofreció como puente de diálogo entre Washington y La Habana. El gobierno mexicano rechaza cualquier operación militar extranjera en su territorio.",
     whyItMatters: "Es la primera respuesta directa de Trump a la postura mexicana sobre Cuba, e incluye un anuncio que podría afectar a México.",
     consequences: "Puede aumentar la presión para que México entregue más resultados contra los cárteles o enfriar la relación bilateral en plena revisión comercial.",
@@ -63,6 +65,8 @@ const day: NewsSeed[] = [
       src("El Universal — Sheinbaum descarta riesgo de intervención militar de EU en México", "https://eluniversal.com.mx/nacion/sheinbaum-descarta-riesgo-de-intervencion-militar-de-estados-unidos-en-mexico-no-tenemos-ninguna-informacion"),
       src("Proceso — No hay alertas sobre una posible intervención de Estados Unidos en México: Sheinbaum", "https://www.proceso.com.mx/nacional/2026/12/28/no-hay-alertas-sobre-una-posible-intervencion-de-estados-unidos-en-mexico-sheinbaum-386254.html"),
       src("La Jornada — Descarta Sheinbaum incursión de EU en México; Trump le pide ocuparse del narco", "https://www.jornada.com.mx/2026/12/29/politica/015n1pol?partner=rss"),
+      src("Swissinfo — Sheinbaum responde a Trump y defiende el derecho de México a discrepar sobre Cuba", "https://www.swissinfo.ch/spa/sheinbaum-responde-a-trump-y-defiende-el-derecho-de-m%C3%A9xico-a-discrepar-sobre-cuba/92611087"),
+      src("Forbes México — EU sabe que trabajamos en seguridad, responde Sheinbaum a Trump", "https://forbes.com.mx/eu-sabe-que-trabajamos-en-seguridad-responde-sheinbaum-a-trump-defiende-el-derecho-a-discrepar-sobre-cuba/"),
       src("Local 10 (AP) — Trump insiste en que los cárteles controlan México; Sheinbaum descarta una intervención", "https://www.local10.com/espanol/2026/12/28/trump-insiste-en-que-los-carteles-controlan-mexico-sheinbaum-descarta-una-intervencion/"),
     ],
     developing: true, authorName: DESK, authorRole: "Política",
@@ -413,6 +417,340 @@ ${INVEST}`,
       src("Premium Times — Dozens killed, scores injured in Niger trailer crash", "https://premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html"),
     ],
     developing: false, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", slug: "sheinbaum-responde-trump-estamos-haciendo-nuestro-trabajo-derecho-discrepar-cuba-29-diciembre", kind: "noticia", featured: true,
+    title: "Sheinbaum responde a Trump: «Estamos haciendo nuestro trabajo» y México puede discrepar sobre Cuba",
+    subtitle: "La presidenta afirmó que Washington conoce la coordinación contra los cárteles. Descartó por ahora una llamada con el mandatario.",
+    category: "politica-mexicana", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA", "CUB"], tags: ["Sheinbaum", "Trump", "cárteles", "Cuba", "soberanía", "mañanera"],
+    summary: [
+      "Sheinbaum defendió el derecho de México a tener una postura distinta a la de Washington.",
+      "Dijo que su gobierno se encarga de los cárteles y que Trump lo sabe.",
+      "No prevé hablar con él en el corto plazo.",
+    ],
+    body: `[HECHO] Claudia Sheinbaum respondió este martes 29 de diciembre a Donald Trump, que un día antes le había pedido ocuparse de sus propios asuntos. La presidenta defendió el derecho de México a discrepar sobre el ataque estadounidense a Cuba, según Swissinfo, Forbes México y Alto Nivel.
+
+[DECLARACIÓN: Claudia Sheinbaum] «Estamos haciendo nuestro trabajo», dijo sobre el combate al crimen organizado, según POSTA y Luz Noticias. Añadió que su gobierno se está encargando de los cárteles y que Trump lo sabe porque hay coordinación entre los dos países, según El Financiero y La Voz de Michoacán.
+
+## De dónde viene el choque
+
+[HECHO] El lunes, Trump afirmó en Mar-a-Lago que México está totalmente controlado por los cárteles. Respondía a la condena mexicana del bombardeo en La Habana, según El Siglo de Durango y Swissinfo.
+
+[HECHO] También habló de empezar a actuar por tierra contra el narcotráfico, sin precisar dónde. Lo contamos en una nota anterior.
+
+## Qué dijo sobre las acciones por tierra
+
+[EN DESARROLLO] Los reportes no coinciden en este punto. Uno señala que la presidenta no se pronunció sobre el anuncio. Luz Noticias, en cambio, informa que recordó que no es la primera vez que Trump lo dice y que México promueve la cooperación en inteligencia.
+
+## Sin llamada por ahora
+
+[HECHO] Sheinbaum descartó una conversación próxima con Trump, según El Financiero y Luz Noticias.
+
+[HECHO] Sobre Cuba, mantuvo la exigencia de no intervención y del fin del bloqueo, posición que México llevó el mismo día a la ONU, según El Universal y El Tiempo MX.
+
+## Qué significa
+
+[ANÁLISIS] La respuesta separa dos temas que Trump había unido. En seguridad, la presidenta subraya la cooperación. En política exterior, sostiene el desacuerdo. Así evita que la posición sobre Cuba se convierta en una negociación sobre los cárteles.
+
+[ANÁLISIS] El riesgo sigue ahí. Mientras Washington no aclare qué significa actuar por tierra, cualquier incidente de seguridad puede reabrir la discusión. La falta de una llamada prevista deja el asunto en manos de los equipos de ambos gobiernos.
+
+## Qué sigue
+
+[ANÁLISIS] Conviene vigilar si la Casa Blanca da detalles y si hay contactos entre las cancillerías.`,
+    context: "México condenó el ataque estadounidense del 28 de diciembre contra el puerto de La Habana y ofreció sus buenos oficios para una salida diplomática.",
+    whyItMatters: "Fija la posición mexicana ante una advertencia de Trump que podría afectar la soberanía y la cooperación en seguridad.",
+    consequences: "El desacuerdo puede quedarse en declaraciones o contaminar la agenda comercial y de seguridad de enero.",
+    mexicoImpact: "Directo: están en juego la relación con el principal socio comercial del país y la cooperación contra el crimen organizado.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional. Foto de archivo, no corresponde a la conferencia descrita."),
+    sources: [
+      src("Swissinfo — Sheinbaum responde a Trump y defiende el derecho de México a discrepar sobre Cuba", "https://www.swissinfo.ch/spa/sheinbaum-responde-a-trump-y-defiende-el-derecho-de-m%C3%A9xico-a-discrepar-sobre-cuba/92611087"),
+      src("El Financiero — Sheinbaum responde a Trump: «Nos estamos encargando de los cárteles, él lo sabe»", "https://www.elfinanciero.com.mx/nacional/2026/12/29/conferencia-mananera-claudia-sheinbaum-hoy-29-de-diciembre-de-2026-en-vivo/"),
+      src("Forbes México — EU sabe que trabajamos en seguridad, responde Sheinbaum a Trump", "https://forbes.com.mx/eu-sabe-que-trabajamos-en-seguridad-responde-sheinbaum-a-trump-defiende-el-derecho-a-discrepar-sobre-cuba/"),
+      src("Alto Nivel — Sheinbaum responde a Trump: México tiene derecho a discrepar", "https://www.altonivel.com.mx/sheinbaum-responde-trump-mexico-postura-ataque-cuba/"),
+      src("POSTA — Sheinbaum responde a Trump sobre cárteles: «Estamos haciendo nuestro trabajo»", "https://www.posta.com.mx/mexico/sheinbaum-responde-a-trump-sobre-carteles-estamos-haciendo-nuestro-trabajo/vl2296636"),
+      src("Luz Noticias — «Estamos haciendo nuestro trabajo en México», responde Sheinbaum a Trump", "https://www.luznoticias.mx/2026-12-29/mexico/estamos-haciendo-nuestro-trabajo-en-mexico-responde-sheinbaum-a-trump-defiende-postura-contra-bloqueo-a-cuba/321284"),
+      src("La Voz de Michoacán — Sheinbaum responde a Trump sobre cárteles y postura en Cuba", "https://www.lavozdemichoacan.com.mx/mexico/nos-estamos-encargando-carteles-sheinbaum-responde-trump/"),
+      src("El Siglo de Durango — Claudia Sheinbaum responde a Donald Trump", "https://www.elsiglodedurango.com.mx/noticia/2026/claudia-sheinbaum-responde-a-donald-trump-y-defiende-el-derecho-de-mexico-a-discrepar-sobre-cuba.html"),
+      src("El Universal — México insta al Consejo de Seguridad a impulsar diálogo urgente y levantar embargo contra Cuba", "https://www.eluniversal.com.mx/mundo/mexico-insta-al-consejo-de-seguridad-a-impulsar-dialogo-urgente-y-levantar-embargo-contra-cuba-aboga-por-el-respeto-a-la-soberania/"),
+      src("El Tiempo MX — Esto anunció Sheinbaum en La Mañanera: avances del IMSS y mensaje sobre Cuba", "https://eltiempomx.com/noticia/2026/esto-anuncio-sheinbaum-mananera-avances-imss-mensaje.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Política",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", slug: "onu-consejo-seguridad-cuba-sin-medidas-guterres-mexico-vasconcelos-combustible-veto", kind: "noticia", featured: true,
+    title: "El Consejo de Seguridad debate el ataque a Cuba y termina sin medidas; México propone un acuerdo de combustible",
+    subtitle: "Guterres dijo que el bombardeo violó el derecho internacional. Estados Unidos lo defendió como respuesta a una amenaza de drones.",
+    category: "diplomacia", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX", "RUS", "CHN"], tags: ["ONU", "Consejo de Seguridad", "Cuba", "Guterres", "Mike Waltz", "Héctor Vasconcelos", "combustible"],
+    summary: [
+      "La reunión de emergencia se hizo a petición de Rusia y China.",
+      "Washington mostró a Cuba como una amenaza regional; La Habana lo negó.",
+      "México pidió no recurrir al veto y levantar el embargo.",
+    ],
+    body: `[HECHO] El Consejo de Seguridad de la ONU celebró este martes 29 de diciembre una reunión de emergencia sobre el ataque de Estados Unidos contra Cuba. Terminó sin adoptar medidas, según la cobertura de AP que publica KSAT y A Diario.
+
+[HECHO] El secretario general, António Guterres, sostuvo que los bombardeos violaron el derecho internacional, según Cyprus Mail y The Washington Post. Pidió evitar más acciones militares, según Cyprus Mail y A Diario.
+
+## Lo que dijo cada parte
+
+[DECLARACIÓN: Mike Waltz] El embajador estadounidense defendió el ataque. Dijo que su país no permitirá que Cuba se convierta en «los hutíes del Caribe», según WJLA y Yahoo Noticias (EFE). Alegó que la isla tenía drones de ataque capaces de amenazar a la región.
+
+[DECLARACIÓN: Ernesto Soberón] El representante cubano rechazó la justificación de Washington y la calificó de falsa, según WJLA y WINK News.
+
+[HECHO] Rusia y China, que pidieron la sesión, condenaron el bombardeo, según The Washington Post y Cyprus Mail.
+
+[EN DESARROLLO] El Consejo no emitió una conclusión propia sobre la amenaza que alega Washington. La existencia y el alcance de ese arsenal siguen en disputa.
+
+## La propuesta mexicana
+
+[HECHO] México no es miembro del Consejo, pero pidió la palabra. Habló su representante permanente, Héctor Vasconcelos, según Publimetro y Milenio.
+
+[DECLARACIÓN: Héctor Vasconcelos] Recurrir al veto «sería contrario a los intereses colectivos de la humanidad», afirmó, según Forbes México y La Silla Rota. Ofreció trabajar en un entendimiento internacional para que, por razones humanitarias, llegue combustible a la isla, según N+ y Síntesis. Pidió además levantar el embargo, según El Universal.
+
+## Qué significa
+
+[ANÁLISIS] El resultado era previsible. Estados Unidos es miembro permanente y puede bloquear cualquier resolución en su contra. La utilidad de la sesión fue medir apoyos y dejar constancia de las posiciones.
+
+[ANÁLISIS] La idea del combustible es la parte más concreta de lo que planteó México. Evita discutir quién tiene razón sobre el ataque y se enfoca en una necesidad inmediata de la población. Para funcionar necesitaría la tolerancia de Washington, y no hay señales públicas de ello en los reportes consultados.
+
+## Qué sigue
+
+[ANÁLISIS] Los aliados de Cuba podrían llevar el tema a la Asamblea General, donde no existe el veto, pero sus resoluciones no obligan. También falta saber si alguien recoge la propuesta mexicana.`,
+    context: "Estados Unidos atacó el puerto de La Habana la madrugada del 28 de diciembre. Cuba respondió con la ruptura de relaciones diplomáticas.",
+    whyItMatters: "Es el primer debate formal de la ONU sobre el ataque y muestra los límites del Consejo cuando el señalado tiene derecho de veto.",
+    consequences: "Sin acción del Consejo, la presión se traslada a la vía bilateral, a la Asamblea General y a los países que se ofrezcan como mediadores.",
+    mexicoImpact: "México se expone como puente diplomático en plena tensión con Washington; un acuerdo de combustible podría involucrar a sus envíos a la isla.",
+    mapEvent: { lat: 40.7489, lng: -73.9680, kind: "evento", label: "Sede de la ONU, Nueva York" },
+    sources: [
+      src("KSAT (AP) — The Latest: UN holds emergency meeting over US attack on Cuba", "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"),
+      src("A Diario — Consejo de Seguridad cierra reunión sobre Cuba sin medidas", "https://www.adiario.mx/orbe/consejo-de-seguridad-cuba-sin-medidas/"),
+      src("Cyprus Mail — Guterres condemns US strikes on Cuba as violation of international law", "https://cyprus-mail.com/2026/12/29/guterres-condemns-us-strikes-on-cuba-as-violation-of-international-law"),
+      src("The Washington Post — U.N. chief, China, Russia condemn Trump's Cuba strikes at emergency meeting", "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/"),
+      src("WJLA — Waltz: US strikes stopped Cuba from becoming 'Houthis of the Caribbean'", "https://wjla.com/news/nation-world/united-states-ambassador-mike-waltz-says-us-strikes-stopped-cuba-from-becoming-houthis-of-the-caribbean-president-trump-military-drones-missiles-havana-naval-shipyard-shipping-lanes-florida-terrorist-groups-chief-guterres-international-law-rubio"),
+      src("Yahoo Noticias (EFE) — Solicita que México participe en reunión de Consejo de Seguridad ONU", "https://es-us.noticias.yahoo.com/solicita-m%C3%A9xico-participe-reuni%C3%B3n-consejo-104809576.html"),
+      src("WINK News — Top US and Cuban diplomats spar over airstrikes at emergency UN Security Council meeting", "https://www.winknews.com/news/international/top-us-and-cuban-diplomats-spar-over-airstrikes-at-emergency-un-security-council-meeting/article_9446872d-ce24-4d98-8b71-c0e4b44b3751.html"),
+      src("Publimetro — México pide participar en reunión de la ONU sobre Cuba", "https://www.publimetro.com.mx/nacional/2026/12/29/mexico-consejo-seguridad-onu-cuba/"),
+      src("Milenio — México exhorta a respetar la soberanía de Cuba en reunión de la ONU", "https://www.milenio.com/politica/mexico-exhorta-a-respetar-la-soberania-de-cuba-en-reunion-de-la-onu"),
+      src("Forbes México — México urge a la ONU impedir una escalada militar contra Cuba y advierte contra el veto", "https://forbes.com.mx/mexico-urge-a-la-onu-impedir-una-escalada-militar-contra-cuba-y-advierte-contra-el-veto/"),
+      src("La Silla Rota — México pide en la ONU evitar escalada militar contra Cuba", "https://lasillarota.com/nacion/2026/12/29/mexico-insto-este-martes-al-consejo-de-seguridad-de-las-naciones-unidas-a-impedir-una-escalada-militar-tras-el-ataque-de-estados-u-543516.html"),
+      src("N+ — México pide ante la ONU frenar escalada militar y permitir llegada de combustible a Cuba", "https://www.nmas.com.mx/internacional/mexico-pide-a-la-onu-frenar-una-escalada-militar-contra-cuba-y-evitar-el-veto-de-eua/"),
+      src("Síntesis — México pide en la ONU frenar escalada en Cuba y propone acuerdo para combustible", "https://sintesis.mx/2026/12/29/mexico-onu-frenar-escalada-cuba/"),
+      src("El Universal — México insta al Consejo de Seguridad a impulsar diálogo urgente y levantar embargo", "https://www.eluniversal.com.mx/mundo/mexico-insta-al-consejo-de-seguridad-a-impulsar-dialogo-urgente-y-levantar-embargo-contra-cuba-aboga-por-el-respeto-a-la-soberania/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", slug: "imss-12-acciones-120-dias-8646-bases-807-especialistas-avance-dia-63", kind: "noticia",
+    title: "El IMSS entrega 8,646 bases, pero solo ha contratado a 807 de los 2,500 especialistas que busca",
+    subtitle: "El plan de 12 acciones en 120 días llegó al día 63 con un avance cercano a 60%, según el instituto. Debe concluir en febrero.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["IMSS", "Zoé Robledo", "salud", "médicos especialistas", "basificación", "Sheinbaum"],
+    summary: [
+      "La entrega de bases va en 76% de la meta de 11,325.",
+      "La contratación de especialistas es el punto más rezagado: 32%.",
+      "El plan termina el 24 de febrero de 2027.",
+    ],
+    body: `[HECHO] El Instituto Mexicano del Seguro Social (IMSS) ha entregado 8,646 plazas de base dentro de su plan de 12 acciones en 120 días, según Excélsior, El Sol de Nayarit y Hoy Tamaulipas. Equivale a 76% de la meta de 11,325.
+
+[HECHO] El director del instituto, Zoé Robledo, presentó los datos este martes 29 de diciembre en la conferencia de la presidenta Claudia Sheinbaum. El avance general ronda 60%, según Imagen Radio y Edomex Al Día.
+
+## Dónde va bien y dónde no
+
+- **Bases:** 8,646 de 11,325 (76%).
+- **Médicos especialistas:** 807 de 2,500 (32%), según Hoy Tamaulipas y Los Noticieristas.
+
+[HECHO] Faltan cerca de 1,700 especialistas para cumplir el objetivo.
+
+[ANÁLISIS] La diferencia tiene lógica. Dar una base a quien ya trabaja como eventual es sobre todo un trámite laboral y presupuestal. Contratar a un especialista exige encontrarlo, y muchos prefieren el sector privado o las grandes ciudades.
+
+## El calendario
+
+[HECHO] El plan contempla 120 días y termina el 24 de febrero de 2027. El corte presentado corresponde al día 63, según los reportes de la conferencia.
+
+[ANÁLISIS] Con poco más de la mitad del tiempo consumido, las bases van por delante del calendario y los especialistas van muy por detrás. Para llegar a la meta, el instituto tendría que contratar en los 57 días restantes más del doble de lo que logró hasta ahora.
+
+## Qué cambia para el paciente
+
+[ANÁLISIS] Una base da estabilidad al personal, pero no aumenta por sí sola el número de consultas. Lo que más influye en la espera para ver a un cardiólogo o a un traumatólogo es que haya más especialistas y quirófanos disponibles.
+
+[EN DESARROLLO] Las cifras provienen del propio IMSS. En los reportes consultados no hay una evaluación externa ni datos de cuánto se han reducido los tiempos de espera.
+
+## Si es derechohabiente
+
+Las citas de medicina familiar pueden consultarse en la aplicación IMSS Digital o en su clínica. Confirme los horarios de fin de año antes de acudir; las urgencias atienden todos los días.
+
+## Qué sigue
+
+[ANÁLISIS] El siguiente corte permitirá ver si la contratación de especialistas se acelera en enero. Es el dato que conviene vigilar.`,
+    context: "El gobierno lanzó el plan a finales de octubre para mejorar consultas, cirugías, personal e infraestructura del IMSS.",
+    whyItMatters: "El IMSS es la mayor institución de seguridad social del país y la falta de especialistas es una de las quejas más frecuentes.",
+    consequences: "Si no se cubren las plazas, el plan podría cumplir en lo laboral sin que el paciente note menos espera.",
+    mexicoImpact: "Directo para los trabajadores afiliados, sus familias y el personal eventual del instituto.",
+    sources: [
+      src("Excélsior — IMSS presenta avances de las 12 acciones en 120 días; reporta 8 mil 646 basificaciones", "https://www.excelsior.com.mx/nacional/imss-presenta-avances-12-acciones-120-dias-reporta-8-mil-646-basificaciones"),
+      src("El Sol de Nayarit — IMSS reporta 76% de avance en basificación dentro de su plan de 12 acciones", "https://elsoldenayarit.mx/sociedad/imss-reporta-76-de-avance-en-basificacion-dentro-de-su-plan-de-12-acciones"),
+      src("Hoy Tamaulipas — Entrega IMSS más de 8 mil plazas de base y contrata a 807 especialistas", "https://www.hoytamaulipas.net/notas/637448/Entrega-IMSS-mas-de-8-mil-plazas-de-base-y-contrata-a-807-especialistas.html"),
+      src("Los Noticieristas — Pendientes 1,700 médicos especialistas por contratar", "https://losnoticieristas.com/mananera/2026/12/29/imss-reporta-avances-en-plan-de-120-dias-faltan-medicos-especialistas-167638.html"),
+      src("Imagen Radio — Presidenta informa avance del 60% del programa de 12 acciones del IMSS", "https://www.imagenradio.com.mx/ultima-hora/presidenta-informa-avance-60-programa-integral-12-acciones-120-dias-imss"),
+      src("Edomex Al Día — Va muy bien programa integral de 12 acciones en 120 días del IMSS", "https://edomexaldia.com/va-muy-bien-programa-integral-de-12-acciones-en-120-dias-del-imss-presidenta-claudia-sheinbaum-registra-un-avance-general-de-cerca-de-60/"),
+      src("UnoTV — IMSS presenta 12 acciones para 120 días", "https://www.unotv.com/nacional/imss-12-acciones-plan-120-dias/"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Política",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", eventDate: "2026-12-28T12:00:00Z", slug: "qatar-buque-gas-bu-samra-ormuz-objetos-no-identificados-guardia-revolucionaria-tres-tanqueros-minas", kind: "noticia",
+    title: "Otro buque de gas de Qatar es alcanzado en Ormuz; Irán dice que tres petroleros chocaron con minas",
+    subtitle: "El Bu Samra sufrió daños y su tripulación está a salvo. La versión de la Guardia Revolucionaria no tiene confirmación independiente.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["QAT", "IRN", "OMN"], tags: ["Ormuz", "Qatar", "Nakilat", "Bu Samra", "gas natural licuado", "minas", "Guardia Revolucionaria"],
+    summary: [
+      "La naviera Nakilat reportó el impacto de varios objetos no identificados.",
+      "Nadie resultó herido y los daños están en evaluación.",
+      "La Guardia Revolucionaria habla de tres petroleros incendiados, sin identificarlos.",
+    ],
+    body: `[HECHO] Un buque qatarí de gas natural licuado, el Bu Samra, fue alcanzado por varios objetos no identificados el lunes 28 de diciembre mientras cruzaba el estrecho de Ormuz. Lo informó este martes su operador, Nakilat, según Al Jazeera, The Peninsula y TASS.
+
+[HECHO] La tripulación está a salvo. El barco sufrió daños que aún se evalúan, según Al Jazeera y Qatar Tribune.
+
+[EN DESARROLLO] Nakilat no dijo quién o qué causó el impacto. Ningún reporte consultado aporta pruebas de la autoría.
+
+## La versión de Irán
+
+[DECLARACIÓN: Guardia Revolucionaria de Irán] La fuerza naval iraní aseguró que tres petroleros se incendiaron tras chocar con minas en el estrecho, según Asharq Al-Awsat e Iran International. Uno estaría al norte del puerto omaní de Khasab y los otros dos en la parte occidental del paso.
+
+[EN DESARROLLO] El comunicado no dio nombres, banderas ni carga de los barcos, y tampoco informó de víctimas. No hay verificación independiente. No está claro si alguno coincide con los dos buques que la agencia británica UKMTO reportó alcanzados el lunes cerca de Omán.
+
+## Lo que ya se sabía
+
+[HECHO] Es el cuarto caso de este tipo con un buque de gas qatarí en diciembre, según Al Jazeera. El anterior, el Al Shamal, fue alcanzado días antes en aguas del Golfo.
+
+[HECHO] El lunes, el Comando Central estadounidense dijo haber destruido un dron naval iraní sospechoso de intentar colocar minas.
+
+## Por qué importa el gas
+
+[ANÁLISIS] Un buque de gas licuado no se sustituye con facilidad. La flota mundial es limitada, cada barco es muy costoso y repararlo puede tomar meses. Por eso varios ataques seguidos contra una sola naviera pesan más que el mismo número de incidentes repartidos entre petroleros.
+
+[ANÁLISIS] Hay que tratar con cautela la versión de las minas. Irán ha presentado estos casos como consecuencia de usar rutas no autorizadas, un mensaje que también busca disuadir a otras empresas.
+
+## Qué sigue
+
+[ANÁLISIS] Falta la inspección del Bu Samra, algún aviso de la UKMTO que permita contrastar los tres casos y saber si Qatar cambia sus rutas o reduce envíos.`,
+    context: "Qatar es uno de los mayores exportadores de gas natural licuado del mundo y sus cargamentos salen por el estrecho de Ormuz.",
+    whyItMatters: "Los ataques alcanzan de nuevo a un país que no es parte del pulso entre Washington y Teherán.",
+    consequences: "Pueden subir los seguros y fletes, y encarecerse el gas para compradores de Asia y Europa.",
+    mexicoImpact: "Indirecto: México compra la mayor parte de su gas por ducto a Estados Unidos, pero un alza internacional puede influir en los precios de referencia.",
+    heroImage: photo("ormuz", "Mapa del estrecho de Ormuz. Imagen de referencia."),
+    mapEvent: { lat: 26.5667, lng: 56.2500, kind: "tension", label: "Estrecho de Ormuz" },
+    sources: [
+      src("Al Jazeera — Qatari gas carrier struck by unidentified objects in Strait of Hormuz", "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"),
+      src("The Peninsula — Qatar's LNG carrier hit by multiple unidentified objects in Strait of Hormuz", "https://thepeninsulaqatar.com/article/29/12/2026/qatars-lng-carrier-hit-by-multiple-unidentified-objects-in-strait-of-hormuz"),
+      src("Qatar Tribune — Nakilat LNG carrier Bu Samra hit by multiple unidentified objects", "https://www.qatar-tribune.com/article/271941/latest-news/nakilat-lng-carrier-bu-samra-hit-by-multiple-unidentified-objects-in-strait-of-hormuz"),
+      src("TASS — Qatari LNG tanker Bu Samra attacked in Strait of Hormuz", "https://tass.com/world/2242643"),
+      src("Asharq Al-Awsat — Iran Says 3 Oil Tankers Struck Mines in Strait of Hormuz", "https://english.aawsat.com/world/5358062-iran-says-3-oil-tankers-struck-mines-strait-hormuz"),
+      src("Iran International — IRGC claims three tankers struck naval mines near Strait of Hormuz", "https://www.iranintl.com/en/202612299619"),
+      src("GMA News — Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says", "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"),
+      src("Fox News — US strikes Iranian sea drone suspected of laying mines in Strait of Hormuz", "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", eventDate: "2026-12-28T12:00:00Z", slug: "ciclon-bomba-costa-este-estados-unidos-virginia-nueva-york-muertos-apagones-vuelos-28-diciembre-2026", kind: "noticia",
+    title: "Un «ciclón bomba» golpea la costa este de Estados Unidos: al menos tres muertos y cientos de miles sin luz",
+    subtitle: "Las víctimas murieron por la caída de árboles en Virginia y Nueva York. Más de mil vuelos fueron cancelados el lunes.",
+    category: "ultima-hora", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["ciclón bomba", "tormenta", "Virginia", "Nueva York", "apagones", "vuelos cancelados"],
+    summary: [
+      "AP y NBC cuentan al menos tres muertos; otros reportes hablan de cuatro.",
+      "Más de 500,000 clientes seguían sin electricidad a primera hora del martes.",
+      "Boston, Nueva York y Washington concentraron las cancelaciones.",
+    ],
+    body: `[HECHO] Una fuerte tormenta que se intensificó hasta convertirse en un «ciclón bomba» golpeó la costa este de Estados Unidos el lunes 28 de diciembre. Hay al menos tres muertos, según WCPO y Yahoo News.
+
+[HECHO] Dos personas murieron en Virginia y una en el sur del estado de Nueva York, en incidentes distintos con árboles caídos, según esos medios, que citan a AP.
+
+[EN DESARROLLO] El balance puede cambiar. The Daily Jagran y Newsy Today hablan de cuatro muertos.
+
+## Sin electricidad
+
+[HECHO] Los cortes dejaron sin servicio a cientos de miles de hogares y negocios. Más de 500,000 clientes, de Virginia a Maine, seguían a oscuras a primera hora del martes, según Yahoo News, que cita a ABC News.
+
+[EN DESARROLLO] No hay una cifra única del punto máximo. Weather.com habla de 680,000 clientes afectados y HNGN de más de 750,000. Cada medición corresponde a una hora diferente.
+
+## Vuelos
+
+[HECHO] El lunes se cancelaron más de mil vuelos en Estados Unidos, según The Daily Jagran y la cobertura de AP, que llega a contar más de 1,750 al final del día. Los aeropuertos de Boston, Nueva York y Washington estuvieron entre los más afectados.
+
+Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado de su vuelo con la aerolínea antes de salir. Los retrasos suelen extenderse uno o dos días, porque aviones y tripulaciones quedan fuera de lugar.
+
+## Qué es un ciclón bomba
+
+[ANÁLISIS] El término describe una tormenta cuya presión central baja muy rápido, por lo general 24 milibares o más en 24 horas. No es un huracán ni un artefacto. Esa caída produce vientos intensos en poco tiempo, y por eso los árboles y el tendido eléctrico son lo primero que falla.
+
+## Qué sigue
+
+[ANÁLISIS] El mayor riesgo ahora es el frío en las casas sin calefacción. También preocupa el uso de generadores o parrillas en interiores, que puede causar intoxicación por monóxido de carbono.
+
+[ANÁLISIS] Falta el conteo definitivo de víctimas y el calendario para restablecer el servicio en Virginia, el estado con más cortes.`,
+    context: "La región ya había tenido una tormenta en Nochebuena que afectó vuelos y suministro eléctrico.",
+    whyItMatters: "Afecta a una de las zonas más pobladas de Estados Unidos en plena temporada de viajes de fin de año.",
+    consequences: "Puede haber más retrasos aéreos y días sin luz en zonas con muchos árboles caídos.",
+    mexicoImpact: "Importa a los viajeros con vuelos a Nueva York, Boston o Washington y a la comunidad mexicana de la región. En los reportes consultados no se mencionan mexicanos entre las víctimas.",
+    mapEvent: { lat: 37.5407, lng: -77.4360, kind: "evento", label: "Virginia, Estados Unidos (referencia: Richmond)" },
+    sources: [
+      src("WCPO — Powerful East Coast storm kills at least 3, disrupts travel and knocks out power", "https://www.wcpo.com/weather/powerful-east-coast-storm-kills-at-least-3-disrupts-travel-and-knocks-out-power"),
+      src("Yahoo News — Bomb cyclone slams East Coast, leaving at least 3 dead and 500,000 without power", "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html"),
+      src("The Daily Jagran — US Bomb Cyclone: At Least Four Dead, Over 1,000 Flights Cancelled", "https://www.thedailyjagran.com/world/news/us-bomb-cyclone-at-least-four-dead-over-1000-flights-cancelled-as-powerful-storm-batters-east-coast-virginia-new-york-world-news-10341667"),
+      src("Newsy Today — Bomb Cyclone Kills Four as Millions Face East Coast Storm Alerts", "https://www.newsy-today.com/bomb-cyclone-kills-four-millions-face-east-coast-storm/"),
+      src("Weather.com — Nor'easter hammers the East Coast", "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"),
+      src("HNGN — Bomb Cyclone Kills 3, Knocks Out Power to Over 750,000", "https://hngn.com/articles/274261/20261228/bomb-cyclone-buries-appalachians-cuts-power-600000-east.htm"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-29T19:56:00Z", slug: "sheinbaum-no-ira-toma-posesion-lula-velasco-cardenas-batel-acuerdo-pemex-petrobras-por-firmarse", kind: "breve",
+    title: "Sheinbaum no irá a la toma de posesión de Lula y dice que el acuerdo Pemex–Petrobras está por firmarse",
+    subtitle: "El canciller Roberto Velasco y Lázaro Cárdenas Batel representarán a México. No hay fecha para la firma del convenio petrolero.",
+    category: "diplomacia", regions: ["mexico", "america-latina"], countries: ["MEX", "BRA"], tags: ["Sheinbaum", "Lula", "Brasil", "Pemex", "Petrobras", "Roberto Velasco"],
+    summary: [
+      "La presidenta citó su agenda de inicios de año.",
+      "Buscará una llamada con Lula para invitarlo a México.",
+      "El convenio entre las dos petroleras sigue sin fecha.",
+    ],
+    body: `[HECHO] Claudia Sheinbaum no asistirá a la toma de posesión del presidente de Brasil, Luiz Inácio Lula da Silva, por compromisos de agenda. Lo dijo este martes 29 de diciembre, según La Jornada, Forbes México y Meganoticias.
+
+[HECHO] En su lugar irán el canciller Roberto Velasco y el jefe de la Oficina de la Presidencia, Lázaro Cárdenas Batel, según Ovaciones y Yahoo Noticias (EFE).
+
+[HECHO] La presidenta buscará una llamada con Lula para felicitarlo e invitarlo a visitar México, según La Jornada y POSTA.
+
+[EN DESARROLLO] Las fuentes no coinciden en la fecha de la ceremonia. La Jornada, La Política Online y Ovaciones señalan el 5 de enero de 2027; otros reportes dicen que será el 1 de enero.
+
+## El acuerdo petrolero
+
+[DECLARACIÓN: Claudia Sheinbaum] El convenio entre Pemex y Petrobras está por firmarse, afirmó, según POSTA y La Política Online.
+
+[HECHO] No precisó cuándo ni qué compromisos tendrá cada empresa, según Ovaciones. El anuncio tiene antecedentes: en junio ya se hablaba de una firma próxima, según Por Esto, y en agosto ambos mandatarios revisaron el tema, según El Diario.
+
+## Qué significa
+
+[ANÁLISIS] Petrobras tiene una larga experiencia en aguas profundas, un terreno en el que Pemex ha avanzado poco. Ese es el atractivo para México. Para Brasil, el interés está en abrir oportunidades fuera de su territorio.
+
+[ANÁLISIS] Conviene esperar el texto. Un convenio de intercambio técnico es muy distinto de un contrato para explotar campos en conjunto, que implica inversión, riesgo y reparto de producción. Después de varios meses de anuncios, lo que cuenta es el documento firmado.
+
+## Qué sigue
+
+[ANÁLISIS] El viaje de la delegación mexicana a Brasilia es una ocasión natural para avanzar en el convenio, aunque nadie ha confirmado que se vaya a firmar allí.`,
+    context: "Lula fue reelegido en 2026. México y Brasil son las dos mayores economías de América Latina.",
+    whyItMatters: "La relación con Brasil gana peso para México en un momento de tensión con Washington.",
+    consequences: "La firma daría a Pemex un socio técnico; otro aplazamiento restaría credibilidad al anuncio.",
+    mexicoImpact: "Directo para Pemex, que necesita tecnología y capital para sostener su producción.",
+    sources: [
+      src("La Jornada — Sheinbaum invitará a Lula a México; por agenda, no irá a su toma de protesta", "https://www.jornada.com.mx/noticia/2026/12/29/politica/sheinbaum-invitara-a-lula-a-mexico-por-agenda-no-ira-a-su-toma-de-protesta"),
+      src("Forbes México — Sheinbaum no asistirá a la toma de posesión de Lula pero enviará una representación", "https://forbes.com.mx/sheinbaum-no-asistira-a-la-toma-de-posesion-de-lula-pero-enviara-una-representacion-de-mexico"),
+      src("Meganoticias — Sheinbaum no asistirá a investidura de Lula; lo invitará a México", "https://www.meganoticias.mx/cdmx/noticia/sheinbaum-no-asistir%C3%A1-a-investidura-de-lula-lo-invitar%C3%A1-a-m%C3%A9xico/802050"),
+      src("Yahoo Noticias (EFE) — Sheinbaum no asistirá a la toma de posesión de Lula", "https://es-us.noticias.yahoo.com/sheinbaum-asistir%C3%A1-toma-posesi%C3%B3n-lula-152031453.html"),
+      src("La Política Online — Sheinbaum no viajará a la asunción de Lula, pero anunció avances con Petrobras", "https://www.lapoliticaonline.com/mexico/politica-mx/sheinbaum-no-viajara-a-la-asuncion-de-lula-pero-anuncio-avances-en-la-firma-del-acuerdo-con-petrobras/"),
+      src("POSTA — Sheinbaum felicitará a Lula por su reelección, pero no asistirá a su toma de protesta", "https://www.posta.com.mx/mexico/sheinbaum-felicitara-a-lula-por-su-reeleccion-pero-no-asistira-a-su-toma-de-protesta/vl2296670"),
+      src("Ovaciones — Gobierno alista acuerdo con Petrobras; Sheinbaum no irá a investidura", "https://ovaciones.com/noticias/nacional/gobierno-alista-acuerdo-con-petrobras-y-encuentro-con-lula/1019069"),
+      src("Por Esto — Claudia Sheinbaum y Lula impulsan acuerdo entre Pemex y Petrobras", "https://www.poresto.com/mexico/2026/6/10/claudia-sheinbaum-y-lula-impulsan-acuerdo-entre-pemex-y-petrobras-esto-negociaron-mexico-y-brasil.html"),
+      src("El Diario — Habla Sheinbaum con Lula sobre acuerdo Pemex-Petrobras", "https://diario.mx/nacional/2026/aug/13/habla-sheinbaum-con-lula-sobre-acuerdo-pemex-petrobras-1133167.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Política",
   },
 ];
 
