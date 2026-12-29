@@ -840,14 +840,14 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
+    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T12:55:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
     title: "Se derrumba un edificio de viviendas en Leverkusen, Alemania: hay al menos dos muertos",
-    subtitle: "Unos 300 rescatistas buscan a los desaparecidos. Se investiga una explosión, pero la causa no está confirmada.",
+    subtitle: "La cifra de desaparecidos baja a unos seis. La policía investiga si la explosión fue provocada o por negligencia.",
     category: "ultima-hora", regions: ["europa"], countries: ["DEU"], tags: ["Alemania", "Leverkusen", "derrumbe", "explosión", "rescate", "Herbert Reul"],
     summary: [
       "El edificio de cuatro pisos cayó hacia las 3:33 de la madrugada, hora local.",
-      "Las cifras de desaparecidos cambian según el medio; un reporte habla de 10.",
-      "Los rescatistas planean trabajar toda la noche.",
+      "Los desaparecidos serían seis y no 10, tras corregir los registros de residentes.",
+      "La policía examina una acción intencional o negligente; la causa no está confirmada.",
     ],
     body: `[HECHO] Un edificio de viviendas de cuatro pisos se derrumbó la madrugada de este lunes 28 de diciembre en Leverkusen, en el oeste de Alemania. Hay al menos dos muertos, según The Local y Euronews.
 
@@ -855,7 +855,7 @@ ${INVEST}`,
 
 ## Cuántas personas faltan
 
-[EN DESARROLLO] Las cifras no coinciden y han cambiado durante el día. Actualización de la noche: la mayoría de los reportes habla de al menos 10 desaparecidos, según 20 Minuten y Yahoo News; el ayuntamiento llegó a informar de 11. Tampoco hay un dato único de cuántas personas estaban dentro.
+[HECHO] Actualización del martes 29: los equipos buscan a seis personas, según Berliner Zeitung y t-online. El lunes la mayoría de los reportes hablaba de 10 desaparecidos y el ayuntamiento llegó a informar de 11. La cifra bajó al revisar los registros: algunos datos de residentes no estaban al día.
 
 [HECHO] Hay sobrevivientes. Los primeros reportes hablaban de cuatro heridos, según LBC y Yahoo News.
 
@@ -864,6 +864,8 @@ ${INVEST}`,
 [DECLARACIÓN: Herbert Reul] El ministro del Interior de Renania del Norte-Westfalia dijo que parece haber ocurrido una explosión en la parte alta del edificio y no en la baja, según LBC y Nacionale. Aclaró que es una suposición.
 
 [HECHO] La causa oficial sigue sin determinarse y la policía investiga, según Bluewin y Nacionale.
+
+[HECHO] Actualización del martes 29: los investigadores examinan si hubo una acción intencional o negligente de alguna persona, según Berliner Zeitung y t-online. La policía pidió no especular, porque la indagatoria apenas empieza.
 
 [ANÁLISIS] El lugar de una explosión ayuda a los peritos a saber qué la provocó. Pero mientras haya personas bajo los escombros, la prioridad es el rescate y las pruebas tardarán. Cualquier explicación definitiva en estas horas debe tomarse con cautela.
 
@@ -894,6 +896,8 @@ ${INVEST}`,
       src("Nacionale — Warum ist das Haus in Leverkusen eingestürzt? (en alemán)", "https://www.nacionale.com/de/articles/warum-ist-haus-in-leverkusen-eingestuerzt-ursache-explosion-alkenrath-angehoerige-telefon"),
       src("Bluewin — House Collapse in Leverkusen: No Clues Yet as to the Cause", "https://bluewin.ch/en/news/house-collapse-in-leverkusen-no-clues-yet-as-to-the-cause-li.3733038"),
       src("20 Minuten — Hauseinsturz in Leverkusen: Zwei Tote geborgen, Suche nach Verschütteten (en alemán)", "https://www.20min.ch/story/fakten-zum-unglueck-hauseinsturz-in-leverkusen-was-wir-wissen-und-was-nicht-103693220"),
+      src("Berliner Zeitung — Hauseinsturz in Leverkusen: Sechs Vermisste (en alemán)", "https://www.berliner-zeitung.de/article/hauseinsturz-leverkusen-alkenrath-vermisste-polizei-ermittlungen-10742029"),
+      src("t-online — Explosion in Leverkusen: Sechs Personen vermisst (en alemán)", "https://koeln.t-online.de/region/koeln/id_101595822/explosion-in-leverkusen-sechs-personen-vermisst-polizei-aeussert-sich.html"),
       src("Ayuntamiento de Leverkusen — Update Gebäudeeinsturz Alkenrath (en alemán)", "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
