@@ -2,14 +2,14 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-28T12:56:00Z", updatedAt: "2026-12-28T19:56:00Z", slug: "eu-ataca-cuba-puerto-la-habana-f-35-drones-misiles-diaz-canel-un-herido", kind: "noticia", featured: true,
+    at: "2026-12-28T12:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "eu-ataca-cuba-puerto-la-habana-f-35-drones-misiles-diaz-canel-un-herido", kind: "noticia", featured: true,
     title: "Estados Unidos ataca el puerto de La Habana; Cuba reporta un herido y habla de «golpe limitado»",
     subtitle: "Trump dice que destruyó un programa de drones y misiles. Díaz-Canel lo niega y pone a las fuerzas armadas en plena disposición combativa.",
     category: "ultima-hora", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX"], tags: ["Cuba", "Estados Unidos", "Trump", "Pete Hegseth", "Díaz-Canel", "F-35", "La Habana"],
     summary: [
       "El ataque ocurrió en la madrugada del lunes 28 de diciembre y lo ejecutaron aviones F-35.",
       "Washington y La Habana describen de forma distinta el lugar atacado.",
-      "Trump dice que no busca más ataques, pero amenaza con uno mayor si Cuba responde.",
+      "Trump dijo primero que no buscaba más ataques; por la tarde advirtió que «no hemos terminado».",
     ],
     body: `[HECHO] Estados Unidos atacó instalaciones en el puerto de La Habana en la madrugada de este lunes 28 de diciembre. Lo anunció Donald Trump en Truth Social y lo confirmó después el gobierno cubano, según NBC News, ABC News e Infobae.
 
@@ -43,9 +43,11 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[DECLARACIÓN: Donald Trump] Dijo que no busca más ataques, según The Times of Israel y The Week, aunque advirtió a Cuba contra cualquier represalia, según MS NOW.
+[DECLARACIÓN: Donald Trump] Por la mañana dijo que no buscaba más ataques, según The Times of Israel y The Week, aunque advirtió a Cuba contra cualquier represalia, según MS NOW.
 
-[ANÁLISIS] Ambos gobiernos dejaron abierta una salida. Washington presenta el golpe como puntual y La Habana lo llama limitado. El riesgo está en un incidente posterior, porque los dos se comprometieron en público a responder.
+[DECLARACIÓN: Donald Trump] Actualización de la noche: en conferencia de prensa advirtió que «no hemos terminado» si Cuba no da las respuestas correctas, según The Hill y RTÉ. Argus Global 360 lo detalla en una nota aparte.
+
+[ANÁLISIS] La Habana llama limitado al golpe y no ha respondido con acciones militares en los reportes consultados. Washington, en cambio, ya no lo presenta como el final. El riesgo está en un incidente posterior, porque los dos se comprometieron en público a responder.
 
 [ANÁLISIS] La cena de Trump con mandatarios del Escudo de las Américas, prevista para el martes 29, pasa a ser la primera prueba del respaldo regional al ataque.`,
     context: "Trump había dicho el 24 de diciembre que decidiría en las próximas semanas si actuaba contra Cuba. En los días previos llegaron aviones cisterna a Florida y el domingo habló de una «oportunidad de liberar a Cuba».",
@@ -73,6 +75,8 @@ const day: NewsSeed[] = [
       src("Inquisitr — American Airlines cancels all 24 Cuba flights after FAA ban", "https://www.inquisitr.com/american-airlines-cancels-cuba-flights-faa-ban/"),
       src("UPI — Cuba severs diplomatic ties with U.S. after military attack", "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991"),
       src("Al Jazeera — Cuba cuts diplomatic ties with US after attack", "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"),
+      src("The Hill — 5 takeaways on Cuba strikes as Trump says 'we're not finished'", "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/"),
+      src("RTÉ — 'We're not finished' - Trump warns Cuba after strikes", "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -144,7 +148,7 @@ Los datos de contacto vigentes están en la página oficial de la embajada: emba
     authorName: DESK, authorRole: "Política",
   },
   {
-    at: "2026-12-28T12:56:00Z", updatedAt: "2026-12-28T19:56:00Z", slug: "reacciones-ataque-cuba-china-rusia-brasil-condenan-milei-respalda", kind: "noticia",
+    at: "2026-12-28T12:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "reacciones-ataque-cuba-china-rusia-brasil-condenan-milei-respalda", kind: "noticia",
     title: "China, Rusia y Brasil condenan el ataque a Cuba; Argentina y Colombia lo respaldan",
     subtitle: "Pekín pide a Washington detener sus operaciones y Brasilia habla de una violación flagrante del derecho internacional. América Latina queda dividida.",
     category: "diplomacia", regions: ["america-latina", "china-asia-pacifico", "rusia-ucrania"], countries: ["CUB", "CHN", "RUS", "BRA", "ARG"], tags: ["Cuba", "China", "Rusia", "Brasil", "Javier Milei", "Itamaraty", "ONU"],
@@ -179,7 +183,7 @@ Los datos de contacto vigentes están en la página oficial de la embajada: emba
 
 [EN DESARROLLO] En los reportes consultados no aparece todavía una posición oficial de la Unión Europea.
 
-[HECHO] El secretario general de la ONU, António Guterres, condenó el ataque y dijo que viola el derecho internacional, según UNRIC y El Día. Rusia, China y Cuba pidieron una reunión urgente del Consejo de Seguridad, según TASS y Unitel. La fecha no estaba confirmada al actualizar esta nota.
+[HECHO] El secretario general de la ONU, António Guterres, condenó el ataque y dijo que viola el derecho internacional, según UNRIC y El Día. Rusia, China y Cuba pidieron una reunión urgente del Consejo de Seguridad, según TASS y Unitel. Actualización de la noche: la sesión será el martes 29 a las 10:00 de Nueva York, según Arab News y TASS.
 
 ## Qué significa
 
@@ -215,6 +219,8 @@ Los datos de contacto vigentes están en la página oficial de la embajada: emba
       src("El Día — Secretario general de la ONU condena ataque de EE.UU. contra Cuba", "https://eldia.com.do/secretario-general-de-la-onu-condena-ataque-de-ee-uu-contra-cuba-y-pide-evitar-una-escalada-militar/"),
       src("TASS — Russia, China request emergency UN Security Council meeting on Cuba", "https://tass.com/politics/2242439"),
       src("Unitel — China y Rusia piden una reunión de urgencia del Consejo de Seguridad sobre Cuba", "https://unitel.bo/noticias/agencias/china-y-rusia-piden-una-reunion-de-urgencia-del-consejo-de-seguridad-de-la-onu-sobre-cuba-IH25779670"),
+      src("Arab News — UN Security Council to hold emergency meeting on Cuba on Tuesday at 1500 GMT", "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"),
+      src("TASS — UN Security Council to hold emergency session on Cuba on December 29", "https://tass.com/world/2242491"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -489,7 +495,7 @@ Argus Global 360 no publica los nombres de las víctimas, que aparecen en medios
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-28T19:56:00Z", slug: "cuba-rompe-relaciones-diplomaticas-estados-unidos-suspende-vuelos-deportacion", kind: "noticia", featured: true,
+    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "cuba-rompe-relaciones-diplomaticas-estados-unidos-suspende-vuelos-deportacion", kind: "noticia", featured: true,
     title: "Cuba rompe relaciones con Estados Unidos y suspende los vuelos de deportación",
     subtitle: "La Habana ordena la salida de los diplomáticos estadounidenses, pero aún no fija la fecha. La ONU condena el ataque y Trump advierte que podría «llegar hasta el final».",
     category: "ultima-hora", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX"], tags: ["Cuba", "Estados Unidos", "Bruno Rodríguez", "Trump", "ONU", "Guterres", "deportaciones"],
@@ -518,7 +524,7 @@ Argus Global 360 no publica los nombres de las víctimas, que aparecen en medios
 
 [HECHO] Cuba, Rusia y China solicitaron una reunión urgente del Consejo de Seguridad, según TASS, La Nación de Costa Rica y Unitel.
 
-[EN DESARROLLO] Reuters, citada por ThePrint, informó con base en diplomáticos que la sesión sería probablemente el martes. Liberia, que preside el Consejo, no había confirmado la fecha en los reportes consultados.
+[HECHO] Actualización de la noche: la sesión de emergencia será el martes 29 a las 10:00 de Nueva York, 9:00 en el centro de México, según Arab News y TASS.
 
 ## Cómo se llegó aquí
 
@@ -552,6 +558,8 @@ Argus Global 360 no publica los nombres de las víctimas, que aparecen en medios
       src("La Nación (Costa Rica) — China y Rusia piden reunión urgente del Consejo de Seguridad", "https://www.nacion.com/el-mundo/ataque-de-estados-unidos-a-cuba-este-28-de/RBRDDIBP4JEYXEUSYBELKCFPOE/story/"),
       src("Unitel — China y Rusia piden una reunión de urgencia del Consejo de Seguridad sobre Cuba", "https://unitel.bo/noticias/agencias/china-y-rusia-piden-una-reunion-de-urgencia-del-consejo-de-seguridad-de-la-onu-sobre-cuba-IH25779670"),
       src("ThePrint (Reuters) — Cuba calls for emergency meeting of UN Security Council after US strikes", "https://theprint.in/world/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/3138732/"),
+      src("Arab News — UN Security Council to hold emergency meeting on Cuba on Tuesday at 1500 GMT", "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"),
+      src("TASS — UN Security Council to hold emergency session on Cuba on December 29", "https://tass.com/world/2242491"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
@@ -832,7 +840,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-28T19:56:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
+    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "leverkusen-alemania-derrumbe-edificio-alkenrath-dos-muertos-desaparecidos", kind: "noticia",
     title: "Se derrumba un edificio de viviendas en Leverkusen, Alemania: hay al menos dos muertos",
     subtitle: "Unos 300 rescatistas buscan a los desaparecidos. Se investiga una explosión, pero la causa no está confirmada.",
     category: "ultima-hora", regions: ["europa"], countries: ["DEU"], tags: ["Alemania", "Leverkusen", "derrumbe", "explosión", "rescate", "Herbert Reul"],
@@ -847,7 +855,7 @@ ${INVEST}`,
 
 ## Cuántas personas faltan
 
-[EN DESARROLLO] Las cifras no coinciden y han cambiado durante el día. Un reporte difundido por Yahoo News habla de 10 desaparecidos. Otros medios mencionan a varias personas sin precisar el número. Tampoco hay un dato único de cuántas estaban dentro.
+[EN DESARROLLO] Las cifras no coinciden y han cambiado durante el día. Actualización de la noche: la mayoría de los reportes habla de al menos 10 desaparecidos, según 20 Minuten y Yahoo News; el ayuntamiento llegó a informar de 11. Tampoco hay un dato único de cuántas personas estaban dentro.
 
 [HECHO] Hay sobrevivientes. Los primeros reportes hablaban de cuatro heridos, según LBC y Yahoo News.
 
@@ -885,32 +893,38 @@ ${INVEST}`,
       src("TVP World — Hundreds search for survivors as German apartment block collapse kills one", "https://tvpworld.com/97254446/germany-one-dead-as-residential-building-collapses-in-leverkusen"),
       src("Nacionale — Warum ist das Haus in Leverkusen eingestürzt? (en alemán)", "https://www.nacionale.com/de/articles/warum-ist-haus-in-leverkusen-eingestuerzt-ursache-explosion-alkenrath-angehoerige-telefon"),
       src("Bluewin — House Collapse in Leverkusen: No Clues Yet as to the Cause", "https://bluewin.ch/en/news/house-collapse-in-leverkusen-no-clues-yet-as-to-the-cause-li.3733038"),
+      src("20 Minuten — Hauseinsturz in Leverkusen: Zwei Tote geborgen, Suche nach Verschütteten (en alemán)", "https://www.20min.ch/story/fakten-zum-unglueck-hauseinsturz-in-leverkusen-was-wir-wissen-und-was-nicht-103693220"),
+      src("Ayuntamiento de Leverkusen — Update Gebäudeeinsturz Alkenrath (en alemán)", "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-28T19:56:00Z", slug: "wall-street-baja-ley-chips-ataque-cuba-nasdaq-nvidia-micron-28-diciembre-2026", kind: "noticia",
+    at: "2026-12-28T19:56:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "wall-street-baja-ley-chips-ataque-cuba-nasdaq-nvidia-micron-28-diciembre-2026", kind: "noticia",
     title: "Wall Street baja por la ley de chips y el ataque a Cuba; el Nasdaq es el más golpeado",
-    subtitle: "Nvidia pierde alrededor de 2% y Micron cae más. Son datos tomados durante la sesión, antes del cierre.",
+    subtitle: "El S&P 500 cerró con una baja de 0.16% y el Nasdaq, de 0.4%. Las pérdidas se redujeron durante el día y Nvidia terminó casi sin cambio.",
     category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "Nasdaq", "S&P 500", "Nvidia", "Micron", "chips", "Cuba"],
     summary: [
-      "El S&P 500 retrocedía cerca de 0.5% y el Nasdaq, entre 0.7% y 1%.",
-      "Los fabricantes de chips encabezan las pérdidas.",
+      "El S&P 500 cerró en 7,418.97 puntos y el Nasdaq, en 25,090.63.",
+      "Micron perdió cerca de 1.8%; Nvidia recuperó la caída de la mañana.",
       "El dólar se mantenía por debajo de 20 pesos.",
     ],
-    body: `[HECHO] Las bolsas de Nueva York operaban a la baja este lunes 28 de diciembre. Los inversionistas reaccionaron a la nueva ley que limita la venta de chips a China y al ataque de Estados Unidos contra Cuba, según Investing.com, Yahoo Finance y Benzinga.
+    body: `[HECHO] Las bolsas de Nueva York cerraron con bajas ligeras este lunes 28 de diciembre. Los inversionistas reaccionaron a la nueva ley que limita la venta de chips a China y al ataque de Estados Unidos contra Cuba, según Investing.com, Yahoo Finance y Benzinga.
 
-## Los índices
+## El cierre
 
-[HECHO] El S&P 500 perdía entre 0.4% y 0.6%, en torno a 7,400 puntos, según TheStreet, Benzinga e Investing.com.
+[HECHO] Actualización de la noche: el S&P 500 cedió 0.16%, a 7,418.97 puntos; el Dow Jones, 0.1%, a 50,481.92; y el Nasdaq, 0.4%, a 25,090.63, según El Tiempo Latino y KRMG (AP).
+
+[HECHO] Nvidia terminó prácticamente sin cambio y Micron perdió 1.81%, según Infobae (EFE) y otros reportes del cierre.
+
+## Durante la sesión
+
+[HECHO] A media jornada las pérdidas eran mayores. El S&P 500 perdía entre 0.4% y 0.6%, en torno a 7,400 puntos, según TheStreet, Benzinga e Investing.com.
 
 [HECHO] El Nasdaq caía entre 0.7% y 1%, según TheStreet, El Financiero e Investing.com. El Dow Jones cedía cerca de 0.3%, según Yahoo Finance e Investing.com.
 
-[EN DESARROLLO] Las cifras cambian con la hora de cada reporte. Al publicar esta nota no había un cierre oficial. Algunos sitios muestran alzas, pero corresponden a la sesión del jueves 24.
-
 ## Los chips, en el centro
 
-[HECHO] Nvidia bajaba alrededor de 2%, según Investing.com y Yahoo Finance. Micron perdía entre 2% y 3.3%, según los mismos medios.
+[HECHO] Por la mañana, Nvidia bajaba alrededor de 2%, según Investing.com y Yahoo Finance. Micron perdía entre 2% y 3.3%, según los mismos medios.
 
 [HECHO] El detonante fue el anuncio de Trump de que dejará entrar en vigor la ley sin firmarla, según Yahoo Finance y Kotak Neo.
 
@@ -924,7 +938,7 @@ ${INVEST}`,
 
 [HECHO] El dólar se cotizaba entre 19.85 y 19.94 pesos, según El Financiero, Líder Empresarial y Red Financiera. Es una depreciación pequeña del peso frente al jueves.
 
-[EN DESARROLLO] Para la Bolsa Mexicana los datos no coinciden. El Financiero reportó una ligera alza en la apertura y otro medio, una baja de 1% más tarde.
+[HECHO] La Bolsa Mexicana cerró con un alza de 0.31%, a 71,043.25 puntos, según Noticias SIN y El CEO. El dólar terminó cerca de 19.90 pesos, según Milenio e Infobae.
 
 ## Qué sigue
 
@@ -946,8 +960,427 @@ ${INVEST}`,
       src("El Financiero — BMV y Wall Street hoy 28 de diciembre de 2026", "https://www.elfinanciero.com.mx/mercados/2026/12/28/bmv-wall-street-hoy-28-de-diciembre-de-2026/"),
       src("Líder Empresarial — Wall Street retrocede y el dólar cotiza en 19.91 pesos", "https://www.liderempresarial.com/mercados-financieros-hoy-28-de-diciembre-wall-street-retrocede-y-el-dolar-cotiza-en-19-91-pesos/"),
       src("Red Financiera — Se desliza el peso 8.2 centavos; venden dólar en 19.94", "https://redfinanciera.mx/se-desliza-el-peso-8-2-centavos-venden-dolar-en-19-94/"),
+      src("El Tiempo Latino — Wall Street resiste el ataque a Cuba: S&P 500 cede 0.16%", "https://eltiempolatino.com/2026/12/28/mercados/wall-street-resiste-el-ataque-a-cuba-s-p-500-cede-0-16-dow-jones-pierde-57-puntos-y-nasdaq-baja-0-4/"),
+      src("KRMG (AP) — How major US stock indexes fared Monday 12/28/2026", "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/"),
+      src("Infobae (EFE) — Wall Street cierra en rojo con tecnológicas a la baja y sin afectación por ataque a Cuba", "https://www.infobae.com/america/agencias/2026/12/28/wall-street-cierra-en-rojo-con-tecnologicas-a-la-baja-y-sin-afectacion-por-ataque-a-cuba/"),
+      src("Noticias SIN — BMV avanza 0.31% y el IPC supera las 71,000 unidades", "https://noticiassin.com/economia/2026/12/28/bmv-avanza-031-y-el-ipc-supera-las-71-000-unidades-2196958/"),
+      src("El CEO — BMV y Wall Street hoy: así cierran las bolsas este 28 de diciembre", "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-28-de-diciembre-de-2026-cierre/"),
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 28 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-28-diciembre-2026"),
+      src("Infobae México — Dólar hoy en México: cotización de cierre del 28 de diciembre", "https://www.infobae.com/mexico/2026/12/28/dolar-hoy-en-mexico-cotizacion-de-cierre-del-28-de-diciembre/"),
     ],
     authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "trump-no-hemos-terminado-cuba-rubio-llamadas-diaz-canel-tribuna-consejo-seguridad-29-diciembre", kind: "noticia", featured: true,
+    title: "Trump sobre Cuba: «No hemos terminado»; Díaz-Canel niega haber pedido diálogo",
+    subtitle: "El presidente condiciona nuevos ataques a las respuestas de La Habana. El Consejo de Seguridad se reúne este martes a las 9:00, hora del centro de México.",
+    category: "ultima-hora", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX"], tags: ["Cuba", "Trump", "Marco Rubio", "Díaz-Canel", "Consejo de Seguridad", "ONU", "FAA"],
+    summary: [
+      "Trump dice que Rubio hablará por teléfono con dirigentes cubanos.",
+      "Díaz-Canel encabezó una concentración frente a la embajada estadounidense.",
+      "La prohibición de vuelos de Estados Unidos se amplió hasta el martes por la mañana.",
+    ],
+    body: `[HECHO] Donald Trump dejó abierta la posibilidad de más ataques contra Cuba en una conferencia de prensa en Mar-a-Lago, este lunes 28 de diciembre, según The Hill, RTÉ y Diario Las Américas.
+
+[DECLARACIÓN: Donald Trump] «No hemos terminado» si La Habana no da «las respuestas correctas», dijo, según The Hill y LM Neuquén. Calificó las armas cubanas de amenaza directa para Estados Unidos.
+
+[ANÁLISIS] El tono cambió durante el día. Por la mañana varios medios informaron que Trump no buscaba más ataques. Por la tarde los condicionó a lo que haga Cuba, sin decir qué respuestas espera ni fijar un plazo.
+
+## Las llamadas de Rubio
+
+[DECLARACIÓN: Donald Trump] Aseguró que el secretario de Estado, Marco Rubio, tiene conversaciones telefónicas previstas con altos dirigentes cubanos entre lunes y martes, según CiberCuba y LM Neuquén.
+
+[DECLARACIÓN: Marco Rubio] Pidió que empiece un proceso de cambio político en la isla y sostuvo que dentro del gobierno cubano hay quienes admiten que el modelo fracasó. No dio nombres, según Infobae y CiberCuba.
+
+[EN DESARROLLO] La Habana lo contradice. No hay confirmación de las dos partes sobre esas llamadas ni se conoce a los interlocutores.
+
+## La respuesta cubana
+
+[HECHO] Miguel Díaz-Canel encabezó por la tarde una concentración en la Tribuna Antiimperialista, frente a la embajada estadounidense, según Vozpópuli y Cubanos por el Mundo.
+
+[DECLARACIÓN: Miguel Díaz-Canel] Prometió defender la soberanía «hasta las últimas consecuencias», según Diario Popular y Examedia. También negó que Cuba pidiera dialogar después del bombardeo, según Cubanos por el Mundo.
+
+## El Consejo de Seguridad
+
+[HECHO] La ONU tendrá una reunión de emergencia sobre Cuba este martes 29 a las 10:00 de Nueva York, 9:00 en el centro de México. La pidieron Rusia y China, según Arab News, TASS y Xinhua.
+
+[ANÁLISIS] Estados Unidos tiene derecho de veto, así que una resolución en su contra no prosperaría. La sesión servirá para medir apoyos.
+
+## Vuelos
+
+[HECHO] La autoridad aérea estadounidense (FAA) amplió hasta las 9:00 del martes, hora del este, la prohibición de volar en el espacio aéreo de La Habana. Alcanza a aerolíneas y aeronaves de ese país, según Aviacionline y Florida's Voice.
+
+Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aerolínea antes de salir.
+
+## Qué sigue
+
+[ANÁLISIS] El martes concentra tres pruebas: la sesión de la ONU, la cena de Trump con aliados del Escudo de las Américas y el posible contacto telefónico. Hasta los reportes consultados, Cuba no había respondido con acciones militares.`,
+    context: "Estados Unidos atacó con aviones F-35 el puerto de La Habana la madrugada del lunes. Cuba reportó un herido y rompió relaciones diplomáticas.",
+    whyItMatters: "La operación deja de presentarse como un hecho aislado y pasa a ser una presión militar abierta para forzar cambios políticos.",
+    consequences: "Puede haber una negociación por teléfono, un nuevo ataque o un periodo largo de amenaza sin desenlace claro.",
+    mexicoImpact: "México se ofreció como puente de diálogo. Si las llamadas directas fallan, esa oferta gana valor; si hay otro ataque, crecen los riesgos para viajeros y vuelos en el Caribe.",
+    mapEvent: { lat: 23.1458, lng: -82.3870, kind: "diplomacia", label: "Tribuna Antiimperialista, La Habana (ubicación aproximada)" },
+    sources: [
+      src("The Hill — 5 takeaways on Cuba strikes as Trump says 'we're not finished'", "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/"),
+      src("RTÉ — 'We're not finished' - Trump warns Cuba after strikes", "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/"),
+      src("Diario Las Américas — Trump advierte al régimen cubano: «No hemos terminado»", "https://www.diariolasamericas.com/eeuu/trump-advierte-al-regimen-cubano-no-hemos-terminado-y-anuncia-nuevas-conversaciones-sus-dirigentes-n5407408"),
+      src("LM Neuquén — Trump dijo que «no hemos terminado» y que Rubio habla con dirigentes cubanos", "https://www.lmneuquen.com/mundo/ataque-cuba-trump-dijo-que-no-hemos-terminado-y-que-rubio-habla-dirigentes-cubanos-n1266499"),
+      src("CiberCuba — Trump anuncia que Rubio tiene previstas «conversaciones telefónicas para hoy y mañana»", "https://www.cibercuba.com/noticias/2026-12-28-u1-e135253-s27061-nid349371-trump-anuncia-rubio-tiene-previstas-conversaciones"),
+      src("CiberCuba — Rubio asegura que dentro del régimen cubano hay quienes reconocen su fracaso", "https://www.cibercuba.com/noticias/2026-12-28-u1-e135253-s27061-nid349373-rubio-asegura-dentro-regimen-cubano-hay-quienes"),
+      src("Infobae — Rubio insta a Cuba a negociar un cambio tras el bombardeo de Estados Unidos", "https://www.infobae.com/cuba/2026/12/28/marco-rubio-exigio-el-inicio-de-un-cambio-politico-en-cuba-tras-la-operacion-en-la-habana-el-proceso-debe-comenzar/"),
+      src("Vozpópuli — Díaz-Canel moviliza a miles de personas en La Habana", "https://www.vozpopuli.com/internacional/diaz-canel-acusa-a-estados-unidos-de-cometer-un-genocidio-contra-cuba-y-moviliza-a-miles-de-personas-en-la-habana.html"),
+      src("Cubanos por el Mundo — Díaz-Canel en la Tribuna Antiimperialista: Cuba no dialoga", "https://cubanosporelmundo.com/diaz-canel-tribuna-antiimperialista-ataque-eeuu/"),
+      src("Diario Popular — Díaz-Canel advirtió que «defenderán su soberanía hasta las últimas consecuencias»", "https://www.diariopopular.com.ar/internacionales/diaz-canel-advirtio-que-defenderan-su-soberania-las-ultimas-consecuencias-n936046"),
+      src("Examedia — Trump no descartó más ataques a Cuba y Díaz-Canel avisó que resistirá", "https://examedia.com.ar/portada/post/88513319"),
+      src("Arab News — UN Security Council to hold emergency meeting on Cuba on Tuesday at 1500 GMT", "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103"),
+      src("TASS — UN Security Council to hold emergency session on Cuba on December 29", "https://tass.com/world/2242491"),
+      src("Xinhua — UN Security Council to hold emergency meeting on Cuba", "https://english.news.cn/20261229/dc92cc83dc6940138b042faa1afa1235/c.html"),
+      src("Aviacionline — Flight restrictions in Cuban airspace extended until Tuesday", "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flight-restrictions-in-cuban-airspace-extended-until-tuesday_a6b32b9ad5854ea63b1598777"),
+      src("Florida's Voice — FAA extends ban on U.S. flights over Cuba until Tuesday morning", "https://flvoicenews.com/faa-extends-ban-on-u-s-flights-over-cuba-until-tuesday-morning/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "putin-reconoce-misil-ruso-finlandia-fallo-tecnico-llamada-stubb-28-diciembre", kind: "noticia", featured: true,
+    title: "Putin reconoce que el misil derribado en Finlandia era ruso y lo atribuye a un fallo técnico",
+    subtitle: "Llamó por iniciativa propia al presidente Alexander Stubb. Helsinki exige explicaciones y mantiene abierta su investigación.",
+    category: "defensa", regions: ["europa", "rusia-ucrania"], countries: ["FIN", "RUS"], tags: ["Vladimir Putin", "Alexander Stubb", "Finlandia", "Rusia", "OTAN", "Kh-101"],
+    summary: [
+      "El presidente ruso asumió la responsabilidad de su país por el incidente.",
+      "El misil de crucero cruzó la frontera el 23 de diciembre y fue derribado.",
+      "El primer ministro Petteri Orpo dice que la llamada no cambia la investigación.",
+    ],
+    body: `[HECHO] Vladimir Putin reconoció ante el presidente de Finlandia, Alexander Stubb, que era ruso el misil que entró en el espacio aéreo finlandés el 23 de diciembre. Lo atribuyó a un fallo técnico, según The Moscow Times, CBC y La Jornada.
+
+[HECHO] La llamada fue este lunes 28 de diciembre y la pidió el propio Putin, según la presidencia finlandesa, citada por The Kyiv Independent y Swissinfo.
+
+## Qué dijo cada uno
+
+[DECLARACIÓN: Vladimir Putin] Sostuvo que la incursión fue involuntaria y reconoció la responsabilidad de Rusia, según Swissinfo y La República.
+
+[DECLARACIÓN: Alexander Stubb] Contó que Putin se disculpó. Le pidió una explicación completa y le advirtió que algo así no debe repetirse, según CBC y France 24.
+
+## La investigación sigue
+
+[HECHO] El primer ministro finlandés, Petteri Orpo, afirmó que la llamada no afecta a la investigación de su país, según Infobae y Demócrata.
+
+[EN DESARROLLO] La versión del fallo técnico es la de Moscú. Falta que los peritos finlandeses la confirmen o la descarten con los restos y los datos de la trayectoria.
+
+## El incidente
+
+[HECHO] El arma era un misil de crucero Kh-101 con explosivos. Aviones F/A-18 lo siguieron durante unos 35 minutos y lo derribaron en Pyhäjärvi, en una zona poco poblada, como informó Argus Global 360 el 25 de diciembre. No hubo heridos.
+
+## Por qué es inusual
+
+[ANÁLISIS] Moscú suele negar este tipo de incidentes o responder con evasivas. Admitir el error al más alto nivel, y en cinco días, indica que el Kremlin quiso evitar una crisis con la OTAN mientras la guerra en Ucrania sigue abierta.
+
+[ANÁLISIS] La disculpa baja la tensión, pero no resuelve el problema de fondo. Un misil cargado puede desviarse cientos de kilómetros y terminar en un país de la alianza. Mientras Rusia siga lanzando estas armas, el riesgo se mantiene.
+
+## Qué sigue
+
+[ANÁLISIS] Hay dos asuntos por observar: si Rusia entrega datos técnicos que se puedan comprobar y si la OTAN refuerza la vigilancia en la frontera finlandesa, de más de 1,300 kilómetros.`,
+    context: "Finlandia entró en la OTAN en abril de 2023. El derribo ocurrió el mismo día de un ataque ruso de gran escala contra Ucrania, horas antes de la tregua de Navidad.",
+    whyItMatters: "Es un reconocimiento directo del Kremlin de que un arma suya entró en territorio de la OTAN.",
+    consequences: "Reduce el riesgo inmediato de una crisis, aunque puede acelerar el refuerzo de la defensa aérea en el norte de Europa.",
+    mexicoImpact: "Sin efecto directo. Evitar un choque entre Rusia y la OTAN ayuda a la estabilidad de los precios de la energía y de los mercados.",
+    mapEvent: { lat: 63.68, lng: 25.98, kind: "conflicto", label: "Pyhäjärvi, Finlandia (ubicación aproximada)" },
+    sources: [
+      src("The Moscow Times — Putin Blames 'Technical Malfunction' for Missile Entering Finland", "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"),
+      src("CBC — Putin apologizes to Finland president for Russian missile incursion, blames technical fault", "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"),
+      src("La Jornada — Putin admite fallo técnico en misil ruso derribado en territorio de Finlandia", "https://www.jornada.com.mx/noticia/2026/12/28/mundo/putin-admite-fallo-tecnico-en-misil-ruso-que-invadio-espacio-aereo-de-finlandia"),
+      src("The Kyiv Independent — Putin tells Finnish president Russian missile entered its airspace by mistake", "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"),
+      src("Swissinfo — Putin reconoce la «responsabilidad» de Rusia en la incursión de un misil en Finlandia", "https://www.swissinfo.ch/spa/putin-reconoce-la-%22responsabilidad%22-de-rusia-en-la-incursi%C3%B3n-de-un-misil-en-finlandia-que-atribuye-a-un-error/92607411"),
+      src("La República — Putin reconoce que un misil ruso violó el espacio aéreo de Finlandia por un fallo técnico", "https://larepublica.pe/mundo/2026/12/28/putin-reconoce-que-un-misil-ruso-violo-el-espacio-aereo-de-finlandia-por-un-fallo-tecnico-involuntario-2145668"),
+      src("France 24 — Finlandia asegura que Putin admitió la «gravedad» del caso del misil ruso", "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s"),
+      src("Infobae — Finlandia mantiene la investigación sobre la entrada de un misil ruso pese a la llamada de Putin", "https://www.infobae.com/america/agencias/2026/12/28/finlandia-mantiene-la-investigacion-sobre-la-entrada-de-un-misil-ruso-pese-a-la-llamada-de-putin/"),
+      src("Demócrata — Finlandia mantiene la investigación del misil ruso pese a la llamada de Putin a Stubb", "https://www.democrata.es/internacional/finlandia-mantiene-la-investigacion-del-misil-ruso-pese-a-la-llamada-de-putin-a-stubb/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Defensa",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "ucrania-advierte-ataque-70-misiles-antes-tregua-ano-nuevo-zaporiyia-yitomir-cuatro-muertos", kind: "noticia",
+    title: "Ucrania advierte de un ataque ruso con unos 70 misiles antes de la tregua de Año Nuevo",
+    subtitle: "Los bombardeos del lunes dejaron cuatro muertos y nuevos apagones en Kiev. La próxima pausa empieza el miércoles 30.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Zelenski", "Zaporiyia", "tregua", "Smolensk", "misiles"],
+    summary: [
+      "Tres personas murieron en una casa de Zaporiyia y una más en la región de Yitómir.",
+      "La inteligencia militar ucraniana cree que Rusia apuntará a la energía, el agua y el transporte.",
+      "Kiev dice que golpeó una fábrica de componentes de misiles en Smolensk.",
+    ],
+    body: `[HECHO] Los ataques rusos mataron a cuatro personas en Ucrania y causaron nuevos apagones en Kiev, según reportes de este lunes 28 de diciembre de Euronews, RTÉ y KSAT (AP). Tres murieron en una vivienda de Zaporiyia y una en un ataque contra infraestructura de transporte en la región de Yitómir.
+
+## La advertencia
+
+[DECLARACIÓN: Oleh Ivashchenko] El jefe de la inteligencia militar ucraniana afirmó que Rusia prepara un ataque masivo que podría incluir unos 70 misiles, según The Kyiv Independent y PiQ Markets.
+
+[DECLARACIÓN: Volodímir Zelenski] Sostuvo que Moscú quiere golpear antes de la segunda tregua. También se quejó de retrasos en la entrega de interceptores para la defensa aérea, según U.S. News y The Tribune.
+
+[EN DESARROLLO] Es una estimación del gobierno ucraniano. En los reportes consultados no hay confirmación independiente ni respuesta de Moscú sobre esa cifra.
+
+## Cuándo empieza la tregua
+
+[HECHO] La pausa de Año Nuevo irá de las 23:01 del 30 de diciembre a las 23:01 del 1 de enero, hora de Kiev, según Kyiv Post. En el centro de México comenzará el miércoles a las 15:01. The Gulf Observer también recoge que durará 48 horas.
+
+[HECHO] Es la segunda de tres pausas acordadas. La primera, por Navidad, terminó con un ataque ruso y acusaciones mutuas de violaciones. La tercera será del 6 al 8 de enero.
+
+## El golpe ucraniano en Smolensk
+
+[HECHO] El Estado Mayor ucraniano informó de un ataque a la planta de aviación de Smolensk, en Rusia. Según Kiev, fabrica misiles Kh-59 y piezas del Kh-101, de acuerdo con LB.ua, UNN y Charter 97.
+
+[EN DESARROLLO] El daño seguía en evaluación y la información procede de la parte ucraniana.
+
+## Qué significa
+
+[ANÁLISIS] El patrón se repite: ambos bandos intensifican los ataques justo antes de cada pausa para llegar con ventaja. Pasó en la víspera de Navidad y puede volver a pasar entre el martes y el miércoles.
+
+[ANÁLISIS] Advertir en público también es una herramienta. Presiona a los aliados para que aceleren las entregas de defensa aérea y eleva el costo político para Moscú si el ataque ocurre.
+
+## Qué sigue
+
+[ANÁLISIS] Las próximas 48 horas dirán si la advertencia era acertada. Después habrá que ver si la segunda tregua se respeta más que la primera.`,
+    context: "Rusia y Ucrania acordaron tres pausas de 48 horas con mediación de Estados Unidos. El lunes, el canciller ruso, Serguéi Lavrov, descartó un alto el fuego permanente.",
+    whyItMatters: "Un ataque de ese tamaño en pleno invierno podría dejar sin luz y calefacción a ciudades enteras.",
+    consequences: "Pondría en duda la tregua de Año Nuevo y la mediación estadounidense.",
+    mexicoImpact: "Sin efecto inmediato. La prolongación de la guerra mantiene la presión sobre la energía, los granos y los fertilizantes.",
+    mapEvent: { lat: 47.8388, lng: 35.1396, kind: "conflicto", label: "Zaporiyia, Ucrania" },
+    sources: [
+      src("Euronews — Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv", "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"),
+      src("RTÉ — Russian strikes bring new blackouts across Kyiv", "https://www.rte.ie/news/2026/1228/1604168-ukraine-russia/"),
+      src("KSAT (AP) — Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire", "https://www.ksat.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"),
+      src("The Kyiv Independent — Russia preparing 'another massive strike,' Ukraine's military intelligence warns", "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"),
+      src("PiQ Markets — Ukraine intelligence chief warns Russia preparing strike of about 70 missiles", "https://piqmarkets.com/story/ukraine-intelligence-chief-warns-russia-preparing-strike-of-about-70-missiles"),
+      src("U.S. News — Zelenskiy Says Russia Gearing up for New Mass Attacks on Infrastructure", "https://www.usnews.com/news/world/articles/2026-12-28/zelenskiy-says-russia-gearing-up-for-new-mass-attacks-on-infrastructure"),
+      src("The Tribune — Zelenskyy warns of fresh Russian missile attack, flags delays in air defence supplies", "https://tribuneindia.com/news/air-defence-systems/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies"),
+      src("Kyiv Post — New Year Ceasefire Between Ukraine and Russia Set to Begin Dec. 30", "https://www.kyivpost.com/post/94109"),
+      src("The Gulf Observer — New Year Ceasefire: Russia Readies Crucial 48-Hour Truce", "https://thegulfobserver.com/new-year-ceasefire-russia-ukraine-peskov/"),
+      src("LB.ua — Ukrainian Forces Strike Smolensk Aircraft Plant Producing Kh-101 Missile Components", "https://en.lb.ua/news/2026/12/28/56612_ukrainian_forces_strike_smolensk.html"),
+      src("UNN — The General Staff confirmed the strike on the Smolensk Aviation Plant", "https://unn.ua/en/news/the-general-staff-confirmed-the-strike-on-the-smolensk-aviation-plant-why-this-enterprise-is-important-to-russias-missile-industry"),
+      src("Charter 97 — Strike On A Factory In Smolensk: Ukrainian Armed Forces Reveal Details", "https://charter97.org/en/news/2026/12/28/710356"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "jorge-winckler-nueva-orden-aprehension-secuestro-desaparicion-forzada-veracruz-amparo", kind: "noticia",
+    title: "Ejecutan otra orden de aprehensión contra Jorge Winckler, exfiscal de Veracruz, antes de una audiencia clave",
+    subtitle: "Se le acusa de secuestro, desaparición forzada y tortura en un expediente de 2019. Un amparo obligaba a revisar su prisión preventiva.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Jorge Winckler", "Veracruz", "Rocío Nahle", "Fiscalía de Veracruz", "amparo", "prisión preventiva"],
+    summary: [
+      "La orden se cumplió el lunes 28 de diciembre, dentro del penal donde está recluido.",
+      "La audiencia de revisión estaba programada para el martes 29.",
+      "Con el nuevo proceso, seguirá en prisión por ahora.",
+    ],
+    body: `[HECHO] La Fiscalía de Veracruz ejecutó este lunes 28 de diciembre una nueva orden de aprehensión contra el exfiscal del estado Jorge Winckler Ortiz, según Milenio, El Universal y La Razón.
+
+[HECHO] Se le acusa de secuestro, desaparición forzada y tortura, según Imagen del Golfo y Acrópolis Multimedios. Son acusaciones y Winckler conserva la presunción de inocencia.
+
+[DECLARACIÓN: Rocío Nahle] La gobernadora confirmó la orden y dijo que proviene de un expediente de 2019, según Diario del Istmo e Imagen del Golfo.
+
+## Por qué importa la fecha
+
+[HECHO] El 21 de diciembre, una jueza federal concedió a Winckler un amparo que obliga a revisar su prisión preventiva, según informaron Infobae y Diario de Acayucan.
+
+[HECHO] La audiencia para esa revisión estaba fijada para el martes 29, según La Clave y otros medios. La nueva orden se cumplió horas antes.
+
+[HECHO] El exfiscal seguirá en el penal de Pacho Viejo, en Coatepec, por el nuevo proceso, según La Nigua y Milenio.
+
+## Dos lecturas
+
+[ANÁLISIS] La coincidencia admite dos interpretaciones. La fiscalía puede sostener que solo cumplió una orden pendiente por delitos graves. La defensa puede alegar que se buscó impedir una posible liberación. Los reportes no permiten afirmar ninguna de las dos.
+
+[ANÁLISIS] La pregunta que las autoridades deben responder es sencilla: si el expediente es de 2019 y el acusado está preso desde 2022, por qué la orden se ejecuta justo ahora.
+
+## Lo que el amparo no hace
+
+[ANÁLISIS] Un amparo de este tipo no declara inocente a nadie ni cancela los procesos. Obliga al juez a volver a decidir, con mejores razones, si la persona debe esperar su juicio en la cárcel.
+
+## Qué sigue
+
+[EN DESARROLLO] Falta la audiencia inicial por la nueva causa, en la que un juez decidirá si lo vincula a proceso. Tampoco se sabe si la revisión del martes se mantiene.`,
+    context: "Winckler fue fiscal de Veracruz desde 2016 y dejó el cargo en 2019, en medio de un conflicto con el gobierno estatal. Fue detenido en 2022.",
+    whyItMatters: "El caso pone a prueba dos derechos: el de las víctimas a que se investiguen delitos graves y el del acusado a que se justifique su prisión.",
+    consequences: "Puede haber nuevos amparos y una revisión federal sobre el momento en que se ejecutó la orden.",
+    mexicoImpact: "Reabre el debate sobre el uso de la prisión preventiva y de órdenes sucesivas en procesos contra exfuncionarios.",
+    mapEvent: { lat: 19.4700, lng: -96.9300, kind: "evento", label: "Pacho Viejo, Coatepec, Veracruz (ubicación aproximada)" },
+    sources: [
+      src("Milenio — Ejecutan nueva orden de arresto contra exfiscal de Veracruz, Winckler", "https://www.milenio.com/policia/ejecutan-nueva-orden-arresto-exfiscal-veracruz-winckler"),
+      src("El Universal — Jorge Winckler, exfiscal de Veracruz, enfrenta nueva orden de aprehensión", "https://www.eluniversal.com.mx/estados/jorge-winckler-exfiscal-de-veracruz-enfrenta-nueva-orden-de-aprehension-lo-acusan-de-secuestro-y-desaparicion-forzada/"),
+      src("La Razón — Ejecutan nueva orden de aprehensión contra el exfiscal Jorge Winckler", "https://www.razon.com.mx/estados/2026/12/28/ejecutan-nueva-orden-de-aprehension-contra-el-exfiscal-jorge-winckler/"),
+      src("Imagen del Golfo — Ejecutan nueva orden contra Winckler por secuestro, tortura y desaparición forzada", "https://imagendelgolfo.mx/estado/ejecutan-nueva-orden-de-aprehension-contra-winckler-por-secuestro-tortura-y-desaparicion-forzada-20261228-0037.html"),
+      src("Acrópolis Multimedios — Ejecutan nueva orden de aprehensión contra Jorge Winckler por desaparición forzada", "https://acropolismultimedios.mx/ejecutan-nueva-orden-de-aprehension-contra-jorge-winckler-por-desaparicion-forzada/"),
+      src("Diario del Istmo — Jorge Winckler recibe nueva orden de aprehensión por indagatoria de 2019", "https://diariodelistmo.com/estatal/jorge-winckler-recibe-nueva-orden-de-aprehension-en-veracruz-por-indagatoria-de-2019-20261228-0053.html"),
+      src("Infobae México — Juez concede amparo a Jorge Winckler: se revisará su prisión preventiva", "https://www.infobae.com/mexico/2026/12/22/juez-concede-amparo-a-jorge-winckler-exfiscal-de-veracruz-se-revisara-su-prision-preventiva/"),
+      src("Diario de Acayucan — Juez ampara a Jorge Winckler, exfiscal de Veracruz", "https://diarioacayucan.com/juez-ampara-a-jorge-winckler-exfiscal-de-veracruz/"),
+      src("La Clave — Fijan audiencia que podría liberar a Jorge Winckler para el 29 de diciembre", "https://laclaveonline.com/2026/12/26/tras-multa-de-mas-de-26-mil-pesos-por-desacato-fijan-audiencia-que-podria-liberar-a-jorge-winckler-para-el-29-de-diciembre/"),
+      src("Milenio — Programan audiencia para revisar prisión preventiva de Jorge Winckler", "https://www.milenio.com/policia/programan-audiencia-revisar-prision-preventiva-jorge-winckler"),
+      src("La Nigua — Ejecutan nueva orden contra Jorge Winckler; seguirá recluido en Pacho Viejo", "https://lanigua.com.mx/ejecutan-nueva-orden-de-aprehension-contra-jorge-winckler-seguira-recluido-en-pacho-viejo/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "salario-minimo-2027-mexico-348-pesos-frontera-462-desde-1-enero-guia", kind: "explicador",
+    title: "Salario mínimo 2027: sube a 348.12 pesos diarios el viernes; en la frontera norte será de 462.91",
+    subtitle: "El aumento general es de 10.5% y el de la frontera, de 5%. Qué cambia en su pago, qué no y qué hacer si no se lo respetan.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["salario mínimo", "Conasami", "2027", "frontera norte", "trabajo", "Profedet"],
+    summary: [
+      "Los nuevos montos rigen desde el 1 de enero de 2027.",
+      "Equivalen a 10,588.65 pesos al mes y a 14,080.18 en la frontera norte.",
+      "El aumento es obligatorio solo para quien gana el mínimo.",
+    ],
+    body: `[HECHO] El salario mínimo general de México subirá de 315.04 a 348.12 pesos diarios el viernes 1 de enero de 2027, un aumento de 10.5%, según la Comisión Nacional de los Salarios Mínimos (Conasami), Expansión y El Universal.
+
+[HECHO] En la Zona Libre de la Frontera Norte pasará de 440.87 a 462.91 pesos, un alza de 5%, según las mismas fuentes. La resolución se publicó en el Diario Oficial de la Federación el 21 de diciembre.
+
+## Cuánto es al mes
+
+[HECHO] El mínimo general equivale a 10,588.65 pesos mensuales y el de la frontera norte, a 14,080.18, según 24 Horas y Grupo Marmor. La cuenta multiplica el salario diario por 365 días y divide entre 12.
+
+## Oficios con mínimo propio
+
+[HECHO] Hay 61 profesiones y oficios con un salario mínimo especial, más alto que el general. También suben desde el 1 de enero, en el mismo porcentaje que su zona, según Ámbito y Crecer. Si su trabajo está en la lista, ese es el piso que le corresponde.
+
+## Qué no cambia
+
+[ANÁLISIS] Un error frecuente es creer que todos los sueldos suben 10.5%. El aumento es obligatorio para quien gana el mínimo o quedaría por debajo del nuevo monto. Quien gana más depende de su contrato, de su empresa o de la negociación de su sindicato.
+
+[ANÁLISIS] El alza tampoco actualiza las multas, los créditos de vivienda ni otros trámites que se calculan con la Unidad de Medida y Actualización (UMA). Ese valor es distinto y lo publica el INEGI.
+
+## Qué revisar en su primer pago de enero
+
+[ANÁLISIS] Tres puntos ayudan a detectar un error:
+
+- Que el salario diario del recibo sea de al menos 348.12 pesos, o 462.91 en la frontera norte.
+- Que las propinas, los vales o los bonos no se usen para completar el mínimo.
+- Que el patrón actualice el salario registrado ante el IMSS.
+
+Si no se respeta el monto, la Procuraduría Federal de la Defensa del Trabajo (Profedet) da asesoría gratuita.
+
+## El efecto en la economía
+
+[ANÁLISIS] El aumento supera con claridad a la inflación, que fue de 4.68% en la primera quincena de diciembre. Quien gana el mínimo podrá comprar más. El riesgo está en los negocios pequeños, que tienen menos margen para absorber el costo sin subir precios.
+
+## Qué sigue
+
+[ANÁLISIS] En los primeros meses de 2027 convendrá observar la inflación de los servicios, como restaurantes y estéticas, donde la mano de obra pesa más en el precio final.`,
+    context: "El salario mínimo ha tenido aumentos superiores a la inflación cada año desde 2019. La Zona Libre de la Frontera Norte tiene un monto más alto desde ese mismo año.",
+    whyItMatters: "Fija el ingreso legal de millones de personas y sirve de referencia para otras negociaciones salariales.",
+    consequences: "Mejora el poder de compra de quienes menos ganan y eleva los costos de las empresas con más personal de bajos ingresos.",
+    mexicoImpact: "Aplica en todo el país desde el 1 de enero, con un monto distinto en los municipios de la frontera norte.",
+    sources: [
+      src("Conasami — Incremento a los Salarios Mínimos para 2027", "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es"),
+      src("Expansión — Conasami publica en el DOF incremento de 10.5% al salario mínimo en 2027", "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027"),
+      src("El Universal — Salario mínimo 2027: sube a $348.12 diarios el 1 de enero", "https://www.eluniversal.com.mx/consultas/salario-minimo/"),
+      src("24 Horas — Conasami publica salarios mínimos para 2027: estos serán los ingresos mensuales", "https://24-horas.mx/negocios/conasami-publica-salarios-minimos-2027-ingresos-mensuales/"),
+      src("Grupo Marmor — ¿Cuánto ganarás en 2027? Conasami publica los nuevos salarios mínimos", "https://grupomarmor.com.mx/2026/12/21/cuanto-ganaras-en-2027-conasami-publica-los-nuevos-salarios-minimos/"),
+      src("Ámbito — Publican nuevo salario mínimo en el DOF: los pagos mínimos de 61 oficios", "https://www.ambito.com/mexico/economia/publican-nuevo-salario-minimo-el-dof-este-lunes-asi-quedan-las-reglas-horas-extra-y-los-pagos-minimos-61-oficios-partir-enero-2027-n6358078"),
+      src("Crecer — Salarios mínimos 2027 en el DOF y tabla de 61 oficios", "https://crecergrupo.com/blog/salarios-minimos-2027-publicados-dof-21-diciembre-2026/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "bolsas-asia-suben-29-diciembre-2026-cuba-sin-represalia-nikkei-kospi-brent-90", kind: "noticia",
+    title: "Las bolsas de Asia suben porque Cuba no ha respondido al ataque; el Brent sigue en 90 dólares",
+    subtitle: "Tokio y Seúl recuperan parte de lo perdido el lunes con ayuda de los fabricantes de chips. Son datos del inicio de la sesión del martes.",
+    category: "trading", regions: ["china-asia-pacifico", "mexico"], countries: ["JPN", "KOR", "MEX"], tags: ["Nikkei", "Kospi", "Brent", "oro", "SK Hynix", "Cuba", "Reserva Federal"],
+    summary: [
+      "El Nikkei avanzaba cerca de 0.8% y volvía a superar los 60,000 puntos.",
+      "El Kospi ganaba entre 1.1% y 1.6%, según la hora del reporte.",
+      "El oro rondaba 3,600 dólares por onza.",
+    ],
+    body: `[HECHO] Las bolsas asiáticas subían en las primeras horas del martes 29 de diciembre. Los inversionistas apuestan a que la crisis entre Estados Unidos y Cuba será breve, según Yahoo Finance (Reuters) y TradingKey.
+
+## Tokio y Seúl
+
+[HECHO] El Nikkei de Tokio ganaba alrededor de 0.8%, según Yahoo Finance (Reuters) y The Reader. Volvió a superar los 60,000 puntos, según TradingKey, después de cerrar el lunes por debajo de ese nivel.
+
+[HECHO] El Kospi de Seúl subía entre 1.1% y 1.6%, según la hora de cada reporte. SK Hynix, fabricante de chips de memoria, encabezaba las alzas, según TradingKey y The Reader.
+
+[ANÁLISIS] Es un rebote, no un cambio de fondo. El lunes el Kospi perdió alrededor de 2% por la ley estadounidense que restringe la venta de chips a China, y esa ley sigue en camino de entrar en vigor.
+
+## Petróleo y oro
+
+[HECHO] El Brent se mantenía cerca de 90.15 dólares por barril y el WTI estadounidense, en torno a 80, según Yahoo Finance (Reuters) y reportes del cierre del lunes.
+
+[HECHO] El oro cotizaba alrededor de 3,600 dólares por onza. El lunes bajó más de 1% por la fortaleza del dólar y la expectativa de más alzas de tasas, según Euronews y Babypips.
+
+[ANÁLISIS] El petróleo responde más a Ormuz que a Cuba. Mientras sigan los ataques a buques sin que se corte el suministro, el precio puede quedarse en este rango.
+
+## Los dos riesgos
+
+[ANÁLISIS] El primero es que Cuba responda o que Washington ataque de nuevo. Trump dijo el lunes que no ha terminado. El segundo es la reacción de China a la ley de chips: Pekín promete contramedidas, pero no ha anunciado ninguna.
+
+## México
+
+[HECHO] El dólar cerró el lunes cerca de 19.90 pesos y la Bolsa Mexicana subió 0.31%, según Milenio, Infobae y Noticias SIN.
+
+## Qué sigue
+
+[ANÁLISIS] El miércoles se publican las minutas de la Reserva Federal, que darán pistas sobre las tasas en 2027. Con poco volumen por fin de año, un titular puede mover los precios más de lo normal.
+
+${INVEST}`,
+    context: "Wall Street cerró el lunes con bajas ligeras: el S&P 500 cedió 0.16% y el Nasdaq, 0.4%.",
+    whyItMatters: "Es la primera señal de que los mercados ven el ataque a Cuba como un hecho contenido.",
+    consequences: "Si se mantiene la calma, la atención volverá a las tasas y a los chips. Una escalada revertiría el rebote.",
+    mexicoImpact: "Un ambiente más tranquilo ayuda al peso, que se mantiene por debajo de 20 por dólar.",
+    sources: [
+      src("Yahoo Finance (Reuters) — Asia shares gain on hopes Cuba tensions will be brief", "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html"),
+      src("TradingKey — Kospi Retakes 5,200, Nikkei 225 Reclaims 60,000 as SK Hynix Surges", "https://tradingkey.com/analysis/stocks/more/262363424-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-2027-tradingkey"),
+      src("The Reader — Kospi, Nikkei rise: Asian markets snap two-day losing streak as tech stocks rally", "https://thereader.ai/news/market/kospi-nikkei-rise-asian-markets-snap-two-day-losing-streak-as-tech-stocks-rally-6b330e53b07d0624f41ce50c"),
+      src("Euronews — Wall Street slips and dollar rises after US strikes on Cuba", "https://euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"),
+      src("Babypips — Financial & Forex Market Recap: Dec. 28, 2026", "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"),
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 28 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-28-diciembre-2026"),
+      src("Infobae México — Dólar hoy en México: cotización de cierre del 28 de diciembre", "https://www.infobae.com/mexico/2026/12/28/dolar-hoy-en-mexico-cotizacion-de-cierre-del-28-de-diciembre/"),
+      src("Noticias SIN — BMV avanza 0.31% y el IPC supera las 71,000 unidades", "https://noticiassin.com/economia/2026/12/28/bmv-avanza-031-y-el-ipc-supera-las-71-000-unidades-2196958/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-29T01:58:00Z", slug: "explosiones-sur-beirut-fabrica-zapatos-hezbola-israel-niega-ataque-28-diciembre", kind: "breve",
+    title: "Tres explosiones sacuden el sur de Beirut; Hezbolá culpa a una fábrica de zapatos e Israel niega un ataque",
+    subtitle: "Ocurrieron dos días después de la muerte del jefe militar del grupo. Las versiones sobre la causa y las víctimas se contradicen.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["LBN", "ISR"], tags: ["Beirut", "Líbano", "Hezbolá", "Israel", "Dahiyeh"],
+    summary: [
+      "Las explosiones ocurrieron la madrugada del lunes 28 de diciembre.",
+      "Un diputado de Hezbolá habla de un incendio con sustancias químicas.",
+      "No hay un balance confirmado de víctimas.",
+    ],
+    body: `[HECHO] Tres explosiones sacudieron los suburbios del sur de Beirut, bastión de Hezbolá, la madrugada de este lunes 28 de diciembre, según Al Jazeera y Yeni Şafak.
+
+## Versiones enfrentadas
+
+[HECHO] El ejército de Israel negó haber atacado la zona, según Ynet y Business Standard.
+
+[DECLARACIÓN: Ibrahim al-Moussawi] El diputado de Hezbolá atribuyó las explosiones a un incendio en una fábrica de zapatos, donde reaccionaron disolventes y otros químicos, según Arab News y Al Jazeera.
+
+[EN DESARROLLO] No todos aceptan esa explicación. Los primeros reportes, con fuentes de seguridad libanesas, hablaban de un ataque israelí. El centro israelí Alma, dedicado a seguir a Hezbolá, plantea que pudo tratarse de una instalación militar oculta. Ninguna de esas versiones está comprobada.
+
+## Las víctimas
+
+[EN DESARROLLO] Tampoco hay acuerdo. Al-Moussawi dijo que no hubo heridos, mientras que otros reportes mencionan ambulancias y personas lesionadas. Argus Global 360 no da una cifra porque no existe una confirmada.
+
+## Por qué hay tanta tensión
+
+[HECHO] El sábado, Israel mató cerca de Beirut al jefe militar de Hezbolá, y el grupo confirmó su muerte. Israel bombardeó después el valle de la Bekaa.
+
+[ANÁLISIS] Lo llamativo es que Hezbolá e Israel coinciden en negar un ataque. Si fue un accidente, ambos dicen la verdad. Si no lo fue, a los dos puede convenirles callar: al grupo, para no admitir una pérdida, y a Israel, para no abrir otro frente. Con la información disponible no se puede saber.
+
+## Qué sigue
+
+[ANÁLISIS] La clave será si las autoridades libanesas publican un peritaje y si permiten el acceso de la prensa al lugar.`,
+    context: "Los suburbios del sur de Beirut, conocidos como Dahiyeh, son una zona densamente poblada y han sido blanco de ataques israelíes en varias ocasiones.",
+    whyItMatters: "Un error al atribuir la explosión podría provocar una represalia en el momento más tenso de las últimas semanas.",
+    consequences: "Si se demuestra que había material militar entre viviendas, crecerá la presión interna sobre Hezbolá.",
+    mexicoImpact: "Sin efecto directo. En México vive una amplia comunidad de origen libanés con familiares en el país.",
+    mapEvent: { lat: 33.8500, lng: 35.5150, kind: "evento", label: "Suburbios del sur de Beirut (ubicación aproximada)" },
+    sources: [
+      src("Al Jazeera — Three blasts rock Lebanon's Beirut suburbs", "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"),
+      src("Yeni Şafak — Three explosions heard in Beirut's Dahieh district", "https://en.yenisafak.com/world/three-explosions-heard-in-beiruts-dahieh-district-3727234"),
+      src("Ynet — Hezbollah lawmaker blames Beirut explosions on factory fire after Israel denies strikes", "https://www.ynetnews.com/article/ryq2oqyzmg"),
+      src("Business Standard — Israel denies strike on Beirut suburbs after fire triggers explosions", "https://www.business-standard.com/world-news/israel-denies-strike-on-beirut-suburbs-after-fire-triggers-explosions-126122800165_1.html"),
+      src("Arab News — Explosions in south Beirut caused by factory chemical reaction, Hezbollah says", "https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996"),
+      src("Al Jazeera — Hezbollah MP says Beirut shoe factory blast was caused by chemical fire", "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire"),
+      src("Alma Research — The Explosions in the Al-Madi Neighborhood of Beirut's Dahieh", "https://israel-alma.org/the-explosions-in-the-al-madi-neighborhood-of-beiruts-dahieh-a-shoe-factory-malfunction-or-the-exposure-of-concealed-hezbollah-military-infrastructure/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },
 ];
 

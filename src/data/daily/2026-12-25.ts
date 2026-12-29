@@ -55,14 +55,14 @@ const day: NewsSeed[] = [
     authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-26T12:56:00Z", slug: "finlandia-derriba-misil-crucero-ruso-kh-101-stubb-pyhajarvi", kind: "noticia",
+    at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-29T01:58:00Z", slug: "finlandia-derriba-misil-crucero-ruso-kh-101-stubb-pyhajarvi", kind: "noticia",
     title: "Finlandia cree que el objeto que derribó el miércoles era un misil de crucero ruso con explosivos",
     subtitle: "El presidente Alexander Stubb lo identifica como un Kh-101, pero dice que no hay indicios de un ataque deliberado.",
     category: "defensa", regions: ["europa", "rusia-ucrania"], countries: ["FIN", "RUS"], tags: ["Finlandia", "Rusia", "OTAN", "misil", "Kh-101", "Stubb"],
     summary: [
       "El objeto cruzó desde Rusia y estuvo unos 35 minutos en el espacio aéreo finlandés.",
       "Un caza F/A-18 lo derribó sobre una zona poco poblada; no hubo heridos.",
-      "La investigación sigue abierta y Moscú no había respondido a Helsinki.",
+      "Putin reconoció el 28 de diciembre que era ruso y alegó un fallo técnico.",
     ],
     body: `[HECHO] El presidente de Finlandia, Alexander Stubb, dijo este viernes 25 de diciembre que el objeto derribado el miércoles por la fuerza aérea de su país era, con alta probabilidad, un misil de crucero ruso cargado con explosivos. Lo informan Yle, NBC News y ABC News (AP).
 
@@ -72,7 +72,7 @@ const day: NewsSeed[] = [
 
 [DECLARACIÓN: Alexander Stubb] El mandatario afirmó que no hay motivos para pensar que el misil iba dirigido contra Finlandia y que el país no enfrenta una amenaza militar directa, según NBC News y El Español.
 
-[EN DESARROLLO] La identificación es la evaluación del presidente. La investigación continúa y las autoridades no han explicado por qué el misil terminó en territorio finlandés.
+[HECHO] Actualización del 28 de diciembre: Vladimir Putin llamó a Stubb, reconoció que el misil era ruso y lo atribuyó a un fallo técnico, según The Moscow Times y CBC. La investigación finlandesa continúa, según Infobae y Demócrata.
 
 ## Cómo ocurrió
 
@@ -86,7 +86,7 @@ const day: NewsSeed[] = [
 
 [HECHO] El secretario general de la OTAN, Mark Rutte, expresó su respaldo a Finlandia y habló de reforzar la defensa del flanco oriental, según LBC y Demócrata.
 
-[HECHO] La guardia fronteriza finlandesa pidió información a su contraparte rusa y no había recibido respuesta, según Helsinki Times y Demócrata.
+[HECHO] En los primeros días, la guardia fronteriza finlandesa pidió información a su contraparte rusa y no recibió respuesta, según Helsinki Times y Demócrata.
 
 [ANÁLISIS] El dato más delicado es el tiempo. Un arma con explosivos recorrió durante más de media hora el cielo de un país de la OTAN antes de ser derribada. Eso puede mostrar prudencia, porque se buscó una zona despoblada, pero también plantea dudas sobre la vigilancia de una frontera de más de 1,300 kilómetros.
 
@@ -110,8 +110,12 @@ const day: NewsSeed[] = [
       src("LBC — Nato to strengthen defences after Finland airspace violation", "https://www.lbc.co.uk/article/nato-strengthen-defences-finland-airspace-violation-5Hjdptd_2/"),
       src("Demócrata — Finlandia investiga la incursión de un misil Kh-101", "https://www.democrata.es/internacional/finlandia-apunta-a-un-misil-de-crucero-ruso-kh-101-en-la-incursion-aerea-de-diciembre/"),
       src("Hype Aero — Finland's 2 F/A-18s shoot down object after 35 minutes in its airspace", "https://hype.aero/cluster/finlands-2-fa-18s-shoot-down-object-after-35-minutes-in-its-airspace/3e5a92a7-fb2f-4da1-9e31-6a5d8e98c2a7/"),
+      src("The Moscow Times — Putin Blames 'Technical Malfunction' for Missile Entering Finland", "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"),
+      src("CBC — Putin apologizes to Finland president for Russian missile incursion", "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"),
+      src("Infobae — Finlandia mantiene la investigación pese a la llamada de Putin", "https://www.infobae.com/america/agencias/2026/12/28/finlandia-mantiene-la-investigacion-sobre-la-entrada-de-un-misil-ruso-pese-a-la-llamada-de-putin/"),
+      src("Demócrata — Finlandia mantiene la investigación del misil ruso", "https://www.democrata.es/internacional/finlandia-mantiene-la-investigacion-del-misil-ruso-pese-a-la-llamada-de-putin-a-stubb/"),
     ],
-    developing: true, authorName: DESK, authorRole: "Defensa",
+    developing: false, authorName: DESK, authorRole: "Defensa",
   },
   {
     at: "2026-12-25T12:55:00Z", updatedAt: "2026-12-27T12:55:00Z", eventDate: "2026-12-24T20:00:00Z", slug: "trump-decidira-proximas-semanas-accion-militar-cuba-nbc-diaz-canel", kind: "noticia",
