@@ -752,6 +752,385 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
     ],
     developing: true, authorName: DESK, authorRole: "Política",
   },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "rusia-ucrania-canje-1400-prisioneros-belarus-30-31-diciembre-trump-tregua-ano-nuevo", kind: "noticia", featured: true,
+    title: "Rusia y Ucrania canjearán 1,400 prisioneros antes de Año Nuevo, anuncia Trump",
+    subtitle: "Serán 700 por cada lado, en Belarús, el 30 y el 31 de diciembre. Con este intercambio termina el acuerdo negociado en Abu Dabi.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa", "estados-unidos-canada"], countries: ["UKR", "RUS", "USA", "BLR"], tags: ["prisioneros de guerra", "canje", "Trump", "Abu Dabi", "Belarús", "tregua de Año Nuevo"],
+    summary: [
+      "El acuerdo completo cubre a 3,404 personas, la mitad de cada país.",
+      "La tregua de Año Nuevo empieza el miércoles a las 15:01, hora del centro de México.",
+      "Al publicar esta nota no había confirmación de que el canje se hubiera realizado.",
+    ],
+    body: `[HECHO] Donald Trump anunció este martes 29 de diciembre que Rusia y Ucrania intercambiarán 1,400 prisioneros de guerra en Belarús, el 30 y el 31 de diciembre, según RTÉ, The Hill y The Kyiv Independent.
+
+[HECHO] Serán 700 de cada lado, según The Kyiv Independent y The Hill.
+
+[EN DESARROLLO] El canje estaba programado, no concluido, en los reportes consultados al cierre de esta nota.
+
+## La última parte de un acuerdo mayor
+
+[HECHO] El acuerdo se negoció en Abu Dabi con mediación de Estados Unidos. Prevé el regreso de 3,404 personas, repartidas por igual entre los dos países, según RTÉ, The Hill y Kyiv Post.
+
+[HECHO] Las entregas anteriores se hicieron a mediados de diciembre. Con ellas volvieron a casa 2,004 personas, según Kyiv Post. Los 1,400 que faltan completan la cifra pactada.
+
+## Cuándo empieza la tregua
+
+[HECHO] La pausa de Año Nuevo comienza a las 00:01 del 31 de diciembre, hora de Moscú, según The Hill y Kyiv Post. Son las 15:01 del miércoles 30 en el centro de México. Debe durar 48 horas.
+
+[HECHO] La tregua de Navidad terminó con acusaciones mutuas de violaciones. Habrá una tercera pausa del 6 al 8 de enero, por la Navidad ortodoxa.
+
+## Qué significa
+
+[ANÁLISIS] Los canjes son lo que mejor ha funcionado en esta negociación. Cada parte recibe algo concreto el mismo día y ninguna tiene que ceder territorio. Por eso avanzan aunque los combates sigan.
+
+[ANÁLISIS] No conviene leerlos como señal de paz cercana. El lunes, el canciller ruso, Serguéi Lavrov, descartó un alto el fuego permanente. Además, Kiev recibió otro ataque con misiles horas antes de la pausa.
+
+[ANÁLISIS] Este canje también agota el acuerdo de Abu Dabi. Si no se negocia uno nuevo, enero empezará sin un mecanismo pactado para más liberaciones masivas.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que confirmar que las dos entregas se completen, que la tregua se respete y que alguna de las partes proponga otra lista de prisioneros.`,
+    context: "Rusia y Ucrania acordaron en diciembre tres pausas de 48 horas y un canje por etapas, con mediación de Estados Unidos.",
+    whyItMatters: "Es la etapa final del mayor acuerdo de intercambio de prisioneros desde el inicio de la invasión rusa a gran escala.",
+    consequences: "Si se cumple, da crédito a la mediación estadounidense; si falla, debilita la tregua que empieza el mismo día.",
+    mexicoImpact: "Sin efecto inmediato. Un avance real en la negociación aliviaría la presión sobre la energía, los granos y los fertilizantes que México compra.",
+    mapEvent: { lat: 53.9, lng: 27.5667, kind: "diplomacia", label: "Belarús (referencia: Minsk; no se informó el punto exacto)" },
+    sources: [
+      src("RTÉ — Russia and Ukraine to exchange 1,400 prisoners - Trump", "https://www.rte.ie/news/world/2026/1229/1604195-prisoner-swap-ukraine/"),
+      src("The Hill — Donald Trump announces end-of-year POW swap between Ukraine and Russia", "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/"),
+      src("The Kyiv Independent — Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says", "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/"),
+      src("Kyiv Post — 1,400 POWs Home for New Year: Trump Announces Ukraine-Russia Swap", "https://www.kyivpost.com/post/94185"),
+      src("Kyiv Post — 2,004 POWs Return Home in Ukraine-Russia Swap", "https://www.kyivpost.com/post/93201"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", slug: "rusia-ataca-kiev-misiles-balisticos-tres-heridos-horas-antes-tregua-30-diciembre-2026", kind: "noticia", featured: true,
+    title: "Rusia ataca Kiev con misiles balísticos horas antes de la tregua de Año Nuevo; hay tres heridos",
+    subtitle: "Un edificio de servicios sociales fue alcanzado en la orilla oriental del Dniéper. Zelenski había advertido de un ataque antes de la pausa.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "misiles balísticos", "Klitschko", "tregua de Año Nuevo", "Rusia", "Ucrania"],
+    summary: [
+      "Las explosiones se oyeron en la madrugada del miércoles 30 de diciembre, hora local.",
+      "Los primeros reportes no hablan de muertos.",
+      "La pausa de 48 horas empieza esta noche en Kiev.",
+    ],
+    body: `[HECHO] Rusia atacó Kiev con misiles balísticos en la madrugada del miércoles 30 de diciembre, tarde del martes en el centro de México. Hay tres heridos, según The Kyiv Independent y ASEAN Now, que citan a la administración militar de la ciudad.
+
+[HECHO] Un edificio de servicios sociales fue alcanzado en el distrito Dniprovskyi, según The Kyiv Independent y ASEAN Now. El alcalde, Vitali Klitschko, informó también de restos caídos sobre un conjunto de garajes en el distrito Darnytskyi.
+
+[EN DESARROLLO] Son datos de las primeras horas. El número de heridos y los daños pueden cambiar. En los reportes consultados no se mencionan muertos.
+
+## Un ataque anunciado
+
+[HECHO] Volodímir Zelenski había advertido de que Moscú preparaba un ataque grande antes de la tregua, según Al Jazeera y The Journal. La inteligencia ucraniana hablaba de unos 70 misiles.
+
+[EN DESARROLLO] No está claro si este es ese ataque. Los reportes iniciales describen un bombardeo limitado a la capital, y quedaban horas antes de la pausa.
+
+## La cuenta regresiva
+
+[HECHO] La tregua empieza a las 23:01 del miércoles en Kiev, según France 24 y Kyiv Post. En el centro de México serán las 15:01.
+
+[HECHO] Con la primera pausa pasó algo parecido. El 26 de diciembre, poco después de que terminara la tregua de Navidad, otro ataque con misiles balísticos dejó al menos un muerto en Kiev.
+
+## Qué significa
+
+[ANÁLISIS] El patrón ya se ve con claridad: las treguas cortas concentran los ataques en las horas anteriores y posteriores. Para los habitantes de Kiev, los días más peligrosos pueden ser los que rodean a la pausa.
+
+[ANÁLISIS] El momento también tiene lectura política. El ataque llegó horas después de que Trump anunciara el canje de 1,400 prisioneros. Moscú muestra que negocia sin bajar la presión militar.
+
+## Qué sigue
+
+[ANÁLISIS] Falta el balance de la fuerza aérea ucraniana sobre los misiles lanzados y derribados. También hay que ver si hay más ataques durante el día y si la tregua entra en vigor a la hora prevista.`,
+    context: "Es la segunda de tres pausas de 48 horas acordadas con mediación de Estados Unidos para las fiestas de fin de año.",
+    whyItMatters: "Pone a prueba una tregua que todavía no empieza y a la mediación estadounidense que la hizo posible.",
+    consequences: "Podría haber una respuesta ucraniana antes de la pausa y más acusaciones mutuas durante ella.",
+    mexicoImpact: "Sin efecto directo. Para quienes tienen familiares en Ucrania, conviene seguir los avisos de las autoridades locales.",
+    mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
+    sources: [
+      src("The Kyiv Independent — Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins", "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"),
+      src("ASEAN Now — Russia hits Kyiv with missiles hours before the New Year truce", "https://aseannow.com/worldnews/russia-hits-kyiv-with-missiles-hours-before-the-new-year-truce-r3248"),
+      src("France 24 — Russian missile attack hits Kyiv hours before New Year ceasefire", "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"),
+      src("Kyiv Post — Zelensky's Warning Comes True as Russian Missiles Rock Kyiv Ahead of New Year Truce", "https://www.kyivpost.com/post/94190"),
+      src("Al Jazeera — Zelenskyy warns Russia planning significant New Year's Eve missile attack", "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"),
+      src("The Journal — Zelenskyy says Russia is planning 'massive strike' ahead of New Year ceasefire", "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"),
+      src("PBS — Russia hits Kyiv with missiles after Christmas truce ends, killing 1", "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "google-robo-codigo-gemini-4-hydrogen-carbon-alphabet-sec-fbi-credencial-empleado", kind: "noticia", featured: true,
+    title: "Google confirma el robo de código de dos modelos Gemini 4; no aclara si se llevaron los «pesos»",
+    subtitle: "Un atacante usó la credencial de un empleado para entrar a un entorno de pruebas en Navidad. La empresa dice que no hubo acceso a datos de usuarios.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Google", "Gemini", "Alphabet", "ciberseguridad", "inteligencia artificial", "FBI"],
+    summary: [
+      "La intrusión ocurrió el 24 y el 25 de diciembre.",
+      "Afectó a Gemini 4 Hydrogen y Gemini 4 Carbon.",
+      "El atacante no ha sido identificado en público.",
+    ],
+    body: `[HECHO] Un atacante copió código de dos modelos de inteligencia artificial de Google, Gemini 4 Hydrogen y Gemini 4 Carbon. Alphabet, su matriz, lo informó este martes 29 de diciembre al regulador bursátil de Estados Unidos, según BleepingComputer y CNBC.
+
+[HECHO] La intrusión ocurrió el 24 y el 25 de diciembre en un entorno de pruebas en la nube separado del resto, según los mismos medios. El atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado. Google ya bloqueó ese acceso.
+
+## Lo que Google dice que no pasó
+
+[DECLARACIÓN: Google] La empresa afirma que no hay señales de alteración de los modelos ni de acceso a datos de clientes, usuarios o entrenamiento, según BleepingComputer y CNBC. Tampoco ve indicios de que se tocaran modelos aún no lanzados.
+
+## Lo que falta saber
+
+[EN DESARROLLO] Google no ha dicho cuánto código se copió. Tampoco ha aclarado si el atacante obtuvo los «pesos» de los modelos, según Decrypt y Xataka México.
+
+[ANÁLISIS] Esa es la diferencia importante. El código describe cómo funciona el programa. Los pesos son los valores que el modelo aprendió en su entrenamiento, la parte más cara de producir. Con el código solo, un rival aprende métodos; con los pesos, podría intentar hacer funcionar una copia.
+
+## La investigación
+
+[HECHO] El FBI investiga el caso, según el Financial Times, citado por Decrypt y Xataka México. La agencia no lo ha confirmado.
+
+[EN DESARROLLO] No hay un responsable señalado oficialmente. Una exfuncionaria del FBI dijo al Financial Times que China o Rusia serían los destinatarios más probables. Es una opinión, no un hallazgo.
+
+## El golpe en bolsa
+
+[HECHO] Las acciones de Alphabet bajaron el martes. CNBC sitúa la caída en cerca de 1.6%; otros medios dan cifras algo menores.
+
+## Qué puede hacer usted
+
+No hay indicios de que se hayan expuesto cuentas personales. Aun así, estos casos atraen fraudes: desconfíe de correos que pidan «verificar» su cuenta por el hackeo y active la verificación en dos pasos.
+
+## Qué sigue
+
+[ANÁLISIS] El dato que hay que esperar es si se copiaron los pesos. También puede crecer la presión en Washington para exigir controles más estrictos a los laboratorios de inteligencia artificial.
+
+${INVEST}`,
+    context: "Los modelos avanzados de inteligencia artificial cuestan enormes sumas y se consideran activos estratégicos en la competencia entre Estados Unidos y China.",
+    whyItMatters: "Muestra que una sola credencial puede abrir la puerta a la tecnología más valiosa de una de las mayores empresas del mundo.",
+    consequences: "Puede haber nuevas reglas de seguridad para los laboratorios de IA y más tensión si se atribuye el robo a otro país.",
+    mexicoImpact: "Empresas y usuarios mexicanos usan Gemini y otros servicios de Google. La compañía asegura que sus datos no fueron afectados.",
+    sources: [
+      src("BleepingComputer — Google confirms hackers stole Gemini 4 AI model code in breach", "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"),
+      src("CNBC — Google says attacker stole code of Gemini AI models in cyber breach", "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"),
+      src("Decrypt — FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model", "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"),
+      src("Xataka México — Google confirmó que hackers obtuvieron copias del código de Gemini", "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque"),
+      src("Invezz — Resumen vespertino: hackeo de Gemini golpea a Alphabet", "https://invezz.com/es/noticias/2026/12/29/resumen-vespertino-lideres-de-ia-compareceran-ante-el-congreso-hackeo-de-gemini-golpea-a-alphabet/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T21:00:00Z", slug: "cierre-mercados-29-diciembre-2026-nasdaq-micron-oro-minimo-un-mes-brent-89-bmv-peso-1989", kind: "noticia",
+    title: "El oro cae a un mínimo de un mes y el Brent cierra debajo de 90 dólares; el peso resiste en 19.89",
+    subtitle: "Wall Street bajó por segundo día, arrastrado por Micron y Alphabet. La Bolsa Mexicana cortó una racha de cuatro alzas.",
+    category: "trading", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Wall Street", "Nasdaq", "Micron", "oro", "Brent", "peso mexicano", "BMV"],
+    summary: [
+      "El Nasdaq perdió 0.61% y el S&P 500, cerca de 0.3%.",
+      "El oro bajó alrededor de 1.4%, presionado por el dólar y los bonos.",
+      "La Fed publica el miércoles las minutas de su última reunión.",
+    ],
+    body: `[HECHO] Wall Street cerró a la baja este martes 29 de diciembre. El S&P 500 terminó en 7,393.40 puntos, el Nasdaq en 24,936.33 y el Dow Jones en 50,455.94, según CNBC y WTOP (AP).
+
+- **S&P 500:** cerca de −0.3%
+- **Nasdaq:** −0.61%
+- **Dow Jones:** alrededor de −0.1%
+
+## Por qué bajó
+
+[HECHO] Micron cayó cerca de 4.5% por la expectativa de que los precios de las memorias suban con menos fuerza, según CNBC y The Motley Fool. Alphabet también retrocedió, tras revelar el robo de código de dos modelos Gemini.
+
+[HECHO] El rendimiento del bono del Tesoro a 10 años rondó 5.06%, según CNBC y TalkMarkets.
+
+[ANÁLISIS] Cuando un bono del gobierno paga más de 5%, las acciones caras tienen que justificar mejor su precio. Eso pesa sobre todo en las tecnológicas.
+
+## Oro y petróleo
+
+[HECHO] El oro perdió cerca de 1.4% y tocó su nivel más bajo en un mes, según TalkMarkets y FX Broker Trust. CNBC lo ubicó en 3,553.50 dólares por onza.
+
+[EN DESARROLLO] El mínimo exacto varía según el proveedor: los reportes van de unos 3,537 a 3,565 dólares.
+
+[HECHO] El Brent cerró en 89.37 dólares por barril, con una baja de 0.87%, y el WTI en 78.93, según The Nation Thailand y The Circuitry. Los dos habían subido más de 1% durante el día por los ataques a buques cerca de Ormuz.
+
+[ANÁLISIS] El mercado no ve todavía una interrupción grave del suministro. Con poca operación de fin de año, los movimientos pueden exagerarse en ambos sentidos.
+
+## México
+
+[HECHO] El peso cerró en 19.89 por dólar, casi sin cambio, según La Jornada y EFE, con datos del Banco de México. Milenio lo reportó en 19.90.
+
+[HECHO] La Bolsa Mexicana bajó 0.34%, a 70,801 puntos, y rompió una racha de cuatro sesiones al alza, según EFE y UDG TV. Entre las emisoras con más pérdidas estuvieron Peñoles y Grupo México.
+
+[ANÁLISIS] Que las mineras estén entre las más golpeadas es coherente con la baja del oro. La calma del peso, en cambio, destaca en una semana de choque verbal con Washington por Cuba.
+
+## Qué sigue
+
+[HECHO] La Reserva Federal publica este miércoles las minutas de su reunión de diciembre. Los mercados de Estados Unidos no abren el viernes 1 de enero.
+
+[ANÁLISIS] Si las minutas muestran a más miembros a favor de otra alza de tasas, el dólar podría fortalecerse y el oro seguir bajo presión.
+
+${INVEST}`,
+    context: "La Fed subió su tasa el 9 de diciembre al rango de 4.00% a 4.25%. El mercado busca pistas sobre nuevas alzas en 2027.",
+    whyItMatters: "Tasas altas en Estados Unidos encarecen el crédito e influyen en el peso, las bolsas y el precio del oro.",
+    consequences: "Las minutas de la Fed pueden mover el dólar y los metales en un mercado con poca liquidez.",
+    mexicoImpact: "Un peso estable ayuda a contener el costo de las importaciones. La baja del petróleo reduce los ingresos por exportación, y la del oro afecta a las mineras.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo, no corresponde a la sesión descrita."),
+    sources: [
+      src("CNBC — S&P 500 books back-to-back losses as long-dated Treasury yields climb", "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"),
+      src("WTOP (AP) — How major US stock indexes fared Tuesday 12/29/2026", "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"),
+      src("The Motley Fool — Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise", "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"),
+      src("TalkMarkets — Gold Slides To One-Month Low As Hawkish Fed Outlook Weighs", "https://talkmarkets.com/article/gold-slides-to-one-month-low-as-hawkish-fed-outlook-weighs"),
+      src("FX Broker Trust — Gold Falls to One-Month Low as Fed Minutes Loom", "https://www.fxbrokertrust.com/insights/gold-falls-to-onemonth-low-as-fed-minutes-loom"),
+      src("The Nation Thailand — Brent ends below US$90 on Dec 29 despite Gulf tanker attacks", "https://www.nationthailand.com/news/world/40075221"),
+      src("The Circuitry — Brent settles at $89.37 and WTI at $78.93", "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"),
+      src("La Jornada — Resiste peso mexicano fortaleza del dólar", "https://www.jornada.com.mx/noticia/2026/12/29/economia/resiste-peso-mexicano-fortaleza-del-dolar-en-medio-de-incertidumbre-por-ataque-de-eu-contra-cuba"),
+      src("Infobae (EFE) — Bolsa mexicana cae 0,34 %, rompe racha de cuatro sesiones al alza", "https://www.infobae.com/america/agencias/2026/12/29/bolsa-mexicana-cae-034-rompe-racha-de-cuatro-sesiones-al-alza-y-baja-a-708012-puntos/"),
+      src("UDG TV — Bolsa Mexicana de Valores cierra con pérdida del 0.34%", "https://udgtv.com/noticias/bolsa-mexicana-de-valores-pierde-0-34-este-martes/342570"),
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 29 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-29-diciembre-2026"),
+    ],
+    developing: false, authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-28T12:00:00Z", slug: "el-tejus-argentina-n-nueva-familia-michoacana-extorsion-metepec-toluca-penal-santiaguito", kind: "noticia",
+    title: "Ingresan al penal de Santiaguito a dos acusados de extorsionar comercios en Metepec y Toluca",
+    subtitle: "Luis Enrique «N», «El Tejus», y Argentina «N» fueron detenidos en Michoacán. Las autoridades los vinculan con La Nueva Familia Michoacana.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["extorsión", "La Nueva Familia Michoacana", "Metepec", "Toluca", "Marina", "Fiscalía del Estado de México"],
+    summary: [
+      "La acusación habla de una cuota de 20 mil pesos al mes a una víctima de Metepec.",
+      "Según la Marina, ubicaban negocios y pasaban los datos a una célula criminal.",
+      "Un juez debe resolver su situación jurídica.",
+    ],
+    body: `[HECHO] Luis Enrique «N», alias «El Tejus», y Argentina «N» fueron ingresados al penal de Santiaguito, en Almoloya de Juárez, acusados de extorsión. Lo reportan El Heraldo Estado de México y La Jornada Estado de México con información de la fiscalía estatal.
+
+[HECHO] Los dos fueron detenidos en Michoacán. Tenían órdenes de aprehensión por extorsión agravada, libradas por un juez de Toluca, según Infobae y El Heraldo de México. Conservan la presunción de inocencia.
+
+[EN DESARROLLO] Las fuentes no coinciden en la fecha ni en el punto exacto. Unas hablan del 27 de diciembre y otras del 28. Unas ubican la captura en la carretera Morelia–Huetamo, cerca de Carácuaro, y otras en la Huetamo–Tiquicheo.
+
+## De qué se les acusa
+
+[HECHO] Según la acusación, exigieron a una víctima en Metepec 20 mil pesos al mes, informan Infobae y Comunicación XXI.
+
+[DECLARACIÓN: Secretaría de Marina] La pareja presuntamente identificaba negocios en Toluca y Metepec. Después pasaba la información a los líderes de una célula, que elegían a las víctimas, según Infobae y Noticaribe.
+
+[HECHO] En el operativo participaron la Marina, el Centro Nacional de Inteligencia, las fiscalías de los dos estados y la policía de Metepec, según Infobae y El Heraldo de México.
+
+## Qué significa
+
+[ANÁLISIS] Si la acusación se sostiene, el caso muestra cómo empieza una extorsión: antes de la llamada o la visita, alguien observa el negocio, calcula cuánto vende y averigua quién decide. Por eso importa detener a quien recopila los datos y no solo a quien cobra.
+
+[ANÁLISIS] El alcance es limitado. Los reportes no informan de la captura del jefe de la célula, y la red puede reemplazar a sus informantes.
+
+## Si le ocurre a usted
+
+La línea antiextorsión es el 089 y recibe denuncias anónimas. No entregue datos por teléfono, guarde mensajes y números, y evite hacer depósitos antes de pedir ayuda. En una emergencia, llame al 911.
+
+## Qué sigue
+
+[ANÁLISIS] Falta saber si el juez los vincula a proceso y si otras víctimas denuncian.`,
+    context: "La Nueva Familia Michoacana opera en Michoacán, Guerrero y el Estado de México, y las autoridades la señalan por extorsiones a comercios.",
+    whyItMatters: "La extorsión golpea directamente a pequeños negocios y encarece la vida diaria en el Valle de Toluca.",
+    consequences: "El proceso podría llevar a más integrantes de la célula o quedarse en dos detenciones.",
+    mexicoImpact: "Directo para comerciantes de Toluca, Metepec y municipios vecinos.",
+    mapEvent: { lat: 19.2514, lng: -99.6047, kind: "evento", label: "Metepec, Estado de México" },
+    sources: [
+      src("El Heraldo Estado de México — Ingresa FGJEM al «Tejus» y «La Argentina» al penal de Santiaguito", "https://estadodemexico.heraldodemexico.com.mx/municipios/2026/12/29/ingresa-fgjem-al-tejus-y-la-argentina-de-lnfm-al-penal-de-santiaguito-14190.html"),
+      src("La Jornada Estado de México — «Tejus» y «La Argentina» son recluidos en Santiaguito", "https://lajornadaestadodemexico.com/tejus-y-la-argentina-de-lnfm-son-recluidos-en-santiaguito/"),
+      src("Infobae México — El Tejus y La Argentina son acusados de extorsión", "https://www.infobae.com/mexico/2026/12/29/sigue-desmantelamiento-contra-la-nueva-familia-michoacana-ejecutan-orden-de-aprehension-contra-el-tejus-y-la-argentina-por-extorsion/"),
+      src("El Heraldo de México — Caen presuntos operadores de La Nueva Familia Michoacana", "https://heraldodemexico.com.mx/nacional/2026/12/28/caen-el-canelo-y-el-tejus-presuntos-operadores-de-la-nueva-familia-michoacana-2939989.html"),
+      src("Comunicación XXI — «Paga 20 mil o habrá daño»: exigían estos dos en Metepec", "https://comunicacionxxi.com/paga-20-mil-exigian-estos-dos-metepec/"),
+      src("Noticaribe — Detienen a dos presuntos operadores vinculados con red de extorsión a comerciantes", "https://noticaribe.com.mx/2026/12/28/detienen-a-dos-presuntos-operadores-de-la-nueva-familia-michoacana-vinculados-con-red-de-extorsion-a-comerciantes/"),
+      src("Debate — Caen en Michoacán «El Tejus» y Argentina «N»", "https://www.debate.com.mx/policiacas/caen-en-michoacan-el-tejus-y-argentina-n-presuntos-operadores-de-extorsion-de-la-nueva-familia-michoacana-20261229-0025.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T01:20:00Z", slug: "catemaco-asesinan-unicornio-negro-brujo-mayor-esposa-veracruz-fiscalia-sin-detenidos", kind: "noticia",
+    title: "Asesinan en Catemaco al «Unicornio Negro», conocido como Brujo Mayor, y a su esposa",
+    subtitle: "La pareja fue atacada a tiros en su camioneta. Dos menores que viajaban con ellos sobrevivieron y no hay detenidos.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Catemaco", "Veracruz", "Unicornio Negro", "homicidio", "Fiscalía de Veracruz"],
+    summary: [
+      "El ataque ocurrió el lunes 28 de diciembre, alrededor de las 19:20.",
+      "La fiscalía investiga un doble homicidio doloso.",
+      "El motivo no se ha establecido.",
+    ],
+    body: `[HECHO] Edwin Jaziel Baxín Sánchez, conocido como «Unicornio Negro» y Brujo Mayor de Catemaco, y su esposa, Loreny Mixel Flores Martínez, fueron asesinados a tiros la noche del lunes 28 de diciembre en ese municipio del sur de Veracruz, según Infobae y El Financiero.
+
+[HECHO] Viajaban en una camioneta cuando hombres armados los interceptaron y dispararon, alrededor de las 19:20. Fue cerca de las instalaciones de la Comisión Federal de Electricidad, según Infobae y 24 Horas.
+
+[HECHO] Dos menores que iban en el vehículo sobrevivieron, según Infobae y Tribuna.
+
+## La investigación
+
+[HECHO] La Fiscalía de Veracruz abrió una carpeta por homicidio doloso. No hay detenidos ni un motivo confirmado, según Infobae y SDP Noticias.
+
+[EN DESARROLLO] Las versiones no coinciden sobre dónde murieron. Unas señalan que él llegó con vida al hospital; otra, atribuida a la fiscalía, dice que ambos fueron encontrados sin vida en el lugar.
+
+## La denuncia previa
+
+[HECHO] Días antes, Baxín Sánchez había denunciado en redes que alguien usaba su nombre para estafar a personas que buscaban sus servicios, según El Financiero e Infobae.
+
+[EN DESARROLLO] Las autoridades no han relacionado esa denuncia con el crimen. Tampoco lo hacemos aquí.
+
+## Qué significa
+
+[ANÁLISIS] Catemaco vive en buena parte del turismo y de su fama ligada a la brujería. Un doble homicidio en una de sus entradas, en plena temporada de vacaciones, afecta a los vecinos y también a quienes dependen de los visitantes.
+
+[ANÁLISIS] La notoriedad de la víctima ha llenado las redes de teorías sobre presagios y rituales. Nada de eso es una línea de investigación. Lo útil son las cámaras, los casquillos y los testimonios.
+
+## Qué sigue
+
+[ANÁLISIS] Falta que la fiscalía aclare el motivo, identifique a los agresores y garantice la protección de los menores. Este medio no publicará datos que permitan identificarlos.`,
+    context: "Es el segundo ataque con dos muertos que reportamos en el sur de Veracruz en pocos días, tras el del bar La Grandota, en Coatzacoalcos. No hay indicios de que estén relacionados.",
+    whyItMatters: "Es un crimen contra una figura muy conocida en un destino turístico y ocurrió frente a dos menores.",
+    consequences: "Aumentará la presión sobre la fiscalía estatal para dar resultados y sobre las autoridades para reforzar la seguridad en Los Tuxtlas.",
+    mexicoImpact: "Afecta la percepción de seguridad en una zona turística de Veracruz durante las fiestas.",
+    mapEvent: { lat: 18.4214, lng: -95.1131, kind: "evento", label: "Catemaco, Veracruz" },
+    sources: [
+      src("Infobae México — Unicornio Negro, Brujo Mayor de Catemaco, y su esposa son asesinados a balazos", "https://www.infobae.com/mexico/2026/12/29/unicornio-negro-brujo-mayor-de-catemaco-y-su-esposa-son-asesinados-a-balazos-en-veracruz/"),
+      src("El Financiero — ¿Qué le pasó a «Unicornio Negro», Brujo Mayor de Catemaco?", "https://www.elfinanciero.com.mx/espectaculos/2026/12/29/que-le-paso-a-unicornio-negro-brujo-mayor-de-catemaco-asi-fue-el-ataque-armado-en-el-que-murio/"),
+      src("24 Horas — Asesinan al «Unicornio Negro» en Catemaco: qué investiga la Fiscalía", "https://24-horas.mx/estados/asesinan-al-unicornio-negro-en-catemaco-quien-era-el-brujo-mayor-y-que-investiga-la-fiscalia/"),
+      src("Tribuna — Dos menores resultaron ilesos tras el asesinato en Catemaco", "https://tribuna.com.mx/seguridad/2026/12/29/asesinan-a-unicornio-negro-brujo-mayor-de-catemaco-y-a-su-esposa-en-veracruz-esto-se-sabe_740466/"),
+      src("SDP Noticias — Fiscalía de Veracruz busca esclarecer el asesinato del Unicornio Negro", "https://www.sdpnoticias.com/estados/veracruz/fiscalia-de-veracruz-busca-esclarecer-el-asesinato-del-unicornio-negro-de-catemaco/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "tucson-arizona-dos-f-16-chocan-en-tierra-aeropuerto-pilotos-se-eyectan", kind: "breve",
+    title: "Dos cazas F-16 chocan en tierra en el aeropuerto de Tucson, Arizona; los pilotos se eyectaron",
+    subtitle: "Los aviones se incendiaron mientras rodaban. No se reportan heridos entre el público y el aeropuerto siguió abierto.",
+    category: "defensa", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["F-16", "Tucson", "Arizona", "Guardia Nacional Aérea", "FAA", "accidente aéreo"],
+    summary: [
+      "Pertenecían al Ala 162 de la Guardia Nacional Aérea de Arizona.",
+      "Los dos pilotos quedaron en evaluación médica.",
+      "Según la FAA, el segundo avión golpeó la cola del primero.",
+    ],
+    body: `[HECHO] Dos aviones F-16 de la Guardia Nacional Aérea de Arizona chocaron en tierra y se incendiaron este martes 29 de diciembre en el Aeropuerto Internacional de Tucson, según Fox 10 Phoenix y Gulf News.
+
+[HECHO] Los dos pilotos se eyectaron y están en evaluación médica, según los mismos medios. No se informó de heridos entre el personal del aeropuerto ni el público.
+
+## Qué pasó
+
+[DECLARACIÓN: FAA] La autoridad de aviación indicó que los cazas estaban en rodaje. Un controlador pidió al primero detenerse por otro avión y el segundo golpeó su cola, según Fox News y Fox 10 Phoenix.
+
+[EN DESARROLLO] Es una versión preliminar. La causa se investiga y no se conoce el alcance de los daños.
+
+[HECHO] Las aeronaves pertenecían al Ala 162, con base junto al aeropuerto. Los equipos de emergencia apagaron el fuego y la terminal siguió abierta, según la autoridad aeroportuaria citada por Fox 10 Phoenix y Gulf News.
+
+## Qué significa
+
+[ANÁLISIS] Los choques en tierra entre cazas son poco comunes, pero el riesgo existe cuando ruedan cerca uno de otro. La investigación tendrá que revisar la distancia entre los aviones y las comunicaciones con la torre.
+
+Si vuela a Tucson o desde allí, confirme el horario con su aerolínea.
+
+## Qué sigue
+
+[ANÁLISIS] Se espera un informe preliminar en los próximos días.`,
+    context: "El aeropuerto de Tucson comparte instalaciones con la base Morris de la Guardia Nacional Aérea.",
+    whyItMatters: "Ocurrió en un aeropuerto civil en plena temporada de viajes de fin de año.",
+    consequences: "Puede haber cambios en los procedimientos de rodaje militar en el aeropuerto.",
+    mexicoImpact: "Interesa a viajeros de Sonora que usan el aeropuerto de Tucson, cercano a la frontera.",
+    mapEvent: { lat: 32.1161, lng: -110.9410, kind: "evento", label: "Aeropuerto Internacional de Tucson, Arizona" },
+    sources: [
+      src("Fox 10 Phoenix — Fiery F-16 crash on Tucson runway forces both pilots to eject", "https://www.fox10phoenix.com/news/watch-fiery-f-16-crash-tucson-runway-forces-both-pilots-eject"),
+      src("Gulf News — Two US F-16 Fighter Jets Collide and Catch Fire at Arizona Airport", "https://gulfnews.com/world/americas/two-us-f-16-fighter-jets-collide-catch-fire-at-arizona-airport-1.500800045"),
+      src("Fox News — F-16 fighter jets collide at Tucson airport after air traffic controller tells lead plane to stop: FAA", "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona"),
+      src("Interesting Engineering — Two F-16 fighter jets collide and catch fire on Arizona runway", "https://interestingengineering.com/military/us-air-force-f16-jets-collide-tucson-airport"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Defensa",
+  },
 ];
 
 export default day;

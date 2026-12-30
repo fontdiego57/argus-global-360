@@ -1114,7 +1114,7 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
     developing: true, authorName: DESK, authorRole: "Defensa",
   },
   {
-    at: "2026-12-29T01:58:00Z", slug: "ucrania-advierte-ataque-70-misiles-antes-tregua-ano-nuevo-zaporiyia-yitomir-cuatro-muertos", kind: "noticia",
+    at: "2026-12-29T01:58:00Z", updatedAt: "2026-12-30T01:56:00Z", slug: "ucrania-advierte-ataque-70-misiles-antes-tregua-ano-nuevo-zaporiyia-yitomir-cuatro-muertos", kind: "noticia",
     title: "Ucrania advierte de un ataque ruso con unos 70 misiles antes de la tregua de Año Nuevo",
     subtitle: "Los bombardeos del lunes dejaron cuatro muertos y nuevos apagones en Kiev. La próxima pausa empieza el miércoles 30.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Zelenski", "Zaporiyia", "tregua", "Smolensk", "misiles"],
@@ -1153,7 +1153,11 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
 
 ## Qué sigue
 
-[ANÁLISIS] Las próximas 48 horas dirán si la advertencia era acertada. Después habrá que ver si la segunda tregua se respeta más que la primera.`,
+[HECHO] Actualización: en la madrugada del miércoles 30, hora local, Rusia atacó Kiev con misiles balísticos y dejó tres heridos, según The Kyiv Independent y ASEAN Now. Lo contamos en una nota aparte.
+
+[EN DESARROLLO] No está confirmado que ese bombardeo sea el ataque de unos 70 misiles del que advirtió Ucrania.
+
+[ANÁLISIS] Ahora habrá que ver si la segunda tregua se respeta más que la primera.`,
     context: "Rusia y Ucrania acordaron tres pausas de 48 horas con mediación de Estados Unidos. El lunes, el canciller ruso, Serguéi Lavrov, descartó un alto el fuego permanente.",
     whyItMatters: "Un ataque de ese tamaño en pleno invierno podría dejar sin luz y calefacción a ciudades enteras.",
     consequences: "Pondría en duda la tregua de Año Nuevo y la mediación estadounidense.",
@@ -1172,11 +1176,13 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
       src("LB.ua — Ukrainian Forces Strike Smolensk Aircraft Plant Producing Kh-101 Missile Components", "https://en.lb.ua/news/2026/12/28/56612_ukrainian_forces_strike_smolensk.html"),
       src("UNN — The General Staff confirmed the strike on the Smolensk Aviation Plant", "https://unn.ua/en/news/the-general-staff-confirmed-the-strike-on-the-smolensk-aviation-plant-why-this-enterprise-is-important-to-russias-missile-industry"),
       src("Charter 97 — Strike On A Factory In Smolensk: Ukrainian Armed Forces Reveal Details", "https://charter97.org/en/news/2026/12/28/710356"),
+      src("The Kyiv Independent — Russia injures 3 in ballistic missile attack on Kyiv", "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"),
+      src("ASEAN Now — Russia hits Kyiv with missiles hours before the New Year truce", "https://aseannow.com/worldnews/russia-hits-kyiv-with-missiles-hours-before-the-new-year-truce-r3248"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-29T01:58:00Z", slug: "jorge-winckler-nueva-orden-aprehension-secuestro-desaparicion-forzada-veracruz-amparo", kind: "noticia",
+    at: "2026-12-29T01:58:00Z", updatedAt: "2026-12-30T01:56:00Z", slug: "jorge-winckler-nueva-orden-aprehension-secuestro-desaparicion-forzada-veracruz-amparo", kind: "noticia",
     title: "Ejecutan otra orden de aprehensión contra Jorge Winckler, exfiscal de Veracruz, antes de una audiencia clave",
     subtitle: "Se le acusa de secuestro, desaparición forzada y tortura en un expediente de 2019. Un amparo obligaba a revisar su prisión preventiva.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Jorge Winckler", "Veracruz", "Rocío Nahle", "Fiscalía de Veracruz", "amparo", "prisión preventiva"],
@@ -1211,7 +1217,9 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
 
 ## Qué sigue
 
-[EN DESARROLLO] Falta la audiencia inicial por la nueva causa, en la que un juez decidirá si lo vincula a proceso. Tampoco se sabe si la revisión del martes se mantiene.`,
+[HECHO] Actualización del 29 de diciembre: un juez de control impuso a Winckler prisión preventiva oficiosa en la nueva causa, la 1054/2026, por tortura, desaparición forzada y secuestro, según UnoTV e Infobae. La fiscalía le imputó hechos del 4 de mayo de 2018, según El Diario de Chihuahua.
+
+[EN DESARROLLO] Los reportes consultados no confirman si ya fue vinculado a proceso en esa causa. Tampoco está claro qué resolvió la revisión de su prisión preventiva en el expediente anterior, prevista para el martes 29.`,
     context: "Winckler fue fiscal de Veracruz desde 2016 y dejó el cargo en 2019, en medio de un conflicto con el gobierno estatal. Fue detenido en 2022.",
     whyItMatters: "El caso pone a prueba dos derechos: el de las víctimas a que se investiguen delitos graves y el del acusado a que se justifique su prisión.",
     consequences: "Puede haber nuevos amparos y una revisión federal sobre el momento en que se ejecutó la orden.",
@@ -1229,6 +1237,9 @@ Si tiene un vuelo a Cuba o con ruta por el Caribe, confirme su estado con la aer
       src("La Clave — Fijan audiencia que podría liberar a Jorge Winckler para el 29 de diciembre", "https://laclaveonline.com/2026/12/26/tras-multa-de-mas-de-26-mil-pesos-por-desacato-fijan-audiencia-que-podria-liberar-a-jorge-winckler-para-el-29-de-diciembre/"),
       src("Milenio — Programan audiencia para revisar prisión preventiva de Jorge Winckler", "https://www.milenio.com/policia/programan-audiencia-revisar-prision-preventiva-jorge-winckler"),
       src("La Nigua — Ejecutan nueva orden contra Jorge Winckler; seguirá recluido en Pacho Viejo", "https://lanigua.com.mx/ejecutan-nueva-orden-de-aprehension-contra-jorge-winckler-seguira-recluido-en-pacho-viejo/"),
+      src("UnoTV — Exfiscal de Veracruz, Jorge Winckler, en prisión preventiva por tortura, secuestro y desaparición forzada", "https://www.unotv.com/estados/veracruz/exfiscal-veracruz-jorge-winckler-en-prision-preventiva-tortura-secuestro-desaparicion-forzada/"),
+      src("Infobae México — Prisión preventiva a Jorge Winckler: enfrenta nueva causa penal", "https://www.infobae.com/mexico/2026/12/29/jorge-winckler-vuelve-a-quedar-tras-las-rejas-dictan-prision-preventiva-al-exfiscal-por-tortura-desaparicion-forzada-y-secuestro/"),
+      src("El Diario de Chihuahua — Imputan ahora por tortura y plagio a ex Fiscal de Veracruz", "https://www.eldiariodechihuahua.mx/nacional/2026/dec/29/imputan-ahora-por-tortura-y-plagio-a-ex-fiscal-de-veracruz-869540.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
