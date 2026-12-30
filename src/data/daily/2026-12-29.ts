@@ -806,7 +806,7 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-30T01:56:00Z", slug: "rusia-ataca-kiev-misiles-balisticos-tres-heridos-horas-antes-tregua-30-diciembre-2026", kind: "noticia", featured: true,
+    at: "2026-12-30T01:56:00Z", updatedAt: "2026-12-30T12:58:00Z", slug: "rusia-ataca-kiev-misiles-balisticos-tres-heridos-horas-antes-tregua-30-diciembre-2026", kind: "noticia", featured: true,
     title: "Rusia ataca Kiev con misiles balísticos horas antes de la tregua de Año Nuevo; hay tres heridos",
     subtitle: "Un edificio de servicios sociales fue alcanzado en la orilla oriental del Dniéper. Zelenski había advertido de un ataque antes de la pausa.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Kiev", "misiles balísticos", "Klitschko", "tregua de Año Nuevo", "Rusia", "Ucrania"],
@@ -815,7 +815,9 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
       "Los primeros reportes no hablan de muertos.",
       "La pausa de 48 horas empieza esta noche en Kiev.",
     ],
-    body: `[HECHO] Rusia atacó Kiev con misiles balísticos en la madrugada del miércoles 30 de diciembre, tarde del martes en el centro de México. Hay tres heridos, según The Kyiv Independent y ASEAN Now, que citan a la administración militar de la ciudad.
+    body: `[HECHO] Actualización del 30 de diciembre por la mañana: el bombardeo se extendió a otras regiones, con unos 55 misiles y 350 drones, según Ukrainska Pravda y Censor.net. Una persona murió en Brovary, cerca de Kiev, según The Kyiv Independent y Anewz. Los detalles están en nuestra nota más reciente. Lo que sigue es la información inicial.
+
+[HECHO] Rusia atacó Kiev con misiles balísticos en la madrugada del miércoles 30 de diciembre, tarde del martes en el centro de México. Hay tres heridos, según The Kyiv Independent y ASEAN Now, que citan a la administración militar de la ciudad.
 
 [HECHO] Un edificio de servicios sociales fue alcanzado en el distrito Dniprovskyi, según The Kyiv Independent y ASEAN Now. El alcalde, Vitali Klitschko, informó también de restos caídos sobre un conjunto de garajes en el distrito Darnytskyi.
 
@@ -848,6 +850,9 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
     mexicoImpact: "Sin efecto directo. Para quienes tienen familiares en Ucrania, conviene seguir los avisos de las autoridades locales.",
     mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
     sources: [
+      src("Ukrainska Pravda — Russia launched up to 55 missiles and around 350 drones on Ukraine", "https://www.pravda.com.ua/eng/news/2026/12/30/8070054/"),
+      src("Censor.net — Massive shelling on 30 December: how did the air defence systems perform?", "https://censor.net/en/news/4041324/air-defence-forces-have-neutralised-2-ballistic-missiles-38-cruise-missiles-and-310-uavs"),
+      src("Anewz — Six reported killed in Russia and Ukraine ahead of New Year ceasefire", "https://anewz.tv/world/world-news/28637/six-reported-killed-in-russia-and-ukraine-before-ceasefire/news"),
       src("The Kyiv Independent — Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins", "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"),
       src("ASEAN Now — Russia hits Kyiv with missiles hours before the New Year truce", "https://aseannow.com/worldnews/russia-hits-kyiv-with-missiles-hours-before-the-new-year-truce-r3248"),
       src("France 24 — Russian missile attack hits Kyiv hours before New Year ceasefire", "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"),

@@ -875,16 +875,18 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-25T01:55:00Z", eventDate: "2026-12-23T20:30:00Z", updatedAt: "2026-12-28T19:56:00Z", slug: "explosion-pirotecnia-san-juan-de-aragon-gam-muere-joven-cortejo-funebre", kind: "noticia",
-    title: "Suben a dos los muertos por la explosión de un auto con pirotecnia en San Juan de Aragón",
-    subtitle: "La segunda víctima es una joven de 17 años que había dado a luz tras la explosión. El gobierno federal analiza cambios a la regulación.",
+    at: "2026-12-25T01:55:00Z", eventDate: "2026-12-23T20:30:00Z", updatedAt: "2026-12-30T12:58:00Z", slug: "explosion-pirotecnia-san-juan-de-aragon-gam-muere-joven-cortejo-funebre", kind: "noticia",
+    title: "Suben a cuatro los muertos por la explosión de un auto con pirotecnia en San Juan de Aragón",
+    subtitle: "Dos hombres de 32 y 46 años murieron por las quemaduras. La bebé que nació tras la explosión sigue hospitalizada.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["CDMX", "Gustavo A. Madero", "San Juan de Aragón", "pirotecnia", "explosión", "IMSS Bienestar"],
     summary: [
       "El auto formaba parte de un cortejo fúnebre en la avenida 608.",
-      "Un joven de 21 años murió el 24 de diciembre y una adolescente de 17, el 28.",
+      "Las víctimas son un joven de 21 años, una adolescente de 17 y dos hombres de 32 y 46.",
       "La bebé de la joven, nacida por cesárea de emergencia, sigue hospitalizada.",
     ],
-    body: `[HECHO] Actualización del 28 de diciembre: murió la joven de 17 años que resultó herida cuando estaba embarazada. Con ella suman dos víctimas mortales, según La Jornada y Proceso. Su bebé sigue hospitalizada, según El Buen Tono y Carlos Martín Huerta.
+    body: `[HECHO] Actualización del 30 de diciembre: murieron otros dos heridos, de 32 y 46 años, y las víctimas mortales suman cuatro, según Infobae, La Jornada y SinEmbargo. La recién nacida continúa hospitalizada, según Infobae y Publimetro.
+
+[HECHO] Actualización del 28 de diciembre: murió la joven de 17 años que resultó herida cuando estaba embarazada. Con ella suman dos víctimas mortales, según La Jornada y Proceso. Su bebé sigue hospitalizada, según El Buen Tono y Carlos Martín Huerta.
 
 [DECLARACIÓN: Claudia Sheinbaum] La presidenta lamentó lo ocurrido y dijo que se analiza reforzar la regulación de la pirotecnia, según Posta y El Horizonte. No adelantó medidas ni fechas.
 
@@ -923,6 +925,10 @@ Lo que sigue es la información publicada originalmente el 24 de diciembre.
     mexicoImpact: "Las autoridades de todo el país enfrentan el mismo riesgo durante las fiestas de fin de año.",
     mapEvent: { lat: 19.4640, lng: -99.0700, kind: "evento", label: "San Juan de Aragón, Gustavo A. Madero, CDMX (ubicación aproximada)" },
     sources: [
+      src("Infobae México — Explosión de pirotecnia en la GAM suma cuatro muertos", "https://www.infobae.com/mexico/2026/12/30/explosion-de-pirotecnia-en-la-gam-suma-cuatro-muertos-bebe-es-la-unica-sobreviviente/"),
+      src("La Jornada — Suman cuatro decesos por estallido de pirotecnia", "https://www.jornada.com.mx/2026/12/30/capital/029n3cap?partner=rss"),
+      src("SinEmbargo — Otros 2 hombres mueren por explosión de pirotecnia en la GAM; suman 4 decesos", "https://www.sinembargo.mx/4929272/otro-hombre-muere-por-la-explosion-de-pirotecnia-en-la-gam-cdmx-ya-suman-3-decesos/"),
+      src("Publimetro — Suman cuatro muertos por explosión en Bosques de Aragón", "https://www.publimetro.com.mx/noticias/2026/12/30/suman-cuatro-muertos-por-explosion-de-vehiculo-con-pirotecnia-en-bosques-de-aragon-cdmx/"),
       src("Excélsior — Muere joven de 21 años tras explosión de pirotecnia dentro de un auto en San Juan de Aragón", "https://excelsior.com.mx/ciudad-de-mexico/muere-paciente-explosion-pirotecnia-avenida-608-gustavo-madero"),
       src("Aristegui Noticias — Muere joven de 21 años por explosión de pirotecnia en la GAM", "https://aristeguinoticias.com/2412/mexico/muere-joven-de-21-anos-por-explosion-de-pirotecnia-en-la-gam"),
       src("Diario de México — IMSS-Bienestar reporta 'muy graves' a heridos; hay un muerto", "https://www.diariodemexico.com/mi-ciudad/imss-bienestar-reporta-muy-graves-heridos-por-explosion-pirotecnia-en-gam-hay-muerto"),
