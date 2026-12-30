@@ -2,8 +2,8 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-30T12:58:00Z", slug: "rusia-55-misiles-350-drones-ucrania-krivi-rig-223-mineros-apagones-antes-tregua-30-diciembre", kind: "noticia", featured: true,
-    title: "Rusia lanza 55 misiles y 350 drones contra Ucrania horas antes de la tregua; 223 mineros quedaron bajo tierra",
+    at: "2026-12-30T12:58:00Z", updatedAt: "2026-12-30T19:55:00Z", slug: "rusia-55-misiles-350-drones-ucrania-krivi-rig-223-mineros-apagones-antes-tregua-30-diciembre", kind: "noticia", featured: true,
+    title: "Rusia lanza 55 misiles y 350 drones contra Ucrania horas antes de la tregua; rescatan a los mineros atrapados",
     subtitle: "El ataque dejó sin luz a Krivói Rog y a Járkov. Hay al menos un muerto en Brovary y los balances nacionales aún no coinciden.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Krivói Rog", "mineros", "misiles", "apagones", "tregua de Año Nuevo"],
     summary: [
@@ -19,7 +19,9 @@ const day: NewsSeed[] = [
 
 [HECHO] La operación para subirlos empezó tras el corte de luz, según Al Jazeera y The New Voice of Ukraine. En un balance intermedio, 77 habían salido y 146 seguían en las minas, según el segundo medio.
 
-[EN DESARROLLO] Reportes posteriores de JBizNews y USA Herald dicen que todos fueron rescatados. Ambos se apoyan en las autoridades locales, así que esperamos otra confirmación.
+[HECHO] Actualización de la tarde: todos los mineros ya están en la superficie, según las autoridades de la ciudad citadas por Kyiv Post y Nacionale.
+
+[EN DESARROLLO] El número total no coincide. Kyiv Post cuenta 332 rescatados en todas las minas afectadas y explica que 223 corresponden a una de ellas. La mayoría de los medios mantiene 223 como total.
 
 ## Víctimas
 
@@ -43,7 +45,9 @@ const day: NewsSeed[] = [
 
 [HECHO] La tregua comienza a las 23:01 en Kiev y dura 48 horas, según Kyiv Post y Al Jazeera. También está previsto el canje de 1,400 prisioneros entre hoy y mañana.
 
-[ANÁLISIS] Falta confirmar la salida de todos los mineros, el balance de víctimas y si el alto el fuego se respeta mejor que el de Navidad.`,
+[HECHO] La primera parte del canje ya se hizo: 350 prisioneros regresaron a cada país este miércoles, según Meduza y Arab News.
+
+[ANÁLISIS] Falta confirmar el balance de víctimas y si el alto el fuego se respeta mejor que el de Navidad.`,
     context: "Zelenski había advertido desde el lunes de un ataque grande antes de la pausa. Es la segunda de tres treguas de 48 horas acordadas con mediación de Estados Unidos.",
     whyItMatters: "Es el ataque anunciado por la inteligencia ucraniana y golpea servicios básicos de millones de personas en invierno.",
     consequences: "Los apagones pueden continuar durante la tregua y Kiev insistirá en pedir más defensas contra misiles balísticos.",
@@ -61,6 +65,10 @@ const day: NewsSeed[] = [
       src("NBC News — Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce", "https://nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"),
       src("Anewz — Six reported killed in Russia and Ukraine, 223 miners trapped ahead of New Year ceasefire", "https://anewz.tv/world/world-news/28637/six-reported-killed-in-russia-and-ukraine-before-ceasefire/news"),
       src("Kyiv Post — New Year Ceasefire Between Ukraine and Russia Set to Begin Dec. 30", "https://www.kyivpost.com/post/94109"),
+      src("Kyiv Post — 332 Miners Rescued After Russian Strikes Trigger Blackouts in Ukraine", "https://www.kyivpost.com/post/94252"),
+      src("Nacionale — Officials say all 223 were brought up after the blackout", "https://www.nacionale.com/en/articles/kryvyi-rih-blackout-trapped-miners-are-they-out-223-rescued"),
+      src("Meduza — Russia and Ukraine swap 350 prisoners each at the Belarusian border", "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"),
+      src("Arab News — Russia, Ukraine swap 350 POWs each in US-brokered exchange", "https://www.arabnews.com/world/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow-3018307"),
       src("JBizNews — Trapped Miners All Brought Up After Russian Strikes Black Out Kryvyi Rih", "https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/"),
       src("USA Herald — 223 Miners Trapped in the Dark", "https://usaherald.com/223-miners-trapped-rescued-russia-strikes-ukraine-power-grid-new-year-truce/"),
     ],
@@ -337,6 +345,346 @@ ${INVEST}`,
       src("Analytics India Magazine — TSMC's Advanced Chip Prices Could Rise By 10% in 2027: Reports", "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports"),
       src("ShiftDelete — TSMC reportedly plans 5% to 10% advanced chip price hike in 2027", "https://shiftdelete.net/en/tsmc-2027-price-increase-advanced-nodes-report"),
       src("The Outpost — TSMC may raise advanced chip prices 5-10% in 2027", "https://theoutpost.ai/news-story/tsmc-could-raise-advanced-chip-prices-5-10-in-2027-as-its-fabs-run-near-full-38368/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", slug: "servicio-universal-de-salud-arranca-1-enero-2027-24-estados-1315-consultorios-que-incluye", kind: "noticia", featured: true,
+    title: "El Servicio Universal de Salud arranca el viernes en 24 estados: qué incluye y qué tendrá que esperar",
+    subtitle: "Las urgencias se atenderán sin importar la afiliación. Los primeros 1,315 consultorios abrirían el lunes 4 de enero y el resto, por etapas.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["Servicio Universal de Salud", "IMSS-Bienestar", "Sheinbaum", "Eduardo Clark", "consultorios", "urgencias"],
+    summary: [
+      "La primera etapa empieza el 1 de enero en las 24 entidades donde opera IMSS-Bienestar.",
+      "La meta es llegar a unos 6,300 consultorios en enero y a 12 mil entre febrero y marzo.",
+      "Laboratorio, imagen y radioterapia se sumarán en la segunda mitad de 2027.",
+    ],
+    body: `[HECHO] El Servicio Universal de Salud entra en vigor el viernes 1 de enero de 2027 en los 24 estados donde opera IMSS-Bienestar, según Sin Embargo, SDP Noticias y El Universal. El gobierno lo presentó este miércoles, en la última conferencia matutina del año.
+
+## Qué incluye desde enero
+
+[HECHO] La primera etapa contempla urgencias sin importar a qué institución esté afiliada la persona, vacunación y continuidad de tratamientos, según La Razón e Infobae.
+
+[HECHO] También abarca embarazos de alto riesgo y atención de infartos, según El Universal e Infobae.
+
+## Los consultorios abrirán poco a poco
+
+[HECHO] Los primeros 1,315 consultorios empezarían a funcionar el lunes 4 de enero, según Polemón y Maya Comunicación.
+
+[HECHO] El plan es cerrar enero con alrededor de 6,300 y llegar a unos 12 mil después, según Maya Comunicación y La Razón. No todos abrirán a la vez, porque algunos espacios siguen en acondicionamiento, según El Universal.
+
+[ANÁLISIS] La cifra ha bajado un poco. En noviembre, el propio gobierno hablaba de 6,710 consultorios listos para enero. La diferencia es pequeña, pero indica que conviene revisar las aperturas reales y no solo las metas.
+
+## Lo que todavía no llega
+
+[HECHO] Los estudios de laboratorio e imagen y la radioterapia entre instituciones quedaron para la segunda mitad de 2027, según Infobae y El Universal.
+
+[ANÁLISIS] Eso marca el límite práctico del arranque. Una persona sin afiliación podrá ser atendida en una urgencia, pero no debe suponer que ya tiene acceso a cualquier estudio o especialista en cualquier hospital público.
+
+## Qué hacer si necesita atención
+
+[EN DESARROLLO] Los reportes no coinciden en cómo se pedirá la credencial. Unos la presentan como requisito y otros dicen que habrá atención sin ella. Si puede, tramítela, pero en una urgencia acuda al hospital más cercano.
+
+[ANÁLISIS] Antes de ir a un consultorio nuevo, confirme que ya esté abierto. Para lo que no sea urgente, su clínica habitual sigue siendo la opción más segura durante estas semanas.
+
+## Qué sigue
+
+[ANÁLISIS] La prueba será la operación diaria: personal completo, medicinas en existencia y hospitales que no rechacen a pacientes de otra institución. El primer corte útil llegará al terminar enero.`,
+    context: "Los servicios públicos de salud en México están divididos por afiliación, principalmente entre IMSS, ISSSTE e IMSS-Bienestar. El nuevo esquema busca que compartan atención.",
+    whyItMatters: "Cambia quién puede ser atendido y dónde, sobre todo para las personas sin seguridad social.",
+    consequences: "Puede aliviar los centros de salud, pero también cargar más las urgencias si la demanda crece antes que el personal.",
+    mexicoImpact: "Directo: aplica primero en 24 entidades y se ampliará por etapas durante 2027 y 2028.",
+    mapEvent: { lat: 19.4326, lng: -99.1332, kind: "evento", label: "Ciudad de México (anuncio en Palacio Nacional)" },
+    sources: [
+      src("Sin Embargo — Servicio Universal de Salud entrará en vigor el 1 de enero de 2027; ¿cómo funcionará?", "https://www.sinembargo.mx/4929454/servicio-universal-de-salud-entrara-en-vigor-el-1-de-enero-de-2027-como-funcionara/"),
+      src("SDP Noticias — Eduardo Clark anuncia entrada en vigor del Servicio Universal de Salud en México", "https://www.sdpnoticias.com/mexico/eduardo-clark-anuncia-entrada-en-vigor-del-servicio-universal-de-salud-en-mexico/"),
+      src("El Universal — Primera etapa del Servicio Universal de Salud arranca el 1 de enero en 24 estados", "https://www.eluniversal.com.mx/nacion/primera-etapa-del-servicio-universal-de-salud-arranca-este-viernes-en-24-estados-operara-en-casi-mil-hospitales/"),
+      src("El Universal — Apertura de consultorios del Sistema Universal de Salud será gradual, afirma Sheinbaum", "https://www.eluniversal.com.mx/nacion/apertura-de-consultorios-del-sistema-universal-de-salud-sera-gradual-afirma-sheinbaum-preve-abrir-12-mil-unidades/"),
+      src("La Razón — El 1 de enero inicia el Servicio Universal de Salud con urgencias, vacunación, continuidad de tratamientos", "https://www.razon.com.mx/mexico/2026/12/30/csp-el-1-de-enero-inicia-el-servicio-universal-de-salud-con-urgencias-vacunacion-continuidad-de-tratamientos/"),
+      src("La Razón — Sheinbaum anuncia apertura gradual de 6 mil consultorios", "https://www.razon.com.mx/mexico/2026/12/30/sheinbaum-anuncia-apertura-gradual-de-6-mil-consultorios-del-servicio-universal-de-salud/"),
+      src("Infobae México — Servicio Universal de Salud arranca el 1 de enero de 2027 en 24 estados", "https://www.infobae.com/mexico/2026/12/30/servicio-universal-de-salud-arranca-el-1-de-enero-de-2027-en-24-estados-consultorios-atenderan-urgencias/"),
+      src("Infobae México — El Servicio Universal de Salud entra en vigor en enero del 2027: qué servicios brindará", "https://www.infobae.com/mexico/2026/12/23/el-servicio-universal-de-salud-entra-en-vigor-en-enero-del-2027/"),
+      src("Polemón — Sheinbaum anuncia arranque del Servicio Universal de Salud en 2027 con más de mil 300 consultorios", "https://polemon.mx/sheinbaum-anuncia-arranque-del-servicio-universal-de-salud-en-2027-con-mas-de-mil-300-consultorios"),
+      src("Maya Comunicación — Mañanera 30 de diciembre: así arranca la salud universal", "https://mayacomunicacion.com.mx/mananera-30-diciembre-servicio-universal-salud-enero-2027/"),
+      src("Presidencia de México — En enero de 2027 estarán listos los primeros 6 mil 710 consultorios", "https://www.gob.mx/presidencia/prensa/en-enero-de-2027-estaran-listos-los-primeros-6-mil-710-consultorios-del-servicio-universal-de-salud-presidenta-claudia-sheinbaum"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Política",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", slug: "sheinbaum-mexico-no-necesita-escudo-de-las-americas-descarta-bloque-latinoamericano-cuba-onu", kind: "noticia", featured: true,
+    title: "Sheinbaum: México no necesita el Escudo de las Américas y tampoco creará un bloque para contrarrestarlo",
+    subtitle: "La presidenta dice que la relación con Washington se atiende de forma directa. También pide que la ONU no permita usar a Cuba como argumento para más ataques.",
+    category: "diplomacia", regions: ["mexico", "america-latina", "estados-unidos-canada"], countries: ["MEX", "USA", "CUB"], tags: ["Sheinbaum", "Escudo de las Américas", "Trump", "Cuba", "CELAC", "ONU"],
+    summary: [
+      "Es su respuesta a la declaración firmada el martes en Mar-a-Lago.",
+      "Considera que la iniciativa es de Trump y está fuera del marco de la ONU.",
+      "Sostiene que Cuba no representaba un riesgo para Estados Unidos.",
+    ],
+    body: `[DECLARACIÓN: Claudia Sheinbaum] «No necesitamos del Escudo de las Américas», respondió la presidenta este miércoles 30 de diciembre, según El Universal y Latinus. Descartó así que México se sume al grupo que encabeza Donald Trump.
+
+[HECHO] También descartó impulsar un bloque latinoamericano alternativo, según El Universal y Latinus.
+
+## Sus argumentos
+
+[DECLARACIÓN: Claudia Sheinbaum] México ya tiene comunicación directa con el gobierno estadounidense sobre seguridad y comercio, por lo que no requiere otro mecanismo, según El Heraldo de México y Latinus.
+
+[DECLARACIÓN: Claudia Sheinbaum] La presidenta describió al Escudo como una convocatoria de Trump que no surge de la ONU, y defendió una relación entre Estados iguales, según El Imparcial y El Universal.
+
+## Cuba, el tema de fondo
+
+[HECHO] La respuesta llega un día después de que Trump y gobiernos aliados firmaran en Florida una declaración sobre Cuba, como publicamos esta mañana.
+
+[DECLARACIÓN: Claudia Sheinbaum] La mandataria sostuvo que Cuba no era un riesgo para Estados Unidos antes del ataque del lunes. Pidió que la ONU evite que ese argumento justifique nuevas ofensivas, según La Silla Rota e Informador.
+
+[HECHO] Washington afirma que el blanco fue un programa de drones y misiles. La Habana lo niega.
+
+## Qué significa
+
+[ANÁLISIS] Sheinbaum rechaza el grupo sin convertirlo en una pelea. Dice que no a la invitación política, pero mantiene abierto el canal bilateral, que es donde se decide lo que más pesa para México: seguridad, migración y T-MEC.
+
+[ANÁLISIS] Descartar un bloque contrario apunta en la misma dirección. Un frente regional tendría costo ante Washington y poca fuerza real, porque América Latina está dividida sobre Cuba.
+
+[ANÁLISIS] El riesgo está en la presión de Trump, que esta semana volvió a hablar de los cárteles. Quedarse fuera del Escudo puede ser usado como argumento contra México en las próximas negociaciones.
+
+## Qué sigue
+
+[HECHO] Fue la última conferencia del año. La presidenta las retomará el lunes 4 de enero, según El Imparcial y XEU.
+
+[ANÁLISIS] Hay que observar si Washington responde a la negativa y si México, Brasil y Canadá vuelven a pronunciarse juntos sobre Cuba.`,
+    context: "Estados Unidos atacó instalaciones en el puerto de La Habana el 28 de diciembre. México, Brasil y Canadá pidieron ese día evitar nuevas acciones militares.",
+    whyItMatters: "Fija la posición de México ante un grupo regional que ya respalda políticamente a Washington sobre Cuba.",
+    consequences: "Mantiene a México fuera de las decisiones del grupo y puede añadir fricción a la relación con Trump.",
+    mexicoImpact: "Directo: toca la política exterior, la cooperación en seguridad y el ambiente para las conversaciones comerciales.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional. Foto de archivo."),
+    sources: [
+      src("El Universal — No necesitamos del Escudo de las Américas, dice Sheinbaum; descarta impulsar un bloque latinoamericano", "https://www.eluniversal.com.mx/nacion/no-necesitamos-del-escudo-de-las-americas-dice-sheinbaum-descarta-impulsar-un-bloque-latinoamericano/"),
+      src("Latinus — «No necesitamos del Escudo de las Américas», afirma Sheinbaum", "https://latinus.us/mexico/2026/12/30/no-necesitamos-del-escudo-de-las-americas-afirma-sheinbaum-en-medio-de-tensiones-con-eu-por-ataque-a-cuba-186692.html"),
+      src("El Heraldo de México — Asegura Sheinbaum que México no necesita del Escudo de las Américas", "https://heraldodemexico.com.mx/nacional/2026/12/30/asegura-sheinbaum-que-mexico-no-necesita-del-escudo-de-las-americas-2940911.html"),
+      src("El Imparcial — «No necesitamos el Escudo de las Américas»: Sheinbaum responde a Trump", "https://www.elimparcial.com/mexico/2026/12/30/no-necesitamos-el-escudo-de-las-americas-sheinbaum-responde-a-trump-y-defiende-igualdad-de-los-estados/"),
+      src("La Silla Rota — Sheinbaum: Cuba no era un riesgo para EU antes del ataque", "https://lasillarota.com/nacion/2026/12/30/sheinbaum-cuba-no-era-un-riesgo-para-eu-antes-del-ataque-543620.html"),
+      src("Informador — «No había riesgo»: Sheinbaum reacciona al argumento de Estados Unidos para atacar Cuba", "https://www.informador.mx/mexico/no-habia-riesgo-sheinbaum-reacciona-al-argumento-de-estados-unidos-para-atacar-cuba-20261230-0036.html"),
+      src("El Imparcial — Sheinbaum confirma que la última mañanera de 2026 será este miércoles", "https://www.elimparcial.com/mexico/2026/12/29/claudia-sheinbaum-confirma-que-la-ultima-conferencia-mananera-de-2026-sera-este-miercoles-30-de-diciembre-y-anuncia-que-retomara-sus-encuentros-con-la-prensa-hasta-el-lunes-4-de-enero-despues-de-una-pausa-por-las-celebraciones-de-ano-nuevo/"),
+      src("XEU — Esta será la última mañanera de Sheinbaum de 2026", "https://xeu.mx/nacional/1445299/esta-sera-la-ultima-mananera-de-sheinbaum-de-2026"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", slug: "sheinbaum-anuncia-plan-contra-extorsion-2027-sur-estado-de-mexico-miedo-a-denunciar", kind: "noticia",
+    title: "Sheinbaum anuncia otro plan contra la extorsión para 2027 y admite que el problema sigue en el sur del Edomex",
+    subtitle: "El miedo a denunciar y la dificultad para probar el delito son los principales obstáculos. El gobierno aún no ha presentado acciones ni metas.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["extorsión", "cobro de piso", "Estado de México", "Sheinbaum", "FGR", "Guardia Nacional"],
+    summary: [
+      "El plan se dará a conocer en 2027; no hay fecha exacta.",
+      "Busca que más investigaciones lleguen ante un juez.",
+      "El anuncio reconoce que los operativos no han eliminado el cobro de piso.",
+    ],
+    body: `[HECHO] El gobierno federal presentará en 2027 un nuevo plan contra la extorsión, anunció la presidenta Claudia Sheinbaum este miércoles 30 de diciembre, según El Universal, Informador y Por Esto.
+
+[HECHO] El sur del Estado de México tendrá atención especial. La presidenta reconoció que ahí el delito persiste, según El Universal y Por Esto.
+
+## Por qué cuesta tanto castigarlo
+
+[DECLARACIÓN: Claudia Sheinbaum] La presidenta señaló que muchas víctimas no denuncian por temor a represalias y que es difícil probar este delito, según Informador y Uniradio Informa.
+
+[ANÁLISIS] Las dos cosas van juntas. Sin denuncia no suele haber testigo ni rastro del pago, y sin eso el caso se debilita ante un juez. Detener a alguien no garantiza una sentencia.
+
+## Qué se sabe del plan
+
+[HECHO] La idea es reforzar el trabajo conjunto de la Guardia Nacional, la Fiscalía General de la República y la Secretaría de Seguridad federal con las autoridades de los estados, según Informador y Amexi.
+
+[EN DESARROLLO] No se han publicado las acciones concretas, el presupuesto ni las metas.
+
+## Qué significa
+
+[ANÁLISIS] Que haga falta otro plan, cuando ya existe una estrategia nacional desde julio de 2025, es una admisión de que los operativos solos no bastan. Sacan de circulación a algunos responsables, pero el negocio sigue si otro grupo ocupa su lugar.
+
+[ANÁLISIS] Tres datos permitirían medir si funciona: cuántas denuncias se convierten en sentencias, cuánto tardan y cuántas víctimas reciben protección. El número de detenidos, por sí mismo, dice poco.
+
+## Si le ocurre a usted
+
+[ANÁLISIS] No entregue datos personales ni haga depósitos por una llamada. Guarde números, mensajes y comprobantes. La denuncia anónima se recibe en el 089 y las emergencias en el 911.
+
+## Qué sigue
+
+[ANÁLISIS] Falta conocer la fecha de presentación y si el plan incluye medidas para proteger a quien denuncia, que es el punto débil señalado por la propia presidenta.`,
+    context: "En días recientes hubo detenciones por extorsión a comercios en Metepec y Toluca, en el Estado de México.",
+    whyItMatters: "La extorsión encarece productos, cierra negocios y suele quedar fuera de las estadísticas porque no se denuncia.",
+    consequences: "Podría haber más operativos y cambios en la manera de integrar las investigaciones durante 2027.",
+    mexicoImpact: "Directo para comerciantes, transportistas y productores, sobre todo en el sur mexiquense.",
+    mapEvent: { lat: 18.9617, lng: -99.9, kind: "evento", label: "Sur del Estado de México (zona de referencia)" },
+    sources: [
+      src("El Universal — Sheinbaum alista plan contra la extorsión; reconoce que persiste el problema en el sur del Edomex", "https://www.eluniversal.com.mx/nacion/sheinbaum-alista-plan-contra-la-extorsion-reconoce-que-persiste-el-problema-en-el-sur-del-edomex/"),
+      src("Informador — Sheinbaum prepara nuevo plan contra la extorsión; así buscará combatir este delito en 2027", "https://www.informador.mx/mexico/sheinbaum-prepara-nuevo-plan-contra-la-extorsion-asi-buscara-combatir-este-delito-en-2027-20261230-0059.html"),
+      src("Por Esto — Gobierno federal anuncia plan contra la extorsión en 2027; reforzará estrategia en el sur del Edomex", "https://www.poresto.com/mexico/2026/12/30/gobierno-federal-anuncia-plan-extorsion-reforzara-estrategia-sur-edomex.html"),
+      src("Uniradio Informa — Sheinbaum busca frenar la extorsión; reconoce dificultades para acreditar el delito", "https://www.uniradioinforma.com/gobierno/sheinbaum-busca-frenar-extorsion-reconoce-dificultades-acreditar-delito-n921993"),
+      src("Amexi — Sheinbaum anuncia plan nacional contra la extorsión en 2027", "https://amexi.com.mx/nacional/sheinbaum-anuncia-plan-nacional-contra-extorsion-2027/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", slug: "minutas-fed-diciembre-2026-casi-todos-ven-mas-alzas-inflacion-estancada-petroleo-cae-2-por-ciento", kind: "noticia", featured: true,
+    title: "Minutas de la Fed: casi todos los funcionarios ven más alzas de tasas y algunos plantearon medio punto",
+    subtitle: "La mayoría cree que el avance contra la inflación se estancó. Wall Street bajaba y el petróleo perdía más de 2% antes del cierre.",
+    category: "economia", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Fed", "minutas", "tasas de interés", "inflación", "Wall Street", "petróleo", "Banxico"],
+    summary: [
+      "El alza de diciembre, a un rango de 4.00%–4.25%, fue unánime.",
+      "El mercado calcula cerca de 85% de probabilidad de otra subida en enero.",
+      "Los precios de esta nota son previos al cierre de la jornada.",
+    ],
+    body: `[HECHO] Casi todos los funcionarios de la Reserva Federal consideran que probablemente habrá que seguir subiendo las tasas de interés, según las minutas de su reunión de diciembre publicadas este miércoles 30 y citadas por CNBC, Quartz y The Korea Times.
+
+[HECHO] La mayoría opinó que el avance de la inflación hacia la meta de 2% se ha estancado, según Trend and Ticker y The Korea Times.
+
+## Hubo quien pensó en un alza mayor
+
+[HECHO] «Un par» de participantes vio argumentos para subir medio punto, aunque aceptó el cuarto de punto, según CNBC y Quartz.
+
+[HECHO] La decisión, tomada el 9 de diciembre, dejó la tasa entre 4.00% y 4.25% por 12 votos a cero, según Quartz y Stock Analysis.
+
+[ANÁLISIS] Lo relevante es el tono. La discusión ya no es si habrá más alzas, sino cuántas y a qué ritmo. El medio punto no es el escenario principal, pero ya está sobre la mesa.
+
+## Cómo reaccionó el mercado
+
+[HECHO] Las acciones bajaban tras la publicación, según Bloomberg y Yahoo Finance. El rendimiento del bono del Tesoro a 10 años seguía cerca de 5.06%, según Bloomberg y AP.
+
+[HECHO] El petróleo caía más de 2%, según RTÉ y EnergyNow. Las reservas de crudo de Estados Unidos aumentaron cerca de 5 millones de barriles, de acuerdo con el dato oficial citado por FXStreet y FinScans. Es menos que los 8.5 millones que había estimado la industria.
+
+[ANÁLISIS] La reacción fue moderada porque el alza de enero ya estaba casi descontada, con una probabilidad de alrededor de 85%.
+
+## Qué significa para México
+
+[ANÁLISIS] Una Fed que sigue subiendo reduce la ventaja de los rendimientos en pesos y limita el margen de Banxico. Para los hogares, el efecto llega por dos vías: un dólar con más fuerza y créditos que tardan más en abaratarse.
+
+[ANÁLISIS] El petróleo compensa una parte. Si la baja se mantiene, quita presión al costo de los combustibles importados, aunque también reduce los ingresos por exportación de crudo.
+
+## Qué sigue
+
+[HECHO] La próxima decisión de la Fed será el 27 de enero. Los mercados estadounidenses abren el jueves y cierran el viernes por Año Nuevo.
+
+[ANÁLISIS] Los datos de empleo e inflación de enero serán la última revisión antes de esa reunión.
+
+${INVEST}`,
+    context: "La Fed ha subido su tasa varias veces en 2026 para contener una inflación que no regresa a la meta de 2%.",
+    whyItMatters: "Las tasas de Estados Unidos influyen en el dólar, los créditos y los flujos de dinero hacia países como México.",
+    consequences: "Más alzas pueden fortalecer al dólar, presionar a los metales y encarecer el financiamiento mundial.",
+    mexicoImpact: "Afecta el tipo de cambio y el margen de Banxico para mover su propia tasa en 2027.",
+    heroImage: photo("fed", "Edificio Eccles, sede de la Junta de la Reserva Federal. Foto de archivo."),
+    sources: [
+      src("CNBC — Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show", "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"),
+      src("Quartz — Fed minutes show nearly all officials see more rate hikes ahead", "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"),
+      src("The Korea Times — Fed minutes signal more rate hikes, heightened inflation concerns", "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns"),
+      src("Trend and Ticker — Fed minutes show every official backed the December hike", "https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled"),
+      src("Stock Analysis — Fed minutes show almost all officials saw more rate hikes ahead", "https://stockanalysis.com/news/fed-minutes-december-2026/"),
+      src("Bloomberg — Stock Market Today: Dow, S&P Live Updates for Dec. 30", "https://bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"),
+      src("Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes in focus", "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"),
+      src("AP / KSTP — US stocks slide for third straight day ahead of the release of Fed minutes", "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"),
+      src("RTÉ — Oil prices fall more than 2% on rising US inventories", "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/"),
+      src("EnergyNow — Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Supply Risks", "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/"),
+      src("FXStreet — WTI falls for fifth straight day as US crude stockpiles surge", "https://fxstreet.com/news/wti-falls-for-fifth-straight-day-as-us-crude-stockpiles-surge-202612301815"),
+      src("FinScans — WTI and Brent Slip as US Crude Inventories Climb by 5 Million Barrels", "https://finscans.com/news/2026/12/30/wti-and-brent-slip-as-us-crude-inventories-climb-by-5"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", slug: "buque-tanque-alcanzado-refineria-jazan-aramco-huties-siete-puertos-mar-rojo-evacuar-30-diciembre", kind: "noticia",
+    title: "Alcanzan un buque tanque en la refinería saudí de Jazán; los hutíes exigen evacuar siete puertos del mar Rojo",
+    subtitle: "La tripulación está a salvo. El grupo yemení reivindicó ataques contra instalaciones de energía y un aeropuerto, que Riad no ha confirmado.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["SAU", "YEM"], tags: ["Jazán", "Aramco", "hutíes", "mar Rojo", "Yeda", "Yanbu", "petróleo"],
+    summary: [
+      "El impacto fue antes del amanecer del miércoles, según la agencia británica UKMTO.",
+      "La advertencia incluye a Yeda, Yanbu, Jazán y NEOM.",
+      "No hay reportes de que los puertos hayan parado.",
+    ],
+    body: `[HECHO] Un buque tanque fue alcanzado antes del amanecer de este miércoles 30 de diciembre en la refinería de Aramco en Jazán, al suroeste de Arabia Saudita, según The National y Gulf News.
+
+[HECHO] La tripulación está a salvo y no hay daño ambiental reportado, según los avisos marítimos citados por esos medios.
+
+[EN DESARROLLO] No está claro qué lo golpeó. The National, que cita a la agencia británica UKMTO, habla de un proyectil no identificado; Gulf News menciona dos drones. Tampoco se ha establecido quién fue el responsable.
+
+## Lo que reivindican los hutíes
+
+[DECLARACIÓN: Yahya Saree] El portavoz militar hutí se atribuyó ataques contra depósitos de energía en Najrán y Jazán, una estación de bombeo de Aramco al este de Yanbu y el aeropuerto de Abha, según Al Jazeera y The Defense Post.
+
+[EN DESARROLLO] Las autoridades saudíes no han confirmado esos ataques, según The Defense Post y Türkiye Today.
+
+## La amenaza a los puertos
+
+[HECHO] Los hutíes pidieron evacuar siete puertos saudíes del mar Rojo, entre ellos Yeda, Yanbu, Jazán y NEOM, según The Defense Post y Arab Times. Advirtieron a las navieras que los barcos que no obedezcan pueden ser atacados.
+
+[DECLARACIÓN: hutíes] El grupo presenta la medida como respuesta a ataques contra puertos yemeníes, según The Defense Post y Al Jazeera.
+
+[EN DESARROLLO] Hasta la mañana del miércoles no había reportes de que las operaciones se detuvieran en Yeda, Yanbu o Jazán.
+
+## Qué significa
+
+[ANÁLISIS] Yanbu es la pieza sensible. Con el paso por Ormuz restringido, el mar Rojo es la principal salida alterna del crudo saudí. Amenazar ambas rutas reduce las opciones de Riad y encarece los seguros, aunque los barcos sigan navegando.
+
+[ANÁLISIS] El mercado, por ahora, no reacciona con alarma: el petróleo bajó este miércoles porque pesaron más las reservas de Estados Unidos. Eso cambiaría si un puerto grande dejara de operar.
+
+## Qué sigue
+
+[ANÁLISIS] Las señales a vigilar son tres: si las navieras cancelan escalas, si la coalición saudí responde en Yemen y si UKMTO confirma el tipo de arma.`,
+    context: "La refinería de Jazán ha sido atacada varias veces desde julio. Los hutíes, aliados de Irán, y la coalición que dirige Arabia Saudita han intensificado sus ataques en diciembre.",
+    whyItMatters: "El mar Rojo es una ruta clave para el petróleo y el comercio entre Asia y Europa, y la alternativa saudí a Ormuz.",
+    consequences: "Pueden subir los seguros y los fletes, y crece el riesgo de una respuesta militar saudí en Yemen.",
+    mexicoImpact: "Indirecto: una interrupción en los puertos saudíes elevaría el precio del crudo, de los combustibles y de los fletes.",
+    mapEvent: { lat: 16.8892, lng: 42.5511, kind: "conflicto", label: "Jazán, Arabia Saudita" },
+    sources: [
+      src("The National — Tanker at Aramco refinery struck by projectile, UKMTO says", "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"),
+      src("Gulf News — Saudi Refinery Tanker Hit by Drones Amid Rising Houthi Attacks", "https://gulfnews.com/world/gulf/saudi/tanker-at-saudi-refinery-hit-by-drones-maritime-agencies-1.500800153"),
+      src("Al Jazeera — Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports", "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"),
+      src("The Defense Post — Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations", "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/"),
+      src("Türkiye Today — Houthis claim attacks on Saudi energy sites, airport as tanker hit off Jazan", "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531"),
+      src("Arab Times — Iran-Backed Houthis Demand Evacuation of All Saudi Red Sea Ports", "https://www.arabtimesonline.com/news/iran-backed-houthis-demand-evacuation-of-all-saudi-red-sea-ports/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-30T19:55:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "oracle-prestamo-15700-millones-broadcom-chips-jalapeno-openai-financiamiento-circular", kind: "noticia",
+    title: "Broadcom prestaría 15,700 millones de dólares a Oracle para comprar los chips de OpenAI",
+    subtitle: "Los informes financieros de ambas empresas muestran un crédito del mismo tamaño, pero no nombran a la otra parte. El vínculo con OpenAI viene de un reporte de prensa.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Oracle", "Broadcom", "OpenAI", "Jalapeño", "chips", "inteligencia artificial", "deuda"],
+    summary: [
+      "El crédito tiene una tasa fija de 5.5% y no se había usado al 30 de noviembre.",
+      "Jalapeño es el primer chip propio de OpenAI, diseñado con Broadcom.",
+      "El que vende el equipo también financia la compra.",
+    ],
+    body: `[EN DESARROLLO] Broadcom aceptó prestar a Oracle hasta 15,700 millones de dólares para comprar Jalapeño, el chip de inteligencia artificial de OpenAI, según un reporte de The Information publicado el martes y retomado por Yahoo Finance y Quartz. Las empresas no han confirmado públicamente todos los detalles.
+
+## Qué consta en documentos
+
+[HECHO] Oracle informó en su reporte trimestral de un crédito de hasta 15,700 millones con un proveedor, al que no identifica, según Quartz y MLQ. La tasa es fija, de 5.5%, y no había dinero dispuesto al 30 de noviembre.
+
+[HECHO] Broadcom, por su parte, reportó un crédito por el mismo monto para que un cliente, también sin nombre, compre equipos de inteligencia artificial, según MLQ y Stock Analysis.
+
+[EN DESARROLLO] Ningún documento menciona a OpenAI ni a Jalapeño. Esa conexión depende de The Information.
+
+## Cómo funcionaría
+
+[EN DESARROLLO] Oracle compraría los chips y los rentaría a OpenAI. Los equipos servirían de garantía: si Oracle no paga, Broadcom podría reclamarlos, según el reporte.
+
+## Qué significa
+
+[ANÁLISIS] El proveedor le presta al cliente para que le compre. No es ilegal ni raro en industrias con equipo costoso, pero hace más difícil saber cuánta demanda es real y cuánta depende del crédito.
+
+[ANÁLISIS] También une los riesgos. Si OpenAI usa menos capacidad de la prevista, el golpe pasa a Oracle, que debe el dinero, y luego a Broadcom, que lo prestó. Por eso los inversionistas siguen con atención la deuda ligada a la inteligencia artificial.
+
+[ANÁLISIS] Para OpenAI, el atractivo es claro: obtiene chips propios y depende menos de Nvidia sin pagar todo por adelantado.
+
+## Qué sigue
+
+[ANÁLISIS] Los próximos informes trimestrales mostrarán si Oracle empieza a usar el crédito. Ese dato pesará más que el monto máximo, que es un límite y no una compra hecha.
+
+${INVEST}`,
+    context: "OpenAI presentó Jalapeño en junio. Oracle construye centros de datos para la empresa y ha aumentado su deuda para financiarlos.",
+    whyItMatters: "Muestra cómo se está pagando la expansión de la inteligencia artificial: con deuda entre las mismas empresas que se compran y venden.",
+    consequences: "Puede acelerar el uso de chips distintos a los de Nvidia y aumentar la vigilancia sobre la deuda del sector.",
+    mexicoImpact: "Indirecto: la demanda de servidores de inteligencia artificial mueve a plantas de ensamble instaladas en México.",
+    sources: [
+      src("Quartz — Oracle arranges up to $15.7 billion Broadcom loan for chips", "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026"),
+      src("The Information — Oracle Borrowing Up To $16 Billion to Buy OpenAI's Jalapeño Chips", "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"),
+      src("Yahoo Finance — Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report", "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"),
+      src("MLQ — Oracle arranges $15.7B Broadcom supplier loan, filings and reports show", "https://mlq.ai/news/oracle-arranges-157b-broadcom-supplier-loan-for-openai-jalapeno-ai-chips-filings-and-reports-show/"),
+      src("Stock Analysis — Oracle's $15.7B mystery lender is Broadcom, not Nvidia, new report suggests", "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/"),
     ],
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },

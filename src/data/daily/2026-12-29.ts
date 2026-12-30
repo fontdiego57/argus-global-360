@@ -753,20 +753,22 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
     developing: true, authorName: DESK, authorRole: "Política",
   },
   {
-    at: "2026-12-30T01:56:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "rusia-ucrania-canje-1400-prisioneros-belarus-30-31-diciembre-trump-tregua-ano-nuevo", kind: "noticia", featured: true,
+    at: "2026-12-30T01:56:00Z", updatedAt: "2026-12-30T19:55:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "rusia-ucrania-canje-1400-prisioneros-belarus-30-31-diciembre-trump-tregua-ano-nuevo", kind: "noticia", featured: true,
     title: "Rusia y Ucrania canjearán 1,400 prisioneros antes de Año Nuevo, anuncia Trump",
     subtitle: "Serán 700 por cada lado, en Belarús, el 30 y el 31 de diciembre. Con este intercambio termina el acuerdo negociado en Abu Dabi.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa", "estados-unidos-canada"], countries: ["UKR", "RUS", "USA", "BLR"], tags: ["prisioneros de guerra", "canje", "Trump", "Abu Dabi", "Belarús", "tregua de Año Nuevo"],
     summary: [
       "El acuerdo completo cubre a 3,404 personas, la mitad de cada país.",
       "La tregua de Año Nuevo empieza el miércoles a las 15:01, hora del centro de México.",
-      "Al publicar esta nota no había confirmación de que el canje se hubiera realizado.",
+      "El miércoles se completó la primera parte: 350 personas por cada lado.",
     ],
     body: `[HECHO] Donald Trump anunció este martes 29 de diciembre que Rusia y Ucrania intercambiarán 1,400 prisioneros de guerra en Belarús, el 30 y el 31 de diciembre, según RTÉ, The Hill y The Kyiv Independent.
 
 [HECHO] Serán 700 de cada lado, según The Kyiv Independent y The Hill.
 
-[EN DESARROLLO] El canje estaba programado, no concluido, en los reportes consultados al cierre de esta nota.
+[HECHO] Actualización del 30 de diciembre: la primera entrega ya se hizo. Cada país recibió a 350 personas en la frontera de Belarús, según Meduza y Arab News. Ukrinform confirma el regreso de los 350 ucranianos.
+
+[EN DESARROLLO] Falta la segunda entrega, prevista para el jueves 31, para completar los 700 por lado.
 
 ## La última parte de un acuerdo mayor
 
@@ -790,7 +792,7 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
 
 ## Qué sigue
 
-[ANÁLISIS] Hay que confirmar que las dos entregas se completen, que la tregua se respete y que alguna de las partes proponga otra lista de prisioneros.`,
+[ANÁLISIS] Hay que confirmar que la segunda entrega se complete, que la tregua se respete y que alguna de las partes proponga otra lista de prisioneros.`,
     context: "Rusia y Ucrania acordaron en diciembre tres pausas de 48 horas y un canje por etapas, con mediación de Estados Unidos.",
     whyItMatters: "Es la etapa final del mayor acuerdo de intercambio de prisioneros desde el inicio de la invasión rusa a gran escala.",
     consequences: "Si se cumple, da crédito a la mediación estadounidense; si falla, debilita la tregua que empieza el mismo día.",
@@ -801,6 +803,9 @@ Si viaja al noreste de Estados Unidos o hace conexión allí, revise el estado d
       src("The Hill — Donald Trump announces end-of-year POW swap between Ukraine and Russia", "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/"),
       src("The Kyiv Independent — Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says", "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/"),
       src("Kyiv Post — 1,400 POWs Home for New Year: Trump Announces Ukraine-Russia Swap", "https://www.kyivpost.com/post/94185"),
+      src("Meduza — Russia and Ukraine swap 350 prisoners each at the Belarusian border", "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"),
+      src("Arab News — Russia, Ukraine swap 350 POWs each in US-brokered exchange", "https://www.arabnews.com/world/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow-3018307"),
+      src("Ukrinform — Third phase of major exchange brings 350 Ukrainians home", "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"),
       src("Kyiv Post — 2,004 POWs Return Home in Ukraine-Russia Swap", "https://www.kyivpost.com/post/93201"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
