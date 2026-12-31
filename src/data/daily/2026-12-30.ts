@@ -2,14 +2,14 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-30T12:58:00Z", updatedAt: "2026-12-30T19:55:00Z", slug: "rusia-55-misiles-350-drones-ucrania-krivi-rig-223-mineros-apagones-antes-tregua-30-diciembre", kind: "noticia", featured: true,
+    at: "2026-12-30T12:58:00Z", updatedAt: "2026-12-31T01:57:00Z", slug: "rusia-55-misiles-350-drones-ucrania-krivi-rig-223-mineros-apagones-antes-tregua-30-diciembre", kind: "noticia", featured: true,
     title: "Rusia lanza 55 misiles y 350 drones contra Ucrania horas antes de la tregua; rescatan a los mineros atrapados",
     subtitle: "El ataque dejó sin luz a Krivói Rog y a Járkov. Hay al menos un muerto en Brovary y los balances nacionales aún no coinciden.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Ucrania", "Rusia", "Krivói Rog", "mineros", "misiles", "apagones", "tregua de Año Nuevo"],
     summary: [
       "Ucrania dice haber neutralizado dos de 15 misiles balísticos y 38 de 40 de crucero.",
       "La red eléctrica, la calefacción y el agua fueron los blancos principales.",
-      "La tregua de 48 horas empieza hoy a las 15:01, hora del centro de México.",
+      "La tregua de 48 horas empezó el miércoles a las 15:01, hora del centro de México.",
     ],
     body: `[HECHO] Rusia lanzó unos 55 misiles y 350 drones contra Ucrania durante la noche del martes al miércoles 30 de diciembre, según la fuerza aérea ucraniana, citada por Ukrainska Pravda y Censor.net.
 
@@ -43,7 +43,7 @@ const day: NewsSeed[] = [
 
 ## Qué sigue
 
-[HECHO] La tregua comienza a las 23:01 en Kiev y dura 48 horas, según Kyiv Post y Al Jazeera. También está previsto el canje de 1,400 prisioneros entre hoy y mañana.
+[HECHO] Actualización de la noche: la tregua de 48 horas ya entró en vigor, a las 23:01 en Kiev, según CNN y RT. También está previsto completar el canje de 1,400 prisioneros el jueves.
 
 [HECHO] La primera parte del canje ya se hizo: 350 prisioneros regresaron a cada país este miércoles, según Meduza y Arab News.
 
@@ -70,12 +70,14 @@ const day: NewsSeed[] = [
       src("Meduza — Russia and Ukraine swap 350 prisoners each at the Belarusian border", "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"),
       src("Arab News — Russia, Ukraine swap 350 POWs each in US-brokered exchange", "https://www.arabnews.com/world/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow-3018307"),
       src("JBizNews — Trapped Miners All Brought Up After Russian Strikes Black Out Kryvyi Rih", "https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/"),
+      src("CNN — New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes", "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"),
+      src("RT — Russia-Ukraine New Year truce comes into effect", "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"),
       src("USA Herald — 223 Miners Trapped in the Dark", "https://usaherald.com/223-miners-trapped-rescued-russia-strikes-ukraine-power-grid-new-year-truce/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-30T12:58:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "mazatlan-refuerzo-tres-mil-ejercito-guardia-nacional-murcielagos-familia-santa-fe-asesinada", kind: "noticia", featured: true,
+    at: "2026-12-30T12:58:00Z", updatedAt: "2026-12-31T01:57:00Z", eventDate: "2026-12-29T12:00:00Z", slug: "mazatlan-refuerzo-tres-mil-ejercito-guardia-nacional-murcielagos-familia-santa-fe-asesinada", kind: "noticia", featured: true,
     title: "Envían unos 3,000 militares y guardias nacionales a Mazatlán tras el asesinato de una familia",
     subtitle: "Dos menores están entre las cuatro víctimas del ataque en el fraccionamiento Santa Fe. Los recuentos suman 25 homicidios en el puerto en dos días.",
     category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Mazatlán", "Sinaloa", "Guardia Nacional", "Ejército", "Murciélagos", "homicidios"],
@@ -99,6 +101,8 @@ const day: NewsSeed[] = [
 ## Dos días de violencia
 
 [HECHO] El martes hubo 13 homicidios en Mazatlán, según La Jornada y El Debate. El lunes se habían contado 12, de acuerdo con La Jornada y con los recuentos de Reforma y Revista Espejo que ya habíamos publicado. En total son 25.
+
+[DECLARACIÓN: Graciela Domínguez] Actualización de la noche: la gobernadora de Sinaloa pidió este miércoles a las familias no perder la esperanza, según Infobae y Luces del Siglo.
 
 ## Qué significa
 
@@ -124,6 +128,8 @@ Si está en el puerto, siga los avisos oficiales, evite traslados nocturnos inne
       src("El Universal — Asesinan a familia de cuatro integrantes en Mazatlán", "https://www.eluniversal.com.mx/estados/asesinan-a-familia-de-cuatro-integrantes-en-mazatlan-reportan-que-hay-dos-menores-entre-las-victimas/"),
       src("El Debate — Asesinan a cuatro integrantes de una familia en Santa Fe, Mazatlán", "https://www.debate.com.mx/sinaloa/policiaca/asesinan-a-cuatro-integrantes-de-una-familia-en-santa-fe-mazatlan-hay-dos-ninas-entre-las-victimas-20261229-0068.html"),
       src("El Debate — De 13 asesinatos y aún las diez de la noche en Mazatlán (columna)", "https://www.debate.com.mx/opinion/de-13-asesinatos-y-aun-las-diez-de-la-noche-en-mazatlan-20261230-0024.html"),
+      src("Infobae México — Gobernadora de Sinaloa pide a las familias mantener la «esperanza» ante ola de violencia", "https://www.infobae.com/mexico/2026/12/30/gobernadora-de-sinaloa-pide-a-las-familias-mantener-la-esperanza-ante-ola-de-violencia/"),
+      src("Luces del Siglo — Gobernadora de Sinaloa pide «esperanza» ante ola violenta", "https://lucesdelsiglo.com/2026/12/30/gobernadora-de-sinaloa-pide-esperanza-ante-ola-violenta-nacional/"),
       src("Noroeste — Arriban 100 elementos de Fuerzas Especiales del Ejército a Mazatlán", "https://www.noroeste.com.mx/mazatlan/arriban-100-elementos-de-fuerzas-especiales-del-ejercito-para-reforzar-la-seguridad-ante-la-racha-violenta-que-vive-mazatlan-UO1273409"),
     ],
     developing: true, authorName: DESK, authorRole: "Seguridad",
@@ -521,14 +527,14 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Seguridad",
   },
   {
-    at: "2026-12-30T19:55:00Z", slug: "minutas-fed-diciembre-2026-casi-todos-ven-mas-alzas-inflacion-estancada-petroleo-cae-2-por-ciento", kind: "noticia", featured: true,
+    at: "2026-12-30T19:55:00Z", updatedAt: "2026-12-31T01:57:00Z", slug: "minutas-fed-diciembre-2026-casi-todos-ven-mas-alzas-inflacion-estancada-petroleo-cae-2-por-ciento", kind: "noticia", featured: true,
     title: "Minutas de la Fed: casi todos los funcionarios ven más alzas de tasas y algunos plantearon medio punto",
-    subtitle: "La mayoría cree que el avance contra la inflación se estancó. Wall Street bajaba y el petróleo perdía más de 2% antes del cierre.",
+    subtitle: "La mayoría cree que el avance contra la inflación se estancó. Wall Street cerró con su tercera baja seguida y el petróleo perdió más de 2%.",
     category: "economia", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["Fed", "minutas", "tasas de interés", "inflación", "Wall Street", "petróleo", "Banxico"],
     summary: [
       "El alza de diciembre, a un rango de 4.00%–4.25%, fue unánime.",
       "El mercado calcula cerca de 85% de probabilidad de otra subida en enero.",
-      "Los precios de esta nota son previos al cierre de la jornada.",
+      "El S&P 500 cerró con una baja de 0.8%.",
     ],
     body: `[HECHO] Casi todos los funcionarios de la Reserva Federal consideran que probablemente habrá que seguir subiendo las tasas de interés, según las minutas de su reunión de diciembre publicadas este miércoles 30 y citadas por CNBC, Quartz y The Korea Times.
 
@@ -544,7 +550,9 @@ ${INVEST}`,
 
 ## Cómo reaccionó el mercado
 
-[HECHO] Las acciones bajaban tras la publicación, según Bloomberg y Yahoo Finance. El rendimiento del bono del Tesoro a 10 años seguía cerca de 5.06%, según Bloomberg y AP.
+[HECHO] Actualización de la noche: el S&P 500 cerró con una baja de 0.8% y el Dow perdió cerca de 1%, según AP y Stock Titan. Los detalles están en nuestra nota de cierre.
+
+[HECHO] Las acciones ya bajaban tras la publicación, según Bloomberg y Yahoo Finance. El rendimiento del bono del Tesoro a 10 años seguía cerca de 5.06%, según Bloomberg y AP.
 
 [HECHO] El petróleo caía más de 2%, según RTÉ y EnergyNow. Las reservas de crudo de Estados Unidos aumentaron cerca de 5 millones de barriles, de acuerdo con el dato oficial citado por FXStreet y FinScans. Es menos que los 8.5 millones que había estimado la industria.
 
@@ -577,12 +585,14 @@ ${INVEST}`,
       src("Bloomberg — Stock Market Today: Dow, S&P Live Updates for Dec. 30", "https://bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"),
       src("Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes in focus", "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"),
       src("AP / KSTP — US stocks slide for third straight day ahead of the release of Fed minutes", "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"),
+      src("AP / U.S. News — How Major US Stock Indexes Fared Wednesday 12/30/2026", "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026"),
+      src("Stock Titan — S&P 500 Falls for a Third Day", "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"),
       src("RTÉ — Oil prices fall more than 2% on rising US inventories", "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/"),
       src("EnergyNow — Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Supply Risks", "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/"),
       src("FXStreet — WTI falls for fifth straight day as US crude stockpiles surge", "https://fxstreet.com/news/wti-falls-for-fifth-straight-day-as-us-crude-stockpiles-surge-202612301815"),
       src("FinScans — WTI and Brent Slip as US Crude Inventories Climb by 5 Million Barrels", "https://finscans.com/news/2026/12/30/wti-and-brent-slip-as-us-crude-inventories-climb-by-5"),
     ],
-    developing: true, authorName: DESK, authorRole: "Economía",
+    authorName: DESK, authorRole: "Economía",
   },
   {
     at: "2026-12-30T19:55:00Z", slug: "buque-tanque-alcanzado-refineria-jazan-aramco-huties-siete-puertos-mar-rojo-evacuar-30-diciembre", kind: "noticia",
@@ -687,6 +697,385 @@ ${INVEST}`,
       src("Stock Analysis — Oracle's $15.7B mystery lender is Broadcom, not Nvidia, new report suggests", "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/"),
     ],
     developing: true, authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:01:00Z", slug: "tregua-ano-nuevo-ucrania-rusia-entra-en-vigor-ushakov-abu-dabi-enero-llamada-trump-putin", kind: "noticia", featured: true,
+    title: "Entra en vigor la tregua de Año Nuevo en Ucrania y el Kremlin habla de negociar en Abu Dabi en enero",
+    subtitle: "Trump y Putin conversaron unos 40 minutos horas antes de la pausa. Aún no hay reportes confiables sobre cómo se cumple.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa", "estados-unidos-canada"], countries: ["UKR", "RUS", "USA", "ARE"], tags: ["tregua de Año Nuevo", "Ucrania", "Rusia", "Putin", "Trump", "Ushakov", "Abu Dabi"],
+    summary: [
+      "La pausa de 48 horas comenzó el miércoles a las 15:01, hora del centro de México.",
+      "El asesor ruso Yuri Ushakov dice que Estados Unidos quiere otra ronda de diálogo en enero.",
+      "La fecha exacta de esas conversaciones no se ha anunciado.",
+    ],
+    body: `[HECHO] La tregua de Año Nuevo entre Rusia y Ucrania entró en vigor este miércoles 30 de diciembre, a las 15:01 del centro de México, según CNN, RT y Otago Daily Times. Debe durar 48 horas.
+
+[HECHO] Empezó pocas horas después de un ataque ruso con unos 55 misiles y 350 drones, y de la entrega de 350 prisioneros por cada lado, como publicamos hoy.
+
+## La llamada entre Trump y Putin
+
+[HECHO] Donald Trump y Vladímir Putin hablaron por teléfono el miércoles durante unos 40 minutos, según Ukrainska Pravda y The Kyunghyang Shinmun.
+
+[DECLARACIÓN: Yuri Ushakov] El asesor de Putin afirmó que los enviados estadounidenses Steve Witkoff y Jared Kushner buscan organizar otra ronda de conversaciones en Abu Dabi en enero, según Bloomberg y Ukrainska Pravda.
+
+[EN DESARROLLO] No hay fecha confirmada. Los reportes consultados se apoyan en la versión del Kremlin, y no encontramos una respuesta de Volodímir Zelenski a ese anuncio.
+
+## ¿Se está respetando?
+
+[EN DESARROLLO] Es pronto para saberlo. No encontramos balances confiables de las primeras horas.
+
+[HECHO] El antecedente invita a la cautela. En el primer día de la tregua de Navidad, Rusia acusó a Ucrania de 346 violaciones y Kiev reportó más de 100 rusas, según The Standard y The Express Tribune.
+
+## Qué significa
+
+[ANÁLISIS] Lo nuevo no es la pausa, sino lo que podría venir después. Con el canje de prisioneros a punto de terminar, las partes se quedan sin un acuerdo que cumplir juntas. Una ronda en enero llenaría ese vacío.
+
+[ANÁLISIS] Hay que separar el anuncio del compromiso. Que Moscú hable de negociar no significa que haya cambiado sus condiciones: el lunes, su canciller descartó un alto el fuego permanente.
+
+[ANÁLISIS] Para los civiles, el momento de mayor riesgo puede ser el final de la pausa. Tras la tregua de Navidad, Kiev volvió a ser atacada con misiles en cuestión de horas.
+
+## Qué sigue
+
+[HECHO] La tregua termina a las 00:01 del 2 de enero en Moscú, según RT. Son las 15:01 del viernes 1 de enero en el centro de México. Habrá otra pausa del 6 al 8 de enero por la Navidad ortodoxa.
+
+[ANÁLISIS] Falta ver si la segunda entrega de prisioneros se completa el jueves y si Kiev y Washington confirman las conversaciones de Abu Dabi.`,
+    context: "Es la segunda de tres treguas de 48 horas acordadas con mediación de Estados Unidos para las fiestas de fin de año.",
+    whyItMatters: "Abre una posible ruta de negociación para enero, después de semanas en que el único resultado concreto fueron los canjes de prisioneros.",
+    consequences: "Si la pausa se respeta, habrá más argumentos para sentarse a negociar; si fracasa, la ronda de enero empezará con más desconfianza.",
+    mexicoImpact: "Sin efecto inmediato. Un avance real aliviaría los precios de la energía, los granos y los fertilizantes que México importa.",
+    heroImage: photo("kremlin", "Kremlin de Moscú. Foto de archivo."),
+    sources: [
+      src("CNN — New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes", "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"),
+      src("RT — Russia-Ukraine New Year truce comes into effect", "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"),
+      src("Otago Daily Times — New Year truce in effect after Kyiv, Moscow swap prisoners", "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0"),
+      src("Bloomberg — Russia, Ukraine May Hold Peace Talks in Abu Dhabi After Trump–Putin Call", "https://www.bloomberg.com/news/articles/2026-12-30/russia-touts-new-round-of-peace-talks-with-kyiv-after-trump-call"),
+      src("Ukrainska Pravda — Putin's aide says Trump and Putin agreed new Abu Dhabi talks in January", "https://www.pravda.com.ua/eng/news/2026/12/30/8070125/"),
+      src("The Kyunghyang Shinmun — Trump and Putin speak for 40 minutes", "https://www.khan.co.kr/en/article/202612310801007/"),
+      src("The Standard — Ukraine and Russia trade blame over violations as Christmas truce begins", "https://www.thestandard.com.hk/world/article/352299/Ukraine-and-Russia-trade-blame-over-violations-as-Christmas-truce-begins"),
+      src("The Express Tribune — Ukraine and Russia trade blame over violations as Christmas truce begins", "https://tribune.com.pk/story/2647264/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
+    title: "Trump evalúa reanudar los ataques a gran escala contra Irán y convoca a su equipo de seguridad",
+    subtitle: "La reunión estaba prevista para la noche del miércoles en Mar-a-Lago. Los reportes citan a funcionarios sin nombre y coinciden en que no hay una decisión.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN"], tags: ["Trump", "Irán", "Mar-a-Lago", "Ormuz", "Marco Rubio", "Pete Hegseth"],
+    summary: [
+      "Axios publicó que el presidente sopesa nuevos ataques en los próximos días.",
+      "En noviembre, Trump había dicho que hablaría del tema después del 1 de enero.",
+      "Irán afirma que más petroleros chocaron con minas; nadie lo ha verificado.",
+    ],
+    body: `[EN DESARROLLO] Donald Trump evalúa si reanuda las operaciones militares de gran escala contra Irán en los próximos días, según Axios y Futunn, que cita a Reuters. Ambos reportes se basan en funcionarios o fuentes que no son identificados.
+
+[EN DESARROLLO] El presidente citó a su equipo de seguridad nacional en Mar-a-Lago, Florida, el miércoles 30 de diciembre, según los mismos medios. Al cierre de esta nota no se había informado del resultado.
+
+## Quiénes participarían
+
+[EN DESARROLLO] Axios esperaba la asistencia del vicepresidente JD Vance, el secretario de Estado, Marco Rubio, el secretario de Guerra, Pete Hegseth, el general Dan Caine y el director de la CIA, John Ratcliffe. The Express Gazette publicó una lista parecida.
+
+## Los plazos
+
+[EN DESARROLLO] No se ha informado de objetivos ni de fechas concretas.
+
+[HECHO] En noviembre, Trump dijo que no tenía prisa y que hablaría del asunto después de iniciado el año, según Quartz y Asharq Al-Awsat. La reunión indica que ese plazo está por cumplirse.
+
+## Más incidentes en Ormuz
+
+[DECLARACIÓN: fuerzas navales de Irán] Teherán sostiene que otros petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz, según Al Jazeera y RT.
+
+[EN DESARROLLO] No hay verificación independiente y el número cambia de un reporte a otro. Por eso no damos una cifra única.
+
+## Qué significa
+
+[ANÁLISIS] Filtrar que se discute un ataque también es una forma de presión. Puede anticipar una operación o buscar que Irán ceda antes de que ocurra. Desde fuera no es posible distinguir una cosa de la otra.
+
+[ANÁLISIS] El momento es incómodo para Washington. Esta semana atacó Cuba, enfrenta críticas en el Congreso y mantiene un bloqueo naval a Irán. Abrir otra fase de combate ampliaría sus frentes.
+
+[ANÁLISIS] El mercado no lo descuenta todavía. El Brent cerró el miércoles cerca de 87 dólares, con una caída de más de 2%, porque pesaron más las reservas de Estados Unidos.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que vigilar un anuncio de la Casa Blanca, avisos a estadounidenses en la región y movimientos de las navieras. Un ataque cambiaría rápido el precio del petróleo.`,
+    context: "Estados Unidos e Irán están en conflicto desde principios de 2026. Washington mantiene un bloqueo naval y Teherán restringe el paso por Ormuz.",
+    whyItMatters: "Una nueva ofensiva pondría en riesgo una de las principales rutas de petróleo y gas del mundo.",
+    consequences: "Podría provocar represalias iraníes contra bases, barcos y países del Golfo, además de un alza del crudo.",
+    mexicoImpact: "Indirecto: un repunte del petróleo elevaría el costo de los combustibles importados, aunque también los ingresos por exportación de crudo.",
+    mapEvent: { lat: 26.6770, lng: -80.0370, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
+    sources: [
+      src("Axios — Trump convenes Iran meeting as he considers fresh strikes", "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"),
+      src("Futunn — Trump considers resuming large-scale strikes against Iran; consultations held at Mar-a-Lago", "https://news.futunn.com/en/post/1008623878/trump-considers-resuming-large-scale-strikes-against-iran-emergency-consultations"),
+      src("The Express Gazette — Trump summons Vance, Rubio and Hegseth to Mar-a-Lago", "https://www.express-gazette.com/us-politics/trump-summons-vance-rubio-and-hegseth-to-mar-a-lago-as-he-weighs-new-strikes-on-iran-344721"),
+      src("Quartz — Trump says no rush on Iran decision, eyes timeline after Jan. 1", "https://qz.com/trump-no-rush-iran-decision-after-january-112026"),
+      src("Asharq Al-Awsat — Trump Says No Rush on Iran Decision, Looks to Next Year", "https://english.aawsat.com/world/5343531-trump-says-no-rush-iran-decision-looks-next-year"),
+      src("Al Jazeera — Iran war live: More tankers catch fire after hitting Strait of Hormuz mines", "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"),
+      src("RT — Iran reports fresh tanker explosions in Strait of Hormuz", "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/"),
+      src("The Nation (Tailandia) — Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly", "https://www.nationthailand.com/news/world/40075254"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T16:00:00Z", slug: "diaz-canel-drones-comerciales-no-amenaza-cuba-niega-negociacion-estadounidenses-varados-vuelos-copa", kind: "noticia",
+    title: "Díaz-Canel dice que los drones mostrados por Trump eran comerciales; Cuba niega que haya negociación",
+    subtitle: "La Habana reconoce que hay comunicación con Washington, pero no un diálogo formal. Miles de estadounidenses buscan cómo salir de la isla.",
+    category: "america-latina", regions: ["america-latina", "estados-unidos-canada", "mexico"], countries: ["CUB", "USA", "MEX"], tags: ["Cuba", "Díaz-Canel", "Trump", "drones", "Fernández de Cossío", "Copa Airlines", "vuelos"],
+    summary: [
+      "El presidente cubano rechazó el argumento central del ataque del lunes.",
+      "Trump asegura que Marco Rubio mantiene «muy buenas» conversaciones con la isla.",
+      "Entre 5,000 y 12,000 estadounidenses podrían estar varados, según un grupo de rescate.",
+    ],
+    body: `[DECLARACIÓN: Miguel Díaz-Canel] Muchos de los drones que Washington mostró en fotografías eran comerciales y no podían amenazar a Estados Unidos, afirmó el presidente cubano este miércoles 30 de diciembre, según Expansión, El Comercio y CiberCuba.
+
+[DECLARACIÓN: Miguel Díaz-Canel] También dijo que Cuba no se rendirá ni se arrodillará, según El Imparcial y FM105.
+
+[HECHO] Estados Unidos sostiene lo contrario: que en el puerto de La Habana se desarrollaban drones y misiles de ataque. Ninguna de las dos versiones tiene verificación independiente en los reportes consultados.
+
+## ¿Hay negociación o no?
+
+[DECLARACIÓN: Carlos Fernández de Cossío] El viceministro de Exteriores reconoció que existe comunicación con Washington, pero negó que haya una negociación o un diálogo estructurado, según Antigua News y GSM Global News.
+
+[DECLARACIÓN: Donald Trump] El presidente estadounidense asegura que Rubio tiene muy buenas conversaciones con funcionarios cubanos y que ya entregó las condiciones de Washington, según CBS News y ABC News.
+
+[EN DESARROLLO] No se conocen esas condiciones ni con quién habla Rubio.
+
+[ANÁLISIS] Las dos versiones pueden ser ciertas en parte. Un intercambio de mensajes es un contacto para La Habana y un avance para Trump. La palabra que cada uno usa responde también a su público interno.
+
+## Viajeros varados
+
+[EN DESARROLLO] El grupo de rescate Project Dynamo calcula que entre 5,000 y 12,000 estadounidenses podrían estar atrapados en la isla, según CNN y VOCO FM. Es una estimación privada, no un dato oficial.
+
+[HECHO] La panameña Copa Airlines retomó el miércoles sus vuelos a Cuba, solo de día, según Demócrata y Nonrev Travel News. Las aerolíneas de Estados Unidos prevén regresar el 2 de enero, según Demócrata y Cuba Headlines.
+
+[ANÁLISIS] Si tiene un viaje o un familiar en la isla, confirme el vuelo con la aerolínea antes de ir al aeropuerto. Los horarios siguen cambiando.
+
+## Qué significa
+
+[ANÁLISIS] La justificación del ataque se volvió parte de la disputa. Si Washington no presenta más pruebas, tendrá más difícil defender la operación ante el Congreso. Si las presenta, La Habana perderá su mejor argumento.
+
+## Qué sigue
+
+[ANÁLISIS] Las señales por observar son tres: si se publican las condiciones de Estados Unidos, si los vuelos se normalizan el 2 de enero y qué hace el nuevo Congreso, que inicia funciones el día 3.`,
+    context: "Estados Unidos atacó instalaciones en el puerto de La Habana el 28 de diciembre. Cuba rompió relaciones diplomáticas ese mismo día.",
+    whyItMatters: "El peligro atribuido a los drones es la razón principal que Washington dio para atacar.",
+    consequences: "Sin un diálogo reconocido por ambas partes, crece el riesgo de otro ataque o de más aislamiento para la isla.",
+    mexicoImpact: "México ofreció servir de puente de diálogo. Los cambios en los vuelos también afectan a mexicanos con viajes o familiares en Cuba.",
+    mapEvent: { lat: 23.1330, lng: -82.3400, kind: "diplomacia", label: "La Habana, Cuba" },
+    sources: [
+      src("Expansión — «Esos drones eran comerciales», Díaz-Canel confronta a Trump", "https://expansion.mx/mundo/2026/12/30/diaz-canel-rechaza-amenaza-de-drones-alegada-por-trump"),
+      src("El Comercio — Díaz-Canel dice que drones mostrados en fotos por Estados Unidos en ningún momento representan una amenaza", "https://elcomercio.pe/mundo/centroamerica/cuba-miguel-diaz-canel-dice-que-drones-mostrados-en-fotos-por-estados-unidos-en-ningun-momento-representan-una-amenaza-noticia/"),
+      src("CiberCuba — Díaz-Canel dice que muchos de los drones mostrados por Trump son comerciales", "https://www.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349663-diaz-canel-dice-muchos-drones-mostrados-trump-son"),
+      src("El Imparcial — Díaz-Canel descartó que Cuba se rinda o arrodille", "https://www.elimparcial.com/mundo/2026/12/30/miguel-diaz-canel-descarto-que-cuba-se-rinda-o-arrodille-ante-el-imperio-de-eeuu/"),
+      src("FM105 — Díaz-Canel descarta arrodillarse ante Estados Unidos y rechaza amenaza de drones", "https://fm105.com.mx/diaz-canel-descarta-arrodillarse-ante-estados-unidos-y-rechaza-amenaza-de-drones/"),
+      src("Antigua News — Cuba acknowledges contact with US but says no negotiations are under way", "https://antigua.news/2026/12/30/cuba-us-contact-no-negotiations-fernandez-de-cossio"),
+      src("GSM Global News — Cuba's Deputy Foreign Minister Says There Is Communication With the U.S. but No Negotiation", "https://gsmglobalnews.com/article/d20261230-cubacomm1.html"),
+      src("CBS News — Trump says U.S. is having «extremely good talks» with Cuba after airstrikes", "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"),
+      src("ABC News — Trump says Rubio has delivered the US «terms» to Cuba", "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"),
+      src("CNN — Live updates: US-Cuba strikes fallout", "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"),
+      src("VOCO FM — U.S. Rescue Groups Prepare to Evacuate Americans Stranded in Cuba, Estimate 5,000 to 12,000 Affected", "https://news.vocofm.com/en/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/236820/"),
+      src("Demócrata — Copa Airlines returns to Cuba; the United States expects to do so in January", "https://www.democrata.es/en/economy/copa-airlines-resumes-flights-to-cuba-and-us-companies-expect-to-return-on-january-2/"),
+      src("Nonrev Travel News — Copa Airlines Resumes Havana Flights After Two-Day Cuba Suspension", "https://nonrevtravelnews.com/2026/12/30/copa-airlines-resumes-havana-flights-after-two-day-cuba-suspension/"),
+      src("Cuba Headlines — Flight Operations to Cuba After U.S. Military Actions", "https://www.cubaheadlines.com/articles/349623"),
+    ],
+    developing: true, authorName: DESK, authorRole: "América Latina",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:00:00Z", slug: "cierre-mercados-30-diciembre-2026-peso-supera-20-por-dolar-dow-debajo-50-mil-brent-87-oro-3522", kind: "noticia", featured: true,
+    title: "El dólar cierra arriba de 20 pesos y el Dow cae por debajo de 50,000 puntos tras las minutas de la Fed",
+    subtitle: "Wall Street sumó tres días de pérdidas. El Brent terminó cerca de 87 dólares y el oro, alrededor de 3,520 por onza.",
+    category: "trading", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["peso", "dólar", "Dow Jones", "S&P 500", "Brent", "oro", "plata", "BMV", "Fed"],
+    summary: [
+      "El peso perdió entre 0.7% y 0.8% en la penúltima jornada del año.",
+      "El petróleo bajó más de 2.5% por el aumento de reservas en Estados Unidos.",
+      "Los medios no coinciden en el cierre de la Bolsa Mexicana.",
+    ],
+    body: `[HECHO] El dólar terminó el miércoles 30 de diciembre por encima de 20 pesos. Milenio reporta 20.02, La Jornada 20.03 e Infobae 20.04. El peso perdió entre 0.7% y 0.8% en el día.
+
+[HECHO] La presión vino de las minutas de la Reserva Federal, que muestran a casi todos sus funcionarios a favor de seguir subiendo las tasas, según El CEO y La Jornada.
+
+## Wall Street
+
+[HECHO] El S&P 500 bajó 0.8%, a 7,331.44 puntos, según AP y Stock Titan. El Dow Jones perdió cerca de 1% y cerró en 49,962.51, debajo de la marca de 50,000, según AP y JKN. Fue el tercer día seguido de caídas.
+
+[ANÁLISIS] El nivel de 50,000 puntos no tiene un efecto económico propio. Importa porque es visible y puede influir en el ánimo de los inversionistas al cerrar el año.
+
+## Petróleo
+
+[HECHO] El Brent cayó 2.6%, a 87.03 dólares por barril, según Kitco y The Nation. El WTI cerró en torno a 76.36, según The Nation y FXBrokerTrust. Otros reportes dan niveles distintos porque usan otro contrato u horario.
+
+[HECHO] Pesó más el aumento inesperado de las reservas de Estados Unidos que las amenazas a instalaciones saudíes, según The Nation y Eastern Herald.
+
+## Oro y plata
+
+[HECHO] El oro al contado rondaba 3,522 dólares por onza, según Kitco, y el futuro de febrero cerró en 3,533.60, según The Edge. La plata terminó entre 40.3 y 40.6 dólares, según los mismos medios.
+
+## Bolsa Mexicana
+
+[EN DESARROLLO] Los cierres publicados no coinciden. Informador da 70,631 puntos, con una baja de 0.24%; El CEO, 70,707, con una baja de 0.13%, y The Rio Times habla de un alza de 0.23%. Preferimos no dar una cifra única.
+
+## Qué significa
+
+[ANÁLISIS] Un dólar de 20 pesos encarece las importaciones, los viajes y las compras en línea del extranjero. Favorece a quien recibe remesas y a parte de los exportadores. El efecto en los precios de la tienda tarda más y depende de cuánto dure.
+
+[ANÁLISIS] Conviene no exagerar la señal. En la última semana del año se opera poco y los movimientos son más bruscos. Enero dirá si el nivel se sostiene.
+
+## Qué sigue
+
+[HECHO] Los mercados de Estados Unidos operan el jueves y cierran el viernes por Año Nuevo.
+
+[ANÁLISIS] Después, la atención estará en los datos de empleo e inflación previos a la reunión de la Fed del 27 de enero.
+
+${INVEST}`,
+    context: "El peso abrió la jornada en alrededor de 19.94 por dólar. La Fed subió su tasa en diciembre a un rango de 4.00% a 4.25%.",
+    whyItMatters: "El tipo de cambio cruza un nivel que muchas familias y empresas usan como referencia, justo al cerrar el año.",
+    consequences: "Si el dólar se queda arriba de 20 pesos, Banxico tendrá menos espacio para mover su tasa en 2027.",
+    mexicoImpact: "Directo: importaciones y deudas en dólares más caras, y remesas que rinden más en pesos.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo."),
+    sources: [
+      src("Milenio — Cierre del dólar: cotización del peso mexicano hoy 30 de diciembre", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-30-diciembre-2026"),
+      src("La Jornada — Cierra peso por encima de 20 unidades por dólar en la penúltima jornada del año", "https://www.jornada.com.mx/noticia/2026/12/30/economia/tipo-de-cambio-regresa-a-los-20-pesos-mexicanos-por-dolar-previo-a-cerrar-el-ano"),
+      src("Infobae México — Precio del dólar hoy: cotización de cierre del 30 de diciembre", "https://www.infobae.com/mexico/2026/12/30/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-30-de-diciembre/"),
+      src("El CEO — El peso mexicano pierde tras las minutas de la Fed", "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-30-de-diciembre-de-2026/"),
+      src("AP / U.S. News — How Major US Stock Indexes Fared Wednesday 12/30/2026", "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026"),
+      src("Stock Titan — Stock Market Today, December 30, 2026: S&P 500 Falls for a Third Day", "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"),
+      src("JKN — Dow drops below 50,000 mark", "https://news.jkn.co.kr/editions/english/post/1214072"),
+      src("Kitco — Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles", "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude"),
+      src("The Nation (Tailandia) — Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly", "https://www.nationthailand.com/news/world/40075254"),
+      src("FXBrokerTrust — Oil Falls 3% as Brent Nears $87, US Crude Stocks Rise", "https://www.fxbrokertrust.com/insights/oil-falls-3-as-brent-nears-87-us-crude-stocks-rise"),
+      src("Eastern Herald — Brent Crude Oil Price, December 30, 2026", "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"),
+      src("The Edge — Commodities Wrap 30 December", "https://edgeconsultancykw.com/commodities-wrap-30-december-2026/"),
+      src("Informador — La BMV pierde 0.24 %, su segunda caída al hilo", "https://www.informador.mx/economia/la-bmv-pierde-024-su-segunda-caida-al-hilo-y-se-ubica-en-70-mil-63105-puntos-20261230-0110.html"),
+      src("El CEO — BMV y Wall Street hoy: así cierran las bolsas este 30 de diciembre", "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-30-de-diciembre-de-2026-cierre/"),
+      src("The Rio Times — Mexico Stocks Rise 0.23% as Peso Weakens", "https://www.riotimesonline.com/mexico-markets-ipc-peso-wednesday-december-30-2026"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-29T14:00:00Z", slug: "segob-plan-proteccion-precandidatos-candidatos-elecciones-2027-analisis-riesgo-ine", kind: "noticia",
+    title: "El gobierno prepara protección para precandidatos y candidatos de 2027, pero no será automática",
+    subtitle: "Cada caso pasará por un análisis de riesgo. Aún no se conocen el presupuesto, el número de escoltas ni la fecha de presentación.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["elecciones 2027", "Segob", "INE", "Rosa Icela Rodríguez", "Sheinbaum", "violencia política"],
+    summary: [
+      "Gobernación ya presentó la propuesta al Gabinete de Seguridad.",
+      "La novedad es que cubriría también a quienes apenas buscan una candidatura.",
+      "El plan toma como base los tres niveles de riesgo usados en 2024.",
+    ],
+    body: `[HECHO] La Secretaría de Gobernación tiene lista una propuesta para proteger a precandidatos y candidatos en las elecciones de 2027, informó la presidenta Claudia Sheinbaum el martes 29 de diciembre, según Excélsior, La Jornada y Reforma.
+
+[HECHO] El apoyo no se dará a todos de forma automática. Dependerá de un análisis de riesgo de cada persona, según La Jornada y Tiempo.
+
+## Qué cambia frente a 2024
+
+[HECHO] La propuesta incluye a precandidatos, según Reforma y Punto de Vista. En la elección anterior la protección se concentró en quienes ya tenían una candidatura.
+
+[HECHO] El modelo de partida es el de 2024, que clasificaba los casos en riesgo alto, medio y bajo para asignar escoltas y vehículos, según Excélsior y Reforma.
+
+## El papel del INE y de los partidos
+
+[HECHO] El planteamiento surgió del Instituto Nacional Electoral, que pidió medidas desde las precampañas, según Punto de Vista y Reforma.
+
+[HECHO] Por separado, los partidos podrán pedir al INE que revise posibles vínculos de sus aspirantes con el crimen organizado, según El Imparcial y Noroeste. Es voluntario, y cada partido decide si mantiene la candidatura.
+
+[ANÁLISIS] Son dos problemas distintos. Un mecanismo cuida a los aspirantes de la violencia; el otro intenta evitar que el crimen tenga candidatos propios. En un municipio disputado, ambos riesgos pueden presentarse a la vez.
+
+## Lo que falta
+
+[EN DESARROLLO] No se han publicado los recursos, el número de personas que podrían recibir protección ni la fecha en que se formalizará el plan.
+
+## Qué significa
+
+[ANÁLISIS] El punto débil suele estar en lo local. Quienes buscan una alcaldía o una regiduría son más, tienen menos recursos y están más expuestos que un aspirante a gobernador. Este mes fue atacado a balazos en Salamanca un aspirante a alcalde, como publicamos.
+
+[ANÁLISIS] También importa la rapidez. Un estudio de riesgo que tarda semanas sirve de poco si la amenaza ya existe. El plan tendrá que decir quién responde y en cuánto tiempo.
+
+## Qué sigue
+
+[HECHO] La elección será el 6 de junio de 2027.
+
+[ANÁLISIS] El primer indicador será si las medidas están funcionando cuando empiecen las precampañas, y no solo cuando los nombres aparezcan en la boleta.`,
+    context: "En 2027 se renuevan la Cámara de Diputados, gubernaturas y miles de cargos locales. La violencia contra aspirantes ha marcado los procesos electorales recientes.",
+    whyItMatters: "La violencia puede decidir quién compite y quién se retira antes de que la ciudadanía vote.",
+    consequences: "Habrá que repartir escoltas y vehículos en un momento de alta demanda para las fuerzas de seguridad.",
+    mexicoImpact: "Directo para aspirantes, partidos y votantes, sobre todo en municipios con presencia del crimen organizado.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional. Foto de archivo."),
+    sources: [
+      src("Excélsior — Segob tiene listo plan para proteger a candidatos en 2027", "https://www.excelsior.com.mx/nacional/segob-tiene-listo-plan-proteger-candidatos-2027"),
+      src("La Jornada — Protección de aspirantes en 2027 se dará tras análisis de riesgo individual: Sheinbaum", "https://www.jornada.com.mx/noticia/2026/12/29/politica/gobierno-federal-brindaria-proteccion-a-precandidatos-y-candidates-a-partir-de-un-analisis-de-riesgo-individual"),
+      src("Reforma — Tiene Segob listo plan para proteger a candidatos en 2027", "https://www.reforma.com/tiene-segob-listo-plan-para-proteger-a-candidatos-en-2027/ar3340155?v=2"),
+      src("Tiempo — Analizarán caso por caso protección a precandidatos: Sheinbaum", "https://www.tiempo.com.mx/local/analizaran-caso-por-caso-proteccion-a-precandidatos-sheinbaum/"),
+      src("Punto de Vista — Segob plantea proteger a precandidatos en 2027", "https://revistapuntodevista.com.mx/seccion/mexico/segob-plantea-proteger-a-precandidatos-en-2027/917863/"),
+      src("El Imparcial — Todos los partidos podrán solicitar al INE investigar a sus candidatos", "https://www.elimparcial.com/mexico/2026/12/21/sheinbaum-afirma-que-todos-los-partidos-podran-solicitar-al-ine-investigar-a-sus-candidatos-por-posibles-nexos-con-el-narcotrafico-rumbo-a-2027-pero-sera-decision-de-cada-fuerza-politica-retirarlos-o-mantenerlos/"),
+      src("Noroeste — Partidos podrán pedir al INE investigar nexos criminales de candidatos rumbo al 2027", "https://www.noroeste.com.mx/nacional/partidos-podran-pedir-al-ine-investigar-nexos-criminales-de-candidatos-rumbo-al-2027-sheinbaum-BF1272681"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Política",
+  },
+  {
+    at: "2026-12-31T01:57:00Z", slug: "reforma-fiscal-2027-mexico-resico-5-millones-iva-7-por-ciento-que-cambia-1-enero", kind: "explicador",
+    title: "Qué cambia en sus impuestos desde el 1 de enero: RESICO hasta 5 millones y opción de IVA de 7%",
+    subtitle: "No sube la tasa general del IVA ni la del ISR empresarial. Las compañías con ingresos mayores a 50 millones tendrán límites más estrictos.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["reforma fiscal 2027", "RESICO", "IVA", "ISR", "SAT", "pymes"],
+    summary: [
+      "Más personas físicas podrán entrar al Régimen Simplificado de Confianza.",
+      "La opción de IVA de 7% implica renunciar a acreditar el IVA de los gastos.",
+      "La retención sobre los intereses del ahorro baja de 0.90% a 0.68%.",
+    ],
+    body: `[HECHO] La reforma fiscal de 2027 entra en vigor el viernes 1 de enero. Se publicó en el Diario Oficial de la Federación el 13 de noviembre, según IDC Online y ContadorMx.
+
+## Más espacio en el RESICO
+
+[HECHO] Las personas físicas podrán tributar en el Régimen Simplificado de Confianza con ingresos de hasta 5 millones de pesos al año. El límite era de 3.5 millones, según Bloomberg Línea y Taxmor.
+
+[HECHO] Para las empresas, el tope pasa de 35 a 50 millones y el régimen deja de ser obligatorio, según Bloomberg Línea y Contadores XXI.
+
+## La opción de pagar 7% de IVA
+
+[HECHO] Quienes estén en RESICO podrán calcular su pago mensual de IVA con una tasa de 7% sobre lo cobrado, según Bloomberg Línea y El Cronista.
+
+[HECHO] A cambio, no se acredita el IVA de las compras y gastos. Las facturas a los clientes siguen llevando 16%, según Mi Auditor y Calcu.
+
+[ANÁLISIS] Un ejemplo sencillo: si cobra 100,000 pesos más IVA en un mes, con la opción pagaría 7,000. Con el método normal pagaría 16,000 menos el IVA de sus gastos. Si ese IVA acreditable supera los 9,000 pesos, el esquema de 7% no le conviene.
+
+[ANÁLISIS] Suele favorecer a quien vende servicios y gasta poco, como un consultor. Puede perjudicar a quien compra mucha mercancía o materiales.
+
+[EN DESARROLLO] Las guías consultadas no coinciden sobre los detalles del aviso al SAT. Antes de elegir, revise las reglas vigentes en el portal oficial o pregunte a su contador.
+
+## Empresas grandes
+
+[HECHO] Las compañías con ingresos superiores a 50 millones tendrán más límites para deducir gastos y usar pérdidas de años anteriores, según Facture y Taxmor.
+
+## Su ahorro
+
+[HECHO] La tasa de retención sobre los intereses baja de 0.90% a 0.68% anual, según ARG Contadores y Maya Comunicación.
+
+[ANÁLISIS] Se aplica sobre el capital invertido. Por cada 100,000 pesos durante un año, el banco retendría unos 680 pesos en vez de 900. Es un anticipo del impuesto y no siempre el pago definitivo.
+
+## Qué significa
+
+[ANÁLISIS] La reforma facilita las cosas a los negocios pequeños y busca recaudar más de los grandes sin crear impuestos nuevos. El riesgo es que alguien elija la opción de 7% por parecer más barata y termine pagando más.
+
+## Qué hacer ahora
+
+[ANÁLISIS] Sume lo que cobró en 2026, compare el IVA de sus ventas con el de sus gastos y haga la cuenta con ambos métodos antes de su primera declaración del año.
+
+Esta nota es informativa y no sustituye la asesoría de un contador.`,
+    context: "El RESICO existe desde 2022 y ofrece tasas bajas de ISR a contribuyentes pequeños. La reforma forma parte del paquete económico de 2027.",
+    whyItMatters: "Afecta a profesionistas, arrendadores, pequeños negocios y ahorradores desde el primer día del año.",
+    consequences: "Habrá más contribuyentes en el régimen simplificado y mayor carga administrativa para las empresas grandes.",
+    mexicoImpact: "Directo para quienes facturan por su cuenta, tienen una pyme o reciben intereses de ahorro e inversión.",
+    mapEvent: { lat: 19.4326, lng: -99.1332, kind: "evento", label: "Ciudad de México" },
+    sources: [
+      src("Bloomberg Línea — Reforma fiscal 2027 en México: qué cambia en RESICO para personas y empresas", "https://www.bloomberglinea.com/latinoamerica/mexico/reforma-fiscal-2027-en-mexico-que-cambia-en-resico-para-personas-y-empresas/"),
+      src("IDC Online — Reforma LISR 2027 en el DOF: impacto y entrada en vigor", "https://idconline.mx/fiscal-contable/2026/11/13/reforma-lisr-2027-en-el-dof-impacto-y-entrada-en-vigor"),
+      src("ContadorMx — Ley del ISR 2027: cambios publicados en el DOF y cómo te afectan", "https://contadormx.com/ley-del-isr-2027/"),
+      src("Taxmor — Reforma fiscal 2027 ya es oficial: lo que cambia para RESICO y para las empresas", "https://taxmor.com/reforma-fiscal-2027-resico-5-millones-deducciones/"),
+      src("Contadores XXI — Reforma fiscal 2027 en México: cambios en RESICO, IVA e ISR", "https://www.contadoresxxi.com/post/cambios-fiscales-2027-resico-iva-7-por-ciento"),
+      src("El Cronista — El SAT permitirá a estos contribuyentes pagar solo 7% de IVA desde enero", "https://www.cronista.com/mexico/actualidad-mx/por-disposicion-del-articulo-25-de-la-ley-de-ingresos-2027-el-sat-permitira-a-estos-contribuyentes-pagar-solo-7-de-iva-desde-enero/"),
+      src("Mi Auditor — IVA al 7 % para RESICO: cómo funciona y a quién le conviene", "https://miauditor.mx/novedades/reforma-fiscal-2027/iva-7-resico/"),
+      src("Calcu — IVA al 7% en RESICO 2027: calcula si te conviene", "https://calcu.mx/resico/iva-7-por-ciento"),
+      src("Facture — Reforma al ISR 2027: qué cambia en RESICO y deducciones", "https://facture.com.mx/reforma-isr-2027-que-cambia-para-tu-negocio/"),
+      src("ARG Contadores — Reforma fiscal 2027: qué cambia en RESICO, IVA e intereses", "https://argcontadores.com/blog/reforma-fiscal-2027"),
+      src("Maya Comunicación — Cambios en 2027: calendario de medidas fiscales, laborales y trámites", "https://mayacomunicacion.com.mx/cambios-2027-calendario-medidas-fiscales-laborales-tramites-1-enero/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
   },
 ];
 
