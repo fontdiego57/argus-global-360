@@ -384,18 +384,22 @@ ${INVEST}`,
     authorName: DESK, authorRole: "México",
   },
   {
-    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
+    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", updatedAt: "2026-12-31T19:56:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
     title: "Una avalancha sepulta una aldea en la Cachemira india; temen decenas de muertos",
-    subtitle: "Los balances oficiales van de 28 a más de 65 fallecidos. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
+    subtitle: "Los equipos han recuperado 31 cuerpos y rescataron a un niño con vida. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["IND"], tags: ["India", "Cachemira", "Gurez", "avalancha", "Omar Abdullah", "rescate", "clima"],
     summary: [
       "El alud cayó sobre una comunidad del valle de Gurez, aislada por la nieve.",
-      "Un viceministro local habla de 28 muertos y 60 desaparecidos.",
+      "El recuento más reciente es de 31 cuerpos y unos 25 desaparecidos.",
       "Es una de las peores nevadas en décadas en la región.",
     ],
     body: `[HECHO] Una avalancha sepultó casas en una aldea del valle de Gurez, en la Cachemira administrada por la India, según CNN, Al Jazeera y ANI. La comunidad está cerca de la línea que divide el territorio controlado por la India y el de Pakistán.
 
 ## Un balance que no está cerrado
+
+[HECHO] Actualización de la tarde del 31 de diciembre: los rescatistas han recuperado 31 cuerpos y sacaron con vida a un niño, según Greater Kashmir y Deccan Herald. Unas 25 personas seguían desaparecidas, según Particle, con datos de la policía.
+
+Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
 
 [DECLARACIÓN: Surinder Choudhary] El viceministro principal de Jammu y Cachemira informó de 28 muertos y 60 desaparecidos, según ANI y NewsMobile.
 
@@ -432,6 +436,9 @@ ${INVEST}`,
     mexicoImpact: "Sin efecto directo. No hay reportes de mexicanos afectados en las fuentes consultadas.",
     mapEvent: { lat: 34.6330, lng: 74.8330, kind: "evento", label: "Valle de Gurez, Bandipora (ubicación aproximada)" },
     sources: [
+      src("Greater Kashmir — Child rescued alive as 31 bodies recovered from Gurez avalanche site", "https://www.greaterkashmir.com/kashmir/child-rescued-alive-as-31-bodies-recovered-from-gurez-avalanche-site-12971238"),
+      src("Deccan Herald — Gurez avalanche: 31 bodies recovered, one child rescued, many trapped", "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-31-bodies-recovered-one-child-rescued-many-trapped-4273541"),
+      src("Particle — Avalanche Buries Gurez Village as Rescue Teams Recover 31 Bodies", "https://particle.news/story/avalanche-buries-gurez-village-as-rescue-teams-recover-31-bodies"),
       src("CNN — Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades", "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"),
       src("Al Jazeera — Dozens feared dead as avalanche hits India-administered Kashmir's village", "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"),
       src("ABC News — Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall", "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869"),
@@ -493,6 +500,412 @@ ${INVEST}`,
       src("Memurlar — Erzurum'da tur otobüsü uçuruma yuvarlandı: 23 ölü, 25 yaralı", "https://www.memurlar.net/haber/1188967/turkiye-gune-faciayla-uyandi-tur-otobusu-ucuruma-yuvarlandi.html"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-31T11:00:00Z", slug: "jarkov-dron-mata-menor-tregua-ano-nuevo-putin-juntos-venceremos-31-diciembre", kind: "noticia", featured: true,
+    title: "Un dron mata a un menor en Járkov en plena tregua; Putin promete la victoria en su mensaje de Año Nuevo",
+    subtitle: "El alcalde culpa a Rusia por el ataque a un auto familiar. La pausa se sostiene en general, pero cada lado acusa al otro de cientos de violaciones.",
+    category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Járkov", "tregua de Año Nuevo", "Putin", "Ucrania", "Rusia", "drones", "Terekhov"],
+    summary: [
+      "El padre, que conducía, y otro de sus hijos resultaron heridos.",
+      "Ucrania cuenta 674 violaciones de la tregua; Rusia, más de 420.",
+      "Putin elogió a sus tropas y no habló de negociaciones, según los reportes.",
+    ],
+    body: `[HECHO] Un dron alcanzó un automóvil particular en Járkov, en el noreste de Ucrania, este jueves 31 de diciembre. Murió un menor de edad, según The Kyiv Independent, Kyiv Post y RBC-Ukraine. La tregua de Año Nuevo llevaba menos de un día en vigor.
+
+[DECLARACIÓN: Ihor Terekhov] El alcalde de la ciudad atribuyó el ataque a Rusia. Informó que también resultaron heridos el padre, que conducía, y otro de sus hijos, según The Kyiv Independent y Ukranews.
+
+[EN DESARROLLO] Al principio se dijo que el muerto era el conductor, y el alcalde lo corrigió después. No encontramos una respuesta de Moscú sobre este caso, y los reportes tampoco coinciden en la edad de la víctima.
+
+## ¿Sigue en pie la tregua?
+
+[HECHO] En general, sí. CNN y Kyiv Post reportaron que la pausa se mantenía el jueves, a pesar de las acusaciones de los dos lados.
+
+[DECLARACIÓN: Ejército de Ucrania] Kiev contabiliza 674 violaciones rusas, según CNN y Pollar.
+
+[DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú acusa a Ucrania de más de 420 y afirma que respeta el acuerdo, según France 24 y CNN.
+
+[ANÁLISIS] Son conteos de las partes en guerra y nadie independiente los ha verificado. No sirven para saber quién incumple más.
+
+## El mensaje de Putin
+
+[DECLARACIÓN: Vladímir Putin] «Sabemos que juntos venceremos», dijo el presidente ruso en su mensaje de Año Nuevo, según Meduza y Fox News. Llamó héroes a quienes combaten en Ucrania.
+
+[HECHO] El discurso no mencionó la tregua ni las negociaciones, según Clash Report y Fox News.
+
+## Qué significa
+
+[ANÁLISIS] El miércoles, el Kremlin hablaba de otra ronda de diálogo en Abu Dabi. Un día después, Putin habló a su país de ganar, no de negociar. Un mensaje interno no cierra la puerta a un acuerdo, pero tampoco prepara a la población para hacer concesiones.
+
+[ANÁLISIS] Para la gente de Járkov, muy cerca de la frontera rusa, una tregua «que se sostiene» no equivale a estar a salvo.
+
+## Qué sigue
+
+[HECHO] La pausa termina el viernes 1 de enero a las 15:01, hora del centro de México. Hay otra prevista del 6 al 8 de enero, por la Navidad ortodoxa.
+
+[ANÁLISIS] Las primeras horas después del viernes serán la prueba. Tras la tregua de Navidad, los ataques con misiles volvieron muy pronto.`,
+    context: "Es la segunda de tres treguas de 48 horas acordadas con mediación de Estados Unidos. La primera fue del 24 al 26 de diciembre.",
+    whyItMatters: "Una muerte civil pone a prueba el acuerdo justo cuando se habla de retomar las conversaciones.",
+    consequences: "Puede endurecer la posición de Kiev y restar credibilidad a la pausa de la Navidad ortodoxa.",
+    mexicoImpact: "Sin efecto directo. Un acuerdo real ayudaría a bajar los precios de energía, granos y fertilizantes que México importa.",
+    mapEvent: { lat: 49.9935, lng: 36.2304, kind: "conflicto", label: "Járkov, Ucrania" },
+    sources: [
+      src("The Kyiv Independent — Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire", "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"),
+      src("Kyiv Post — Child Killed as Russia Violates New Year Truce in Kharkiv", "https://www.kyivpost.com/post/94297"),
+      src("RBC-Ukraine — Russia breaks New Year's ceasefire, kills child in drone strike on Kharkiv", "https://newsukraine.rbc.ua/news/russia-breaks-new-year-s-ceasefire-kills-1798722922.html"),
+      src("Ukranews — Russian military strikes Kharkiv despite ceasefire", "https://ukranews.com/en/news/1197320-the-russian-military-struck-kharkiv-despite-the-ceasefire-a-child-was-killed-and-there-are-other"),
+      src("CNN — Russia-Ukraine New Year ceasefire largely holding despite accusations of violations", "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"),
+      src("Kyiv Post — Russia-Ukraine New Year Truce Appears to Hold", "https://www.kyivpost.com/post/94303"),
+      src("Pollar — Ukraine reports 674 Russian violations of New Year truce", "https://pollar.news/en/event/ukraine-reports-674-truce-violations"),
+      src("France 24 — Live: Ukraine says Russia struck Kharkiv during New Year ceasefire, killing child", "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"),
+      src("Meduza — Putin's 2027 New Year's address hails troops as «heroes»", "https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address"),
+      src("Fox News — Putin vows victory in Ukraine New Year's address as ceasefire takes effect", "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"),
+      src("Clash Report — Putin New Year Address 2027: War Support Praised, No Truce Mentioned", "https://clashreport.com/world/articles/putin-thanks-russians-for-nationwide-support-of-war-in-2027-address-wxge6oez2wk"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-30T12:00:00Z", slug: "ingresos-publicos-caen-0-5-por-ciento-enero-noviembre-2026-hacienda-isr-iva-petroleo-deuda-52-8-pib", kind: "noticia", featured: true,
+    title: "Los ingresos públicos de México caen 0.5% hasta noviembre; el IVA sube 15.2% y el ISR baja",
+    subtitle: "Hacienda destaca un déficit menor al programado. Los ingresos petroleros retroceden 8.6% en el acumulado.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["Hacienda", "finanzas públicas", "ISR", "IVA", "Pemex", "deuda pública", "déficit"],
+    summary: [
+      "El sector público ingresó 7.72 billones de pesos entre enero y noviembre.",
+      "El déficit fue 282 mil millones de pesos menor al previsto.",
+      "La medida más amplia de la deuda equivale a 52.8% del PIB.",
+    ],
+    body: `[HECHO] Los ingresos del sector público sumaron 7.72 billones de pesos entre enero y noviembre de 2026, una caída de 0.5% descontada la inflación, según el informe de Hacienda que citan Infobae, Informador y AMLAC.
+
+[ANÁLISIS] Todas las cifras de esta nota salen de Hacienda. Los medios citados las reportan por separado, pero el origen es el mismo informe oficial.
+
+## Qué subió y qué bajó
+
+[HECHO] El IVA, que se paga al consumir, creció 15.2% real. El ISR, que grava sueldos y ganancias, bajó 4.3%, según El Universal e Informador.
+
+[HECHO] Los ingresos petroleros cayeron 8.6%, a poco más de un billón de pesos, según Milenio y El Universal.
+
+[HECHO] Esa caída tiene una explicación parcial. En 2025 el gobierno dio a Pemex un apoyo extraordinario que elevó la base de comparación, según Milenio y El Universal. Solo en noviembre, los ingresos petroleros subieron 93.8% frente al mismo mes de 2025.
+
+## El déficit y la deuda
+
+[HECHO] El déficit presupuestario fue 282 mil millones de pesos menor al programado, según Infobae y Cadena Política.
+
+[HECHO] La deuda pública, en su medida más amplia, llegó a 52.8% del PIB al cierre de noviembre, según El Universal y Cadena Política.
+
+## Qué significa
+
+[ANÁLISIS] Hay dos lecturas, y las dos son ciertas. El gobierno gastó más de lo que ingresó, pero la diferencia fue menor a la que había planeado. Eso no quiere decir que haya más dinero: los ingresos bajaron.
+
+[ANÁLISIS] El cambio de fondo está en la composición. La recaudación se apoya más en el consumo y menos en las ganancias. Si las familias compran menos en 2027, el IVA difícilmente crecerá otra vez a ese ritmo.
+
+[ANÁLISIS] Para el contribuyente no cambia nada hoy. Este informe no crea impuestos. Los ajustes que entran en vigor el 1 de enero están en la nota que publicamos el miércoles.
+
+## Qué sigue
+
+[ANÁLISIS] Falta el dato de diciembre para conocer el balance del año. Conviene seguir tres cosas: si el ISR se recupera, cuánto apoyo necesita Pemex y si la deuda se estabiliza como proporción de la economía.`,
+    context: "Hasta octubre la caída acumulada de los ingresos era de 1.7%, así que noviembre mejoró el resultado.",
+    whyItMatters: "De estos ingresos dependen los programas sociales, la salud, la inversión y el pago de la deuda.",
+    consequences: "Si los ingresos siguen débiles, el gobierno tendrá que elegir entre recortar gasto, endeudarse más o recaudar mejor.",
+    mexicoImpact: "Define el margen con el que el país arranca 2027, el año en que comienza a operar el Servicio Universal de Salud.",
+    heroImage: photo("zocalo", "Zócalo de la Ciudad de México y Palacio Nacional. Foto de archivo."),
+    sources: [
+      src("Infobae México — Hacienda informa avances en recaudación y gasto público en 2026", "https://www.infobae.com/mexico/2026/12/30/hacienda-reporta-mejores-resultados-en-las-finanzas-publicas-deficit-queda-282-mil-mdp-por-debajo-de-lo-programado/"),
+      src("Informador — Ingresos públicos de México caen 0.5% en 2026: Hacienda", "https://www.informador.mx/economia/ingresos-publicos-de-mexico-caen-05-en-2026-hacienda-20261230-0094.html"),
+      src("El Universal — Ingresos públicos caen 0.5%; desplome del ISR y petróleo presiona las finanzas públicas", "https://www.eluniversal.com.mx/cartera/ingresos-publicos-caen-05-desplome-del-isr-y-petroleo-presiona-las-finanzas-publicas-hacienda/"),
+      src("Milenio — Hacienda: gobierno obtiene 8.6 por ciento menos recursos por petróleo en 2026", "https://www.milenio.com/negocios/hacienda-gobierno-obtiene-8-6-por-ciento-recursos-petroleo-2026"),
+      src("Cadena Política — Finanzas públicas y deuda pública a noviembre de 2026", "https://cadenapolitica.com/2026/12/30/finanzas-publicas-y-deuda-publica-a-noviembre-de-2026/"),
+      src("AMLAC — Ingresos públicos suman 7.72 bdp en 2026", "https://www.amlac.org.mx/31122026/ingresos-publicos-suman-7-72-bdp-en-2026/"),
+      src("Amexi — Ingresos públicos bajan 1.7% de enero a octubre, su primera caída desde 2020", "https://amexi.com.mx/economia-y-negocios/ingresos-presupuestarios-caen-octubre-2026-primera-baja-desde-2020/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", slug: "peso-mexicano-termina-2026-perdida-anual-dolar-20-pesos-tasas-fed-banxico-pronosticos-2027", kind: "analisis",
+    title: "El peso termina 2026 con una pérdida de alrededor de 10% y el dólar en torno a 20 pesos",
+    subtitle: "Los cálculos van de 9.5% a 11.8%, según la fecha y el método. La diferencia de tasas con Estados Unidos aparece como causa principal.",
+    category: "trading", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["peso", "dólar", "tipo de cambio", "Banxico", "Reserva Federal", "remesas"],
+    summary: [
+      "El año anterior el peso había ganado terreno frente al dólar.",
+      "El dólar terminó más caro de lo que preveían las encuestas de analistas.",
+      "Para 2027, la encuesta de Citi apunta a 19.50 pesos.",
+    ],
+    body: `[HECHO] El peso mexicano llega al final de 2026 con el dólar en torno a 20 pesos, según La Jornada, UnoTV y Diario de Yucatán. A finales de 2025 costaba alrededor de 18.
+
+[HECHO] La pérdida anual ronda 10%, pero los medios no dan la misma cifra. Monex, citada por Bloomberg Línea, calculó 9.5% hasta el 29 de diciembre. La Jornada publicó 11.2% y Heraldo Binario, 11.8%.
+
+[ANÁLISIS] No es necesariamente un error. Cambia el resultado según el día de corte, el tipo de cotización y si se mide cuánto subió el dólar o cuánto bajó el peso. Por eso no damos una cifra única.
+
+## Por qué se debilitó
+
+[HECHO] La causa más citada son las tasas de interés: suben en Estados Unidos y bajaron en México durante el año. La Jornada la coloca por encima de la incertidumbre del T-MEC.
+
+[ANÁLISIS] Funciona así: muchos inversionistas compran pesos porque aquí las tasas pagan más. Cuando esa ventaja se reduce, algunos se van y el peso pierde demanda.
+
+[HECHO] También influyó la búsqueda de refugio, según Bloomberg Línea. Debate agrega la renegociación del T-MEC y los aranceles.
+
+## Los pronósticos fallaron
+
+[HECHO] La encuesta de Citi de mediados de diciembre esperaba un cierre de 19.71 pesos, según Bloomberg Línea. El dólar terminó por arriba. En abril, los analistas consultados por El Financiero esperaban 18.10.
+
+[EN DESARROLLO] Para el cierre de 2027, Citi reporta una mediana de 19.50 pesos, según Bloomberg Línea. Son estimaciones, no certezas, y este año muestra cuánto pueden equivocarse.
+
+## Qué significa para usted
+
+[ANÁLISIS] Un dólar más caro ayuda a quien recibe remesas o exporta. Perjudica a quien compra productos importados, viaja o debe en dólares.
+
+[ANÁLISIS] El efecto en los precios no es inmediato. Las empresas suelen absorber una parte y trasladar el resto poco a poco.
+
+## Qué sigue
+
+[ANÁLISIS] En las próximas semanas pesarán las decisiones de la Reserva Federal y de Banxico, la revisión del T-MEC y lo que ocurra con Irán. Los cierres definitivos de hoy se conocerán más tarde.
+
+${INVEST}`,
+    context: "En 2025 el peso había tenido uno de sus mejores años en décadas, según reportes de entonces.",
+    whyItMatters: "El tipo de cambio influye en la inflación, las remesas, la deuda y el costo de lo que México importa.",
+    consequences: "Si el dólar se mantiene en este nivel, Banxico tendrá menos espacio para bajar su tasa.",
+    mexicoImpact: "Encarece combustibles, granos y tecnología importados, y eleva en pesos el valor de las remesas.",
+    heroImage: photo("banxico", "Edificio del Banco de México en el Centro Histórico de la Ciudad de México. Foto de archivo."),
+    sources: [
+      src("La Jornada — Cayó el peso 11.2% en 2026", "https://www.jornada.com.mx/2026/12/31/economia/012n1eco?partner=rss"),
+      src("Bloomberg Línea — ¿Cuánto perdió el peso mexicano frente al dólar en 2026?", "https://www.bloomberglinea.com/latinoamerica/mexico/cuanto-perdio-el-peso-mexicano-frente-al-dolar-en-2026-asi-llega-al-cierre-del-ano-el-tipo-de-cambio/"),
+      src("Heraldo Binario — Tipo de cambio: así cierra el peso frente al dólar este 2026", "https://www.heraldobinario.com.mx/tendencias/2026/12/31/tipo-de-cambio-asi-cierra-el-peso-frente-al-dolar-este-2026-44843.html"),
+      src("Debate — Peso mexicano cierra el año con pérdidas superiores al 10%", "https://www.debate.com.mx/economia/precio-dolar-hoy-31-de-diciembre-en-mexico-peso-mexicano-cierra-el-ano-con-perdidas-superiores-al-10-20261231-0073.html"),
+      src("UnoTV — Precio del dólar hoy 31 de diciembre: se ubica en 20.00 pesos", "https://www.unotv.com/dolar-hoy/dolar-cierra-2026-cotizando-en-20-00-pesos-por-unidad/"),
+      src("Diario de Yucatán — El peso mexicano cierra el año por encima de las 20 unidades", "https://www.yucatan.com.mx/economia-2/2026/12/31/el-dolar-supera-los-20-pesos-al-concluir-el-ano-2026.html"),
+      src("Bloomberg Línea — Pronóstico del dólar en México para 2027", "https://www.bloomberglinea.com/latinoamerica/mexico/pronostico-del-dolar-en-mexico-para-2027-cuanto-preven-los-analistas-y-que-presiona-al-peso/"),
+      src("El Financiero — Analistas esperan que tipo de cambio cierre en 18.10 unidades en 2026", "https://www.elfinanciero.com.mx/economia/2026/04/21/peso-fortachon-este-ano-analistas-esperan-que-tipo-de-cambio-cierre-en-1810-unidades-en-2026/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-30T12:00:00Z", slug: "victimas-violencia-sexual-genero-declarar-sin-contacto-agresor-reforma-codigo-procedimientos-penales-dof", kind: "noticia",
+    title: "Víctimas de violencia sexual podrán declarar sin ver a su agresor: qué cambia y desde cuándo",
+    subtitle: "La reforma al Código Nacional de Procedimientos Penales se publicó el 30 de diciembre y entra en vigor 90 días después.",
+    category: "politica-mexicana", regions: ["mexico"], countries: ["MEX"], tags: ["violencia de género", "violencia sexual", "justicia", "CNPP", "Diario Oficial", "víctimas"],
+    summary: [
+      "La ley reconoce el derecho a declarar sin contacto físico, visual o directo innecesario con el imputado.",
+      "Se podrán usar videollamadas y mamparas.",
+      "Fiscalías y juzgados tienen hasta marzo para prepararse.",
+    ],
+    body: `[HECHO] Las víctimas de violencia sexual y de género podrán participar y declarar en un proceso penal sin contacto físico, visual o directo innecesario con la persona acusada, según Infobae, UnoTV y La Silla Rota.
+
+[HECHO] El cambio está en una reforma al Código Nacional de Procedimientos Penales que se publicó en el Diario Oficial de la Federación el miércoles 30 de diciembre.
+
+## Qué cambia
+
+[HECHO] Se agrega ese derecho al artículo 109, que enumera los derechos de las víctimas, según UnoTV y La Silla Rota.
+
+[HECHO] Para cumplirlo se podrán usar herramientas como videollamadas o mamparas que separen a las personas, según Infobae y UnoTV.
+
+[HECHO] La reforma también amplía los casos en que un testimonio se recibe con medidas especiales. Antes incluía a menores y a víctimas de violación o secuestro. Ahora suma el abuso, la violencia sexual y la violencia de género.
+
+[EN DESARROLLO] Los medios no coinciden en el número de artículos modificados: unos dicen siete y otros, ocho.
+
+## Desde cuándo aplica
+
+[HECHO] Entra en vigor 90 días naturales después de su publicación, según La Silla Rota y Maya Comunicación. Eso lleva a finales de marzo de 2027. Mientras tanto, fiscalías y juzgados deben adaptar espacios y capacitar a su personal.
+
+## Qué significa
+
+[ANÁLISIS] Declarar frente al agresor puede intimidar y obligar a revivir lo ocurrido. Algunas víctimas abandonan el proceso por eso. La reforma busca que denunciar no sea otro castigo.
+
+[ANÁLISIS] La persona acusada conserva su derecho a defenderse y a que su abogado haga preguntas. El reto para los jueces será proteger a una parte sin quitarle garantías a la otra.
+
+[ANÁLISIS] El punto débil puede ser el dinero. Hacen falta salas, cámaras, buena conexión y personal capacitado. Un juzgado sin equipo tendrá problemas para cumplir.
+
+## Si necesita ayuda
+
+[ANÁLISIS] No hay que esperar a marzo para denunciar ni para pedir medidas de protección. En una emergencia, llame al 911.
+
+## Qué sigue
+
+[ANÁLISIS] Habrá que ver qué estados llegan preparados a marzo y si los jueces aplican la medida de la misma forma en todo el país.`,
+    context: "La Cámara de Diputados aprobó la reforma el 10 de diciembre de 2026, según reportes de ese día.",
+    whyItMatters: "El miedo a encontrarse con el agresor es una barrera para denunciar y para sostener un juicio.",
+    consequences: "Puede ayudar a que más casos lleguen a sentencia, siempre que los juzgados tengan los medios para aplicarla.",
+    mexicoImpact: "Se aplica en todo el país, porque el código rige los procesos penales federales y estatales.",
+    sources: [
+      src("Infobae México — Gobierno publica nueva regla para que víctimas de violencia sexual declaren contra su presunto agresor", "https://www.infobae.com/mexico/2026/12/30/gobierno-de-mexico-publica-nueva-regla-para-que-victimas-de-violencia-sexual-declaren-contra-su-presunto-agresor/"),
+      src("UnoTV — Víctimas de violencia sexual y de género podrán declarar sin contacto con su agresor; reforman CNPP", "https://www.unotv.com/nacional/victimas-violencia-sexual-declarar-sin-tener-contacto-agresor-reforma-cnpp/"),
+      src("La Silla Rota — Reforman código para evitar que víctimas de violencia sexual declaren frente a agresores", "https://lasillarota.com/nacion/2026/12/30/reforman-codigo-para-evitar-que-victimas-de-violencia-sexual-declaren-543701.html"),
+      src("Debate — Publican decreto que prohíbe el contacto directo entre víctimas de violencia de género e imputados", "https://www.debate.com.mx/mexico/publican-decreto-que-prohibe-el-contacto-directo-entre-victimas-de-violencia-de-genero-e-imputados-20261230-0099.html"),
+      src("Maya Comunicación — Víctimas de violencia sexual declararán sin contacto con el imputado desde marzo", "https://mayacomunicacion.com.mx/victimas-de-violencia-sexual-declararan-sin-contacto-con-el-imputado-desde-marzo/"),
+      src("Infobae México — Diputados aprueban reforma para que víctimas de abuso sexual declaren sin contacto con sus presuntos agresores", "https://www.infobae.com/mexico/2026/12/10/diputados-aprueban-reforma-para-que-victimas-de-abuso-sexual-declaren-sin-tener-contacto-con-sus-presuntos-agresores/"),
+    ],
+    authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-30T18:00:00Z", slug: "camara-representantes-votara-5-enero-resolucion-frenar-trump-cuba-meeks-jeffries-veto", kind: "noticia",
+    title: "La Cámara baja de EE. UU. prevé votar el 5 de enero una resolución para frenar a Trump en Cuba",
+    subtitle: "Los demócratas tendrán la mayoría desde el 3 de enero. El propio impulsor de la medida espera un veto.",
+    category: "geopolitica", regions: ["estados-unidos-canada", "america-latina"], countries: ["USA", "CUB"], tags: ["Cuba", "Congreso", "Trump", "poderes de guerra", "Gregory Meeks", "Hakeem Jeffries"],
+    summary: [
+      "La medida prohibiría hostilidades contra Cuba sin permiso del Congreso.",
+      "Para superar un veto se necesitan dos tercios en las dos cámaras.",
+      "También se prepara una votación sobre Irán.",
+    ],
+    body: `[HECHO] Los demócratas planean votar el martes 5 de enero una resolución para limitar las acciones militares de Donald Trump contra Cuba, según HNGN, One America News e Il Sole 24 Ore. Será dos días después de que inicie el nuevo Congreso.
+
+[HECHO] La impulsa Gregory Meeks, el demócrata de mayor rango en temas de política exterior en la Cámara de Representantes. Trabaja con el senador Chris Coons, según los reportes difundidos por Yahoo News y Clash Report.
+
+## Qué dice la propuesta
+
+[HECHO] Prohibiría que las fuerzas estadounidenses participen en hostilidades contra Cuba sin una declaración de guerra o una autorización específica del Congreso.
+
+[DECLARACIÓN: Hakeem Jeffries] El líder demócrata confirmó que su bancada impulsará la resolución la próxima semana, según HNGN y Yahoo News.
+
+## ¿Puede detener a Trump?
+
+[ANÁLISIS] Por sí sola, es difícil. Si las dos cámaras la aprueban, el presidente puede vetarla. Meeks ya cuenta con eso, según los reportes.
+
+[HECHO] Anular un veto exige dos tercios de los votos en cada cámara. Los demócratas necesitarían el apoyo de decenas de representantes republicanos y de varios senadores de ese partido.
+
+[EN DESARROLLO] No está claro si el Senado votará el mismo día. En ese recinto los demócratas también han anunciado una propuesta.
+
+## Qué significa
+
+[ANÁLISIS] El valor inmediato es político. Obliga a cada legislador a decir públicamente si apoya el ataque del 28 de diciembre. También permite al Congreso pedir documentos y testimonios.
+
+[ANÁLISIS] El momento favorece a los críticos. Esta semana, Reuters y CNN publicaron reportes que ponen en duda la amenaza que Trump usó para justificar la operación, como informamos hoy.
+
+## Irán, en la misma semana
+
+[HECHO] Los demócratas preparan otra votación sobre los poderes de guerra en Irán, según ABC News 4 y Yahoo News. Trump dijo este jueves que no ha decidido si reanuda los ataques contra ese país.
+
+## Qué sigue
+
+[ANÁLISIS] Hay tres datos que seguir: cuántos republicanos votan a favor, qué hace el Senado y si la Casa Blanca muestra más pruebas antes del martes.`,
+    context: "La Constitución de Estados Unidos reserva al Congreso la facultad de declarar la guerra. Los presidentes suelen ordenar operaciones limitadas sin pedir ese permiso.",
+    whyItMatters: "Será la primera gran prueba entre Trump y una Cámara baja controlada por los demócratas.",
+    consequences: "Aunque sea vetada, puede elevar el costo político de un segundo ataque a la isla.",
+    mexicoImpact: "México condenó el uso de la fuerza en Cuba. Un freno en el Congreso reduciría el riesgo de una escalada y de más migración en la región.",
+    mapEvent: { lat: 38.8899, lng: -77.0091, kind: "evento", label: "Capitolio, Washington" },
+    sources: [
+      src("HNGN — Democrats Set Jan. 5 War Powers Vote on Cuba Strikes", "https://www.hngn.com/articles/274282/20261230/democrats-set-jan-5-war-powers-vote-cuba-strikes.htm"),
+      src("One America News — House Dems plan vote to curb Trump's Cuba war powers", "https://www.oann.com/newsroom/house-dems-plan-vote-to-curb-trumps-cuba-war-powers/"),
+      src("Il Sole 24 Ore — On 5 January, the US House is set to vote on a resolution to curb Trump's war powers regarding Cuba", "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"),
+      src("Yahoo News — House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes", "https://www.yahoo.com/news/politics/articles/house-dems-target-jan-5-183446636.html"),
+      src("Yahoo News — House to vote next week on Cuba war powers resolution limiting Trump", "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html"),
+      src("Clash Report — House Democrats Plan Tuesday Vote on Cuba War Powers Resolution", "https://clashreport.com/world/articles/house-democrats-plan-tuesday-vote-on-cuba-war-powers-resolution-x34vvci42iq"),
+      src("ABC News 4 — Trump weighs striking Iran again as showdown over war powers nears", "https://abcnews4.com/news/nation-world/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Geopolítica",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-30T12:00:00Z", slug: "homan-cubanos-deportacion-terceros-paises-africa-sudamerica-cuba-suspende-vuelos-corte-suprema", kind: "noticia",
+    title: "EE. UU. amenaza con deportar cubanos a África o Sudamérica tras el freno de los vuelos a la isla",
+    subtitle: "Tom Homan no dijo a qué países ni cuántas personas. La Corte Suprema aún debe resolver sobre esa política.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada", "america-latina", "mexico"], countries: ["USA", "CUB", "MEX"], tags: ["migración", "deportaciones", "Cuba", "Tom Homan", "ICE", "Corte Suprema"],
+    summary: [
+      "Cuba dejó de recibir vuelos de deportación el 28 de diciembre.",
+      "La medida afectaría a cubanos con una orden de expulsión.",
+      "La suspensión de los vuelos no cancela esas órdenes.",
+    ],
+    body: `[DECLARACIÓN: Tom Homan] El encargado de la frontera de la Casa Blanca advirtió que los cubanos con orden de deportación podrían ser enviados a países de África o Sudamérica, según The Hill, Latin Times e Infobae.
+
+[HECHO] Lo dijo después de que Cuba suspendiera los vuelos de deportación desde Estados Unidos. La isla tomó esa decisión el 28 de diciembre, el mismo día en que rompió relaciones por el ataque estadounidense, como informamos.
+
+## Lo que no se sabe
+
+[EN DESARROLLO] Homan no precisó qué países recibirían a los cubanos, cuántas personas serían ni cuándo comenzarían los nuevos traslados, según The Hill y Latin Times.
+
+[DECLARACIÓN: Tom Homan] Sí aseguró que su gobierno tiene aviones que salen cada semana hacia varios continentes, según Latin Times e Infobae.
+
+## A quién afecta
+
+[HECHO] El riesgo recae sobre quienes ya tienen una orden de expulsión, según NBC News y Latin Times.
+
+[HECHO] La suspensión de los vuelos no anula esas órdenes, según UnoTV e Infobae. Cambia el destino posible, no la situación legal de la persona.
+
+## Qué dicen los tribunales
+
+[HECHO] La Corte Suprema de Estados Unidos revisa un caso sobre las deportaciones a terceros países y todavía no decide, según The Hill e Infobae.
+
+## Qué significa
+
+[ANÁLISIS] Un país no puede deportar a alguien a un lugar que se niega a recibirlo. Por eso Washington busca otros destinos. Para la persona enviada, eso puede significar llegar a un país donde no tiene familia, idioma ni permiso para trabajar.
+
+[ANÁLISIS] El anuncio también es un mensaje para La Habana: cerrar la puerta a los vuelos no detendrá las expulsiones.
+
+## México
+
+[ANÁLISIS] En las declaraciones consultadas, Homan no mencionó a México. Aun así, el país ha recibido antes a cubanos expulsados de Estados Unidos, y un aumento pondría más presión sobre albergues y trámites de asilo.
+
+## Si es su caso
+
+[ANÁLISIS] Una persona cubana con orden de expulsión debería hablar cuanto antes con un abogado de migración o una organización acreditada. No firme documentos que no entienda y desconfíe de quien prometa soluciones rápidas.
+
+## Qué sigue
+
+[ANÁLISIS] Lo decisivo será el fallo de la Corte Suprema y si algún gobierno acepta públicamente recibir a cubanos.`,
+    context: "Estados Unidos ya ha enviado migrantes a países distintos del suyo. Cuba aceptaba vuelos de deportación de forma periódica hasta esta semana.",
+    whyItMatters: "Deja en la incertidumbre a cubanos que viven en Estados Unidos con una orden de expulsión.",
+    consequences: "Puede traer nuevas demandas y negociaciones con terceros países.",
+    mexicoImpact: "México podría enfrentar más solicitudes de asilo si aumentan los traslados o si más cubanos evitan entrar a Estados Unidos.",
+    sources: [
+      src("The Hill — Homan threatens to use third-country deportations for illegal Cuban immigrants after US strikes", "https://thehill.com/homenews/6308504-homan-third-country-cuban-deportations/"),
+      src("Latin Times — Homan warns Cubans facing deportation could be sent to Africa or South America", "https://www.latintimes.com/homan-cubans-removal-orders-africa-south-america-603729"),
+      src("Infobae — Estados Unidos deportará a cubanos a África o Sudamérica si Cuba no los acepta", "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-mantendra-las-deportaciones-de-cubanos-a-terceros-paises-pese-a-la-suspension-de-los-vuelos-de-repatriacion-a-la-isla/"),
+      src("NBC News — Cubans in U.S. fear third-country deportations now that Cuba is not accepting migrant flights", "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051"),
+      src("UnoTV — Cuba suspende los vuelos de deportación y abre dudas para miles de inmigrantes", "https://www.unotv.com/us/inmigracion-us/cuba-suspende-los-vuelos-de-deportacion-y-abre-dudas-para-miles-de-inmigrantes/"),
+      src("El Heraldo USA — US to deport Cuban migrants to third countries after break with Havana", "https://www.heraldousa.com/usnews/2026/12/30/us-to-deport-cuban-migrants-to-third-countries-after-break-with-havana-108599.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Migración",
+  },
+  {
+    at: "2026-12-31T19:56:00Z", slug: "xi-jinping-mensaje-ano-nuevo-2027-taiwan-tono-mas-suave-economia-148-billones-yuanes-congreso", kind: "noticia",
+    title: "Xi Jinping modera el tono sobre Taiwán en su mensaje de Año Nuevo, pero mantiene la meta de reunificación",
+    subtitle: "El líder chino presume economía e inteligencia artificial, y prepara al país para el congreso del Partido Comunista de 2027.",
+    category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["CHN", "TWN"], tags: ["China", "Xi Jinping", "Taiwán", "PIB", "inteligencia artificial", "Partido Comunista"],
+    summary: [
+      "El año pasado dijo que la reunificación era imparable; ahora no usó esa palabra.",
+      "China calcula un PIB de alrededor de 148 billones de yuanes en 2026.",
+      "El 21.º Congreso del partido será en la segunda mitad de 2027.",
+    ],
+    body: `[HECHO] El presidente de China, Xi Jinping, pidió que más personas de Taiwán participen en el desarrollo pacífico entre los dos lados y en la reunificación. Lo dijo este jueves en su mensaje de Año Nuevo, según South China Morning Post, Anewz y Houston Chronicle.
+
+## Qué cambió en el tono
+
+[HECHO] Hace un año, Xi afirmó que la reunificación era imparable. Esa palabra no aparece en el discurso de hoy, según South China Morning Post y Anewz.
+
+[HECHO] El objetivo de Beijing no cambió. No dio plazos ni detalles, según Houston Chronicle.
+
+[ANÁLISIS] Un tono más suave no equivale a una nueva política. China considera a Taiwán parte de su territorio y no ha renunciado al uso de la fuerza. La isla se gobierna sola, con elecciones propias.
+
+## La economía
+
+[DECLARACIÓN: Xi Jinping] El PIB de China llegará a unos 148 billones de yuanes en 2026, según South China Morning Post y Seoul Economic Daily. Son cerca de 22 billones de dólares, y es una proyección oficial, no un dato final.
+
+[HECHO] También destacó los avances en inteligencia artificial, con centros de cómputo de fabricación china, según SBS y Seoul Economic Daily.
+
+[ANÁLISIS] El énfasis en tecnología propia tiene un motivo: Estados Unidos limita la venta de chips avanzados a China. Xi quiere mostrar que el país puede avanzar sin ellos.
+
+## Un año clave para el partido
+
+[HECHO] El Partido Comunista celebrará su 21.º Congreso Nacional en la segunda mitad de 2027, según South China Morning Post y Houston Chronicle. Ahí se definen las prioridades y los dirigentes de los siguientes años.
+
+[ANÁLISIS] En un año así, el gobierno suele buscar estabilidad. Eso puede explicar parte del tono: menos confrontación afuera y más atención a la economía.
+
+## Qué significa
+
+[ANÁLISIS] Hay que mirar los hechos, no solo las palabras. La señal más clara será si aumentan o disminuyen los ejercicios militares alrededor de la isla.
+
+## Qué sigue
+
+[ANÁLISIS] En las próximas semanas China publicará el dato oficial de crecimiento de 2026. En marzo se reúne su legislatura. También importa cómo responda el gobierno de Taiwán.`,
+    context: "El mensaje de fin de año es uno de los discursos más vistos de Xi. Sirve para resumir lo logrado y marcar prioridades.",
+    whyItMatters: "Taiwán produce la mayoría de los chips más avanzados del mundo. Un conflicto afectaría a casi todas las industrias.",
+    consequences: "Podría abrir un periodo de menor tensión, aunque no resuelve la disputa de fondo.",
+    mexicoImpact: "La industria electrónica y automotriz de México depende de componentes asiáticos. La estabilidad en la zona protege su abasto.",
+    mapEvent: { lat: 39.9042, lng: 116.4074, kind: "evento", label: "Beijing, China" },
+    sources: [
+      src("South China Morning Post — In New Year's speech, Xi focuses China on key Communist Party congress", "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress"),
+      src("Anewz — Xi softens tone on Taiwan in 2027 New Year address", "https://anewz.tv/world/world-news/28689/xi-softens-tone-on-taiwan-in-2027-new-year-address/news"),
+      src("Houston Chronicle — En mensaje de Año Nuevo, el presidente chino pide a más taiwaneses sumarse a la «reunificación»", "https://www.houstonchronicle.com/news/world/article/en-mensaje-de-a-o-nuevo-el-presidente-chino-22604684.php"),
+      src("Seoul Economic Daily — Xi Highlights Economic Resilience, AI in New Year Address", "https://en.sedaily.com/world/2026/12/31/xi-highlights-economic-resilience-ai-in-new-year-address"),
+      src("SBS — Xi Jinping Unveils New Year Address, Highlighting Economic Resilience and AI", "https://news.sbs.co.kr/english/article.do?news_id=N1008918938"),
+    ],
+    authorName: DESK, authorRole: "Internacional",
   },
 ];
 

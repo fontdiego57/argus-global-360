@@ -699,7 +699,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:01:00Z", updatedAt: "2026-12-31T12:56:00Z", slug: "tregua-ano-nuevo-ucrania-rusia-entra-en-vigor-ushakov-abu-dabi-enero-llamada-trump-putin", kind: "noticia", featured: true,
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:01:00Z", updatedAt: "2026-12-31T19:56:00Z", slug: "tregua-ano-nuevo-ucrania-rusia-entra-en-vigor-ushakov-abu-dabi-enero-llamada-trump-putin", kind: "noticia", featured: true,
     title: "Entra en vigor la tregua de Año Nuevo en Ucrania y el Kremlin habla de negociar en Abu Dabi en enero",
     subtitle: "Trump y Putin conversaron unos 40 minutos horas antes de la pausa. En las primeras horas la pausa parecía sostenerse, aunque Moscú denuncia violaciones.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa", "estados-unidos-canada"], countries: ["UKR", "RUS", "USA", "ARE"], tags: ["tregua de Año Nuevo", "Ucrania", "Rusia", "Putin", "Trump", "Ushakov", "Abu Dabi"],
@@ -726,7 +726,9 @@ ${INVEST}`,
 
 [DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú acusa a Ucrania de más de 420 violaciones y asegura que sus tropas respetan la pausa, según France 24. RTÉ también recoge que Rusia denuncia violaciones, sin que se haya verificado de forma independiente.
 
-[EN DESARROLLO] No encontramos un balance ucraniano de esta tregua.
+[DECLARACIÓN: Ejército de Ucrania] Actualización de la tarde del 31 de diciembre: Kiev contabiliza 674 violaciones rusas, según CNN y Pollar. Ninguno de los dos conteos tiene verificación independiente.
+
+[HECHO] Un dron mató a un menor en un auto en Járkov el jueves, según The Kyiv Independent y Kyiv Post. El alcalde acusa a Rusia. CNN reportaba que, en general, la pausa se mantenía.
 
 [HECHO] El antecedente invita a la cautela. En el primer día de la tregua de Navidad, Rusia acusó a Ucrania de 346 violaciones y Kiev reportó más de 100 rusas, según The Standard y The Express Tribune.
 
@@ -751,6 +753,9 @@ ${INVEST}`,
     mexicoImpact: "Sin efecto inmediato. Un avance real aliviaría los precios de la energía, los granos y los fertilizantes que México importa.",
     heroImage: photo("kremlin", "Kremlin de Moscú. Foto de archivo."),
     sources: [
+      src("The Kyiv Independent — Child killed, 2 other people injured in Kharkiv", "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"),
+      src("Kyiv Post — Child Killed as Russia Violates New Year Truce in Kharkiv", "https://www.kyivpost.com/post/94297"),
+      src("Pollar — Ukraine reports 674 Russian violations of New Year truce", "https://pollar.news/en/event/ukraine-reports-674-truce-violations"),
       src("RTÉ — Russia-Ukraine New Year's truce appears to hold", "https://www.rte.ie/news/ukraine/2026/1231/1604397-russia-ukraine-ceasefire/"),
       src("France 24 — Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs", "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"),
       src("UPI (vía Yahoo) — New Year's Cease-fire: No reports of violations in Ukraine", "https://www.yahoo.com/news/world/articles/years-cease-fire-no-reports-121158045.html"),
@@ -768,7 +773,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", updatedAt: "2026-12-31T12:56:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", updatedAt: "2026-12-31T19:56:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
     title: "Trump evalúa reanudar los ataques a gran escala contra Irán y convoca a su equipo de seguridad",
     subtitle: "La reunión del miércoles en Mar-a-Lago terminó sin una decisión, según CNN e Israel National News. Irán amenaza con una guerra regional «dolorosa».",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN"], tags: ["Trump", "Irán", "Mar-a-Lago", "Ormuz", "Marco Rubio", "Pete Hegseth"],
@@ -780,6 +785,10 @@ ${INVEST}`,
     body: `[EN DESARROLLO] Donald Trump evalúa si reanuda las operaciones militares de gran escala contra Irán en los próximos días, según Axios y Futunn, que cita a Reuters. Ambos reportes se basan en funcionarios o fuentes que no son identificados.
 
 [EN DESARROLLO] El presidente citó a su equipo de seguridad nacional en Mar-a-Lago, Florida, el miércoles 30 de diciembre, según los mismos medios. Actualización del 31 de diciembre: el encuentro se realizó y terminó sin una decisión, según CNN e Israel National News.
+
+[DECLARACIÓN: Donald Trump] Actualización de la tarde del 31 de diciembre: «Todavía no hay decisiones», dijo el presidente a Axios en una llamada este jueves. La respuesta fue recogida por The Times of Israel y JNS.
+
+[HECHO] El gabinete de seguridad de Israel se reunió el jueves para hablar de Irán, entre otros temas, según The Times of Israel y JFeed.
 
 [EN DESARROLLO] Una opción en estudio es atacar la montaña Pickaxe, un presunto sitio nuclear subterráneo, según Ynet y JFeed.
 
@@ -818,6 +827,10 @@ ${INVEST}`,
     mexicoImpact: "Indirecto: un repunte del petróleo elevaría el costo de los combustibles importados, aunque también los ingresos por exportación de crudo.",
     mapEvent: { lat: 26.6770, lng: -80.0370, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
     sources: [
+      src("Axios — Trump: «We haven't made a decision» on new Iran strikes", "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"),
+      src("The Times of Israel — Trump reportedly says «no decisions yet» on striking Iran as Israeli security cabinet meets", "https://www.timesofisrael.com/liveblog_entry/trump-reportedly-says-no-decisions-yet-on-striking-iran-as-israeli-security-cabinet-meets"),
+      src("JNS — Trump: «No decisions yet» on renewed Iran strikes", "https://www.jns.org/news/u-s-news/trump-no-decisions-yet-on-renewed-iran-strikes"),
+      src("JFeed — Security Cabinet Meets as Trump Weighs Strikes on Iran", "https://www.jfeed.com/middleeast/security-cabinet-trump-iran-strikes"),
       src("CNN — Iran threatens 'painful' Middle East war if US renews attacks, as Trump mulls new strikes", "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"),
       src("Israel National News — Top US officials meet with Trump on Iran strikes", "https://www.israelnationalnews.com/news/440057"),
       src("Ynet — Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided", "https://www.ynetnews.com/article/b15ixdmg7l"),
