@@ -699,9 +699,9 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Tecnología",
   },
   {
-    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:01:00Z", slug: "tregua-ano-nuevo-ucrania-rusia-entra-en-vigor-ushakov-abu-dabi-enero-llamada-trump-putin", kind: "noticia", featured: true,
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T21:01:00Z", updatedAt: "2026-12-31T12:56:00Z", slug: "tregua-ano-nuevo-ucrania-rusia-entra-en-vigor-ushakov-abu-dabi-enero-llamada-trump-putin", kind: "noticia", featured: true,
     title: "Entra en vigor la tregua de Año Nuevo en Ucrania y el Kremlin habla de negociar en Abu Dabi en enero",
-    subtitle: "Trump y Putin conversaron unos 40 minutos horas antes de la pausa. Aún no hay reportes confiables sobre cómo se cumple.",
+    subtitle: "Trump y Putin conversaron unos 40 minutos horas antes de la pausa. En las primeras horas la pausa parecía sostenerse, aunque Moscú denuncia violaciones.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa", "estados-unidos-canada"], countries: ["UKR", "RUS", "USA", "ARE"], tags: ["tregua de Año Nuevo", "Ucrania", "Rusia", "Putin", "Trump", "Ushakov", "Abu Dabi"],
     summary: [
       "La pausa de 48 horas comenzó el miércoles a las 15:01, hora del centro de México.",
@@ -722,7 +722,11 @@ ${INVEST}`,
 
 ## ¿Se está respetando?
 
-[EN DESARROLLO] Es pronto para saberlo. No encontramos balances confiables de las primeras horas.
+[HECHO] Actualización del 31 de diciembre: la tregua parecía sostenerse en sus primeras horas, según RTÉ y UPI.
+
+[DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú acusa a Ucrania de más de 420 violaciones y asegura que sus tropas respetan la pausa, según France 24. RTÉ también recoge que Rusia denuncia violaciones, sin que se haya verificado de forma independiente.
+
+[EN DESARROLLO] No encontramos un balance ucraniano de esta tregua.
 
 [HECHO] El antecedente invita a la cautela. En el primer día de la tregua de Navidad, Rusia acusó a Ucrania de 346 violaciones y Kiev reportó más de 100 rusas, según The Standard y The Express Tribune.
 
@@ -738,13 +742,20 @@ ${INVEST}`,
 
 [HECHO] La tregua termina a las 00:01 del 2 de enero en Moscú, según RT. Son las 15:01 del viernes 1 de enero en el centro de México. Habrá otra pausa del 6 al 8 de enero por la Navidad ortodoxa.
 
-[ANÁLISIS] Falta ver si la segunda entrega de prisioneros se completa el jueves y si Kiev y Washington confirman las conversaciones de Abu Dabi.`,
+[HECHO] La segunda entrega de prisioneros se completó el jueves, con 350 personas por lado, según Interfax y Liga.net.
+
+[ANÁLISIS] Falta ver si Kiev y Washington confirman las conversaciones de Abu Dabi.`,
     context: "Es la segunda de tres treguas de 48 horas acordadas con mediación de Estados Unidos para las fiestas de fin de año.",
     whyItMatters: "Abre una posible ruta de negociación para enero, después de semanas en que el único resultado concreto fueron los canjes de prisioneros.",
     consequences: "Si la pausa se respeta, habrá más argumentos para sentarse a negociar; si fracasa, la ronda de enero empezará con más desconfianza.",
     mexicoImpact: "Sin efecto inmediato. Un avance real aliviaría los precios de la energía, los granos y los fertilizantes que México importa.",
     heroImage: photo("kremlin", "Kremlin de Moscú. Foto de archivo."),
     sources: [
+      src("RTÉ — Russia-Ukraine New Year's truce appears to hold", "https://www.rte.ie/news/ukraine/2026/1231/1604397-russia-ukraine-ceasefire/"),
+      src("France 24 — Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs", "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"),
+      src("UPI (vía Yahoo) — New Year's Cease-fire: No reports of violations in Ukraine", "https://www.yahoo.com/news/world/articles/years-cease-fire-no-reports-121158045.html"),
+      src("Interfax — Россия и Украина провели обмен пленными по формуле 350 на 350", "https://www.interfax.ru/russia/1139953"),
+      src("Liga.net — Четвертый этап большого обмена: из плена вернулись еще 350 защитников", "https://news.liga.net/war/news/chetvertyi-etap-bolshoho-obmena-yz-plena-vernulys-eshche-350-zashchytnykov"),
       src("CNN — New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes", "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"),
       src("RT — Russia-Ukraine New Year truce comes into effect", "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"),
       src("Otago Daily Times — New Year truce in effect after Kyiv, Moscow swap prisoners", "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0"),
@@ -757,9 +768,9 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", updatedAt: "2026-12-31T12:56:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
     title: "Trump evalúa reanudar los ataques a gran escala contra Irán y convoca a su equipo de seguridad",
-    subtitle: "La reunión estaba prevista para la noche del miércoles en Mar-a-Lago. Los reportes citan a funcionarios sin nombre y coinciden en que no hay una decisión.",
+    subtitle: "La reunión del miércoles en Mar-a-Lago terminó sin una decisión, según CNN e Israel National News. Irán amenaza con una guerra regional «dolorosa».",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN"], tags: ["Trump", "Irán", "Mar-a-Lago", "Ormuz", "Marco Rubio", "Pete Hegseth"],
     summary: [
       "Axios publicó que el presidente sopesa nuevos ataques en los próximos días.",
@@ -768,7 +779,11 @@ ${INVEST}`,
     ],
     body: `[EN DESARROLLO] Donald Trump evalúa si reanuda las operaciones militares de gran escala contra Irán en los próximos días, según Axios y Futunn, que cita a Reuters. Ambos reportes se basan en funcionarios o fuentes que no son identificados.
 
-[EN DESARROLLO] El presidente citó a su equipo de seguridad nacional en Mar-a-Lago, Florida, el miércoles 30 de diciembre, según los mismos medios. Al cierre de esta nota no se había informado del resultado.
+[EN DESARROLLO] El presidente citó a su equipo de seguridad nacional en Mar-a-Lago, Florida, el miércoles 30 de diciembre, según los mismos medios. Actualización del 31 de diciembre: el encuentro se realizó y terminó sin una decisión, según CNN e Israel National News.
+
+[EN DESARROLLO] Una opción en estudio es atacar la montaña Pickaxe, un presunto sitio nuclear subterráneo, según Ynet y JFeed.
+
+[DECLARACIÓN: fuente de seguridad iraní] Una fuente no identificada dijo a CNN que Irán respondería a otro ataque con una guerra más amplia y «dolorosa» en Medio Oriente.
 
 ## Quiénes participarían
 
@@ -792,7 +807,7 @@ ${INVEST}`,
 
 [ANÁLISIS] El momento es incómodo para Washington. Esta semana atacó Cuba, enfrenta críticas en el Congreso y mantiene un bloqueo naval a Irán. Abrir otra fase de combate ampliaría sus frentes.
 
-[ANÁLISIS] El mercado no lo descuenta todavía. El Brent cerró el miércoles cerca de 87 dólares, con una caída de más de 2%, porque pesaron más las reservas de Estados Unidos.
+[HECHO] El mercado reaccionó el jueves: el petróleo subió más de 5%, según Quartz y Euronews, después de haber caído más de 2% el miércoles.
 
 ## Qué sigue
 
@@ -803,6 +818,12 @@ ${INVEST}`,
     mexicoImpact: "Indirecto: un repunte del petróleo elevaría el costo de los combustibles importados, aunque también los ingresos por exportación de crudo.",
     mapEvent: { lat: 26.6770, lng: -80.0370, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
     sources: [
+      src("CNN — Iran threatens 'painful' Middle East war if US renews attacks, as Trump mulls new strikes", "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"),
+      src("Israel National News — Top US officials meet with Trump on Iran strikes", "https://www.israelnationalnews.com/news/440057"),
+      src("Ynet — Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided", "https://www.ynetnews.com/article/b15ixdmg7l"),
+      src("JFeed — Trump Weighs Strike on Iran's Pickaxe Mountain Nuclear Site", "https://www.jfeed.com/news/trump-pickaxe-mountain-strike-considered"),
+      src("Quartz — Oil prices jump more than 5% on report Trump weighs Iran strikes", "https://qz.com/oil-prices-jump-trump-weighs-iran-strikes-123126"),
+      src("Euronews — Oil prices jump more than 5%", "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"),
       src("Axios — Trump convenes Iran meeting as he considers fresh strikes", "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"),
       src("Futunn — Trump considers resuming large-scale strikes against Iran; consultations held at Mar-a-Lago", "https://news.futunn.com/en/post/1008623878/trump-considers-resuming-large-scale-strikes-against-iran-emergency-consultations"),
       src("The Express Gazette — Trump summons Vance, Rubio and Hegseth to Mar-a-Lago", "https://www.express-gazette.com/us-politics/trump-summons-vance-rubio-and-hegseth-to-mar-a-lago-as-he-weighs-new-strikes-on-iran-344721"),
