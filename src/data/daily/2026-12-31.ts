@@ -2,7 +2,7 @@ import { DESK, INVEST, photo, src, type NewsSeed } from "../news";
 
 const day: NewsSeed[] = [
   {
-    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T22:00:00Z", slug: "trump-arancel-15-por-ciento-cobre-refinado-1-enero-2027-mexico-sin-exencion-30-en-2028", kind: "noticia", featured: true,
+    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T22:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "trump-arancel-15-por-ciento-cobre-refinado-1-enero-2027-mexico-sin-exencion-30-en-2028", kind: "noticia", featured: true,
     title: "Trump impone un arancel de 15% al cobre refinado desde el 1 de enero; México no queda exento",
     subtitle: "La tasa subirá a 30% en 2028. El metal llegó a dispararse más de 9% en Londres tras el anuncio.",
     category: "comercio", regions: ["estados-unidos-canada", "mexico", "america-latina"], countries: ["USA", "MEX", "CHL"], tags: ["cobre", "aranceles", "Trump", "Sección 232", "Chile", "minería", "T-MEC"],
@@ -26,6 +26,8 @@ const day: NewsSeed[] = [
 [HECHO] La proclamación no exime de entrada a ningún país, de acuerdo con el análisis de Reuters. Tampoco encontramos en los reportes una excepción para México por el T-MEC.
 
 [HECHO] Sí hay un alivio parcial. Las empresas que importen cobre para fabricar productos de exportación podrían recuperar lo pagado. Para eso, el metal debe haberse fundido y moldeado por completo en países socios. Reuters incluye a México y Canadá entre ellos; el texto de la Casa Blanca fija la condición de origen.
+
+[HECHO] Actualización del 1 de enero: el arancel ya está vigente. Las acciones de mineras mexicanas, entre ellas Grupo México, subieron tras el anuncio, según Infobae y El Diario de Chihuahua.
 
 [EN DESARROLLO] No encontramos una reacción de la Secretaría de Economía ni de las mineras mexicanas. Los medios tampoco coinciden en el lugar que ocupa México entre los proveedores, así que no damos una cifra.
 
@@ -54,6 +56,8 @@ ${INVEST}`,
     mexicoImpact: "Las exportaciones mexicanas de cobre refinado pagarían 15%. La cadena de autopartes y equipo eléctrico deberá revisar si puede pedir el reembolso.",
     heroImage: photo("ustr", "Sede de la Oficina del Representante Comercial de Estados Unidos. Foto de archivo."),
     sources: [
+      src("Infobae — Nuevo arancel al cobre anunciado por Trump beneficia a las mineras mexicanas", "https://www.infobae.com/mexico/2027/01/01/anuncio-de-trump-sobre-aranceles-al-cobre-impulsa-acciones-de-mineras-mexicanas/"),
+      src("El Diario de Chihuahua — Impulsa a mineras arancel al cobre; sube GMéxico 5%", "https://www.eldiariodechihuahua.mx/economia/2026/dec/31/impulsa-a-mineras-arancel-al-cobre-sube-gmexico-5-870014.html"),
       src("Casa Blanca — Further Strengthening Actions Taken to Adjust Imports of Copper into the United States", "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"),
       src("Reuters (vía Investing.com) — What do Trump's new copper tariffs cover and who supplies the US?", "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501"),
       src("Proceso — Trump impone un arancel del 15% al cobre refinado desde 2027, y subirá al 30% en 2028", "https://www.proceso.com.mx/economia/2026/12/30/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-2027-386441.html"),
@@ -389,20 +393,22 @@ ${INVEST}`,
     authorName: DESK, authorRole: "México",
   },
   {
-    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", updatedAt: "2026-12-31T19:56:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
+    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
     title: "Una avalancha sepulta una aldea en la Cachemira india; temen decenas de muertos",
-    subtitle: "Los equipos han recuperado 31 cuerpos y rescataron a un niño con vida. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
+    subtitle: "Los equipos han recuperado 41 cuerpos y rescataron a un niño con vida. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["IND"], tags: ["India", "Cachemira", "Gurez", "avalancha", "Omar Abdullah", "rescate", "clima"],
     summary: [
       "El alud cayó sobre una comunidad del valle de Gurez, aislada por la nieve.",
-      "El recuento más reciente es de 31 cuerpos y unos 25 desaparecidos.",
+      "El recuento más reciente es de 41 cuerpos; el número de desaparecidos varía.",
       "Es una de las peores nevadas en décadas en la región.",
     ],
     body: `[HECHO] Una avalancha sepultó casas en una aldea del valle de Gurez, en la Cachemira administrada por la India, según CNN, Al Jazeera y ANI. La comunidad está cerca de la línea que divide el territorio controlado por la India y el de Pakistán.
 
 ## Un balance que no está cerrado
 
-[HECHO] Actualización de la tarde del 31 de diciembre: los rescatistas han recuperado 31 cuerpos y sacaron con vida a un niño, según Greater Kashmir y Deccan Herald. Unas 25 personas seguían desaparecidas, según Particle, con datos de la policía.
+[HECHO] Actualización del 1 de enero: ya son 41 los cuerpos recuperados, según Deccan Herald, The Week y The Global Kashmir. Los reportes no coinciden en cuántas personas siguen bajo la nieve: Deccan Herald habla de 13 y The Week, de 22.
+
+[HECHO] La tarde del 31 de diciembre, los rescatistas habían recuperado 31 cuerpos y sacado con vida a un niño, según Greater Kashmir y Deccan Herald. Unas 25 personas seguían desaparecidas, según Particle, con datos de la policía.
 
 Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
 
@@ -441,6 +447,9 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     mexicoImpact: "Sin efecto directo. No hay reportes de mexicanos afectados en las fuentes consultadas.",
     mapEvent: { lat: 34.6330, lng: 74.8330, kind: "evento", label: "Valle de Gurez, Bandipora (ubicación aproximada)" },
     sources: [
+      src("Deccan Herald — Gurez avalanche: 41 bodies recovered", "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-41-bodies-recovered-army-iaf-battle-harsh-weather-as-rescue-operation-continues-4274101"),
+      src("The Week — More than 40 killed in Gurez as Pahalgam hit in second wave", "https://www.theweek.in/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html"),
+      src("The Global Kashmir — Gurez Avalanche Tragedy: Death Toll Rises to 41", "https://theglobalkashmir.com/gurez-avalanche-tragedy-death-toll-rises-to-41-five-more-bodies-recovered-four-airlifted-27-families-evacuated/"),
       src("Greater Kashmir — Child rescued alive as 31 bodies recovered from Gurez avalanche site", "https://www.greaterkashmir.com/kashmir/child-rescued-alive-as-31-bodies-recovered-from-gurez-avalanche-site-12971238"),
       src("Deccan Herald — Gurez avalanche: 31 bodies recovered, one child rescued, many trapped", "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-31-bodies-recovered-one-child-rescued-many-trapped-4273541"),
       src("Particle — Avalanche Buries Gurez Village as Rescue Teams Recover 31 Bodies", "https://particle.news/story/avalanche-buries-gurez-village-as-rescue-teams-recover-31-bodies"),
@@ -507,13 +516,13 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-31T11:00:00Z", updatedAt: "2027-01-01T01:55:00Z", slug: "jarkov-dron-mata-menor-tregua-ano-nuevo-putin-juntos-venceremos-31-diciembre", kind: "noticia", featured: true,
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-31T11:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "jarkov-dron-mata-menor-tregua-ano-nuevo-putin-juntos-venceremos-31-diciembre", kind: "noticia", featured: true,
     title: "Un dron mata a un menor en Járkov en plena tregua; Putin promete la victoria en su mensaje de Año Nuevo",
-    subtitle: "El alcalde culpa a Rusia por el ataque a un auto familiar. La pausa se sostiene en general, pero cada lado acusa al otro de cientos de violaciones.",
+    subtitle: "El alcalde culpa a Rusia por el ataque a un auto familiar. La pausa se sostiene en general, pero cada lado acusa al otro de miles de violaciones.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Járkov", "tregua de Año Nuevo", "Putin", "Ucrania", "Rusia", "drones", "Terekhov"],
     summary: [
       "El padre, que conducía, y otro de sus hijos resultaron heridos.",
-      "Ucrania cuenta 674 violaciones de la tregua; Rusia, más de 420.",
+      "Las dos partes se acusan de miles de violaciones de la tregua.",
       "Putin elogió a sus tropas y no habló de negociaciones, según los reportes.",
     ],
     body: `[HECHO] Un dron alcanzó un automóvil particular en Járkov, en el noreste de Ucrania, este jueves 31 de diciembre. Murió un menor de edad, según The Kyiv Independent, Kyiv Post y RBC-Ukraine. La tregua de Año Nuevo llevaba menos de un día en vigor.
@@ -526,7 +535,9 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
 
 [HECHO] En general, sí. CNN y Kyiv Post reportaron que la pausa se mantenía el jueves, a pesar de las acusaciones de los dos lados.
 
-[DECLARACIÓN: Ejército de Ucrania] Kiev contabiliza 674 violaciones rusas, según CNN y Pollar.
+[DECLARACIÓN: Estado Mayor de Ucrania] Actualización del 1 de enero: seis civiles han muerto y 15 resultaron heridos desde que empezó la pausa, con 5,726 violaciones rusas, según Interfax-Ukraine y CBS News. Moscú elevó su cuenta a más de 4,000, según CBS News y Archyde. Las cifras siguientes son las del jueves.
+
+[DECLARACIÓN: Ejército de Ucrania] Kiev contabilizaba 674 violaciones rusas, según CNN y Pollar.
 
 [DECLARACIÓN: Ministerio de Defensa de Rusia] Moscú acusa a Ucrania de más de 420 y afirma que respeta el acuerdo, según France 24 y CNN.
 
@@ -559,6 +570,9 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     mexicoImpact: "Sin efecto directo. Un acuerdo real ayudaría a bajar los precios de energía, granos y fertilizantes que México importa.",
     mapEvent: { lat: 49.9935, lng: 36.2304, kind: "conflicto", label: "Járkov, Ucrania" },
     sources: [
+      src("Interfax-Ukraine — Russia violates New Year ceasefire 5,726 times, six civilians killed", "https://en.interfax.com.ua/news/general/1260735.html"),
+      src("CBS News — Ukraine accuses Russia of killing 6 people during New Year truce", "https://cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths"),
+      src("Archyde — Ukraine Says Russian Ceasefire Violations Kill Six People", "https://www.archyde.com/ukraine-russian-ceasefire-violations-kill-six-people/"),
       src("Ukrainska Pravda — Zelenskyy delivers New Year address to Ukrainians", "https://www.pravda.com.ua/eng/news/2027/01/01/8070305/"),
       src("United24 Media — Peace «Through Diplomacy» or «Through Strength»: Zelenskyy's New Year's Address", "https://united24media.com/life-in-ukraine/peace-through-diplomacy-or-through-strength-zelenskyys-new-years-address-25737"),
       src("The Kyiv Independent — Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire", "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"),
@@ -1000,7 +1014,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", slug: "iran-explosiones-bandar-abbas-qeshm-eu-niega-ataques-araghchi-listos-para-la-guerra-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "iran-explosiones-bandar-abbas-qeshm-eu-niega-ataques-araghchi-listos-para-la-guerra-1-enero-2027", kind: "noticia", featured: true,
     title: "Reportan explosiones en el sur de Irán; Estados Unidos niega haber atacado",
     subtitle: "Se escucharon en Bandar Abbás y la isla de Qeshm, junto a Ormuz. El canciller iraní afirma que su país está «listo para la guerra».",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["IRN", "USA"], tags: ["Irán", "Bandar Abbás", "Qeshm", "Ormuz", "CENTCOM", "Araghchi", "Trump"],
@@ -1027,6 +1041,8 @@ ${INVEST}`,
 
 [DECLARACIÓN: Donald Trump] El presidente estadounidense dijo a Axios que aún no toma una decisión sobre nuevos ataques. Seoul Economic Daily recogió la misma respuesta.
 
+[DECLARACIÓN: Donald Trump] Actualización del 1 de enero: la noche del jueves dijo que no hay «nada inminente», pero que Irán «se está portando mal», según The Hill y The National.
+
 ## Un intento diplomático
 
 [EN DESARROLLO] Los ministros de Exteriores de Catar, Turquía, Arabia Saudita, Egipto y Pakistán planean viajar a Teherán el domingo 3 de enero para destrabar el diálogo, según Axios, que cita a funcionarios árabes. Iran International e Israel.com recogieron el plan. El viaje todavía no ocurre.
@@ -1046,6 +1062,8 @@ ${INVEST}`,
     mexicoImpact: "Indirecto: el petróleo ya cerró el año arriba de 90 dólares y otra escalada encarecería los combustibles importados.",
     mapEvent: { lat: 27.1832, lng: 56.2666, kind: "tension", label: "Bandar Abbás, Irán" },
     sources: [
+      src("The Hill — Trump warns Iran is misbehaving despite saying nothing imminent planned", "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"),
+      src("The National — «Nothing imminent»: Trump coy about renewed strikes", "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"),
       src("The Jerusalem Post — «No American strikes in Iran tonight,» CENTCOM officials tell Post", "https://www.jpost.com/middle-east/iran-news/article-920017"),
       src("The Times of Israel — US denies carrying out strikes amid reported explosions in southern Iran", "https://www.timesofisrael.com/liveblog-january-1-2027"),
       src("Iran International — Explosions reported in southern Iran, regional ministers plan Tehran talks", "https://www.iranintl.com/en/liveblog/202612267802"),
