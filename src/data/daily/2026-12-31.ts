@@ -69,7 +69,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Comercio",
   },
   {
-    at: "2026-12-31T12:56:00Z", slug: "petroleo-sube-mas-de-5-por-ciento-trump-iran-brent-89-oro-3570-dolar-20-pesos-31-diciembre-2026", kind: "noticia", featured: true,
+    at: "2026-12-31T12:56:00Z", updatedAt: "2027-01-01T01:55:00Z", slug: "petroleo-sube-mas-de-5-por-ciento-trump-iran-brent-89-oro-3570-dolar-20-pesos-31-diciembre-2026", kind: "noticia", featured: true,
     title: "El petróleo salta más de 5% ante un posible ataque a Irán; el dólar abre en torno a 20 pesos",
     subtitle: "El Brent recupera lo perdido el miércoles y ronda 89 dólares. El oro avanza, aunque cierra su peor año desde 2013.",
     category: "trading", regions: ["mexico", "estados-unidos-canada", "medio-oriente"], countries: ["MEX", "USA", "IRN"], tags: ["petróleo", "Brent", "oro", "peso", "dólar", "Irán", "Wall Street"],
@@ -79,6 +79,8 @@ ${INVEST}`,
       "Los futuros de Wall Street apuntan a otra baja.",
     ],
     body: `[HECHO] El petróleo subió más de 5% la mañana de este jueves 31 de diciembre, después de que se publicara que Donald Trump evalúa nuevos ataques contra Irán, según Oilprice, Quartz y Euronews.
+
+[HECHO] Actualización del cierre: el Brent terminó la jornada en 90.33 dólares y el WTI en 80.87, según CNBC y The Circuitry. El S&P 500 bajó 0.9%, según AP y CNBC. El balance completo está en nuestra nota de cierre de 2026. Lo que sigue describe la apertura.
 
 [HECHO] El Brent, la referencia internacional, rondaba los 89 dólares por barril, según Oilprice y CNN. Al Jazeera lo reportó por encima de 88 en otro momento de la mañana.
 
@@ -116,7 +118,7 @@ ${INVEST}`,
 
 [HECHO] Los mercados estadounidenses cierran el viernes por Año Nuevo.
 
-[ANÁLISIS] Si Trump toma una decisión sobre Irán durante el feriado, el efecto en los precios se verá cuando reabran las operaciones. Actualizaremos con los cierres de hoy.
+[ANÁLISIS] Si Trump toma una decisión sobre Irán durante el feriado, el efecto en los precios se verá cuando reabran las operaciones.
 
 ${INVEST}`,
     context: "El miércoles el dólar cerró por encima de 20 pesos y el Dow Jones perdió la marca de 50,000 puntos tras las minutas de la Fed.",
@@ -125,6 +127,9 @@ ${INVEST}`,
     mexicoImpact: "Mejora el ingreso por exportación de crudo, pero encarece la gasolina y el diésel importados.",
     heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo."),
     sources: [
+      src("CNBC — Oil prices post biggest annual gain in 5 years", "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"),
+      src("The Circuitry — Brent settles at $90.33 and WTI at $80.87", "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"),
+      src("AP (vía WTOP) — How major US stock indexes fared Thursday 12/31/2026", "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"),
       src("Oilprice — Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes", "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"),
       src("Quartz — Oil prices jump more than 5% on report Trump weighs Iran strikes", "https://qz.com/oil-prices-jump-trump-weighs-iran-strikes-123126"),
       src("Euronews — Oil prices jump more than 5% as crude heads for biggest annual gain in five years", "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"),
@@ -138,7 +143,7 @@ ${INVEST}`,
       src("Business Recorder — Copper surges over 9% on Trump tariffs", "https://www.brecorder.com/news/40456145/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses"),
       src("Mining.com.au — Copper surges over 9% as Trump imposes US import tariffs", "https://mining.com.au/copper-surges-over-9-as-trump-imposes-us-import-tariffs/"),
     ],
-    developing: true, authorName: DESK, authorRole: "Mercados",
+    developing: false, authorName: DESK, authorRole: "Mercados",
   },
   {
     at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T23:00:00Z", slug: "inteligencia-eu-contradice-trump-cuba-misiles-drones-cia-reuters-cnn-carta-congreso", kind: "noticia", featured: true,
@@ -502,7 +507,7 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-31T11:00:00Z", slug: "jarkov-dron-mata-menor-tregua-ano-nuevo-putin-juntos-venceremos-31-diciembre", kind: "noticia", featured: true,
+    at: "2026-12-31T19:56:00Z", eventDate: "2026-12-31T11:00:00Z", updatedAt: "2027-01-01T01:55:00Z", slug: "jarkov-dron-mata-menor-tregua-ano-nuevo-putin-juntos-venceremos-31-diciembre", kind: "noticia", featured: true,
     title: "Un dron mata a un menor en Járkov en plena tregua; Putin promete la victoria en su mensaje de Año Nuevo",
     subtitle: "El alcalde culpa a Rusia por el ataque a un auto familiar. La pausa se sostiene en general, pero cada lado acusa al otro de cientos de violaciones.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["Járkov", "tregua de Año Nuevo", "Putin", "Ucrania", "Rusia", "drones", "Terekhov"],
@@ -533,6 +538,10 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
 
 [HECHO] El discurso no mencionó la tregua ni las negociaciones, según Clash Report y Fox News.
 
+## El mensaje de Zelenski
+
+[DECLARACIÓN: Volodímir Zelenski] Actualización de la noche: en su propio mensaje de Año Nuevo, el presidente ucraniano dijo que su país quiere la paz, pero que debe ser más fuerte para conseguirla, por la diplomacia o por la fuerza, según Ukrainska Pravda y United24 Media.
+
 ## Qué significa
 
 [ANÁLISIS] El miércoles, el Kremlin hablaba de otra ronda de diálogo en Abu Dabi. Un día después, Putin habló a su país de ganar, no de negociar. Un mensaje interno no cierra la puerta a un acuerdo, pero tampoco prepara a la población para hacer concesiones.
@@ -550,6 +559,8 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     mexicoImpact: "Sin efecto directo. Un acuerdo real ayudaría a bajar los precios de energía, granos y fertilizantes que México importa.",
     mapEvent: { lat: 49.9935, lng: 36.2304, kind: "conflicto", label: "Járkov, Ucrania" },
     sources: [
+      src("Ukrainska Pravda — Zelenskyy delivers New Year address to Ukrainians", "https://www.pravda.com.ua/eng/news/2027/01/01/8070305/"),
+      src("United24 Media — Peace «Through Diplomacy» or «Through Strength»: Zelenskyy's New Year's Address", "https://united24media.com/life-in-ukraine/peace-through-diplomacy-or-through-strength-zelenskyys-new-years-address-25737"),
       src("The Kyiv Independent — Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire", "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"),
       src("Kyiv Post — Child Killed as Russia Violates New Year Truce in Kharkiv", "https://www.kyivpost.com/post/94297"),
       src("RBC-Ukraine — Russia breaks New Year's ceasefire, kills child in drone strike on Kharkiv", "https://newsukraine.rbc.ua/news/russia-breaks-new-year-s-ceasefire-kills-1798722922.html"),
@@ -620,7 +631,7 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2026-12-31T19:56:00Z", slug: "peso-mexicano-termina-2026-perdida-anual-dolar-20-pesos-tasas-fed-banxico-pronosticos-2027", kind: "analisis",
+    at: "2026-12-31T19:56:00Z", updatedAt: "2027-01-01T01:55:00Z", slug: "peso-mexicano-termina-2026-perdida-anual-dolar-20-pesos-tasas-fed-banxico-pronosticos-2027", kind: "analisis",
     title: "El peso termina 2026 con una pérdida de alrededor de 10% y el dólar en torno a 20 pesos",
     subtitle: "Los cálculos van de 9.5% a 11.8%, según la fecha y el método. La diferencia de tasas con Estados Unidos aparece como causa principal.",
     category: "trading", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["peso", "dólar", "tipo de cambio", "Banxico", "Reserva Federal", "remesas"],
@@ -632,6 +643,8 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     body: `[HECHO] El peso mexicano llega al final de 2026 con el dólar en torno a 20 pesos, según La Jornada, UnoTV y Diario de Yucatán. A finales de 2025 costaba alrededor de 18.
 
 [HECHO] La pérdida anual ronda 10%, pero los medios no dan la misma cifra. Monex, citada por Bloomberg Línea, calculó 9.5% hasta el 29 de diciembre. La Jornada publicó 11.2% y Heraldo Binario, 11.8%.
+
+[HECHO] Actualización del cierre: el dólar terminó el año en torno a 20 pesos, según Milenio y UnoTV. Milenio, con datos de Banxico, calcula una depreciación de 11.31%, dentro del rango que ya reportaban otros medios.
 
 [ANÁLISIS] No es necesariamente un error. Cambia el resultado según el día de corte, el tipo de cotización y si se mide cuánto subió el dólar o cuánto bajó el peso. Por eso no damos una cifra única.
 
@@ -657,7 +670,7 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
 
 ## Qué sigue
 
-[ANÁLISIS] En las próximas semanas pesarán las decisiones de la Reserva Federal y de Banxico, la revisión del T-MEC y lo que ocurra con Irán. Los cierres definitivos de hoy se conocerán más tarde.
+[ANÁLISIS] En las próximas semanas pesarán las decisiones de la Reserva Federal y de Banxico, la revisión del T-MEC y lo que ocurra con Irán.
 
 ${INVEST}`,
     context: "En 2025 el peso había tenido uno de sus mejores años en décadas, según reportes de entonces.",
@@ -666,6 +679,7 @@ ${INVEST}`,
     mexicoImpact: "Encarece combustibles, granos y tecnología importados, y eleva en pesos el valor de las remesas.",
     heroImage: photo("banxico", "Edificio del Banco de México en el Centro Histórico de la Ciudad de México. Foto de archivo."),
     sources: [
+      src("Milenio — Cierre del dólar y cotización del peso, 31 de diciembre de 2026", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-31-diciembre-2026"),
       src("La Jornada — Cayó el peso 11.2% en 2026", "https://www.jornada.com.mx/2026/12/31/economia/012n1eco?partner=rss"),
       src("Bloomberg Línea — ¿Cuánto perdió el peso mexicano frente al dólar en 2026?", "https://www.bloomberglinea.com/latinoamerica/mexico/cuanto-perdio-el-peso-mexicano-frente-al-dolar-en-2026-asi-llega-al-cierre-del-ano-el-tipo-de-cambio/"),
       src("Heraldo Binario — Tipo de cambio: así cierra el peso frente al dólar este 2026", "https://www.heraldobinario.com.mx/tendencias/2026/12/31/tipo-de-cambio-asi-cierra-el-peso-frente-al-dolar-este-2026-44843.html"),
@@ -906,6 +920,405 @@ ${INVEST}`,
       src("SBS — Xi Jinping Unveils New Year Address, Highlighting Economic Resilience and AI", "https://news.sbs.co.kr/english/article.do?news_id=N1008918938"),
     ],
     authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", slug: "cierre-mercados-31-diciembre-2026-brent-90-sp500-sube-6-por-ciento-oro-pierde-17-plata-bmv-gana-9-72", kind: "noticia", featured: true,
+    title: "Así cerró 2026: el petróleo gana 48%, el oro pierde 17% y la Bolsa mexicana supera a Wall Street",
+    subtitle: "El Brent saltó 7% en la última sesión y terminó en 90.33 dólares. El S&P 500 ligó cuatro días de bajas.",
+    category: "trading", regions: ["mexico", "estados-unidos-canada"], countries: ["MEX", "USA"], tags: ["petróleo", "Brent", "oro", "plata", "S&P 500", "Nasdaq", "BMV", "peso"],
+    summary: [
+      "El crudo tuvo su mayor alza anual en cinco años.",
+      "El oro cerró su peor año desde 2013 y la plata, desde 1981.",
+      "La Bolsa Mexicana avanzó 9.72% en pesos.",
+    ],
+    body: `[HECHO] El Brent cerró el jueves 31 de diciembre en 90.33 dólares por barril, con un alza de 7% en el día, según CNBC y The Circuitry. El WTI, la referencia estadounidense, terminó en 80.87 dólares y subió 5.9%.
+
+[HECHO] El salto llegó tras los reportes de que Donald Trump estudia nuevos ataques contra Irán, según CNBC y UPI.
+
+## Wall Street cierra a la baja
+
+[HECHO] Los tres índices principales cayeron, según AP (vía WTOP) y CNBC:
+
+- S&P 500: 7,265.61 puntos, baja de 0.9%.
+- Dow Jones: 49,520.78 puntos, baja de 0.9%.
+- Nasdaq: 24,493.17 puntos, baja de 1%.
+
+[HECHO] Fue la cuarta sesión seguida con pérdidas. El S&P 500 también cayó en diciembre y sumó cuatro meses en rojo, según CNBC y StockTitan.
+
+## El balance del año
+
+[HECHO] Aun así, el año terminó con ganancias: 6.1% el S&P 500, 5.4% el Nasdaq y 3% el Dow, según los mismos reportes.
+
+[HECHO] El petróleo fue el gran ganador: el Brent subió alrededor de 48% y el WTI, cerca de 41%, según CNBC y The Circuitry. Es su mayor avance anual desde 2021.
+
+[HECHO] El oro perdió alrededor de 17%, su peor año desde 2013. Los futuros cerraron en 3,596.70 dólares por onza, según El Fondo y Pomegra, que redondea a 3,600.
+
+[HECHO] La plata cayó 39% en los futuros, hasta unos 42.44 dólares por onza, según Bloomingbit y Tilt. Es su mayor baja porcentual desde 1981. Otro reporte calcula 42%, con una medición distinta.
+
+## México
+
+[HECHO] La Bolsa Mexicana ganó 9.72% en 2026, según EFE y Alto Nivel, y superó a Wall Street. Su índice terminó cerca de 70,550 puntos, con variaciones mínimas entre los reportes.
+
+[HECHO] El dólar cerró en torno a 20 pesos, según Milenio y UnoTV.
+
+[ANÁLISIS] Ese 9.72% está medido en pesos. Como el peso perdió valor frente al dólar, para un inversionista extranjero la ganancia prácticamente desaparece.
+
+## Qué significa
+
+[ANÁLISIS] El oro suele subir cuando hay guerra, pero este año cayó. Pesaron más el dólar fuerte y las alzas de tasas de la Reserva Federal: un metal que no paga intereses pierde atractivo cuando los bonos pagan más.
+
+[ANÁLISIS] También influye el punto de partida. El oro y la plata venían de un 2025 extraordinario y tocaron máximos históricos en enero.
+
+## Qué sigue
+
+[ANÁLISIS] Los mercados de Estados Unidos no abren el viernes. Cualquier decisión sobre Irán durante el feriado se reflejará en los precios cuando reanuden operaciones.
+
+${INVEST}`,
+    context: "El conflicto entre Estados Unidos e Irán, que empezó a principios de 2026, limitó el paso de petroleros por Ormuz y llevó el crudo por encima de 100 dólares durante varios momentos del año.",
+    whyItMatters: "Estos cierres son el punto de partida para los fondos de ahorro, las empresas y los presupuestos de 2027.",
+    consequences: "Un petróleo caro complica bajar la inflación y puede mantener altas las tasas de interés.",
+    mexicoImpact: "La Bolsa local tuvo un buen año en pesos. El crudo caro eleva el ingreso por exportaciones, pero también el costo de la gasolina importada.",
+    heroImage: photo("nyse", "Piso de remates de la Bolsa de Nueva York. Foto de archivo."),
+    sources: [
+      src("CNBC — Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes", "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"),
+      src("The Circuitry — Brent settles at $90.33 and WTI at $80.87", "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"),
+      src("UPI — Oil prices surge 6% as Trump weighs renewed strikes on Iran", "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658"),
+      src("AP (vía WTOP) — How major US stock indexes fared Thursday 12/31/2026", "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"),
+      src("CNBC — Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%", "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"),
+      src("StockTitan — S&P 500 Falls for a Fourth Month in a Row", "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"),
+      src("El Fondo — Gold closes at $3,596.70 but ends 2026 down 17.14%", "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"),
+      src("Pomegra — Gold Rebounds to $3,600 but Ends 2026 Down 17%", "https://pomegra.io/news/gold-rebounds-to-3600-but-ends-2026-down-17"),
+      src("Bloomingbit — Gold, Silver Hit Record Highs Then Slump 17% and 39%", "https://en.bloomingbit.io/feed/news/127788"),
+      src("Tilt — Gold Records Largest Annual Dollar Loss Ever as Silver Ends 2026 Down 39%", "https://tilt.now/news/story/2026-12-31-gold-records-largest-annual-dollar-loss-ever-as-silver-ends-1b87nmzut7e7f8nu8nr6a3vng"),
+      src("The Bay Area Brief — Gold Ends 2026 Down 17% and Silver Suffers Worst Annual Drop Since 1981", "https://thebayareabrief.com/articles/gold-ends-2026-down-17-percent-silver-worst-drop-since-1981-dec-31-2026"),
+      src("EFE (vía Yahoo Noticias) — La Bolsa mexicana gana el 9,72 % en 2026 y encadena dos años de avances", "https://es-us.noticias.yahoo.com/bolsa-mexicana-gana-9-72-011945052.html"),
+      src("Alto Nivel — ¿Por qué la BMV superó a Wall Street en 2026?", "https://www.altonivel.com.mx/bmv-supera-wall-street-2026-razones-alza-ipc/"),
+      src("El CEO — Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026", "https://elceo.com/mercados/bolsa-mexicana-de-valores-las-23-acciones-ganadoras-del-ipc-en-2026/"),
+      src("Milenio — Cierre del dólar y cotización del peso, 31 de diciembre de 2026", "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-31-diciembre-2026"),
+      src("UnoTV — Precio del dólar hoy 31 de diciembre: se ubica en 20.00 pesos", "https://www.unotv.com/dolar-hoy/dolar-cierra-2026-cotizando-en-20-00-pesos-por-unidad/"),
+    ],
+    authorName: DESK, authorRole: "Mercados",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", slug: "iran-explosiones-bandar-abbas-qeshm-eu-niega-ataques-araghchi-listos-para-la-guerra-1-enero-2027", kind: "noticia", featured: true,
+    title: "Reportan explosiones en el sur de Irán; Estados Unidos niega haber atacado",
+    subtitle: "Se escucharon en Bandar Abbás y la isla de Qeshm, junto a Ormuz. El canciller iraní afirma que su país está «listo para la guerra».",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["IRN", "USA"], tags: ["Irán", "Bandar Abbás", "Qeshm", "Ormuz", "CENTCOM", "Araghchi", "Trump"],
+    summary: [
+      "La causa de las explosiones no se conoce.",
+      "Autoridades iraníes también negaron un ataque aéreo.",
+      "Cinco cancilleres de la región planean viajar a Teherán el domingo.",
+    ],
+    body: `[HECHO] Medios iraníes reportaron explosiones en la ciudad de Bandar Abbás y en la isla de Qeshm, en el sur de Irán, entre la noche del jueves 31 de diciembre y la madrugada del viernes, hora local, según The Jerusalem Post e Iran International.
+
+[DECLARACIÓN: funcionarios de Estados Unidos] No hubo ataques estadounidenses en Irán esa noche, dijeron funcionarios del Comando Central a The Jerusalem Post. Otro funcionario hizo la misma negación, según The Times of Israel.
+
+[DECLARACIÓN: gobierno de Hormozgán] La autoridad provincial afirmó que el aeropuerto de Bandar Abbás no fue alcanzado, según los reportes en vivo consultados. Irán negó que se tratara de un ataque, según Israel.com.
+
+## Lo que no se sabe
+
+[EN DESARROLLO] No hay una causa confirmada, ni un balance de daños o víctimas. Algunos medios israelíes lo presentaron como un ataque a lugares ya bombardeados en meses pasados, pero esa versión no tiene confirmación oficial.
+
+[ANÁLISIS] Conviene ser prudente. Que dos gobiernos enfrentados nieguen lo mismo da peso a la negación, pero no explica qué fue lo que se escuchó.
+
+## «Listos para la guerra»
+
+[DECLARACIÓN: Abbas Araghchi] El canciller iraní dijo el jueves que su país está «listo para la guerra» y más preparado que nunca, según Al Jazeera y ABC de Australia. También advirtió que otro ataque pondría en riesgo a toda la región.
+
+[DECLARACIÓN: Donald Trump] El presidente estadounidense dijo a Axios que aún no toma una decisión sobre nuevos ataques. Seoul Economic Daily recogió la misma respuesta.
+
+## Un intento diplomático
+
+[EN DESARROLLO] Los ministros de Exteriores de Catar, Turquía, Arabia Saudita, Egipto y Pakistán planean viajar a Teherán el domingo 3 de enero para destrabar el diálogo, según Axios, que cita a funcionarios árabes. Iran International e Israel.com recogieron el plan. El viaje todavía no ocurre.
+
+## Qué significa
+
+[ANÁLISIS] En un ambiente así, un ruido sin explicación puede mover mercados y tropas. El mayor riesgo inmediato es que alguna de las partes actúe con información equivocada.
+
+[ANÁLISIS] La visita del domingo puede darle a Trump una razón para esperar. Atacar con cinco cancilleres en camino, o dentro de Teherán, tendría un costo político alto con países que Washington necesita.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que vigilar tres cosas: una explicación oficial de las explosiones, la confirmación del viaje y cualquier anuncio de la Casa Blanca.`,
+    context: "Bandar Abbás es el principal puerto iraní frente al estrecho de Ormuz. Estados Unidos ha atacado esa zona varias veces en 2026 y mantiene un bloqueo naval.",
+    whyItMatters: "Las explosiones se reportaron mientras Trump decide si reanuda los ataques a gran escala.",
+    consequences: "Si se confirma un ataque, aumentaría el riesgo de represalias y el petróleo subiría más. Si fue otra cosa, la atención volverá a la visita diplomática.",
+    mexicoImpact: "Indirecto: el petróleo ya cerró el año arriba de 90 dólares y otra escalada encarecería los combustibles importados.",
+    mapEvent: { lat: 27.1832, lng: 56.2666, kind: "tension", label: "Bandar Abbás, Irán" },
+    sources: [
+      src("The Jerusalem Post — «No American strikes in Iran tonight,» CENTCOM officials tell Post", "https://www.jpost.com/middle-east/iran-news/article-920017"),
+      src("The Times of Israel — US denies carrying out strikes amid reported explosions in southern Iran", "https://www.timesofisrael.com/liveblog-january-1-2027"),
+      src("Iran International — Explosions reported in southern Iran, regional ministers plan Tehran talks", "https://www.iranintl.com/en/liveblog/202612267802"),
+      src("The Boston Report — Iran Live Updates: U.S. Denies Strikes After Blasts", "https://thebostonreport.com/2026/12/31/iran-explosions-bandar-abbas-qeshm-isfahan"),
+      src("Israel.com — Explosions reported on Qeshm Island and in Bandar Abbas as Iran denies attack", "https://www.israel.com/news/explosions-reported-on-qeshm-island-and-in-bandar-abbas-as-iran-denies-attack"),
+      src("Al Jazeera — Iranian foreign minister says Tehran «ready for war» as US mulls next steps", "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"),
+      src("ABC Australia — Abbas Araghchi says Iran «ready for war» as Trump weighs fresh strikes", "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"),
+      src("Axios — Trump: «We haven't made a decision» on new Iran strikes", "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"),
+      src("Seoul Economic Daily — Trump Says No Decision Yet on Renewed Iran Strikes", "https://en.sedaily.com/world/2027/01/01/trump-says-no-decision-yet-on-renewed-iran-strikes"),
+      src("Israel.com — Five regional foreign ministers plan Sunday visit to Tehran for talks", "https://www.israel.com/news/five-regional-foreign-ministers-plan-sunday-visit-to-tehran-for-talks"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T12:00:00Z", slug: "riad-misil-huti-interceptado-torre-al-majdoul-amenaza-evacuar-31-diciembre-2026", kind: "noticia",
+    title: "Arabia Saudita intercepta un misil hacia Riad poco después de una amenaza hutí contra un rascacielos",
+    subtitle: "El grupo yemení pidió evacuar la torre Al Majdoul, de 54 pisos. No está claro si ese edificio era el objetivo.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["SAU", "YEM"], tags: ["Arabia Saudita", "Riad", "hutíes", "Yemen", "misiles", "Al Majdoul"],
+    summary: [
+      "La alerta en la capital duró unos 10 minutos.",
+      "La coalición saudí no informó de víctimas ni de daños.",
+      "El 9 de diciembre, un proyectil hirió a 13 personas en la Kingdom Tower.",
+    ],
+    body: `[HECHO] La coalición que encabeza Arabia Saudita informó este jueves 31 de diciembre que interceptó un misil balístico lanzado por los hutíes de Yemen hacia la región de Riad, según The Defense Post y Business Recorder.
+
+[HECHO] Poco antes, los hutíes habían pedido evacuar de inmediato la torre Al Majdoul, un edificio comercial de 54 pisos en la capital saudí, según Bangkok Post y GMA News.
+
+## Qué dice cada parte
+
+[DECLARACIÓN: Yahya Saree] El vocero militar hutí llamó al edificio «objetivo legítimo» y lo presentó como respuesta a los ataques saudíes en Yemen, según Bernama y Bangkok Post.
+
+[DECLARACIÓN: coalición saudí] Su vocero, Turki al-Maliki, dijo que las defensas aéreas destruyeron el misil. No dio cifras de víctimas ni de daños, y tampoco precisó a dónde se dirigía, según The Defense Post y GSM Global News.
+
+[EN DESARROLLO] No está confirmado que el misil fuera dirigido a la torre. Las versiones de las dos partes no han podido verificarse de forma independiente.
+
+## Diez minutos de alerta
+
+[HECHO] La Defensa Civil saudí emitió un aviso de peligro en Riad y lo levantó unos 10 minutos después, según Bernama y Yeni Safak. Se escuchó una explosión en la ciudad, según The Times of Israel y 3News.
+
+## No es la primera torre
+
+[HECHO] El 9 de diciembre, un proyectil alcanzó la Kingdom Tower, uno de los edificios más conocidos de Riad, y dejó 13 heridos, según Al Jazeera y los reportes de este jueves.
+
+[HECHO] Los ataques a través de la frontera se reanudaron en julio, cuando se rompió la tregua que las dos partes mantenían desde 2022.
+
+## Qué significa
+
+[ANÁLISIS] Nombrar un edificio antes de disparar tiene un efecto propio. Obliga a desalojar, detiene negocios y siembra miedo, aunque el misil no llegue. Para una ciudad que busca atraer empresas extranjeras, ese daño también cuenta.
+
+[ANÁLISIS] Señalar como blanco un edificio civil pone en riesgo a oficinistas y vecinos. El derecho internacional humanitario protege los bienes civiles mientras no se usen con fines militares.
+
+[ANÁLISIS] También complica la diplomacia con Irán, aliado de los hutíes: Arabia Saudita es uno de los países que planean enviar a su canciller a Teherán el domingo.
+
+## Qué sigue
+
+[ANÁLISIS] Lo inmediato es ver si Riad responde con más bombardeos en Yemen y si la visita diplomática se mantiene.`,
+    context: "Esta semana los hutíes también exigieron evacuar siete puertos del mar Rojo y un buque tanque fue alcanzado en la refinería de Jazán.",
+    whyItMatters: "Lleva la guerra de Yemen al centro financiero del mayor exportador de petróleo del mundo.",
+    consequences: "Puede traer represalias saudíes, más medidas de seguridad en Riad y un petróleo más caro.",
+    mexicoImpact: "Indirecto, a través del precio del crudo. No hay reportes de mexicanos afectados en las fuentes consultadas.",
+    mapEvent: { lat: 24.7136, lng: 46.6753, kind: "conflicto", label: "Riad, Arabia Saudita" },
+    sources: [
+      src("The Defense Post — Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh", "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/"),
+      src("Business Recorder — Saudis say intercepted missile after blast heard, Houthi threat", "https://www.brecorder.com/news/40456185/saudis-say-intercepted-missile-after-blast-heard-houthi-threat"),
+      src("Bangkok Post — Yemen's Houthis warn Riyadh tower is a target", "https://www.bangkokpost.com/world/3380145/yemens-houthis-urge-evacuation-of-riyadh-commercial-tower-say-it-is-a-target"),
+      src("GMA News — Yemen's Houthis urge evacuation of Riyadh commercial tower", "https://www.gmanetwork.com/news/topstories/world/1014187/yemen-s-houthis-urge-evacuation-of-riyadh-commercial-tower-say-it-is-a-target/story/"),
+      src("Bernama — Saudi Arabia Briefly Issues Warning For Riyadh Amid Houthi Threat", "https://www.bernama.com/en/world/news.php?id=2653462"),
+      src("Yeni Safak — Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower", "https://en.yenisafak.com/world/saudi-arabia-briefly-warns-riyadh-as-houthis-threaten-commercial-tower-3727358"),
+      src("The Times of Israel — Explosion heard in Saudi capital after Houthis threaten to target skyscraper", "https://www.timesofisrael.com/liveblog_entry/explosion-heard-in-saudi-capital-after-aerial-threat-alert/"),
+      src("3News — Blast heard in Riyadh after Houthis tell people to leave a 54-storey tower", "https://3news.com/news/world/riyadh-explosion-al-majdoul-tower-houthi-missile"),
+      src("GSM Global News — Saudi-Led Coalition Says Air Defences Intercepted Ballistic Missile", "https://gsmglobalnews.com/article/d20261231-majdoul2.html"),
+      src("Al Jazeera — Houthi missile attack on Riyadh's Kingdom Tower injures 13", "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T04:00:00Z", slug: "detienen-z-atlacomulco-presunto-autor-material-asesinato-ximena-guzman-jose-munoz-brugada", kind: "noticia", featured: true,
+    title: "Detienen en Atlacomulco al presunto tirador que mató a dos colaboradores de Clara Brugada",
+    subtitle: "Cristian Zuriel «N», «Z», fue capturado 19 meses después del ataque en Calzada de Tlalpan. El móvil sigue sin conocerse.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Ximena Guzmán", "José Muñoz", "Clara Brugada", "Ciudad de México", "Atlacomulco", "Pablo Vázquez", "SSC"],
+    summary: [
+      "La captura fue la noche del 30 de diciembre.",
+      "Ximena Guzmán y José Muñoz fueron asesinados el 20 de mayo de 2025.",
+      "Ya hay entre 19 y 20 detenidos, según la fuente.",
+    ],
+    body: `[HECHO] Cristian Zuriel «N», alias «Z», fue detenido en Atlacomulco, Estado de México, como presunto autor material del asesinato de Ximena Guzmán y José Muñoz, según UnoTV, Infobae y Expansión Política. Las víctimas eran colaboradores cercanos de la jefa de Gobierno, Clara Brugada.
+
+[HECHO] La captura ocurrió la noche del miércoles 30 de diciembre, según Infobae y UnoTV. Pablo Vázquez Camacho, secretario de Seguridad Ciudadana de la capital, la dio a conocer el jueves.
+
+[HECHO] En el operativo trabajaron la policía y la Fiscalía de la Ciudad de México junto con autoridades federales, según UnoTV y La Razón.
+
+## De qué se le acusa
+
+[DECLARACIÓN: autoridades de la Ciudad de México] Lo señalan como integrante del grupo que planeó y ejecutó el crimen, y como la persona que disparó, según SinEmbargo y Quadratín.
+
+[HECHO] Fue presentado ante el Ministerio Público, que debe definir su situación legal. No ha sido sentenciado y se le presume inocente.
+
+## El caso
+
+[HECHO] Ximena Guzmán y José Muñoz fueron atacados a tiros el 20 de mayo de 2025 en Calzada de Tlalpan, en la alcaldía Benito Juárez, según UnoTV y El Universal.
+
+[EN DESARROLLO] El número de detenidos no coincide: SinEmbargo cuenta 19 con esta captura e Infobae, 20. Son arrestos acumulados, y no todos están acusados de participar directamente en el homicidio.
+
+## Lo que falta
+
+[EN DESARROLLO] Las autoridades no han explicado el motivo ni quién ordenó el crimen.
+
+[DECLARACIÓN: Clara Brugada] La jefa de Gobierno llamó a la detención un paso fundamental hacia la justicia, según Aristegui Noticias.
+
+## Qué significa
+
+[ANÁLISIS] Es la detención más importante del caso hasta ahora, si la acusación se sostiene ante un juez. Quien disparó puede saber quién lo contrató y cómo se pagó.
+
+[ANÁLISIS] Pero atrapar al presunto tirador no equivale a resolver el crimen. Con cerca de veinte detenidos y sin un móvil público, la pregunta principal sigue abierta: quién dio la orden y por qué.
+
+## Qué sigue
+
+[ANÁLISIS] Habrá que seguir la primera audiencia, los delitos que le imputen y si el juez dicta prisión preventiva. También si la Fiscalía presenta pruebas que lleven a los autores intelectuales.`,
+    context: "Ximena Guzmán era secretaria particular de Brugada y José Muñoz, su asesor. El ataque ocurrió en hora pico y fue uno de los golpes más graves contra el gobierno de la capital en años.",
+    whyItMatters: "Es uno de los casos más delicados para el gobierno de la Ciudad de México y llevaba 19 meses sin el presunto tirador.",
+    consequences: "Puede abrir la ruta hacia los autores intelectuales o, si el detenido no colabora, dejar el caso en los autores materiales.",
+    mexicoImpact: "Pone a prueba la coordinación entre las fiscalías y policías locales y federales en un crimen contra funcionarios.",
+    mapEvent: { lat: 19.7970, lng: -99.8740, kind: "evento", label: "Atlacomulco, Estado de México" },
+    sources: [
+      src("UnoTV — Capturan en Atlacomulco a presunto responsable de disparar contra Ximena Guzmán y José Muñoz", "https://www.unotv.com/estados/ciudad-de-mexico/detienen-al-z-presunto-implicado-en-el-asesinato-de-colaboradores-de-clara-brugada/"),
+      src("Infobae México — Frente a una maderería y por la noche, así detuvieron al «Z»", "https://infobae.com/mexico/2026/12/31/frente-a-una-madereria-y-por-la-noche-asi-detuvieron-al-z-presunto-asesino-de-ximena-guzman-y-pepe-munoz"),
+      src("Expansión Política — Autoridades detienen a presunto asesino de colaboradores de Clara Brugada", "https://politica.expansion.mx/mexico/2026/12/31/detienen-autor-material-asesinato-colaboradores-brugada"),
+      src("SinEmbargo — Cae el presunto tirador en el homicidio de los dos colaboradores de Clara Brugada", "https://sinembargo.mx/4930272/cae-el-presunto-tirador-en-el-homicidio-de-los-dos-colaboradores-de-clara-brugada"),
+      src("Quadratín — Cae en Atlacomulco el Z, presunto tirador de Ximena Guzmán y José Muñoz", "https://mexico.quadratin.com.mx/cae-en-atlacomulco-el-z-presunto-tirador-de-ximena-guzman-y-jose-munoz/"),
+      src("La Razón — SSC CDMX y fuerzas federales arrestan a «Z»", "https://www.razon.com.mx/ciudad/2026/12/31/ssc-cdmx-y-fuerzas-federales-arrestan-a-z-asesino-de-ximena-guzman-y-jose-munoz-colaboradores-de-brugada/"),
+      src("El Universal — Cronología del asesinato de Ximena y José, cercanos de Brugada", "https://eluniversal.com.mx/metropoli/asesinato-de-ximena-guzman-y-jose-munoz-cercanos-de-brugada-un-caso-que-sacudio-al-gobierno-capitalino-aqui-una-cronologia"),
+      src("Infobae México — Suman 20 detenidos por el asesinato de Ximena Guzmán y José Muñoz", "https://www.infobae.com/mexico/2027/01/01/suman-20-detenidos-por-el-asesinato-de-ximena-guzman-y-jose-munoz-captura-del-asesino-material-es-clave-para-resolver-el-caso/"),
+      src("Aristegui Noticias — Detención de Cristian Zuriel, paso fundamental hacia la justicia: Brugada", "https://aristeguinoticias.com/3112/mexico/detencion-de-cristian-zuriel-paso-fundamental-hacia-la-justicia-para-ximena-y-jose-brugada"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", slug: "jornada-laboral-46-horas-mexico-1-enero-2027-que-cambia-registro-electronico-salario-calendario-2030", kind: "explicador", featured: true,
+    title: "La semana laboral baja a 46 horas desde el 1 de enero: qué cambia para usted",
+    subtitle: "El sueldo no puede reducirse. El límite bajará dos horas cada año hasta llegar a 40 en 2030.",
+    category: "economia", regions: ["mexico"], countries: ["MEX"], tags: ["jornada laboral", "46 horas", "40 horas", "STPS", "reforma laboral", "registro electrónico", "salario"],
+    summary: [
+      "El máximo semanal pasa de 48 a 46 horas.",
+      "La reforma no obliga a dar dos días de descanso.",
+      "Las empresas grandes deberán llevar un registro electrónico desde el 1 de mayo.",
+    ],
+    body: `[HECHO] La jornada laboral máxima en México baja de 48 a 46 horas a la semana desde este viernes 1 de enero de 2027, según El Imparcial, El Universal y El Mañana. Es la primera reducción del límite semanal en más de un siglo.
+
+## El calendario
+
+[HECHO] El cambio será gradual, según El Imparcial e Impuestum:
+
+- 2027: 46 horas.
+- 2028: 44 horas.
+- 2029: 42 horas.
+- 2030: 40 horas.
+
+## ¿Me pueden bajar el sueldo?
+
+[HECHO] No. La reducción no puede usarse para disminuir el salario ni las prestaciones, según El Imparcial y Lo Político.
+
+[ANÁLISIS] En la práctica, la hora de trabajo vale un poco más. Quien gana 3,000 pesos por una semana de 48 horas recibe 62.50 por hora. Con 46 horas y el mismo sueldo, son 65.22.
+
+## ¿Tendré dos días de descanso?
+
+[HECHO] No por ley. La reforma no impone dos días de descanso obligatorios, según El Imparcial. El horario depende de lo que acuerden la empresa y los trabajadores.
+
+[ANÁLISIS] Las dos horas pueden repartirse de varias formas: salir antes un día, o 20 minutos menos en cada uno de los seis días.
+
+## El registro electrónico
+
+[HECHO] Las empresas deberán anotar por medios electrónicos la entrada y la salida de cada persona. La obligación llega por etapas, según People Cloud y Enigma Workforce, dos firmas que analizan las reglas de la Secretaría del Trabajo:
+
+- 251 personas o más: 1 de mayo de 2027.
+- De 51 a 250: 1 de enero de 2029.
+- De 11 a 50: 1 de enero de 2030.
+
+[HECHO] Hay multas para quien no cumpla con el registro, según El Mañana y Maya Comunicación.
+
+[ANÁLISIS] No confunda las fechas. El registro llega por etapas, pero el límite de 46 horas empieza ahora.
+
+## Qué significa
+
+[ANÁLISIS] El beneficio dependerá de que se respete. Si alguien sigue trabajando 48 horas, esas dos horas ya cuentan como tiempo extra y deben pagarse como tal.
+
+[ANÁLISIS] Para los negocios pequeños, el cambio coincide con el alza del salario mínimo a 348.12 pesos diarios. Los dos ajustes suben el costo de la nómina.
+
+## Qué puede hacer
+
+[ANÁLISIS] Pida su nuevo horario por escrito y anote sus horas de entrada y salida. Si le bajan el sueldo o no le pagan el tiempo extra, la Procuraduría Federal de la Defensa del Trabajo (Profedet) da asesoría gratuita.
+
+## Qué sigue
+
+[ANÁLISIS] La próxima fecha clave es el 1 de mayo, con el registro en las empresas grandes. El siguiente recorte, a 44 horas, será en enero de 2028.`,
+    context: "El límite de 48 horas semanales viene de la Constitución de 1917. La reforma para llegar a 40 horas se aprobó en 2026.",
+    whyItMatters: "Cambia los horarios y la nómina de millones de trabajadores desde el primer día del año.",
+    consequences: "Puede mejorar el descanso, pero obliga a las empresas a reorganizar turnos, contratar más personal o pagar tiempo extra.",
+    mexicoImpact: "Afecta directamente a quienes trabajan 48 horas a la semana, algo común en comercio, manufactura, seguridad y servicios.",
+    sources: [
+      src("El Imparcial — A partir del 1 de enero de 2027 deberá aplicarse el primer recorte de dos horas a la jornada laboral", "https://www.elimparcial.com/dinero/2026/12/30/tras-mas-de-un-siglo-sin-modificaciones-a-partir-del-1-de-enero-de-2027-debera-aplicarse-el-primer-recorte-de-dos-horas-a-la-jornada-laboral-de-40-horas-en-mexico-y-restandole-2-horas-al-inicio-de-cada-ano-manteniendo-intactos-el-sueldo-las-vacaciones-y-las-prestaciones-aunque-no-impone-dos-dias-de-descanso-obligatorios/"),
+      src("El Universal — Salario mínimo 2027 y jornada máxima de 46 horas", "https://www.eluniversal.com.mx/consultas/salario-minimo/"),
+      src("El Mañana — Reforma laboral 2027: jornada de 46 horas, registro electrónico y multas", "https://elmanana.com.mx/nacional/2026/12/31/jornada-de-46-horas-desde-2027-registro-electronico-y-multas-186998.html"),
+      src("Maya Comunicación — Reforma laboral 2027: lo que cambia en enero", "https://mayacomunicacion.com.mx/reforma-laboral-2027-que-cambia-enero/"),
+      src("Infobae México — Reducción de la jornada laboral y aumento de salario mínimo: los cambios del 1 de enero", "https://www.infobae.com/mexico/2026/12/01/reduccion-de-la-jornada-laboral-y-aumento-de-salario-minimo-los-cambios-que-llegan-a-mexico-a-partir-del-1-de-enero-de-2027/"),
+      src("Lo Político — ¿Qué cambia con la jornada de 46 horas en 2027?", "https://lopolitico.com/contenido/770/jornada-laboral-46-horas-2027"),
+      src("Impuestum — Jornada laboral de 46 horas en 2027 y registro electrónico", "https://impuestum.com/noticias/jornada-laboral-de-46-horas-en-2027-y-registro-electronico/"),
+      src("People Cloud — Registro electrónico de la jornada laboral: qué exige el DOF", "https://people-cloud.com/registro-electronico-jornada-laboral/"),
+      src("Enigma Workforce — Registro electrónico de jornada: disposiciones STPS y fechas", "https://enigmaworkforce.com/workforce/registro-electronico-de-jornada"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T18:00:00Z", slug: "guadalajara-localizan-tres-de-cuatro-adolescentes-albergue-colonia-del-sur-falta-uno-31-diciembre-2026", kind: "noticia",
+    title: "Localizan a tres de los cuatro adolescentes que salieron de un albergue en Guadalajara; falta uno",
+    subtitle: "Los cuatro fueron vistos por última vez el 23 de diciembre. Tadeo Gabriel Calderón Sánchez, de 15 años, sigue sin aparecer.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Guadalajara", "Jalisco", "desaparecidos", "adolescentes", "Comisión de Búsqueda"],
+    summary: [
+      "Los tres localizados están con vida.",
+      "Estaban en distintos municipios de Jalisco.",
+      "Las autoridades no han vinculado el caso con reclutamiento.",
+    ],
+    body: `[HECHO] Tres de los cuatro adolescentes reportados como desaparecidos en la colonia Del Sur de Guadalajara ya fueron localizados, según Proceso, Informador y UnoTV. Los tres están con vida, según Telediario.
+
+[HECHO] Falta Tadeo Gabriel Calderón Sánchez, de 15 años, que tiene una ficha activa de la Comisión de Búsqueda de Personas de Jalisco, según Proceso y UnoTV.
+
+## Qué pasó
+
+[HECHO] Los cuatro tienen entre 14 y 15 años y fueron vistos por última vez el 23 de diciembre. Salieron de un albergue, aparentemente por su cuenta, según Informador y Mural.
+
+[HECHO] Los tres localizados estaban en distintos municipios de Jalisco, según Proceso. Milenio también reporta la localización de los tres. Por ser menores de edad y estar a salvo, no publicamos sus nombres.
+
+## Lo que no se sabe
+
+[EN DESARROLLO] Las autoridades no han explicado por qué salieron del albergue ni si los cuatro se fueron juntos.
+
+[HECHO] La Fiscalía de Jalisco no ha señalado que fueran víctimas de reclutamiento, según La Opinión. Infobae reportó que tampoco se había confirmado un vínculo entre los casos.
+
+[ANÁLISIS] Es importante decirlo porque las primeras versiones, con cuatro menores desaparecidos el mismo día, hicieron temer lo peor. Con lo que se sabe hoy, no hay base para hablar de un secuestro colectivo.
+
+## El contexto en Jalisco
+
+[HECHO] En diciembre se habían registrado 23 niñas, niños y adolescentes desaparecidos en el estado, y 16 seguían sin ser localizados, según Milenio y El Independiente, que citan el registro estatal. Es un corte anterior a estas localizaciones.
+
+## Qué significa
+
+[ANÁLISIS] Que tres hayan aparecido es una buena noticia, pero el caso deja una pregunta para las autoridades: cómo salieron cuatro menores bajo cuidado institucional y cuánto se tardó en avisar. La alerta se difundió ampliamente una semana después.
+
+[ANÁLISIS] Un adolescente que se va por su cuenta también corre peligro. Lejos de su red de apoyo, es más vulnerable a la explotación y a las falsas ofertas de trabajo.
+
+## Si tiene información
+
+[ANÁLISIS] Comuníquese con la Comisión de Búsqueda de Personas de Jalisco o llame al 911. No difunda rumores ni datos de los menores que ya fueron localizados. Y si busca a alguien, no espere: no hace falta que pasen 24 ni 72 horas para denunciar.
+
+## Qué sigue
+
+[ANÁLISIS] La prioridad es encontrar a Tadeo Gabriel. Después, aclarar qué falló en el albergue y cuál será la situación de los otros tres.`,
+    context: "Jalisco es uno de los estados con más personas desaparecidas del país.",
+    whyItMatters: "Un menor de 15 años sigue sin ser localizado y cada hora cuenta.",
+    consequences: "Puede abrir una revisión de los protocolos de los albergues para menores en Jalisco.",
+    mexicoImpact: "Muestra la importancia de activar la búsqueda de inmediato cuando falta un niño o adolescente.",
+    mapEvent: { lat: 20.6597, lng: -103.3496, kind: "evento", label: "Guadalajara, Jalisco (ubicación aproximada)" },
+    sources: [
+      src("Proceso — Localizan a tres de los cuatro adolescentes desaparecidos tras salir de un albergue en Guadalajara", "https://www.proceso.com.mx/nacional/estados/2026/12/31/localizan-a-tres-de-los-cuatro-adolescentes-desaparecidos-tras-salir-de-un-albergue-en-guadalajara-falta-tadeo-gabriel-386466.html"),
+      src("UnoTV — Localizan a 3 de 4 adolescentes desaparecidos en Guadalajara", "https://www.unotv.com/estados/jalisco/localizan-a-3-de-4-adolescentes-desaparecidos-en-guadalajara-falta-tadeo/"),
+      src("Informador — Localizan a tres de los cuatro adolescentes que se fugaron de un albergue en Guadalajara", "https://www.informador.mx/jalisco/desaparecidos-en-jalisco-localizan-a-tres-de-los-cuatro-adolescentes-que-se-fugaron-de-un-albergue-en-guadalajara-20261231-0099.html"),
+      src("Mural — Localizan a tres menores que escaparon de albergue en GDL", "https://www.mural.com.mx/localizan-a-tres-menores-que-escaparon-de-albergue-en-gdl/ar3341374"),
+      src("Milenio — Localizan a 3 de 4 adolescentes desaparecidos en Guadalajara", "https://www.milenio.com/policia/localizan-3-4-adolescentes-desaparecidos-guadalajara"),
+      src("Telediario — Adolescentes de albergue en Guadalajara: tres localizados con vida", "https://www.telediario.mx/policia/adolescentes-de-albergue-en-guadalajara-tres-localizados-con-vida"),
+      src("La Opinión — Desaparecen cuatro adolescentes en Guadalajara, se disparan los casos en Jalisco", "https://laopinion.com/2026/12/31/desaparecen-cuatro-adolescentes-en-guadalajara-se-disparan-los-casos-en-jalisco/"),
+      src("Infobae México — Buscan a cuatro adolescentes que desaparecieron el mismo día en Guadalajara", "https://www.infobae.com/mexico/2026/12/31/buscan-a-cuatro-adolescentes-que-desaparecieron-el-mismo-dia-en-guadalajara/"),
+      src("El Independiente — Buscan a cuatro adolescentes desaparecidos el mismo día en Guadalajara", "https://elindependiente.mx/estados/2026/12/31/buscan-a-cuatro-adolescentes-desaparecidos-el-mismo-dia-en-guadalajara/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
   },
 ];
 

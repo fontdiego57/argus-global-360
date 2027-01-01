@@ -773,7 +773,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", updatedAt: "2026-12-31T19:56:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
+    at: "2026-12-31T01:57:00Z", eventDate: "2026-12-30T18:00:00Z", updatedAt: "2027-01-01T01:55:00Z", slug: "trump-reunion-seguridad-nacional-mar-a-lago-evalua-reanudar-ataques-iran-axios-sin-decision", kind: "noticia", featured: true,
     title: "Trump evalúa reanudar los ataques a gran escala contra Irán y convoca a su equipo de seguridad",
     subtitle: "La reunión del miércoles en Mar-a-Lago terminó sin una decisión, según CNN e Israel National News. Irán amenaza con una guerra regional «dolorosa».",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN"], tags: ["Trump", "Irán", "Mar-a-Lago", "Ormuz", "Marco Rubio", "Pete Hegseth"],
@@ -787,6 +787,8 @@ ${INVEST}`,
 [EN DESARROLLO] El presidente citó a su equipo de seguridad nacional en Mar-a-Lago, Florida, el miércoles 30 de diciembre, según los mismos medios. Actualización del 31 de diciembre: el encuentro se realizó y terminó sin una decisión, según CNN e Israel National News.
 
 [DECLARACIÓN: Donald Trump] Actualización de la tarde del 31 de diciembre: «Todavía no hay decisiones», dijo el presidente a Axios en una llamada este jueves. La respuesta fue recogida por The Times of Israel y JNS.
+
+[EN DESARROLLO] Actualización de la noche del 31 de diciembre: se reportaron explosiones en Bandar Abbás y Qeshm, en el sur de Irán. Funcionarios de Estados Unidos negaron haber atacado, según The Jerusalem Post y The Times of Israel. Lo explicamos en una nota aparte.
 
 [HECHO] El gabinete de seguridad de Israel se reunió el jueves para hablar de Irán, entre otros temas, según The Times of Israel y JFeed.
 
@@ -827,6 +829,8 @@ ${INVEST}`,
     mexicoImpact: "Indirecto: un repunte del petróleo elevaría el costo de los combustibles importados, aunque también los ingresos por exportación de crudo.",
     mapEvent: { lat: 26.6770, lng: -80.0370, kind: "evento", label: "Mar-a-Lago, Palm Beach (Florida)" },
     sources: [
+      src("The Jerusalem Post — «No American strikes in Iran tonight,» CENTCOM officials tell Post", "https://www.jpost.com/middle-east/iran-news/article-920017"),
+      src("The Times of Israel — US denies carrying out strikes amid reported explosions in southern Iran", "https://www.timesofisrael.com/liveblog-january-1-2027"),
       src("Axios — Trump: «We haven't made a decision» on new Iran strikes", "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"),
       src("The Times of Israel — Trump reportedly says «no decisions yet» on striking Iran as Israeli security cabinet meets", "https://www.timesofisrael.com/liveblog_entry/trump-reportedly-says-no-decisions-yet-on-striking-iran-as-israeli-security-cabinet-meets"),
       src("JNS — Trump: «No decisions yet» on renewed Iran strikes", "https://www.jns.org/news/u-s-news/trump-no-decisions-yet-on-renewed-iran-strikes"),
