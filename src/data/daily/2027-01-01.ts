@@ -65,14 +65,14 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2027-01-01T12:55:00Z", eventDate: "2026-12-31T23:30:00Z", slug: "trump-nada-inminente-iran-se-porta-mal-buque-tanque-sohar-oman-proyectil-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-01T12:55:00Z", eventDate: "2026-12-31T23:30:00Z", updatedAt: "2027-01-01T19:55:00Z", slug: "trump-nada-inminente-iran-se-porta-mal-buque-tanque-sohar-oman-proyectil-1-enero-2027", kind: "noticia", featured: true,
     title: "Trump dice que no hay «nada inminente» contra Irán, aunque «se está portando mal»; un proyectil golpea un buque tanque frente a Omán",
     subtitle: "El presidente habló antes de su fiesta de Año Nuevo en Mar-a-Lago. Esa misma tarde, hora de Washington, un barco reportó una explosión cerca de Sohar.",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN", "OMN"], tags: ["Trump", "Irán", "Ormuz", "Sohar", "Omán", "UKMTO", "buque tanque", "petróleo"],
     summary: [
       "Trump no descartó nuevos ataques ni dio fechas.",
       "El buque tanque estaba a unas 9 millas náuticas al norte de Sohar.",
-      "No se reportaron víctimas y nadie ha sido señalado oficialmente.",
+      "Tres tripulantes están desaparecidos, dos de ellos de la India; nadie ha sido señalado oficialmente.",
     ],
     body: `[DECLARACIÓN: Donald Trump] «Nada inminente, pero Irán se está portando mal», respondió el presidente estadounidense cuando le preguntaron si habrá más ataques, según The Hill, The National y Asharq Al-Awsat. Habló con reporteros la noche del 31 de diciembre, antes de su fiesta en Mar-a-Lago, Florida.
 
@@ -82,9 +82,13 @@ ${INVEST}`,
 
 [HECHO] Un buque tanque reportó una explosión causada por un proyectil desconocido unas 9 millas náuticas al norte de Sohar, Omán, según Deccan Herald, The Defense Post y Gulf News. Citan a UKMTO, el centro británico que recibe alertas de la navegación en la zona.
 
-[HECHO] Ocurrió a las 22:56 GMT del 31 de diciembre, es decir, a las 16:56 en el centro de México. No hubo reporte de víctimas, según Gulf News y Geopolitiki.
+[HECHO] Ocurrió a las 22:56 GMT del 31 de diciembre, es decir, a las 16:56 en el centro de México. La primera alerta no reportaba víctimas, según Gulf News y Geopolitiki.
 
-[EN DESARROLLO] No se conocen el nombre del barco, el tamaño del daño ni el responsable. La alerta no acusa a nadie.
+[HECHO] Actualización de la tarde del 1 de enero: hay tres tripulantes desaparecidos, dos de ellos de la India, según The Week, The Hans India y Oil & Gas Middle East. El barco es el Al Faya, un petrolero de gran tamaño con bandera de Liberia, y sigue la búsqueda. Esta información corrige el reporte inicial sin víctimas.
+
+[EN DESARROLLO] No se conoce al responsable. La alerta no acusa a nadie.
+
+[DECLARACIÓN: Guardia Revolucionaria de Irán] Por separado, aseguró que cuatro petroleros explotaron y se incendiaron en Ormuz y sus alrededores, dos de ellos por minas, según Anadolu y TASS. No identificó los barcos y no hay verificación independiente.
 
 ## Qué cambia y qué no
 
@@ -118,6 +122,11 @@ ${INVEST}`,
       src("The Defense Post — Projectile Causes Explosion on Tanker off Oman's Sohar, UKMTO Says", "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/"),
       src("Gulf News — Tanker reports explosion off Oman as UK issues maritime warning", "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"),
       src("Geopolitiki — UKMTO: Projectile hits tanker 9 miles north of Sohar, Oman", "https://geopolitiki.com/military/ukmto-projectile-hits-tanker-north-of-sohar-oman-283-26/"),
+      src("The Week — Two Indian seafarers missing after projectile strikes oil tanker in Strait of Hormuz", "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"),
+      src("The Hans India — Two Indian seafarers missing after attack", "https://thehansindia.com/news/international/two-indian-seafarers-missing-after-attack-1158433"),
+      src("Oil & Gas Middle East — Hormuz: 3 missing, blast off Sohar", "https://www.oilandgasmiddleeast.com/news/hormuz-sohar-tanker-explosion"),
+      src("Anadolu — Iran's Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz", "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guards-say-4-tankers-caught-fire-in-strait-of-hormuz/4177350"),
+      src("TASS — Four oil tankers catch fire after explosions in Strait of Hormuz — IRGC", "https://tass.com/world/2239397"),
       src("The Jerusalem Post — «No American strikes in Iran tonight,» CENTCOM officials tell Post", "https://www.jpost.com/middle-east/iran-news/article-920017"),
       src("The Times of Israel — US denies carrying out strikes amid reported explosions in southern Iran", "https://www.timesofisrael.com/liveblog-january-1-2027"),
       src("Axios — Trump: «We haven't made a decision» on new Iran strikes", "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"),
@@ -190,8 +199,8 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "América Latina",
   },
   {
-    at: "2027-01-01T12:55:00Z", slug: "gaza-13-muertos-ataques-israelies-ano-nuevo-2027-tuffah-deir-al-balah-dos-ninos", kind: "noticia", featured: true,
-    title: "Ataques israelíes dejan al menos 13 muertos en Gaza en las primeras horas de 2027",
+    at: "2027-01-01T12:55:00Z", updatedAt: "2027-01-01T19:55:00Z", slug: "gaza-13-muertos-ataques-israelies-ano-nuevo-2027-tuffah-deir-al-balah-dos-ninos", kind: "noticia", featured: true,
+    title: "Ataques israelíes dejan al menos 20 muertos en Gaza el primer día de 2027, la cifra diaria más alta con Eisenkot",
     subtitle: "Siete eran de una misma familia, entre ellos dos niños, según los rescatistas. El ejército israelí dice que atacó a «terroristas».",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["PSE", "ISR"], tags: ["Gaza", "Israel", "Hamás", "Defensa Civil", "Eisenkot", "Deir al Balah", "alto el fuego"],
     summary: [
@@ -199,9 +208,11 @@ ${INVEST}`,
       "Israel reconoce dos ataques y no dio más detalles.",
       "El alto el fuego está vigente desde octubre de 2025.",
     ],
-    body: `[HECHO] Al menos 13 palestinos murieron este viernes 1 de enero por bombardeos y disparos israelíes en la Franja de Gaza, según la Defensa Civil del territorio. Lo publicaron Haaretz, The New Arab y Público.
+    body: `[HECHO] Actualización de la tarde del 1 de enero: al menos 20 palestinos murieron este viernes por ataques israelíes en la Franja de Gaza, según autoridades de salud citadas por CNN, Al-Monitor y The Times of Israel. Es la cifra diaria más alta desde que Gadi Eisenkot asumió como primer ministro, el 10 de diciembre.
 
-[EN DESARROLLO] El número puede cambiar. Un reporte difundido por Yahoo habla de al menos 14 muertos.
+[HECHO] Por la mañana, la Defensa Civil contaba 13 muertos, según Haaretz, The New Arab y Público.
+
+[EN DESARROLLO] El número puede cambiar. Otros reportes del mismo día hablan de entre 14 y 18 muertos, según la hora del corte.
 
 ## Dónde ocurrió
 
@@ -238,6 +249,9 @@ ${INVEST}`,
     mexicoImpact: "Sin efecto directo. Una escalada regional aumentaría la presión sobre el petróleo y los combustibles que México importa.",
     mapEvent: { lat: 31.5120, lng: 34.4790, kind: "conflicto", label: "Al-Tuffah, Ciudad de Gaza (ubicación aproximada)" },
     sources: [
+      src("CNN — Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office", "https://www.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl"),
+      src("Al-Monitor — Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot", "https://www.al-monitor.com/originals/2027/01/israeli-strikes-gaza-kill-20-highest-daily-toll-under-eisenkot"),
+      src("The Times of Israel — Death toll from day's Gaza strikes climbs to 20", "https://www.timesofisrael.com/liveblog_entry/death-toll-from-days-gaza-strikes-climbs-to-20"),
       src("Haaretz — Israeli Strikes Kill 13 in Gaza, Including Seven From One Family, Medics Say", "https://www.haaretz.com/gaza/2027-01-01/ty-article/.premium/israeli-strikes-kill-13-in-gaza-including-seven-from-one-family/000001a2-d068-d607-a7ff-fa7db2510000"),
       src("The New Arab — Israeli attacks kill 13 Palestinians in Gaza on New Year's Day", "https://www.newarab.com/news/israeli-attacks-kill-13-palestinians-gaza-new-years-day"),
       src("Público — Israel mata a 13 palestinos en Gaza en las primeras horas de 2027 pese al alto el fuego", "https://www.publico.es/internacional/israel-mata-13-palestinos-gaza-primeras-horas-2027-pese-alto-fuego.html"),
@@ -367,6 +381,428 @@ ${INVEST}`,
       src("Matrix News — Kim says North Korea will add mobile ICBM units in January 2027", "https://web.matrixnews.in/news/j5u2m6wjksisw/kim-says-north-korea-will-add-mobile-icbm-units-in-january-2027"),
     ],
     authorName: DESK, authorRole: "Defensa",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", eventDate: "2027-01-01T16:00:00Z", slug: "contingencia-ambiental-regional-noreste-valle-de-mexico-pm10-pirotecnia-hoy-no-circula-1-enero-2027", kind: "noticia", featured: true,
+    title: "Primera contingencia ambiental de 2027: la pirotecnia dispara las partículas en el noreste del Valle de México",
+    subtitle: "Aplica en Gustavo A. Madero y 27 municipios mexiquenses. La mayoría de los reportes indica que no hay restricciones extra para autos particulares.",
+    category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["contingencia ambiental", "CAMe", "PM10", "Hoy No Circula", "Edomex", "CDMX", "pirotecnia", "Año Nuevo"],
+    summary: [
+      "La estación de Coacalco midió 220.7 microgramos de PM10 por metro cúbico.",
+      "Es una contingencia regional, no para toda la zona metropolitana.",
+      "La siguiente evaluación oficial estaba anunciada para las 15:00 horas.",
+    ],
+    body: `[HECHO] La Comisión Ambiental de la Megalópolis (CAMe) activó este viernes 1 de enero la Fase 1 de contingencia ambiental regional por partículas PM10 en el noreste del Valle de México, según La Silla Rota, Infobae y Enfoque Noticias.
+
+[HECHO] Abarca la alcaldía Gustavo A. Madero y 27 municipios del Estado de México, según DigitalMex y El Congresista. Entre ellos están Ecatepec, Coacalco, Nezahualcóyotl, Tecámac y Texcoco.
+
+## Qué la provocó
+
+[HECHO] La estación Villa de las Flores, en Coacalco, registró 220.7 microgramos por metro cúbico, arriba del límite de 214 que activa la medida, de acuerdo con los reportes que citan a la CAMe.
+
+[HECHO] La autoridad lo atribuye a la pirotecnia, las fogatas y las chimeneas de Año Nuevo, además de una atmósfera con poco viento que no dejó salir el humo, según La Silla Rota e Infobae.
+
+## ¿Puedo usar el coche?
+
+[HECHO] La declaratoria no agrega restricciones para vehículos particulares, según Aristegui Noticias y Meganoticias. Tampoco activa el Doble Hoy No Circula.
+
+[EN DESARROLLO] No todos los medios coinciden: Uno TV reportó que sí se aplicaba ese programa y SinEmbargo habló de límites para el sábado 2 de enero. Antes de salir, revise el aviso oficial más reciente.
+
+## Qué sí cambia
+
+[HECHO] Hay medidas para obras de construcción, negocios que queman leña o carbón sin control de emisiones e industrias, según los reportes de Meganoticias y Enfoque Noticias.
+
+[HECHO] La recomendación es evitar actividades al aire libre y mantener cerradas puertas y ventanas, según los mismos medios.
+
+## Por qué preocupan las PM10
+
+[ANÁLISIS] Son partículas más delgadas que un cabello. Se respiran sin notarlo y pueden irritar las vías respiratorias. Niños, personas mayores y quienes tienen asma o enfermedades del corazón son los más vulnerables.
+
+[ANÁLISIS] A diferencia del ozono, que se forma con el sol de primavera, las partículas suben en invierno: el aire frío queda atrapado cerca del suelo como si tuviera una tapa.
+
+## Qué sigue
+
+[HECHO] La CAMe anunció una nueva evaluación a las 15:00 horas de este viernes, o antes si hacía falta, según La Silla Rota e Infobae. Al publicar esta nota aún no se conocía el resultado.
+
+[ANÁLISIS] Si entra viento, la medida podría levantarse pronto. Si la noche del viernes vuelve a ser fría y quieta, el sábado puede empezar con aire malo.`,
+    context: "Las contingencias por partículas son frecuentes en Navidad y Año Nuevo, cuando coinciden cohetes, fogatas y frío. El protocolo permite activarlas solo en la zona afectada.",
+    whyItMatters: "Millones de personas viven en la zona incluida, y muchas pasarán el feriado en la calle o en convivencias al aire libre.",
+    consequences: "Podría extenderse al sábado si no mejora la ventilación. También reabre el debate sobre la venta de pirotecnia.",
+    mexicoImpact: "Afecta directamente al norte de la capital y al oriente y norte del Estado de México.",
+    mapEvent: { lat: 19.6330, lng: -99.0950, kind: "evento", label: "Coacalco, Estado de México (ubicación aproximada)" },
+    sources: [
+      src("La Silla Rota — Por pirotecnia, activan contingencia ambiental regional en el noreste del Valle de México", "https://lasillarota.com/metropoli/2027/1/1/por-pirotecnia-activan-contingencia-ambiental-regional-en-el-noreste-del-valle-de-mexico-543843.html"),
+      src("Infobae — Primera contingencia ambiental de 2027: activan Fase I en el noreste de la Zona Metropolitana", "https://www.infobae.com/mexico/2027/01/01/primera-contingencia-ambiental-de-2027-activan-fase-i-en-el-noreste-de-la-zona-metropolitana-del-valle-de-mexico/"),
+      src("Aristegui Noticias — Primer día del año, primera contingencia ambiental", "https://aristeguinoticias.com/0101/mexico/primer-dia-del-ano-primera-contingencia-ambiental/"),
+      src("Meganoticias — CAMe activa Fase I de contingencia ambiental regional", "https://www.meganoticias.mx/cdmx/noticia/came-activa-fase-i-de-contingencia-ambiental-regional/802965"),
+      src("Enfoque Noticias — Activan Fase 1 de contingencia ambiental por contaminación de PM10", "https://enfoquenoticias.com.mx/noticias/contingencia-ambiental-hoy-1-enero-2027-fase-1-pm10-valle-de-mexico"),
+      src("DigitalMex — Pirotecnia dispara contaminación; contingencia en 27 municipios del Edoméx", "https://www.digitalmex.mx/estado-de-mexico/story/73820/contingencia-ambiental-pirotecnia-27-municipios-edomex-2027"),
+      src("El Congresista — Contingencia por PM10 en 27 municipios tras la quema de pirotecnia", "https://elcongresista.mx/politica/edomex/contingencia-ambiental-edomex-27-municipios"),
+      src("Uno TV — Noticias de hoy 1 de enero de 2027, hasta las 13:00 horas", "https://www.unotv.com/todo-en-uno-tv/noticias-de-hoy-1-de-enero-de-2027-en-un-minuto-hasta-las-1300-horas/"),
+      src("SinEmbargo — Activan contingencia ambiental en el noreste de la ZMVM", "https://www.sinembargo.mx/4930575/activan-fase-i-de-contingencia-ambiental-regional-en-el-noreste-del-valle-de-mexico/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "México",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", eventDate: "2026-12-31T20:00:00Z", slug: "tecate-padre-dos-hijos-asesinados-maclovio-herrera-31-diciembre-2026-homicidios-aumentan", kind: "noticia",
+    title: "Hallan asesinados a un padre y sus dos hijos en Tecate; no hay detenidos",
+    subtitle: "Uno de los jóvenes tenía 14 años. La madre los encontró el último día de 2026, en un municipio donde los homicidios se dispararon.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Tecate", "Baja California", "homicidio", "Fiscalía", "seguridad", "violencia"],
+    summary: [
+      "Las víctimas tenían 70, 20 y 14 años.",
+      "No se ha informado de un motivo ni de sospechosos.",
+      "El alcalde reconoció que los homicidios se duplicaron en el primer semestre de 2026.",
+    ],
+    body: `[HECHO] Un hombre de 70 años y sus dos hijos, de 20 y 14, fueron encontrados muertos el 31 de diciembre en una casa de la colonia Maclovio Herrera, en Tecate, Baja California, según Infobae, Radio Fórmula y el semanario ZETA.
+
+[HECHO] La madre de los jóvenes, expareja del hombre, los halló y avisó a las autoridades, según Infobae y En Línea BC.
+
+## Lo que se sabe
+
+[HECHO] Los tres estaban atados y tenían heridas de bala, según Infobae y Radio Fórmula. La Fiscalía General del Estado acudió a recoger indicios.
+
+[HECHO] Hasta los reportes del 1 de enero no había detenidos ni un móvil confirmado, según Infobae y La Región Tula.
+
+[EN DESARROLLO] Los medios no coinciden en el tipo de arma utilizada, y no hay un dato oficial.
+
+## Lo que no está confirmado
+
+[EN DESARROLLO] Algunos medios locales mencionan que la vivienda habría sido ocupada antes por una persona ligada a un grupo criminal. Ninguna autoridad ha relacionado eso con el crimen, por lo que no damos nombres ni lo presentamos como explicación.
+
+[ANÁLISIS] Esa precaución importa. En casos así circulan versiones que terminan culpando a las víctimas antes de que exista una investigación.
+
+## Un año muy violento en Tecate
+
+[HECHO] El alcalde Román Cota reconoció que los homicidios dolosos aumentaron 100% en el primer semestre de 2026 frente al mismo periodo de 2025, según La Jornada Baja California y Uniradio Informa. Eran cifras preliminares.
+
+[ANÁLISIS] Tecate es una ciudad pequeña entre Tijuana y Mexicali, con cruce a Estados Unidos y caminos de sierra. Esa ubicación la vuelve valiosa para el tráfico de drogas y de personas, y unos cuantos ataques cambian mucho su tasa de violencia.
+
+## Qué significa
+
+[ANÁLISIS] Que entre las víctimas haya un menor eleva la presión sobre la Fiscalía estatal. También muestra los límites de medir la seguridad solo con promedios nacionales: un municipio puede empeorar aunque el país mejore.
+
+## Qué sigue
+
+[ANÁLISIS] Falta que la Fiscalía informe la línea de investigación, si hubo testigos o cámaras y si los jóvenes vivían ahí o estaban de visita. Actualizaremos esta nota cuando haya información oficial.
+
+[ANÁLISIS] Quien tenga datos puede llamar de forma anónima al 089.`,
+    context: "El crimen ocurrió en la misma semana en que una familia fue asesinada en Mazatlán, caso que llevó al envío de refuerzos federales.",
+    whyItMatters: "Es un ataque contra una familia, con un adolescente entre las víctimas, en una ciudad fronteriza con violencia en aumento.",
+    consequences: "Podría llevar a pedir más presencia estatal y federal en Tecate.",
+    mexicoImpact: "Afecta a Baja California y suma presión al arranque de la estrategia de seguridad de 2027.",
+    mapEvent: { lat: 32.5667, lng: -116.6333, kind: "evento", label: "Tecate, Baja California (ubicación aproximada)" },
+    sources: [
+      src("Infobae — Mujer halló maniatados y asesinados a sus hijos y a su exesposo en pleno Año Nuevo, en Tecate", "https://www.infobae.com/mexico/2027/01/01/mujer-hallo-maniatados-y-asesinados-a-sus-hijos-y-a-su-exesposo-en-pleno-ano-nuevo-en-tecate/"),
+      src("Radio Fórmula — Crimen cimbra Tecate: madre halla muertos a sus 2 hijos y a su exesposo", "https://www.radioformula.com.mx/bajacalifornia/crimen-cimbra-tecate-madre-halla-muertos-a-sus-2-hijos-y-a-su-exesposo-previo-a-ano-nuevo-20261231-0079.html"),
+      src("Semanario ZETA — Ejecutan a padre y sus dos hijos en Tecate", "https://zetatijuana.com/2026/12/ejecutan-a-padre-y-sus-dos-hijos-en-tecate/"),
+      src("En Línea BC — Madre encuentra asesinados a sus dos hijos y a su exesposo; Tecate duplica homicidios en 2026", "https://www.enlineabc.com.mx/tecate/2026/12/31/madre-encuentra-asesinados-a-sus-dos-hijos-y-a-su-exesposo-tecate-duplica-homicidios-en-2026/"),
+      src("La Jornada Baja California — Tecate registra aumento del 100% en homicidios, reconoce alcalde", "https://jornadabc.com.mx/bajacalifornia/tecate-registra-aumento-del-100-en-homicidios-reconoce-alcalde/"),
+      src("Uniradio Informa — Homicidios en Tecate aumentan 100% durante el primer semestre de 2026", "https://www.uniradioinforma.com/policiaca/homicidios-tecate-aumentan-100-durante-primer-semestre-2026-n893631"),
+      src("La Región Tula — Mujer halló asesinados a sus hijos y a su exesposo en Tecate", "https://laregiontula.com.mx/nacional/mujer-hallo-maniatados-y-asesinados-a-sus-hijos-y-a-su-exesposo-en-pleno-ano-nuevo-en-tecate/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", slug: "california-tormenta-ano-nuevo-2027-desfile-rosas-rose-bowl-aplazados-inundaciones-tornado-los-angeles", kind: "noticia", featured: true,
+    title: "Una tormenta inunda el sur de California y aplaza por primera vez por clima el Desfile de las Rosas",
+    subtitle: "Unos 18,000 hogares y negocios seguían sin luz. El mismo temporal alcanza a Baja California, donde Tijuana esperaba lo más fuerte este viernes.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["California", "Los Ángeles", "tormenta", "Rose Parade", "Rose Bowl", "río atmosférico", "Tijuana", "Baja California"],
+    summary: [
+      "El desfile pasó al sábado 2 de enero; el Rose Bowl también se aplazó.",
+      "Hubo inundaciones, deslaves, evacuaciones y al menos un tornado confirmado.",
+      "En las fuentes consultadas no hay reportes de muertes.",
+    ],
+    body: `[HECHO] Una fuerte tormenta golpea el sur de California desde la víspera de Año Nuevo, con inundaciones, caminos cerrados y cortes de luz, según CNN, KTLA y The Washington Times.
+
+[HECHO] El Desfile de las Rosas de Pasadena, que se celebra cada 1 de enero, se aplazó al sábado 2. Es la primera vez que se pospone por el clima, según The Hollywood Reporter y Fox Weather.
+
+[HECHO] También se movió al sábado el Rose Bowl, el partido de futbol americano universitario que acompaña al desfile, según CNN y Time News. Los primeros reportes decían que se jugaría el viernes.
+
+## Los daños hasta ahora
+
+[HECHO] Unos 18,000 hogares y negocios permanecían sin electricidad, según The Washington Times y Local 10, con información de autoridades de Los Ángeles.
+
+[HECHO] Un tornado tocó tierra en Altadena el jueves y después se confirmó otro en la región, según CNN y KTLA.
+
+[HECHO] Hay órdenes y avisos de evacuación, sobre todo en zonas que se quemaron en incendios recientes, según NBC Los Angeles y Yahoo.
+
+[EN DESARROLLO] Los reportes difieren sobre los rescates: CNN habla de personas sacadas del agua, mientras el jefe de bomberos de Los Ángeles dijo que no había rescates confirmados en ríos.
+
+## Por qué es tan peligroso donde hubo fuego
+
+[ANÁLISIS] Sin plantas que sujeten la tierra, el suelo quemado casi no absorbe agua. Una lluvia intensa arrastra lodo, piedras y ramas en minutos. Por eso se evacúa incluso cuando la casa no está junto a un río.
+
+## Del otro lado de la frontera
+
+[HECHO] Baja California también está en alerta. En Tijuana se esperaba el pico entre las 11:00 y las 19:00 de este viernes, según El Imparcial y N+.
+
+[HECHO] El estado habilitó refugios temporales y pidió evitar traslados, según Debate y Radio Fórmula. Al cierre de esta nota no encontramos un balance oficial de daños del día.
+
+## Qué hacer si va a cruzar
+
+[ANÁLISIS] Si piensa viajar entre Tijuana, San Diego y Los Ángeles, conviene esperar. Consulte el estado de carreteras y vuelos antes de salir y no cruce calles inundadas: poca agua en movimiento basta para arrastrar un auto.
+
+## Qué sigue
+
+[HECHO] Para el sábado 2 se pronostica menos lluvia en Tijuana, según N+ y El Imparcial.
+
+[ANÁLISIS] El riesgo de deslaves no termina al parar la lluvia, porque las laderas siguen cargadas de agua. El desfile del sábado dependerá de que las calles estén en condiciones.`,
+    context: "Un río atmosférico es una franja de humedad que llega del Pacífico. California y Baja California ya habían tenido tormentas fuertes en diciembre.",
+    whyItMatters: "Afecta a una de las regiones más pobladas de Estados Unidos, donde viven millones de personas de origen mexicano.",
+    consequences: "Podría haber más deslaves, retrasos en vuelos y carreteras, y costos altos de limpieza.",
+    mexicoImpact: "El mismo sistema cae sobre Baja California y complica los cruces fronterizos del regreso de vacaciones.",
+    mapEvent: { lat: 34.1478, lng: -118.1445, kind: "evento", label: "Pasadena, California" },
+    sources: [
+      src("CNN — Live updates: Life-threatening flooding rain spreading across Southern California", "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"),
+      src("KTLA — Live updates: Southern California storm spawns another tornado, leaves thousands without power", "https://ktla.com/news/california/live-updates-new-years-day-storm/"),
+      src("The Washington Times — New Year's storm batters California with more drenching rains", "https://www.washingtontimes.com/news/2027/jan/1/new-years-storm-battering-california-drenching-rains-blizzard/"),
+      src("Local 10 — New Year's storm batters California with more drenching rains and a blizzard", "https://www.local10.com/news/2027/01/01/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains/"),
+      src("The Hollywood Reporter — 2027 Rose Parade Postponed for First Time Amid Strong Storms", "https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672/"),
+      src("Fox Weather — 2027 Rose Parade postponed due to weather for first time", "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game"),
+      src("Time News — California Storm Triggers Rare High-Risk Flood Forecast, Postpones Rose Bowl", "https://time.news/california-storm-triggers-rare-high-risk-flood-forecast-postpones-rose/"),
+      src("NBC Los Angeles — Powerful storm brings flood risk to LA on New Year's Eve", "https://www.nbclosangeles.com/weather-news/california-storms-flooding-forecast-new-years-live-updates/3987225/"),
+      src("Yahoo — Storm headed to Southern California, evacuation warnings in place", "https://www.yahoo.com/news/articles/storm-headed-southern-california-celebrations-040507518.html"),
+      src("El Imparcial — Lluvias, tormentas eléctricas y fuertes vientos marcarán el inicio de año en Tijuana", "https://www.elimparcial.com/tij/tijuana/2027/01/01/lluvias-tormentas-electricas-y-fuertes-vientos-marcaran-el-inicio-de-ano-en-tijuana/"),
+      src("N+ — Tormenta invernal en Tijuana: pronóstico del tiempo hoy 1 de enero", "https://www.nmas.com.mx/baja-california/clima/pronostico-del-tiempo/tormenta-invernal-tijuana-pronostico-tiempo-hoy-1-enero-2027-presencia-fenomeno-el-nino/"),
+      src("Debate — Baja California pide evitar traslados por Año Nuevo y habilita refugios", "https://www.debate.com.mx/bajacalifornia/baja-california-pide-evitar-traslados-por-ano-nuevo-y-habilita-refugios-ante-intensas-lluvias-20261231-0167.html"),
+      src("Radio Fórmula — Baja California, en alerta por lluvias fuertes; Tijuana habilita refugios", "https://www.radioformula.com.mx/bajacalifornia/baja-california-en-alerta-por-lluvias-fuertes-para-ano-nuevo-tijuana-habilita-refugios-20261231-0071.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", slug: "eu-arancel-50-por-ciento-gabinetes-cocina-tocadores-30-muebles-tapizados-1-enero-2027-mexico-t-mec", kind: "noticia", featured: true,
+    title: "Estados Unidos sube a 50% el arancel a gabinetes de cocina y a 30% el de muebles tapizados; el T-MEC no exenta a México",
+    subtitle: "El aumento estaba programado para el 1 de enero tras un aplazamiento de un año. Los constructores pidieron otra prórroga y no consta que la obtuvieran.",
+    category: "comercio", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "MEX"], tags: ["aranceles", "Sección 232", "muebles", "gabinetes de cocina", "T-MEC", "Trump", "exportaciones", "madera"],
+    summary: [
+      "Gabinetes y tocadores de baño pasan de 25% a 50%.",
+      "Los muebles de madera tapizados pasan de 25% a 30%.",
+      "Reino Unido, Japón y la Unión Europea pagan menos por sus acuerdos.",
+    ],
+    body: `[HECHO] El arancel de Estados Unidos a los gabinetes de cocina y tocadores de baño importados sube de 25% a 50% a partir del 1 de enero de 2027. El de ciertos muebles de madera tapizados pasa de 25% a 30%, según Fordaq, ALS International y CargoTrans.
+
+[HECHO] El aumento debía empezar el 1 de enero de 2026, pero Donald Trump lo aplazó un año, según El Imparcial y Barnes Richardson.
+
+## ¿Seguro que ya entró?
+
+[HECHO] Fordaq, publicación especializada en madera, no encontró ningún acto oficial que cambiara la fecha hasta el 31 de diciembre. The Company Chronicle y FourWeekMBA también lo dan por vigente.
+
+[EN DESARROLLO] No encontramos todavía un aviso de la aduana estadounidense fechado en enero. Si la Casa Blanca anuncia una nueva pausa, actualizaremos la nota.
+
+## Qué pasa con México
+
+[HECHO] Cumplir las reglas del T-MEC no evita este cobro: la Sección 232 se aplica a los gabinetes y muebles mexicanos, según los análisis de Cargado y TC Wholesale Cabinetry.
+
+[HECHO] Hay tasas menores para países con acuerdo: 10% para Reino Unido y 15% para Japón y la Unión Europea, según CargoTrans y USA Cabinet Express.
+
+[ANÁLISIS] Ahí está el problema para los fabricantes mexicanos. No solo suben sus costos: compiten contra productos europeos o japoneses que pagan bastante menos, pese a que México tiene un tratado de libre comercio con Estados Unidos.
+
+## Un ejemplo
+
+[ANÁLISIS] Un juego de gabinetes con valor de 1,000 dólares en aduana pagaba 250 de arancel. Ahora paga 500. Alguien absorbe esa diferencia: la fábrica, el importador o la familia que remodela su cocina.
+
+## Quién apoya y quién se opone
+
+[HECHO] La asociación de constructores de vivienda, NAHB, y otras organizaciones pidieron aplazar el alza, mientras fabricantes estadounidenses de gabinetes defendieron el aumento, según Top Agent Magazine y Hawa Expo.
+
+## Qué sigue
+
+[ANÁLISIS] Se suma al arancel de 15% al cobre refinado que entró en vigor el mismo día, como informamos. Las dos medidas usan la misma base legal, la seguridad nacional, que queda fuera de las ventajas del T-MEC. Para México, la salida es negociar un trato específico, como hicieron otros países.`,
+    context: "Los aranceles de la Sección 232 a la madera y los muebles comenzaron el 14 de octubre de 2025. La ley permite imponerlos por motivos de seguridad nacional.",
+    whyItMatters: "Golpea a una industria que da empleo en varios estados y muestra que el T-MEC ya no protege a todos los productos.",
+    consequences: "Podrían caer los pedidos a fábricas mexicanas y subir los precios de remodelar o amueblar una casa en Estados Unidos.",
+    mexicoImpact: "Los exportadores mexicanos de gabinetes y muebles tapizados pagan la tasa completa, sin descuento por el tratado.",
+    sources: [
+      src("Fordaq — US Section 232 tariff on kitchen cabinets and vanities set to double to 50% on 1 January", "https://www.fordaq.com/news/US_Section_232_tariff_on_134415.html"),
+      src("ALS International — Section 232 Tariffs on Upholstered Furniture, Kitchen Cabinets, and Vanities Rise", "https://www.als-int.com/insights/posts/section-232-furniture-kitchen-cabinets-vanities-tariff-january-2027/"),
+      src("CargoTrans — Kitchen Cabinet Tariffs: 25% Now, 50% From Jan 1, 2027", "https://cargotransinc.com/blog/kitchen-cabinet-vanity-tariffs/"),
+      src("Barnes Richardson — Upholstered Wooden Products, Kitchen Cabinets, and Vanities Tariff Hike Delayed", "https://www.barnesrichardson.com/upholstered-wooden-products-kitchen-cabinets-and-vanities-tariff-hike-delayed"),
+      src("El Imparcial — Trump retrasa por un año aumentos arancelarios sobre importaciones de muebles", "https://www.elimparcial.com/mundo/2026/01/01/donald-trump-retrasa-por-un-ano-aumentos-arancelarios-drasticos-sobre-importaciones-de-muebles/"),
+      src("The Company Chronicle — What the Jan. 1 cabinet tariff hike actually means", "https://thecompanychronicle.com/story/what-january-1-cabinet-tariff-hike-means-for-remodeler-furniture-store-builder"),
+      src("FourWeekMBA — Kitchen Cabinet Tariff Hits 50%", "https://fourweekmba.com/kitchen-cabinet-tariff-50-percent-sofa-30-percent-2027/"),
+      src("Cargado — Mexico-U.S. tariffs and trade rules for cross-border freight", "https://cargado.com/insights/mexico-us-tariffs-trade-rules"),
+      src("TC Wholesale Cabinetry — Cabinet Tariffs 2026–2027", "https://tcwholesalecabinetry.com/blog/cabinet-tariffs-2026-2027"),
+      src("USA Cabinet Express — Cabinet Tariffs 2027: 50% Rate, Countries And Timeline", "https://usacabinetexpress.com/cabinet-tariffs/"),
+      src("Top Agent Magazine — Cabinet Tariffs Could Rise To 50% January 1 As Builders Seek A Delay", "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/"),
+      src("Hawa Expo — Kitchen Cabinet Tariff 2027: 50% Rate Splits US Industry", "https://www.hawaexpo.com/kitchen-cabinet-tariff-2027/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Comercio",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", slug: "colorado-leyes-inteligencia-artificial-chatbots-menores-decisiones-automatizadas-1-enero-2027", kind: "explicador",
+    title: "Colorado estrena dos leyes de inteligencia artificial: avisos en los chatbots y derecho a pedir revisión humana",
+    subtitle: "Una protege a menores que conversan con chatbots. La otra regula los sistemas que influyen en empleos, créditos o vivienda.",
+    category: "tecnologia", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["inteligencia artificial", "Colorado", "chatbots", "regulación", "menores", "xAI", "privacidad"],
+    summary: [
+      "Las dos normas entraron en vigor el 1 de enero de 2027.",
+      "Una empresa deberá explicar un rechazo automatizado en un plazo de 30 días.",
+      "xAI y el Departamento de Justicia retiraron sus demandas en diciembre.",
+    ],
+    body: `[HECHO] Dos leyes sobre inteligencia artificial entraron en vigor en Colorado este 1 de enero: la SB 26-189, sobre decisiones automatizadas, y la HB 26-1263, sobre chatbots, según MLQ.ai, AI Brief y DirectEmployers.
+
+## Si una máquina influye en su vida
+
+[HECHO] La primera abarca los sistemas que influyen de forma importante en decisiones sobre empleo, vivienda, créditos, seguros o salud, según JD Supra y Crowell.
+
+[HECHO] Las empresas deben avisar cuando usan esas herramientas. Si el resultado perjudica a la persona, tienen 30 días para explicarle qué papel tuvo el sistema, según JD Supra y Lathrop GPM.
+
+[HECHO] La persona puede corregir datos equivocados y pedir que un ser humano revise el caso, según las mismas fuentes.
+
+[ANÁLISIS] Por ejemplo, si un programa descarta su solicitud de renta por un adeudo que no es suyo, ahora tendría una vía para enterarse, corregirlo y pedir otra revisión.
+
+## Si conversa con un chatbot
+
+[HECHO] La segunda ley obliga a informar que se habla con una inteligencia artificial, a estimar la edad de los usuarios y a dar protección adicional a los menores, según ComplianceBeacon y Hoog Law.
+
+[HECHO] Los operadores necesitan un protocolo para responder a mensajes sobre suicidio o autolesiones, según Regulations.ai y Hoog Law.
+
+[EN DESARROLLO] Las fuentes no coinciden en el monto de las multas, así que no damos una cifra. La aplicación corresponde a la fiscalía general del estado.
+
+## Una ley más suave que la original
+
+[HECHO] La SB 26-189 reemplaza una ley de 2024 que nunca llegó a aplicarse. La nueva versión elimina la obligación de hacer evaluaciones de impacto cada año, según DWT y Holland & Knight.
+
+[HECHO] La empresa xAI demandó contra la ley anterior y el Departamento de Justicia se sumó. Ambos retiraron sus casos en diciembre, sin que un juez decidiera el fondo, según Karmactive y NRB.
+
+## Qué significa
+
+[ANÁLISIS] Estados Unidos no tiene una ley nacional amplia sobre inteligencia artificial, así que los estados avanzan por su cuenta. Para las compañías suele ser más barato adoptar una sola regla en todas partes, por lo que una norma estatal puede terminar cambiando productos que también se usan en México.
+
+## Qué sigue
+
+[ANÁLISIS] Falta ver cómo verificarán la edad sin pedir demasiados datos personales y qué tan activa será la fiscalía. El Congreso, que inicia sesiones en enero, también podría discutir reglas federales.`,
+    context: "Colorado aprobó en 2024 una de las primeras leyes estatales amplias sobre inteligencia artificial. Tras presiones de la industria, la reescribió en 2026.",
+    whyItMatters: "Da a las personas herramientas concretas frente a decisiones tomadas con ayuda de un algoritmo.",
+    consequences: "Otros estados podrían copiar el modelo, y las empresas tecnológicas tendrían que ajustar sus productos.",
+    mexicoImpact: "No aplica en México, pero alcanza a mexicanos que viven en Colorado y puede influir en los chatbots que se usan aquí.",
+    sources: [
+      src("MLQ.ai — Colorado's rewritten AI law and chatbot rules take effect Jan. 1", "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/"),
+      src("AI Brief — Colorado's Rewritten AI Act and New Chatbot Law Take Effect January 1", "https://dailyaibrief.com/news/colorado-ai-act-rewrite-chatbot-law-take-effect-january-1-Z8kTuPRI"),
+      src("DirectEmployers — Colorado's AI Hiring and Chatbot Laws Start January 1, 2027", "https://directemployers.org/2026/12/07/colorado-admt-act-ai-hiring-law-2027/"),
+      src("JD Supra — Colorado's SB 26-189: Understanding the New Automated Decision-Making Technology Law", "https://www.jdsupra.com/legalnews/colorado-s-sb-26-189-understanding-the-2967744/"),
+      src("Crowell — Colorado Hits Reset on AI Regulation", "https://www.crowell.com/en/insights/client-alerts/colorado-hits-reset-on-ai-regulation-sb-26-189-repeals-and-reenacts-the-colorado-ai-act"),
+      src("Lathrop GPM — Colorado Enacts New Law Regulating Automated Decision-Making Technology", "https://www.lathropgpm.com/insights/colorado-enacts-new-law-regulating-automated-decision-making-technology/"),
+      src("DWT — Colorado AI Act Repealed and Replaced by Narrower Statute", "https://www.dwt.com/blogs/privacy--security-law-blog/2026/05/colorado-ai-act-repeal-new-transparency-law"),
+      src("Holland & Knight — Colorado Governor Signs SB 189", "https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189"),
+      src("Hoog Law — Colorado Chatbot Safety Act (HB 26-1263) Explained", "https://hooglaw.com/ai-compliance/colorado-chatbot-safety-act-hb-26-1263.html"),
+      src("ComplianceBeacon — Colorado Chatbot Law (HB 26-1263)", "https://compliancebeacon.app/learn/colorado-chatbot-safety-act"),
+      src("Regulations.ai — Colorado Chatbot Safety Act", "https://regulations.ai/regulations/RAI-US-CO-HB26126-2026"),
+      src("Karmactive — Colorado AI Law Case Ends as DOJ and xAI Drop Challenges", "https://www.karmactive.com/colorado-ai-law-case-ends-doj-xai-drop-challenges/"),
+      src("NRB — US and xAI drop Colorado AI lawsuit without court ruling", "https://nrb.bg/en/us-and-xai-drop-colorado-ai-lawsuit-without-court-ruling/"),
+    ],
+    authorName: DESK, authorRole: "Tecnología",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", eventDate: "2026-12-31T01:30:00Z", slug: "china-pmi-manufacturero-diciembre-2026-49-5-tercer-mes-contraccion-pedidos-exportacion", kind: "noticia",
+    title: "La industria china cierra 2026 en contracción por tercer mes: produce más, pero recibe menos pedidos",
+    subtitle: "El índice oficial subió una décima, a 49.5. Las fábricas grandes crecen y las pequeñas se hunden hasta 47.",
+    category: "economia", regions: ["china-asia-pacifico"], countries: ["CHN"], tags: ["China", "PMI", "manufactura", "exportaciones", "economía global", "pedidos"],
+    summary: [
+      "El PMI manufacturero pasó de 49.4 en noviembre a 49.5 en diciembre.",
+      "Los nuevos pedidos bajaron a 49.3; los de exportación, a 48.5.",
+      "El sector no manufacturero salió de la contracción y llegó a 50.",
+    ],
+    body: `[HECHO] El índice oficial de gerentes de compras (PMI) de la industria china subió a 49.5 puntos en diciembre, desde 49.4 en noviembre. Es su tercer mes seguido por debajo de 50, según Business Standard, StockAnalysis y MLQ.ai, con datos de la Oficina Nacional de Estadística difundidos el 31 de diciembre.
+
+[ANÁLISIS] El PMI es una encuesta a empresas. Arriba de 50, la actividad crece respecto al mes anterior; abajo de 50, se contrae. Un 49.5 no es un desplome, pero tampoco una recuperación.
+
+## Fábricas activas, clientes que faltan
+
+[HECHO] La producción subió a 51.2 puntos, mientras que los nuevos pedidos bajaron de 49.4 a 49.3, según ActionForex y Asia Daily.
+
+[HECHO] Los pedidos de exportación retrocedieron a 48.5, según CEO.com.pl y ActionForex.
+
+[ANÁLISIS] Las dos cifras juntas cuentan la historia: las plantas fabrican más de lo que les encargan. Ese excedente suele terminar en bodegas, en rebajas de precio o en mercados extranjeros.
+
+## Grandes contra pequeñas
+
+[HECHO] Las empresas grandes volvieron a crecer, con 50.8 puntos. Las medianas quedaron en 48.1 y las pequeñas en 47, según China Daily y Asia Daily.
+
+[HECHO] La manufactura de alta tecnología marcó 50.4, según CEO.com.pl y VLSI Korea.
+
+[ANÁLISIS] La brecha importa porque las firmas pequeñas dan mucho empleo. Un país puede avanzar en chips y autos eléctricos y, al mismo tiempo, tener talleres que despiden gente.
+
+## Fuera de las fábricas
+
+[HECHO] El índice no manufacturero, que incluye servicios y construcción, subió de 49.7 a 50, y el índice compuesto llegó a 50.4, según Business Standard y China Daily.
+
+## Qué significa para el mundo
+
+[HECHO] Las exportaciones chinas crecieron 30.2% en noviembre, como informamos.
+
+[ANÁLISIS] Con una demanda interna floja, China depende más de vender afuera. Eso alimenta las quejas de otros gobiernos por productos baratos y explica parte de la nueva ola de aranceles.
+
+## Qué sigue
+
+[HECHO] El siguiente dato oficial está previsto para el 31 de enero, según StockAnalysis.
+
+[ANÁLISIS] Enero será difícil de leer por los preparativos del Año Nuevo lunar, que mueven pedidos y cierres de fábricas. La señal más útil será si los pedidos vuelven a superar los 50 puntos.`,
+    context: "China cerró 2026 con una economía dividida: exportaciones y tecnología fuertes, consumo e inversión débiles.",
+    whyItMatters: "China es la mayor fábrica del mundo. Cuando le faltan pedidos, cambian los precios de metales, energía y mercancías.",
+    consequences: "Podría haber más apoyo del gobierno chino y más productos rebajados en mercados extranjeros, con nuevas disputas comerciales.",
+    mexicoImpact: "Una China con excedentes compite más con la industria mexicana, y su demanda influye en el precio del cobre y el petróleo.",
+    mapEvent: { lat: 39.9042, lng: 116.4074, kind: "evento", label: "Pekín, China" },
+    sources: [
+      src("Business Standard — China factory activity contracts for third month in December, PMI shows", "https://www.business-standard.com/amp/world-news/china-factory-activity-contracts-for-third-month-in-december-pmi-shows-126123100128_1.html"),
+      src("StockAnalysis — China's official manufacturing PMI rises slightly from 49.4 to 49.5 in December", "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"),
+      src("MLQ.ai — China's factory activity contracts for third straight month", "https://mlq.ai/news/chinas-factory-activity-contracts-for-third-straight-month-as-december-pmi-hits-495/"),
+      src("China Daily — China's economic activities on way to stabilization", "https://www.chinadaily.com.cn/a/202701/01/WS6b36ec44e4b03ebf851a5837.html"),
+      src("ActionForex — China PMI Manufacturing Edges Up to 49.5, but Weakening Demand Clouds Stabilization", "https://www.actionforex.com/live-comments/665475-china-pmi-manufacturing-edges-up-to-49-5-but-weakening-demand-clouds-stabilization/"),
+      src("Asia Daily — China's Manufacturing PMI Edges Up to 49.5, While New Orders and Small Firms Weaken", "https://asiadaily.org/news/24561/"),
+      src("CEO.com.pl — China's manufacturing PMI stays below 50 as new orders weaken", "https://ceo.com.pl/en/china-manufacturing-pmi-december-2026-new-orders-10068/"),
+      src("VLSI Korea — China High-Tech PMI 50.4, Factory PMI 49.5", "https://www.vlsi.kr/en/china-pmi-dec26-mb-en/"),
+    ],
+    authorName: DESK, authorRole: "Economía",
+  },
+  {
+    at: "2027-01-01T19:55:00Z", eventDate: "2027-01-01T16:30:00Z", slug: "explosion-camion-manhattan-east-village-ano-nuevo-2027-heridos-estufa-investigacion-accidente", kind: "breve",
+    title: "Explota un camión de carga en Manhattan y deja varios heridos; la policía lo investiga como accidente",
+    subtitle: "Ocurrió en el East Village la mañana de Año Nuevo. La hipótesis inicial apunta a una estufa portátil dentro del vehículo.",
+    category: "estados-unidos-canada", regions: ["estados-unidos-canada"], countries: ["USA"], tags: ["Nueva York", "Manhattan", "East Village", "explosión", "NYPD", "FDNY"],
+    summary: [
+      "Dos de los heridos están graves.",
+      "El número total varía entre cinco y ocho, según el medio.",
+      "La causa no está confirmada.",
+    ],
+    body: `[HECHO] Un camión de carga estacionado explotó poco después de las 11:30 de la mañana de este viernes 1 de enero en la calle 10 Este, en el East Village de Manhattan, Nueva York, según ABC News y ABC7.
+
+[HECHO] Dos de los heridos están en condición grave, según ABC News, ABC7 y Yahoo.
+
+[EN DESARROLLO] El total no coincide: ABC News, que cita a la policía, habla de cinco lesionados; Yahoo, de siete, y ABC7, de ocho. Los primeros reportes mencionaban a tres personas hospitalizadas.
+
+## Qué pudo pasar
+
+[HECHO] La policía investiga el caso como un accidente, según ABC News y El Diario NY.
+
+[EN DESARROLLO] La primera hipótesis es que alguien cocinaba dentro del camión con una estufa portátil, según ABC7 y NBC News. Se analiza si el dueño vivía en el vehículo. Las autoridades no lo han confirmado de manera definitiva.
+
+## Los daños
+
+[HECHO] La explosión destruyó el camión, lanzó restos por la calle y rompió ventanas de edificios cercanos, según Fox Baltimore y Yahoo. Inspectores revisan si las construcciones son seguras.
+
+## Qué significa
+
+[ANÁLISIS] Un estallido en Manhattan en pleno feriado despierta de inmediato el temor a un ataque. Con lo que se sabe hasta ahora, nada apunta a eso. Conviene desconfiar de versiones en redes que lo afirmen sin pruebas.
+
+[ANÁLISIS] También recuerda un riesgo cotidiano: el gas se acumula rápido en un espacio cerrado. Nunca use estufas ni calentadores de gas dentro de un vehículo, una casa de campaña o un cuarto sin ventilación.
+
+## Qué sigue
+
+[ANÁLISIS] Falta el dictamen de los bomberos sobre la causa y un número definitivo de heridos.`,
+    context: "El East Village es un barrio residencial denso del sur de Manhattan. En 2015 sufrió una explosión de gas que derrumbó edificios.",
+    whyItMatters: "Ocurrió en una calle habitada y en un día con fuerte vigilancia en la ciudad.",
+    consequences: "Podría haber desalojos temporales si los edificios cercanos resultaron dañados.",
+    mexicoImpact: "Sin efecto directo. Las fuentes consultadas no reportan mexicanos entre los heridos.",
+    mapEvent: { lat: 40.7290, lng: -73.9850, kind: "evento", label: "East Village, Manhattan (ubicación aproximada)" },
+    sources: [
+      src("ABC News — 5 injured after box truck explodes in New York City's East Village: Police", "https://abcnews.com/US/5-injured-after-box-truck-explodes-new-york/story?id=139299385"),
+      src("ABC7 New York — East Village box truck explosion injures 8 on East 10th Street", "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/"),
+      src("NBC News — Three hospitalized after truck explodes in New York City, sources say", "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370"),
+      src("Yahoo — NYC Truck Explosion Leaves 7 Injured, 2 Seriously", "https://www.yahoo.com/news/us/articles/nyc-truck-explosion-leaves-7-183331154.html"),
+      src("Fox Baltimore — 7 injured after box truck explodes in Manhattan", "https://foxbaltimore.com/news/local/box-truck-explosion-debris-new-york-manhattan-cooking"),
+      src("El Diario NY — Explosión de camión en Manhattan deja varios heridos durante el Año Nuevo", "https://eldiariony.com/2027/01/01/explosion-de-camion-en-manhattan-deja-varios-heridos-durante-el-ano-nuevo/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Internacional",
   },
 ];
 

@@ -393,20 +393,22 @@ ${INVEST}`,
     authorName: DESK, authorRole: "México",
   },
   {
-    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
-    title: "Una avalancha sepulta una aldea en la Cachemira india; temen decenas de muertos",
-    subtitle: "Los equipos han recuperado 41 cuerpos y rescataron a un niño con vida. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
+    at: "2026-12-31T12:56:00Z", eventDate: "2026-12-30T10:00:00Z", updatedAt: "2027-01-01T19:55:00Z", slug: "cachemira-avalancha-sepulta-aldea-gurez-tulail-28-muertos-decenas-desaparecidos-india", kind: "noticia",
+    title: "Una avalancha sepulta una aldea en la Cachemira india; suman 72 muertos",
+    subtitle: "Diez personas siguen desaparecidas y un niño fue rescatado con vida. El mal tiempo y el riesgo de nuevos aludes frenan el rescate.",
     category: "china-asia-pacifico", regions: ["china-asia-pacifico"], countries: ["IND"], tags: ["India", "Cachemira", "Gurez", "avalancha", "Omar Abdullah", "rescate", "clima"],
     summary: [
       "El alud cayó sobre una comunidad del valle de Gurez, aislada por la nieve.",
-      "El recuento más reciente es de 41 cuerpos; el número de desaparecidos varía.",
+      "El recuento más reciente es de 72 muertos y 10 desaparecidos.",
       "Es una de las peores nevadas en décadas en la región.",
     ],
     body: `[HECHO] Una avalancha sepultó casas en una aldea del valle de Gurez, en la Cachemira administrada por la India, según CNN, Al Jazeera y ANI. La comunidad está cerca de la línea que divide el territorio controlado por la India y el de Pakistán.
 
 ## Un balance que no está cerrado
 
-[HECHO] Actualización del 1 de enero: ya son 41 los cuerpos recuperados, según Deccan Herald, The Week y The Global Kashmir. Los reportes no coinciden en cuántas personas siguen bajo la nieve: Deccan Herald habla de 13 y The Week, de 22.
+[HECHO] Actualización de la tarde del 1 de enero: el balance subió a 72 muertos y 10 desaparecidos en la zona de Gurez y Tulail, según Greater Kashmir y Rising Kashmir. Otras 120 personas fueron evacuadas, según Rising Kashmir y Dynamite News.
+
+[HECHO] Más temprano ese día se contaban 41 cuerpos recuperados, según Deccan Herald, The Week y The Global Kashmir. Los reportes no coinciden en cuántas personas siguen bajo la nieve: Deccan Herald habla de 13 y The Week, de 22.
 
 [HECHO] La tarde del 31 de diciembre, los rescatistas habían recuperado 31 cuerpos y sacado con vida a un niño, según Greater Kashmir y Deccan Herald. Unas 25 personas seguían desaparecidas, según Particle, con datos de la policía.
 
@@ -447,6 +449,9 @@ Estas fueron las primeras cifras oficiales, que no coincidían entre sí:
     mexicoImpact: "Sin efecto directo. No hay reportes de mexicanos afectados en las fuentes consultadas.",
     mapEvent: { lat: 34.6330, lng: 74.8330, kind: "evento", label: "Valle de Gurez, Bandipora (ubicación aproximada)" },
     sources: [
+      src("Greater Kashmir — Gurez avalanche death toll reaches 72, 10 still missing", "https://www.greaterkashmir.com/kashmir/gurez-avalanche-death-toll-reaches-72-10-still-missing-12976719"),
+      src("Rising Kashmir — Gurez avalanche death toll rises to 72, 10 missing, CM reviews rescue ops", "https://risingkashmir.com/jammu-and-kashmir-news/kashmir/gurez-avalanche-death-toll-rises-to-72-10-missing-cm-reviews-rescue-ops-12977019"),
+      src("Dynamite News — 72 Killed in Gurez and Tulail Avalanches; Army Evacuates 120", "https://www.dynamitenews.com/national/72-killed-in-gurez-and-tulail-avalanches-army-evacuates-120-amid-rescue-efforts"),
       src("Deccan Herald — Gurez avalanche: 41 bodies recovered", "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-41-bodies-recovered-army-iaf-battle-harsh-weather-as-rescue-operation-continues-4274101"),
       src("The Week — More than 40 killed in Gurez as Pahalgam hit in second wave", "https://www.theweek.in/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html"),
       src("The Global Kashmir — Gurez Avalanche Tragedy: Death Toll Rises to 41", "https://theglobalkashmir.com/gurez-avalanche-tragedy-death-toll-rises-to-41-five-more-bodies-recovered-four-airlifted-27-families-evacuated/"),
