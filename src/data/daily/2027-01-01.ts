@@ -268,16 +268,18 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },
   {
-    at: "2027-01-01T12:55:00Z", updatedAt: "2027-01-02T01:56:00Z", slug: "tregua-ano-nuevo-ucrania-seis-civiles-muertos-5726-violaciones-rusia-acusa-4000-termina-1-enero-2027", kind: "noticia", featured: true,
-    title: "Termina la tregua de Año Nuevo con seis civiles muertos en Ucrania y acusaciones cruzadas",
+    at: "2027-01-01T12:55:00Z", updatedAt: "2027-01-02T12:56:00Z", slug: "tregua-ano-nuevo-ucrania-seis-civiles-muertos-5726-violaciones-rusia-acusa-4000-termina-1-enero-2027", kind: "noticia", featured: true,
+    title: "Termina la tregua de Año Nuevo con 16 civiles muertos, según Ucrania, y acusaciones cruzadas",
     subtitle: "Kiev cuenta 5,726 violaciones y Moscú más de 4,000. Aun así, no se han reportado los grandes ataques con misiles de otros días.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua de Año Nuevo", "Ucrania", "Rusia", "Estado Mayor", "drones", "Navidad ortodoxa", "Zelenski"],
     summary: [
-      "Ucrania reporta también 15 civiles heridos.",
+      "El balance de Ucrania subió de seis a 16 civiles muertos.",
       "La pausa terminó el viernes a las 15:01, hora del centro de México.",
       "La siguiente tregua será por la Navidad ortodoxa.",
     ],
-    body: `[HECHO] Actualización de la noche del 1 de enero: la tregua terminó el viernes, con miles de violaciones denunciadas por cada lado, según Infobae, RT y El Colombiano, que publica a AFP. Rusia fijó su cuenta en 4,007.
+    body: `[DECLARACIÓN: gobierno de Ucrania] Actualización del 2 de enero: el balance final de Kiev es de 16 civiles muertos y 9,775 violaciones rusas, según The Journal y News.az. Las cifras de abajo son del corte del viernes por la mañana.
+
+[HECHO] Actualización de la noche del 1 de enero: la tregua terminó el viernes, con miles de violaciones denunciadas por cada lado, según Infobae, RT y El Colombiano, que publica a AFP. Rusia fijó su cuenta en 4,007.
 
 [DECLARACIÓN: Estado Mayor de Ucrania] Seis civiles murieron y 15 resultaron heridos por ataques rusos desde que comenzó la tregua de Año Nuevo, según Interfax-Ukraine, CBS News y LBC. El corte llega a las 8:00 de la mañana del viernes, hora local.
 
@@ -311,13 +313,19 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[EN DESARROLLO] Al cierre de esta actualización no encontramos confirmación en dos fuentes de un nuevo ataque grande tras el fin de la pausa. Cuando terminó la tregua de Navidad, los misiles volvieron sobre Kiev en cerca de una hora. Si pasa lo mismo, será difícil presentar estas pausas como un paso hacia un alto el fuego duradero.`,
+[HECHO] Rusia reanudó los ataques la misma noche, con 107 drones y misiles aire-superficie, según Ukrainska Pravda y LB.ua.
+
+[ANÁLISIS] Ese regreso inmediato hace difícil presentar estas pausas como un paso hacia un alto el fuego duradero.`,
     context: "La primera tregua fue por Navidad, del 24 al 26 de diciembre. Trump las negoció con Putin y Zelenski aceptó cumplirlas de forma recíproca.",
     whyItMatters: "Es la medida más concreta de si las dos partes pueden cumplir un acuerdo limitado antes de hablar de uno mayor.",
     consequences: "Un regreso inmediato de los ataques complicaría la pausa del 6 al 8 de enero y las conversaciones previstas para este mes.",
     mexicoImpact: "Sin efecto directo. Una reducción real de la guerra aliviaría los precios de energía, granos y fertilizantes que México importa.",
     mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
     sources: [
+      src("The Journal — Fragile New Year truce between Ukraine and Russia comes to an end", "https://thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027"),
+      src("News.az — Ukraine says it neutralized 92 Russian drones in overnight attack", "https://news.az/news/ukraine-says-it-neutralized-92-russian-drones-in-overnight-attack"),
+      src("Ukrainska Pravda — Ukraine's air defences intercept 92 Russian drones in overnight attack", "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/"),
+      src("LB.ua — Russia Attacks Ukraine Overnight With 107 Drones and Kh-59/69 Missiles", "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"),
       src("Infobae — Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de violaciones", "https://www.infobae.com/america/mundo/2027/01/01/termino-la-tregua-de-ano-nuevo-entre-rusia-y-ucrania-entre-denuncias-cruzadas-de-miles-de-violaciones/"),
       src("AFP (vía El Colombiano) — Termina la frágil tregua de Año Nuevo entre Rusia y Ucrania", "https://www.elcolombiano.com/internacional/tregua-rusia-ucrania-final-2026-MF45402394"),
       src("RT (medio estatal ruso) — Concluye la tregua por el Año Nuevo entre Rusia y Ucrania", "https://actualidad-rt.com/actualidad/645796-terminar-tregua-rusia-ucrania-ano-nuevo"),
@@ -332,7 +340,7 @@ ${INVEST}`,
       src("UNN — A 48-hour New Year's ceasefire has begun between Ukraine and Russia", "https://unn.ua/en/news/a-48-hour-new-years-ceasefire-has-begun-between-ukraine-and-russia"),
       src("Liga — New Year's ceasefire between Ukraine and Russia has begun", "https://news.liga.net/en/war/news/new-years-ceasefire-between-ukraine-and-russia-has-begun"),
     ],
-    developing: true, authorName: DESK, authorRole: "Internacional",
+    developing: false, authorName: DESK, authorRole: "Internacional",
   },
   {
     at: "2027-01-01T12:55:00Z", slug: "kim-jong-un-avance-decisivo-defensa-antimisiles-corea-del-norte-prueba-16-diciembre-fabrica", kind: "noticia",
@@ -392,16 +400,18 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Defensa",
   },
   {
-    at: "2027-01-01T19:55:00Z", eventDate: "2027-01-01T16:00:00Z", slug: "contingencia-ambiental-regional-noreste-valle-de-mexico-pm10-pirotecnia-hoy-no-circula-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-01T19:55:00Z", eventDate: "2027-01-01T16:00:00Z", updatedAt: "2027-01-02T12:56:00Z", slug: "contingencia-ambiental-regional-noreste-valle-de-mexico-pm10-pirotecnia-hoy-no-circula-1-enero-2027", kind: "noticia", featured: true,
     title: "Primera contingencia ambiental de 2027: la pirotecnia dispara las partículas en el noreste del Valle de México",
-    subtitle: "Aplica en Gustavo A. Madero y 27 municipios mexiquenses. La mayoría de los reportes indica que no hay restricciones extra para autos particulares.",
+    subtitle: "Abarcó Gustavo A. Madero y 27 municipios mexiquenses. Se levantó el viernes a las 20:00 y el sábado aplica el Hoy No Circula normal.",
     category: "mexico", regions: ["mexico"], countries: ["MEX"], tags: ["contingencia ambiental", "CAMe", "PM10", "Hoy No Circula", "Edomex", "CDMX", "pirotecnia", "Año Nuevo"],
     summary: [
       "La estación de Coacalco midió 220.7 microgramos de PM10 por metro cúbico.",
       "Es una contingencia regional, no para toda la zona metropolitana.",
-      "La siguiente evaluación oficial estaba anunciada para las 15:00 horas.",
+      "La contingencia se levantó el viernes a las 20:00 horas.",
     ],
-    body: `[HECHO] La Comisión Ambiental de la Megalópolis (CAMe) activó este viernes 1 de enero la Fase 1 de contingencia ambiental regional por partículas PM10 en el noreste del Valle de México, según La Silla Rota, Infobae y Enfoque Noticias.
+    body: `[HECHO] Actualización del 2 de enero: la CAMe levantó la contingencia el viernes a las 20:00 horas, al bajar los niveles de partículas, según El Universal, Expansión Política y Publimetro. Este sábado aplica el Hoy No Circula normal, no el doble.
+
+[HECHO] La Comisión Ambiental de la Megalópolis (CAMe) activó este viernes 1 de enero la Fase 1 de contingencia ambiental regional por partículas PM10 en el noreste del Valle de México, según La Silla Rota, Infobae y Enfoque Noticias.
 
 [HECHO] Abarca la alcaldía Gustavo A. Madero y 27 municipios del Estado de México, según DigitalMex y El Congresista. Entre ellos están Ecatepec, Coacalco, Nezahualcóyotl, Tecámac y Texcoco.
 
@@ -415,7 +425,7 @@ ${INVEST}`,
 
 [HECHO] La declaratoria no agrega restricciones para vehículos particulares, según Aristegui Noticias y Meganoticias. Tampoco activa el Doble Hoy No Circula.
 
-[EN DESARROLLO] No todos los medios coinciden: Uno TV reportó que sí se aplicaba ese programa y SinEmbargo habló de límites para el sábado 2 de enero. Antes de salir, revise el aviso oficial más reciente.
+[HECHO] El viernes, algunos medios anunciaron un doble Hoy No Circula para el sábado. Quedó sin efecto al levantarse la contingencia. Los vehículos sujetos al programa sabatino sí deben respetar las restricciones habituales de su holograma.
 
 ## Qué sí cambia
 
@@ -431,15 +441,18 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[HECHO] La CAMe anunció una nueva evaluación a las 15:00 horas de este viernes, o antes si hacía falta, según La Silla Rota e Infobae. Al publicar esta nota aún no se conocía el resultado.
+[HECHO] La CAMe anunció una nueva evaluación a las 15:00 horas de este viernes, o antes si hacía falta, según La Silla Rota e Infobae. La suspensión llegó a las 20:00.
 
-[ANÁLISIS] Si entra viento, la medida podría levantarse pronto. Si la noche del viernes vuelve a ser fría y quieta, el sábado puede empezar con aire malo.`,
+[ANÁLISIS] El riesgo no desaparece: con frío y poco viento, las partículas pueden volver a acumularse en enero.`,
     context: "Las contingencias por partículas son frecuentes en Navidad y Año Nuevo, cuando coinciden cohetes, fogatas y frío. El protocolo permite activarlas solo en la zona afectada.",
     whyItMatters: "Millones de personas viven en la zona incluida, y muchas pasarán el feriado en la calle o en convivencias al aire libre.",
-    consequences: "Podría extenderse al sábado si no mejora la ventilación. También reabre el debate sobre la venta de pirotecnia.",
+    consequences: "La contingencia duró menos de un día, pero reabre el debate sobre la venta de pirotecnia.",
     mexicoImpact: "Afecta directamente al norte de la capital y al oriente y norte del Estado de México.",
     mapEvent: { lat: 19.6330, lng: -99.0950, kind: "evento", label: "Coacalco, Estado de México (ubicación aproximada)" },
     sources: [
+      src("El Universal — Suspenden contingencia ambiental en el Valle de México; Hoy No Circula opera de manera normal", "https://www.eluniversal.com.mx/metropoli/suspenden-contingencia-ambiental-en-el-valle-de-mexico-hoy-no-circula-opera-de-manera-normal/"),
+      src("Expansión Política — CAMe suspende contingencia ambiental en CDMX y Edomex", "https://politica.expansion.mx/cdmx/2027/01/01/%20suspenden-contingencia-ambiental-hoy-no-circula-2-enero-2027"),
+      src("Publimetro — Suspenden la contingencia ambiental en CDMX y Edomex", "https://www.publimetro.com.mx/noticias/2027/01/02/que-pasa-con-el-hoy-no-circula-suspenden-la-contingencia-ambiental-en-cdmx-y-edomex/"),
       src("La Silla Rota — Por pirotecnia, activan contingencia ambiental regional en el noreste del Valle de México", "https://lasillarota.com/metropoli/2027/1/1/por-pirotecnia-activan-contingencia-ambiental-regional-en-el-noreste-del-valle-de-mexico-543843.html"),
       src("Infobae — Primera contingencia ambiental de 2027: activan Fase I en el noreste de la Zona Metropolitana", "https://www.infobae.com/mexico/2027/01/01/primera-contingencia-ambiental-de-2027-activan-fase-i-en-el-noreste-de-la-zona-metropolitana-del-valle-de-mexico/"),
       src("Aristegui Noticias — Primer día del año, primera contingencia ambiental", "https://aristeguinoticias.com/0101/mexico/primer-dia-del-ano-primera-contingencia-ambiental/"),
@@ -450,7 +463,7 @@ ${INVEST}`,
       src("Uno TV — Noticias de hoy 1 de enero de 2027, hasta las 13:00 horas", "https://www.unotv.com/todo-en-uno-tv/noticias-de-hoy-1-de-enero-de-2027-en-un-minuto-hasta-las-1300-horas/"),
       src("SinEmbargo — Activan contingencia ambiental en el noreste de la ZMVM", "https://www.sinembargo.mx/4930575/activan-fase-i-de-contingencia-ambiental-regional-en-el-noreste-del-valle-de-mexico/"),
     ],
-    developing: true, authorName: DESK, authorRole: "México",
+    developing: false, authorName: DESK, authorRole: "México",
   },
   {
     at: "2027-01-01T19:55:00Z", eventDate: "2026-12-31T20:00:00Z", slug: "tecate-padre-dos-hijos-asesinados-maclovio-herrera-31-diciembre-2026-homicidios-aumentan", kind: "noticia",
@@ -814,14 +827,14 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Internacional",
   },
   {
-    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-01T22:45:00Z", slug: "eu-israel-reanudan-guerra-iran-trump-operacion-true-alliance-jamenei-mashhad-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-01T22:45:00Z", updatedAt: "2027-01-02T12:56:00Z", slug: "eu-israel-reanudan-guerra-iran-trump-operacion-true-alliance-jamenei-mashhad-1-enero-2027", kind: "noticia", featured: true,
     title: "Estados Unidos e Israel reanudan la guerra contra Irán con una ofensiva a gran escala",
     subtitle: "Trump confirmó los ataques un día después de decir que no había «nada inminente». Israel habría intentado matar al líder supremo, Mojtaba Jamenei; se desconoce su estado.",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN", "ISR"], tags: ["Irán", "Trump", "Israel", "CENTCOM", "Mojtaba Jamenei", "Guardia Revolucionaria", "Teherán", "Mashhad"],
     summary: [
       "El Comando Central habla de «operaciones de combate mayores» que siguen en curso.",
       "Se reportan explosiones en Teherán, Mashhad, Isfahán y otras ciudades.",
-      "No hay un balance independiente de víctimas.",
+      "Irán reporta 97 muertos y 389 heridos; no hay un balance independiente.",
     ],
     body: `[HECHO] Estados Unidos e Israel lanzaron el viernes 1 de enero una nueva ofensiva conjunta contra Irán, según The Washington Post, CNN y Proceso. Ya era la madrugada del sábado en Teherán. Los ataques terminan con una pausa de meses en la guerra que empezó en febrero de 2026.
 
@@ -839,13 +852,13 @@ ${INVEST}`,
 
 ## El líder supremo
 
-[EN DESARROLLO] Israel intentó matar a Mojtaba Jamenei en Mashhad, según Axios y la agencia AP, que citan a personas con conocimiento de la operación. Ningún gobierno ha confirmado si estaba ahí ni cuál es su estado.
+[EN DESARROLLO] Israel intentó matar a Mojtaba Jamenei en Mashhad, según Axios y la agencia AP, que citan a personas con conocimiento de la operación. Medios israelíes lo dan por muerto, con fuentes anónimas, e Irán asegura que está vivo, según The Times of Israel y Haaretz. No hay confirmación oficial.
 
 [HECHO] Jamenei asumió el cargo después de que su padre, Alí Jamenei, murió en un bombardeo el primer día de la guerra, hace diez meses.
 
 ## Las víctimas
 
-[EN DESARROLLO] La agencia iraní Fars reporta al menos dos muertos y unos 20 heridos en Mashhad, donde cayeron dos edificios de viviendas. CNN Chile y La Tercera recogen ese dato, que tiene un solo origen y puede cambiar.
+[DECLARACIÓN: Ministerio de Salud de Irán] Actualización del 2 de enero: hay al menos 97 muertos y 389 heridos en el país, según CNN Chile y The New Arab. El primer reporte, de la agencia Fars, hablaba de dos muertos en Mashhad. La cifra no ha sido verificada de forma independiente.
 
 ## De «nada inminente» al ataque
 
@@ -866,6 +879,10 @@ ${INVEST}`,
     mexicoImpact: "México importa combustibles, y las gasolinas empezaron el año sin estímulo fiscal.",
     mapEvent: { lat: 35.6892, lng: 51.389, kind: "conflicto", label: "Teherán, Irán" },
     sources: [
+      src("The New Arab — Renewed US-Israeli attacks on Iran kill 97, wound over 380", "https://www.newarab.com/news/renewed-us-israeli-attacks-iran-kill-97-wound-over-380"),
+      src("CNN Chile — Irán cifra en al menos 97 los muertos tras ofensiva de Estados Unidos e Israel", "https://www.cnnchile.com/mundo/iran-97-muertos-389-heridos-ataques-estados-unidos-israel/"),
+      src("The Times of Israel — Khamenei, IRGC chief killed in overnight airstrike, Israeli sources say; Iran said to deny", "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny/"),
+      src("Haaretz — Iran Reportedly Says Mojtaba Khamenei Is Alive", "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/israel-assesses-irans-supreme-leader-mojtaba-khamenei-was-killed-in-strike/000001a2-d5d6-d607-a7ff-ffdfb3940000"),
       src("The Washington Post — Live updates: U.S. and Israel hit Iran with fresh strikes", "https://www.washingtonpost.com/national-security/2027/01/01/live-updates-us-israel-hit-iran-with-fresh-strikes/"),
       src("CNN — US and Israel launch renewed airstrikes against Iran: Live updates", "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"),
       src("Proceso — Trump confirma nuevos bombardeos de EU e Israel contra Irán", "https://www.proceso.com.mx/internacional/2027/1/1/trump-confirma-nuevos-bombardeos-de-eu-e-israel-contra-iran-386535.html"),
@@ -886,7 +903,7 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },
   {
-    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-02T00:30:00Z", slug: "iran-responde-misiles-israel-emiratos-explosiones-dubai-ben-gurion-cerrado-espacio-aereo-2-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-02T00:30:00Z", updatedAt: "2027-01-02T12:56:00Z", slug: "iran-responde-misiles-israel-emiratos-explosiones-dubai-ben-gurion-cerrado-espacio-aereo-2-enero-2027", kind: "noticia", featured: true,
     title: "Irán responde con misiles contra Israel; suenan las defensas en Dubái y cierran espacios aéreos",
     subtitle: "Israel suspendió los vuelos de pasajeros y cerró el aeropuerto Ben Gurión. Emiratos Árabes Unidos dice que interceptó amenazas contra su territorio.",
     category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRN", "ISR", "ARE"], tags: ["Irán", "Israel", "Dubái", "Emiratos Árabes Unidos", "misiles", "Ben Gurión", "espacio aéreo", "vuelos"],
@@ -895,7 +912,9 @@ ${INVEST}`,
       "Irán también cerró su espacio aéreo.",
       "La situación del aeropuerto de Dubái no está confirmada.",
     ],
-    body: `[HECHO] Irán lanzó misiles balísticos contra Israel horas después del inicio de la ofensiva de Estados Unidos e Israel, según The Times of Israel, JNS y Univision. Se escucharon explosiones en Tel Aviv.
+    body: `[HECHO] Actualización de la mañana del 2 de enero: la represalia se extendió al Golfo. Murieron 12 personas en Riad, según Gulf News y Saudi Gazette, y tres en Kuwait, según Xinhua y Times Kuwait.
+
+[HECHO] Irán lanzó misiles balísticos contra Israel horas después del inicio de la ofensiva de Estados Unidos e Israel, según The Times of Israel, JNS y Univision. Se escucharon explosiones en Tel Aviv.
 
 [DECLARACIÓN: Guardia Revolucionaria de Irán] El cuerpo militar afirmó que responde con misiles y drones contra objetivos de los dos países, según The Washington Post y BD24Live.
 
@@ -936,6 +955,10 @@ ${INVEST}`,
     mexicoImpact: "Los mexicanos con viajes o familiares en la región deben seguir los avisos de la Cancillería y de las embajadas. Un petróleo más caro también encarecería los combustibles importados.",
     mapEvent: { lat: 32.0853, lng: 34.7818, kind: "conflicto", label: "Tel Aviv, Israel" },
     sources: [
+      src("Gulf News — Saudi Arabia: 12 killed, 13 injured by Iranian missile debris in Riyadh", "https://gulfnews.com/world/gulf/saudi/saudi-arabia-12-killed-13-injured-by-falling-missile-debris-in-riyadh-1.500803526"),
+      src("Saudi Gazette — 12 killed, 13 injured by debris from intercepted Iranian missiles in Riyadh", "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh"),
+      src("Xinhua — 3 Egyptians killed, 3 wounded in Iranian attacks on Kuwait: military", "https://english.news.cn/africa/20270102/bd0d4b969a0d4456a64cf6afabd63629/c.html"),
+      src("Times Kuwait — Three Egyptian nationals killed, three injured in Iranian attacks on Kuwait", "https://timeskuwait.com/three-egyptian-nationals-killed-three-injured-in-iranian-attacks-on-kuwait/"),
       src("The Times of Israel — US and Israel launch major airstrikes at Iranian leaders; Iran fires ballistic missile salvos at Israel", "https://www.timesofisrael.com/liveblog-january-2-2027/"),
       src("The Times of Israel — Dozens treated for minor injuries amid attacks", "https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks/"),
       src("JNS — U.S., Israel launch joint offensive; Iran fires missile salvos in retaliation", "https://www.jns.org/u-s-israel-launch-joint-offensive-against-islamic-republic-iran-fires-missile-salvos-in-retaliation"),
