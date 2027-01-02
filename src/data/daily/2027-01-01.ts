@@ -65,7 +65,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Economía",
   },
   {
-    at: "2027-01-01T12:55:00Z", eventDate: "2026-12-31T23:30:00Z", updatedAt: "2027-01-01T19:55:00Z", slug: "trump-nada-inminente-iran-se-porta-mal-buque-tanque-sohar-oman-proyectil-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-01T12:55:00Z", eventDate: "2026-12-31T23:30:00Z", updatedAt: "2027-01-02T01:56:00Z", slug: "trump-nada-inminente-iran-se-porta-mal-buque-tanque-sohar-oman-proyectil-1-enero-2027", kind: "noticia", featured: true,
     title: "Trump dice que no hay «nada inminente» contra Irán, aunque «se está portando mal»; un proyectil golpea un buque tanque frente a Omán",
     subtitle: "El presidente habló antes de su fiesta de Año Nuevo en Mar-a-Lago. Esa misma tarde, hora de Washington, un barco reportó una explosión cerca de Sohar.",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN", "OMN"], tags: ["Trump", "Irán", "Ormuz", "Sohar", "Omán", "UKMTO", "buque tanque", "petróleo"],
@@ -74,7 +74,9 @@ ${INVEST}`,
       "El buque tanque estaba a unas 9 millas náuticas al norte de Sohar.",
       "Tres tripulantes están desaparecidos, dos de ellos de la India; nadie ha sido señalado oficialmente.",
     ],
-    body: `[DECLARACIÓN: Donald Trump] «Nada inminente, pero Irán se está portando mal», respondió el presidente estadounidense cuando le preguntaron si habrá más ataques, según The Hill, The National y Asharq Al-Awsat. Habló con reporteros la noche del 31 de diciembre, antes de su fiesta en Mar-a-Lago, Florida.
+    body: `[HECHO] Actualización de la noche del 1 de enero: Estados Unidos e Israel lanzaron el viernes una ofensiva a gran escala contra Irán, y Trump la confirmó, según The Washington Post y Proceso. Lo que sigue se escribió antes de los ataques. Publicamos la información nueva en una nota aparte.
+
+[DECLARACIÓN: Donald Trump] «Nada inminente, pero Irán se está portando mal», respondió el presidente estadounidense cuando le preguntaron si habrá más ataques, según The Hill, The National y Asharq Al-Awsat. Habló con reporteros la noche del 31 de diciembre, antes de su fiesta en Mar-a-Lago, Florida.
 
 [HECHO] Trump agregó que nunca habla por adelantado de ataques, según NewsNation y The Hans India. No fijó plazos.
 
@@ -104,7 +106,7 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[EN DESARROLLO] Cinco cancilleres de la región planean viajar a Teherán el domingo 3 de enero, según Axios e Iran International. El viaje aún no ocurre.
+[EN DESARROLLO] Cinco cancilleres de la región planean viajar a Teherán el domingo 3 de enero, según Axios e Iran International. El viaje aún no ocurre y la ofensiva lo deja en duda.
 
 [ANÁLISIS] Con los mercados cerrados por el feriado, la primera reacción amplia del petróleo se verá cuando se normalicen las operaciones.`,
     context: "Estados Unidos mantiene un bloqueo naval contra Irán. En diciembre se multiplicaron los ataques a barcos en Ormuz y sus alrededores.",
@@ -113,6 +115,8 @@ ${INVEST}`,
     mexicoImpact: "México importa gasolina y diésel. Un petróleo más caro llegaría justo cuando Hacienda retiró el estímulo a las gasolinas.",
     mapEvent: { lat: 24.52, lng: 56.75, kind: "tension", label: "Golfo de Omán, al norte de Sohar (ubicación aproximada)" },
     sources: [
+      src("The Washington Post — Live updates: U.S. and Israel hit Iran with fresh strikes", "https://www.washingtonpost.com/national-security/2027/01/01/live-updates-us-israel-hit-iran-with-fresh-strikes/"),
+      src("Proceso — Trump confirma nuevos bombardeos de EU e Israel contra Irán", "https://www.proceso.com.mx/internacional/2027/1/1/trump-confirma-nuevos-bombardeos-de-eu-e-israel-contra-iran-386535.html"),
       src("The Hill — Trump warns Iran is misbehaving despite saying nothing imminent planned", "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"),
       src("The National — «Nothing imminent»: Trump coy about renewed strikes on «misbehaving» Iran", "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"),
       src("Asharq Al-Awsat — Trump Says No Attacks Imminent but Iran Is «Misbehaving»", "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"),
@@ -264,16 +268,18 @@ ${INVEST}`,
     developing: true, authorName: DESK, authorRole: "Medio Oriente",
   },
   {
-    at: "2027-01-01T12:55:00Z", slug: "tregua-ano-nuevo-ucrania-seis-civiles-muertos-5726-violaciones-rusia-acusa-4000-termina-1-enero-2027", kind: "noticia", featured: true,
-    title: "La tregua de Año Nuevo llega a sus últimas horas con seis civiles muertos en Ucrania",
+    at: "2027-01-01T12:55:00Z", updatedAt: "2027-01-02T01:56:00Z", slug: "tregua-ano-nuevo-ucrania-seis-civiles-muertos-5726-violaciones-rusia-acusa-4000-termina-1-enero-2027", kind: "noticia", featured: true,
+    title: "Termina la tregua de Año Nuevo con seis civiles muertos en Ucrania y acusaciones cruzadas",
     subtitle: "Kiev cuenta 5,726 violaciones y Moscú más de 4,000. Aun así, no se han reportado los grandes ataques con misiles de otros días.",
     category: "rusia-ucrania", regions: ["rusia-ucrania", "europa"], countries: ["UKR", "RUS"], tags: ["tregua de Año Nuevo", "Ucrania", "Rusia", "Estado Mayor", "drones", "Navidad ortodoxa", "Zelenski"],
     summary: [
       "Ucrania reporta también 15 civiles heridos.",
-      "La pausa termina hoy a las 15:01, hora del centro de México.",
+      "La pausa terminó el viernes a las 15:01, hora del centro de México.",
       "La siguiente tregua será por la Navidad ortodoxa.",
     ],
-    body: `[DECLARACIÓN: Estado Mayor de Ucrania] Seis civiles murieron y 15 resultaron heridos por ataques rusos desde que comenzó la tregua de Año Nuevo, según Interfax-Ukraine, CBS News y LBC. El corte llega a las 8:00 de la mañana del viernes, hora local.
+    body: `[HECHO] Actualización de la noche del 1 de enero: la tregua terminó el viernes, con miles de violaciones denunciadas por cada lado, según Infobae, RT y El Colombiano, que publica a AFP. Rusia fijó su cuenta en 4,007.
+
+[DECLARACIÓN: Estado Mayor de Ucrania] Seis civiles murieron y 15 resultaron heridos por ataques rusos desde que comenzó la tregua de Año Nuevo, según Interfax-Ukraine, CBS News y LBC. El corte llega a las 8:00 de la mañana del viernes, hora local.
 
 ## Dos cuentas enfrentadas
 
@@ -293,9 +299,9 @@ ${INVEST}`,
 
 [ANÁLISIS] Las dos cosas pueden ser ciertas. Las ciudades alejadas del frente duermen mejor, mientras la gente que vive cerca de la línea de combate sigue bajo los drones.
 
-## Cuándo termina
+## Cuándo terminó
 
-[HECHO] La tregua de 48 horas acaba este viernes a las 23:01 de Kiev, según UNN y Liga. Son las 15:01 en el centro de México.
+[HECHO] La tregua de 48 horas acabó el viernes a las 23:01 de Kiev, según UNN y RT. Eran las 15:01 en el centro de México.
 
 [HECHO] Es la segunda de tres pausas acordadas con mediación de Estados Unidos. La última está prevista para la Navidad ortodoxa, que se celebra el 7 de enero, según TRT World y UNN.
 
@@ -305,13 +311,16 @@ ${INVEST}`,
 
 ## Qué sigue
 
-[ANÁLISIS] La noche del viernes será la prueba. Cuando terminó la tregua de Navidad, los misiles volvieron sobre Kiev en cerca de una hora. Si pasa lo mismo, será difícil presentar estas pausas como un paso hacia un alto el fuego duradero.`,
+[EN DESARROLLO] Al cierre de esta actualización no encontramos confirmación en dos fuentes de un nuevo ataque grande tras el fin de la pausa. Cuando terminó la tregua de Navidad, los misiles volvieron sobre Kiev en cerca de una hora. Si pasa lo mismo, será difícil presentar estas pausas como un paso hacia un alto el fuego duradero.`,
     context: "La primera tregua fue por Navidad, del 24 al 26 de diciembre. Trump las negoció con Putin y Zelenski aceptó cumplirlas de forma recíproca.",
     whyItMatters: "Es la medida más concreta de si las dos partes pueden cumplir un acuerdo limitado antes de hablar de uno mayor.",
     consequences: "Un regreso inmediato de los ataques complicaría la pausa del 6 al 8 de enero y las conversaciones previstas para este mes.",
     mexicoImpact: "Sin efecto directo. Una reducción real de la guerra aliviaría los precios de energía, granos y fertilizantes que México importa.",
     mapEvent: { lat: 50.4501, lng: 30.5234, kind: "conflicto", label: "Kiev, Ucrania" },
     sources: [
+      src("Infobae — Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de violaciones", "https://www.infobae.com/america/mundo/2027/01/01/termino-la-tregua-de-ano-nuevo-entre-rusia-y-ucrania-entre-denuncias-cruzadas-de-miles-de-violaciones/"),
+      src("AFP (vía El Colombiano) — Termina la frágil tregua de Año Nuevo entre Rusia y Ucrania", "https://www.elcolombiano.com/internacional/tregua-rusia-ucrania-final-2026-MF45402394"),
+      src("RT (medio estatal ruso) — Concluye la tregua por el Año Nuevo entre Rusia y Ucrania", "https://actualidad-rt.com/actualidad/645796-terminar-tregua-rusia-ucrania-ano-nuevo"),
       src("Interfax-Ukraine — Russia violates New Year ceasefire 5,726 times, six civilians killed, 15 more injured", "https://en.interfax.com.ua/news/general/1260735.html"),
       src("CBS News — Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations", "https://cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths"),
       src("LBC — Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured", "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"),
@@ -803,6 +812,501 @@ ${INVEST}`,
       src("El Diario NY — Explosión de camión en Manhattan deja varios heridos durante el Año Nuevo", "https://eldiariony.com/2027/01/01/explosion-de-camion-en-manhattan-deja-varios-heridos-durante-el-ano-nuevo/"),
     ],
     developing: true, authorName: DESK, authorRole: "Internacional",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-01T22:45:00Z", slug: "eu-israel-reanudan-guerra-iran-trump-operacion-true-alliance-jamenei-mashhad-1-enero-2027", kind: "noticia", featured: true,
+    title: "Estados Unidos e Israel reanudan la guerra contra Irán con una ofensiva a gran escala",
+    subtitle: "Trump confirmó los ataques un día después de decir que no había «nada inminente». Israel habría intentado matar al líder supremo, Mojtaba Jamenei; se desconoce su estado.",
+    category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["USA", "IRN", "ISR"], tags: ["Irán", "Trump", "Israel", "CENTCOM", "Mojtaba Jamenei", "Guardia Revolucionaria", "Teherán", "Mashhad"],
+    summary: [
+      "El Comando Central habla de «operaciones de combate mayores» que siguen en curso.",
+      "Se reportan explosiones en Teherán, Mashhad, Isfahán y otras ciudades.",
+      "No hay un balance independiente de víctimas.",
+    ],
+    body: `[HECHO] Estados Unidos e Israel lanzaron el viernes 1 de enero una nueva ofensiva conjunta contra Irán, según The Washington Post, CNN y Proceso. Ya era la madrugada del sábado en Teherán. Los ataques terminan con una pausa de meses en la guerra que empezó en febrero de 2026.
+
+[DECLARACIÓN: Donald Trump] El presidente escribió en su red social que Estados Unidos atacó a Irán con misiles, aviones y drones. Llamó a la Guardia Revolucionaria un «cáncer» que debe ser erradicado, según Jewish Insider y ANI.
+
+[DECLARACIÓN: Comando Central de EE. UU.] El mando militar anunció el inicio de «operaciones de combate mayores» contra la Guardia Revolucionaria y dijo que continúan, según Middle East Eye y ABC News.
+
+## Qué atacaron
+
+[DECLARACIÓN: ejército de Israel] La primera oleada apuntó a mandos militares, sitios de lanzamiento de misiles y defensas aéreas en el centro y el oeste del país, según The Washington Post y The Defense Post. Israel llama a la campaña «True Alliance» (Alianza Verdadera).
+
+[HECHO] Funcionarios estadounidenses agregaron a la lista instalaciones nucleares, depósitos de drones y misiles, y sitios donde sospechan que se desarrollan armas químicas, según CNN y The Washington Post. Son afirmaciones de una de las partes y no han sido verificadas.
+
+[HECHO] Hubo explosiones en Teherán, Mashhad e Isfahán, entre otras ciudades, según CNN Chile, que cita a la televisión estatal iraní, y Proceso.
+
+## El líder supremo
+
+[EN DESARROLLO] Israel intentó matar a Mojtaba Jamenei en Mashhad, según Axios y la agencia AP, que citan a personas con conocimiento de la operación. Ningún gobierno ha confirmado si estaba ahí ni cuál es su estado.
+
+[HECHO] Jamenei asumió el cargo después de que su padre, Alí Jamenei, murió en un bombardeo el primer día de la guerra, hace diez meses.
+
+## Las víctimas
+
+[EN DESARROLLO] La agencia iraní Fars reporta al menos dos muertos y unos 20 heridos en Mashhad, donde cayeron dos edificios de viviendas. CNN Chile y La Tercera recogen ese dato, que tiene un solo origen y puede cambiar.
+
+## De «nada inminente» al ataque
+
+[HECHO] La noche del 31 de diciembre, Trump dijo a la prensa que no había «nada inminente», como informamos. Axios reportó después que ese mismo jueves tomó la decisión de atacar; Fox News y CiberCuba recogieron la versión.
+
+[ANÁLISIS] La frase funcionó como distracción, fuera o no esa la intención. El costo es que la palabra de Washington pesará menos la próxima vez que pida una tregua o una negociación.
+
+[ANÁLISIS] También queda en duda la visita de cinco cancilleres de la región a Teherán, planeada para el domingo.
+
+## Qué sigue
+
+[HECHO] Trump anunció una conferencia de prensa para la mañana del sábado en Mar-a-Lago, según ABC News y The Hill. ABC la ubica a las 9:00 de Washington, las 8:00 en el centro de México.
+
+[EN DESARROLLO] La operación duraría varios días más, según fuentes de CNN. Un funcionario israelí habló de «un periodo largo».`,
+    context: "La guerra empezó el 28 de febrero de 2026. Después hubo una tregua frágil, un bloqueo naval estadounidense y ataques repetidos a barcos en el estrecho de Ormuz.",
+    whyItMatters: "Es el mayor salto de la guerra en meses y pone en riesgo el paso de petróleo por el golfo Pérsico.",
+    consequences: "Irán ya respondió con misiles. El conflicto puede alcanzar a los países árabes del Golfo y empujar el precio de la energía cuando abran los mercados.",
+    mexicoImpact: "México importa combustibles, y las gasolinas empezaron el año sin estímulo fiscal.",
+    mapEvent: { lat: 35.6892, lng: 51.389, kind: "conflicto", label: "Teherán, Irán" },
+    sources: [
+      src("The Washington Post — Live updates: U.S. and Israel hit Iran with fresh strikes", "https://www.washingtonpost.com/national-security/2027/01/01/live-updates-us-israel-hit-iran-with-fresh-strikes/"),
+      src("CNN — US and Israel launch renewed airstrikes against Iran: Live updates", "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"),
+      src("Proceso — Trump confirma nuevos bombardeos de EU e Israel contra Irán", "https://www.proceso.com.mx/internacional/2027/1/1/trump-confirma-nuevos-bombardeos-de-eu-e-israel-contra-iran-386535.html"),
+      src("Jewish Insider — Trump calls for eradication of IRGC as U.S., Israel launch renewed strikes across Iran", "https://jewishinsider.com/2027/01/trump-calls-for-eradication-of-irgc-as-u-s-israel-launch-renewed-strikes-across-iran/"),
+      src("ANI — Trump calls Iran's IRGC «cancer» that must be «eradicated»", "https://www.aninews.in/news/world/us/trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran20270102052426/"),
+      src("Middle East Eye — Centcom says «major combat operations» against IRGC underway", "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-major-combat-operations-against-irgc-underway"),
+      src("ABC News — Iran live updates: US strikes Iran in launch of «major combat operations»", "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"),
+      src("The Defense Post — US, Israel Resume Major Strikes on Iran in Joint Operation «True Alliance»", "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/"),
+      src("AP (vía KOB 4) — US and Israel launch joint campaign against Iran as unpopular war intensifies anew", "https://www.kob.com/news/top-news/israel-targeted-supreme-leader-ayatollah-mojtaba-khamenei-and-other-senior-leaders-in-new-iran-strikes-ap-sources-say/"),
+      src("Axios — U.S. and Israel launch major strikes against Iran", "https://axios.com/2027/01/01/us-strikes-iran-major-combat"),
+      src("The Jerusalem Post — Joint US-Israel strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei", "https://www.jpost.com/middle-east/iran-news/article-920072"),
+      src("CNN Chile — Reportan explosiones en al menos 12 ciudades de Irán y dos muertos en Mashhad", "https://www.cnnchile.com/mundo/iran-explosiones-teheran-mashhad-muertos-corte-internet/"),
+      src("La Tercera (vía Kiosk News) — Medios iraníes informan de al menos dos muertos y 20 heridos en ataques contra Mashhad", "https://kiosknews.app/article/1feb831676397f59"),
+      src("Fox News — US launches new strikes against Iran, escalating pressure on Tehran", "https://foxnews.com/live-news/us-launches-new-strikes-against-iran-escalating-pressure-on-tehran"),
+      src("CiberCuba — EE. UU. e Israel reanudan los ataques contra Irán", "https://www.cibercuba.com/noticias/2027-01-02-u1-e199291-s27061-nid349947-eeuu-israel-reanudan-ataques-contra-iran-teheran"),
+      src("The Hill — Trump will address US strikes against Iran in morning press conference", "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", eventDate: "2027-01-02T00:30:00Z", slug: "iran-responde-misiles-israel-emiratos-explosiones-dubai-ben-gurion-cerrado-espacio-aereo-2-enero-2027", kind: "noticia", featured: true,
+    title: "Irán responde con misiles contra Israel; suenan las defensas en Dubái y cierran espacios aéreos",
+    subtitle: "Israel suspendió los vuelos de pasajeros y cerró el aeropuerto Ben Gurión. Emiratos Árabes Unidos dice que interceptó amenazas contra su territorio.",
+    category: "medio-oriente", regions: ["medio-oriente"], countries: ["IRN", "ISR", "ARE"], tags: ["Irán", "Israel", "Dubái", "Emiratos Árabes Unidos", "misiles", "Ben Gurión", "espacio aéreo", "vuelos"],
+    summary: [
+      "Los primeros reportes en Israel hablan de heridos leves, lastimados al correr a los refugios.",
+      "Irán también cerró su espacio aéreo.",
+      "La situación del aeropuerto de Dubái no está confirmada.",
+    ],
+    body: `[HECHO] Irán lanzó misiles balísticos contra Israel horas después del inicio de la ofensiva de Estados Unidos e Israel, según The Times of Israel, JNS y Univision. Se escucharon explosiones en Tel Aviv.
+
+[DECLARACIÓN: Guardia Revolucionaria de Irán] El cuerpo militar afirmó que responde con misiles y drones contra objetivos de los dos países, según The Washington Post y BD24Live.
+
+## Heridos en Israel
+
+[HECHO] Decenas de personas sufrieron lesiones leves al correr hacia los refugios, según The Times of Israel y BD24Live, que citan al servicio de emergencias Magen David Adom.
+
+[EN DESARROLLO] El número cambia según la hora del reporte, así que no damos una cifra única. En los primeros balances no aparecían heridos por impacto directo.
+
+## Alarma en Dubái
+
+[DECLARACIÓN: Ministerio de Defensa de Emiratos Árabes Unidos] El gobierno informó que detectó una amenaza contra el país y que los estruendos se debían a sus defensas aéreas, según The Washington Post y Clash Report. El Folio y La Nación también reportaron la alerta.
+
+[ANÁLISIS] Una interceptación no significa que un misil haya caído en la ciudad. Hasta ahora no encontramos confirmación de daños ni de víctimas en Dubái.
+
+## Los vuelos
+
+[HECHO] Israel cerró el aeropuerto Ben Gurión hasta nuevo aviso y suspendió los vuelos de pasajeros, según Ynet, Univision y Nacionale.
+
+[HECHO] Irán también cerró su espacio aéreo, según The Contrail y Deep Arrival.
+
+[EN DESARROLLO] Sobre Dubái hay versiones opuestas. Un sitio especializado reportó desvíos y cierre del espacio aéreo emiratí; Clash Report no halló ningún aviso oficial del aeropuerto ni de la aerolínea Emirates.
+
+[ANÁLISIS] Si tiene un viaje con escala en Dubái, Abu Dabi o Doha, confirme con su aerolínea antes de salir. Una escala en el Golfo puede retrasarse aunque el aeropuerto siga abierto, porque los aviones deben rodear Irán.
+
+## Qué significa
+
+[ANÁLISIS] Irán ya atacó a países del Golfo durante los primeros meses de la guerra. Volver a hacerlo presiona a gobiernos que no lanzaron esta ofensiva y que pedían negociar. También acerca el conflicto a instalaciones de petróleo y gas.
+
+[DECLARACIÓN: Donald Trump] El presidente advirtió que un ataque iraní contra la energía de la región tendría como respuesta golpes contra la energía y la economía de Irán, según Jewish Insider y ANI.
+
+## Qué sigue
+
+[ANÁLISIS] Las próximas horas dirán si Irán mantiene las oleadas y si apunta a bases estadounidenses o a refinerías. Ese sería el paso que más afectaría a los consumidores fuera de la región.`,
+    context: "Entre marzo y abril de 2026, Irán lanzó misiles y drones contra Emiratos Árabes Unidos y otros países del Golfo, en respuesta a la primera campaña de Estados Unidos e Israel.",
+    whyItMatters: "Dubái es uno de los grandes centros de conexión aérea del mundo, y el Golfo concentra parte de la producción mundial de petróleo.",
+    consequences: "Puede haber cancelaciones en cadena, seguros más caros para barcos y aviones, y nuevas represalias.",
+    mexicoImpact: "Los mexicanos con viajes o familiares en la región deben seguir los avisos de la Cancillería y de las embajadas. Un petróleo más caro también encarecería los combustibles importados.",
+    mapEvent: { lat: 32.0853, lng: 34.7818, kind: "conflicto", label: "Tel Aviv, Israel" },
+    sources: [
+      src("The Times of Israel — US and Israel launch major airstrikes at Iranian leaders; Iran fires ballistic missile salvos at Israel", "https://www.timesofisrael.com/liveblog-january-2-2027/"),
+      src("The Times of Israel — Dozens treated for minor injuries amid attacks", "https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks/"),
+      src("JNS — U.S., Israel launch joint offensive; Iran fires missile salvos in retaliation", "https://www.jns.org/u-s-israel-launch-joint-offensive-against-islamic-republic-iran-fires-missile-salvos-in-retaliation"),
+      src("Univision — Trump confirma nuevos ataques contra Irán; Israel cierra su espacio aéreo y suspende vuelos", "https://www.univision.com/shows/noticiero-univision/trump-confirma-ataques-de-eeuu-e-israel-contra-iran-y-reaviva-conflicto-en-medio-oriente-video"),
+      src("BD24Live — Over 40 injured in Israel while rushing to shelters", "https://www.bd24live.com/over-40-injured-in-israel-while-rushing-to-shelters-amid-fears-of-iranian-attack/"),
+      src("The Washington Post — Live updates: U.S. and Israel hit Iran with fresh strikes", "https://www.washingtonpost.com/national-security/2027/01/01/live-updates-us-israel-hit-iran-with-fresh-strikes/"),
+      src("Clash Report — Dubai Explosions: UAE Detects Missile Threat, Cites Air Defenses", "https://clashreport.com/world/articles/explosions-heard-in-dubai-as-air-raid-sirens-sound-across-the-city-n758ec0ba29"),
+      src("El Folio — Explosiones en Dubái tras el ataque a Irán: alerta aérea", "https://elfolio.es/explosiones-en-dubai-tras-el-ataque-a-iran/"),
+      src("La Nación — Ataque de Estados Unidos e Israel a Irán, en vivo", "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/"),
+      src("Ynet — Israel closes airspace and shuts down Ben Gurion Airport following strikes on Iran", "https://www.ynetnews.com/article/s1aeynsfmg"),
+      src("Nacionale — Are flights to Israel cancelled after the Iran strikes?", "https://www.nacionale.com/en/articles/are-flights-to-israel-cancelled-iran-strikes-ben-gurion-closed-airspace-dubai-doha"),
+      src("The Contrail — Israel, Iran and Iraq Airspace: Flights Suspended Jan. 1", "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/"),
+      src("Deep Arrival — Iran Airspace Closed January 2: What Dubai and Doha Flyers Need", "https://deeparrival.com/news/iran-airspace-closed-january-2-2027-dubai-doha-flights/"),
+      src("The Aviation Hub — Dubai Flights Divert as Crews Told UAE Airspace Is Closed", "https://theaviationhub.co.uk/dubai-abu-dhabi-flights-divert-uae-airspace-closed/"),
+      src("Jewish Insider — Trump calls for eradication of IRGC", "https://jewishinsider.com/2027/01/trump-calls-for-eradication-of-irgc-as-u-s-israel-launch-renewed-strikes-across-iran/"),
+      src("ANI — Trump calls Iran's IRGC «cancer» that must be «eradicated»", "https://www.aninews.in/news/world/us/trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran20270102052426/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Medio Oriente",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", slug: "democratas-schumer-jeffries-votacion-poderes-de-guerra-iran-nuevo-congreso-3-enero-thune-respalda", kind: "noticia",
+    title: "Los demócratas prometen votar contra la guerra en Irán en cuanto asuman el control del Congreso",
+    subtitle: "Schumer y Jeffries toman el mando el domingo. El líder republicano del Senado, John Thune, respalda los ataques.",
+    category: "geopolitica", regions: ["estados-unidos-canada", "medio-oriente"], countries: ["USA", "IRN"], tags: ["Congreso de EE. UU.", "poderes de guerra", "Schumer", "Jeffries", "Thune", "Irán", "Cuba"],
+    summary: [
+      "La Cámara baja prevé votar a principios de la próxima semana.",
+      "Habrá dos resoluciones: una sobre Irán y otra sobre Cuba.",
+      "Un intento vinculante fracasó en el Senado en julio.",
+    ],
+    body: `[HECHO] Los líderes demócratas Chuck Schumer y Hakeem Jeffries prometieron actuar para terminar la guerra con Irán, horas después de que Estados Unidos e Israel reanudaron los bombardeos, según The Hill y Axios.
+
+[DECLARACIÓN: Hakeem Jeffries] Calificó la guerra de «imprudente y costosa», según The Hill y The Post Millennial. Dijo que la Cámara de Representantes votará una resolución de poderes de guerra a inicios de la próxima semana.
+
+[DECLARACIÓN: Chuck Schumer] Afirmó que la nueva mayoría del Senado usará las herramientas que le da la Constitución para frenar al presidente, según The Hill y KCRA.
+
+## Qué cambia el domingo
+
+[HECHO] El nuevo Congreso se instala el 3 de enero con mayoría demócrata en las dos cámaras. Jeffries será presidente de la Cámara baja y Schumer, líder de la mayoría en el Senado.
+
+[HECHO] La agenda de la primera semana incluye dos votaciones de este tipo, una sobre Irán y otra sobre Cuba. La de Cuba se prevé para el 5 de enero, como informamos.
+
+## La otra postura
+
+[HECHO] John Thune, líder republicano en el Senado, apoyó la decisión de Trump, según KCRA y The World Signal.
+
+## Por qué no será fácil
+
+[HECHO] El año pasado, las dos cámaras aprobaron en junio una resolución sobre todo simbólica para detener las operaciones en Irán. En julio, el Senado bloqueó una versión vinculante.
+
+[ANÁLISIS] Tener mayoría permite poner el tema a votación, pero no garantiza el resultado final. Trump puede vetar la medida, y superar un veto exige dos tercios de cada cámara. Sin votos republicanos, no alcanza.
+
+[ANÁLISIS] El dinero es la otra vía. El Congreso puede limitar fondos para la guerra, aunque eso abre un debate delicado: pocos legisladores quieren parecer que abandonan a los soldados en plena operación.
+
+## Qué significa
+
+[ANÁLISIS] Trump lanzó la ofensiva dos días antes de perder el control del Capitolio. Con las operaciones en marcha, los demócratas ya no discutirán si se debe empezar, sino cómo parar, y eso es más difícil.
+
+## Qué sigue
+
+[EN DESARROLLO] Los líderes no han precisado si además usarán la ley de gasto. Tampoco hay fecha confirmada para una votación en el Senado.`,
+    context: "La Resolución de Poderes de Guerra de 1973 obliga al presidente a informar al Congreso sobre el uso de la fuerza y da a los legisladores un mecanismo para exigir la retirada.",
+    whyItMatters: "Será la primera prueba de fuerza entre Trump y el nuevo Congreso, con dos conflictos abiertos a la vez.",
+    consequences: "Una votación con apoyo de algunos republicanos aumentaría el costo político de prolongar la guerra, aunque haya veto.",
+    mexicoImpact: "Indirecto. La resolución sobre Cuba interesa a México, que pidió evitar nuevas acciones militares en la isla.",
+    mapEvent: { lat: 38.8899, lng: -77.0091, kind: "diplomacia", label: "Capitolio, Washington D. C." },
+    sources: [
+      src("The Hill — Jeffries, Schumer vow to end «reckless» war after renewed Iran strikes", "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"),
+      src("Axios — Democrats, poised for new power, slam fresh Iran strikes", "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"),
+      src("KCRA — Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran", "https://www.kcra.com/article/iran-isreal-congress-responds/74828407"),
+      src("The Post Millennial — Jeffries, Schumer vow to end Iran war «early next week»", "https://thepostmillennial.com/news/jeffries-schumer-vow-to-end-iran-war-early-next-week"),
+      src("The World Signal — Democrats Pledge to Halt Iran Strikes as New Congress Opens", "https://theworldsignal.com/article/democrats-pledge-to-halt-iran-strikes-as-new-congress-opens"),
+      src("CBS News — Democrats want to force Trump to end the Iran war when they take Congress. Can they?", "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Geopolítica",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", eventDate: "2026-12-31T23:30:00Z", slug: "trump-arancel-35-por-ciento-autos-autopartes-canada-carney-t-mec-mexico-sin-cambio", kind: "noticia", featured: true,
+    title: "Trump sube a 35% el arancel a autos y autopartes de Canadá; Carney lo acusa de violar el T-MEC",
+    subtitle: "La medida no cambia las tasas para México, pero golpea una industria que cruza las tres fronteras. Aún no tiene fecha exacta de inicio.",
+    category: "comercio", regions: ["estados-unidos-canada", "mexico"], countries: ["USA", "CAN", "MEX"], tags: ["aranceles", "Canadá", "Carney", "T-MEC", "autopartes", "industria automotriz", "Trump"],
+    summary: [
+      "La tasa pasa de 25% a 35%.",
+      "Los autos que cumplen el T-MEC pagan solo por el contenido que no es estadounidense.",
+      "Canadá advierte que responderá.",
+    ],
+    body: `[HECHO] Donald Trump firmó el 31 de diciembre una proclamación que eleva de 25% a 35% el arancel a los autos de pasajeros y las autopartes de Canadá, según NPR, CBS News y Yahoo Finanzas.
+
+[HECHO] Hay un alivio para los productos que cumplen las reglas del T-MEC: el cobro se aplica solo sobre el valor del contenido que no es estadounidense, según los mismos reportes.
+
+## Cuándo empieza
+
+[HECHO] La proclamación no da una fecha. El aumento entrará en vigor dentro de la semana siguiente a que el Departamento de Comercio publique el aviso en el Registro Federal, según Fox Business y Empresa Exterior. Hasta la noche del jueves no se había publicado.
+
+## Por qué Canadá
+
+[DECLARACIÓN: gobierno de Estados Unidos] La Casa Blanca presenta el alza como respuesta a los gravámenes canadienses contra la industria automotriz estadounidense, según Fox Business y NBC News.
+
+[HECHO] Trump había amenazado antes con llegar a 50%, así que el aumento final quedó por debajo.
+
+## La respuesta de Ottawa
+
+[DECLARACIÓN: Mark Carney] El primer ministro canadiense dijo que la medida es injustificada y viola las obligaciones de Estados Unidos en el T-MEC, según Diario de Yucatán y Misión Política. Aseguró que no dudará en tomar medidas para proteger a los trabajadores.
+
+## Qué pasa con México
+
+[HECHO] La proclamación se dirige a productos canadienses y no fija tasas nuevas para los vehículos o las piezas hechos en México.
+
+[ANÁLISIS] Eso no lo deja a salvo. Una pieza puede pasar por los tres países antes de llegar a un auto terminado. Si una planta de Ontario reduce turnos, sus proveedores en Coahuila, Guanajuato o Nuevo León pueden perder pedidos.
+
+[ANÁLISIS] También puede haber un beneficio limitado: algunas empresas podrían mover producción a México para evitar la tasa más alta. Esos cambios tardan años, y pocas invertirán mientras no sepan qué tratado tendrán.
+
+## Qué significa
+
+[ANÁLISIS] En una misma semana, Washington anunció o aplicó alzas al cobre refinado, los muebles, los gabinetes y los autos canadienses. El mensaje para México es claro: cumplir el T-MEC reduce el golpe, pero ya no asegura la exención.
+
+## Qué sigue
+
+[ANÁLISIS] Hay que vigilar el aviso en el Registro Federal, la represalia que elija Canadá y la postura del gobierno mexicano. No encontramos todavía un pronunciamiento de la Secretaría de Economía.`,
+    context: "Estados Unidos cobra aranceles a los autos importados desde 2025 por motivos de seguridad nacional. Canadá respondió entonces con gravámenes a vehículos estadounidenses.",
+    whyItMatters: "El sector automotriz es el más integrado de Norteamérica y uno de los principales empleadores industriales de México.",
+    consequences: "Puede encarecer autos en Estados Unidos, provocar represalias de Canadá y complicar la negociación del tratado.",
+    mexicoImpact: "Sin cambio directo de tasas. El riesgo está en los pedidos de autopartes y en la confianza en las reglas del T-MEC.",
+    mapEvent: { lat: 42.3149, lng: -83.0364, kind: "tension", label: "Windsor, Ontario, polo automotriz canadiense (ubicación de referencia)" },
+    sources: [
+      src("NPR — The U.S. now has 35% tariffs on Canadian vehicles and auto parts", "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"),
+      src("CBS News — Trump raises U.S. tariffs on Canadian cars and auto parts to 35%", "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"),
+      src("Fox Business — Trump hikes tariffs on Canadian cars and auto parts to 35%", "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"),
+      src("NBC News — Trump to slap 35% tariff on Canadian cars and auto parts", "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"),
+      src("Yahoo Finanzas — Trump sube a 35% el arancel a los autos y autopartes importados de Canadá", "https://es-us.finanzas.yahoo.com/noticias/trump-sube-35-arancel-autos-010800156.html"),
+      src("Empresa Exterior — Estados Unidos eleva al 35% los aranceles a vehículos y autopartes de Canadá", "https://empresaexterior.com/estados-unidos-eleva-al-35-los-aranceles-a-los-vehiculos-y-autopartes-de-canada-y-grava-el-cobre-refinado/"),
+      src("Diario de Yucatán — Primer ministro de Canadá acusa a EE. UU. de violar el T-MEC", "https://www.yucatan.com.mx/mundo/2026/12/31/primer-ministro-de-canada-acusa-a-ee-uu-de-violar-el-t-mec-por-aranceles-a-automoviles.html"),
+      src("Misión Política — Carney acusa a EU de violar el T-MEC con arancel de 35%", "https://misionpolitica.com/2026/12/31/carney-acusa-a-eu-de-violar-el-t-mec-con-arancel-de-35-a-autos-canadienses-y-advierte-que-canada-respondera/"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Comercio",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", slug: "homicidios-dolosos-mexico-2026-cierre-16625-victimas-preliminar-45-5-diarios-por-que-no-coinciden-cifras", kind: "noticia", featured: true,
+    title: "México cierra 2026 con 16,625 víctimas de homicidio doloso, según el conteo preliminar",
+    subtitle: "Son 45.5 al día en promedio. Otro cálculo, con los reportes diarios del gobierno, da 15,047: explicamos la diferencia.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["homicidios dolosos", "Secretariado Ejecutivo", "SSPC", "Gabinete de Seguridad", "violencia", "Guanajuato", "Sinaloa"],
+    summary: [
+      "Diciembre sumó 1,152 víctimas, unas 37 por día.",
+      "Entre enero y noviembre, unas tres de cada cuatro murieron por arma de fuego.",
+      "El dato definitivo puede cambiar.",
+    ],
+    body: `[HECHO] México registró 16,625 víctimas de homicidio doloso en 2026, según el conteo preliminar que publicaron Periódico AM, Debate y El Sur de Acapulco. El promedio fue de 45.5 al día.
+
+## Cómo se llega a esa cifra
+
+[HECHO] El total suma dos fuentes oficiales: 15,473 víctimas de enero a noviembre, según el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, y 1,152 de diciembre, según el Gabinete de Seguridad.
+
+[HECHO] Expansión Política publicó otro número: 15,047 víctimas en todo el año. Lo obtuvo con los reportes diarios de la Secretaría de Seguridad. Coincide en las 1,152 de diciembre.
+
+[ANÁLISIS] La diferencia, de 1,578 víctimas, no significa que alguien mienta. El reporte diario es un primer corte. Después, las fiscalías agregan casos, por ejemplo cuando un herido muere en el hospital o una investigación cambia de delito. Por eso el conteo mensual suele ser mayor.
+
+## Diciembre, por debajo del promedio
+
+[HECHO] El último mes promedió unas 37 víctimas al día, menos que las 45.5 del año.
+
+[ANÁLISIS] Hay que leerlo con cuidado: diciembre todavía se mide con el reporte diario, que tiende a quedarse corto. Parte de la baja puede desaparecer cuando se publique el dato consolidado.
+
+## Dónde ocurre
+
+[HECHO] Guanajuato y Sinaloa están entre los estados con más víctimas de enero a noviembre, junto con Baja California, Chihuahua y el Estado de México, según El Diario de Chihuahua e Infobae México.
+
+[EN DESARROLLO] El orden cambia según la base de datos, así que no damos una lista única.
+
+[HECHO] Sinaloa repuntó en el último trimestre, según El Diario de Chihuahua, La Nigua y Debate. Los últimos días de diciembre fueron especialmente violentos en Mazatlán, como informamos.
+
+## Lo que dice el gobierno
+
+[DECLARACIÓN: gobierno federal] En su informe del 9 de diciembre, aseguró que el promedio diario de homicidios bajó 51% entre septiembre de 2024 y noviembre de 2026, según Diario Puntual y Plaza de Armas.
+
+[ANÁLISIS] Esa baja compara un mes con otro. No dice cuánto cambió el año completo, ni incluye desapariciones, que se registran aparte. Para medir la violencia hacen falta los dos datos.
+
+## Qué sigue
+
+[HECHO] Las cifras son preliminares y pueden modificarse, advierte Debate.
+
+[ANÁLISIS] Cuando el Secretariado publique diciembre en sus propias tablas se podrá comparar 2026 con 2025 usando el mismo método.`,
+    context: "En México hay dos conteos oficiales: el reporte diario, que reúne información rápida de fiscalías y autoridades federales, y el mensual del Secretariado Ejecutivo, basado en carpetas de investigación.",
+    whyItMatters: "Es la medida más citada para evaluar la estrategia de seguridad del gobierno.",
+    consequences: "El balance alimentará el debate político de 2027, año de elecciones intermedias.",
+    mexicoImpact: "Directo. Aun con la tendencia a la baja que reporta el gobierno, murieron asesinadas más de 45 personas al día.",
+    mapEvent: { lat: 19.4326, lng: -99.1332, kind: "evento", label: "México (dato nacional)" },
+    sources: [
+      src("Periódico AM — Homicidio doloso en México 2026: 16 mil 625 víctimas preliminares", "https://www.am.com.mx/nacional/2027/01/01/homicidio-doloso-en-mexico-cierra-2026-con-16-mil-625-victimas-1883177.html"),
+      src("Debate — México cierra 2026 con más de 16 mil homicidios: promedio de 45.5 diarios", "https://www.debate.com.mx/estados/mexico-cierra-2026-con-mas-de-16-mil-homicidios-promedio-d-45.5-diarios-20270101-0111.html"),
+      src("El Sur de Acapulco — Cierra México 2026 con 16 mil 625 homicidios dolosos", "https://suracapulco.mx/cierra-mexico-2026-con-16-mil-625-homicidios-dolosos/"),
+      src("Expansión Política — México registra 15,047 homicidios dolosos en 2026; diciembre cerró con 1,152 víctimas", "https://politica.expansion.mx/mexico/2027/01/01/mexico-homicidios-dolosos-2026-balance-anual"),
+      src("El Diario de Chihuahua — Cierra México 2026 con más de 16 mil homicidios", "https://www.eldiariodechihuahua.mx/nacional/2027/jan/01/cierra-mexico-2026-con-mas-de-16-mil-homicidios-870200.html"),
+      src("Infobae México — México cierra 2026 con 47 homicidios dolosos en el último día del año", "https://www.infobae.com/mexico/2027/01/02/mexico-cierra-2026-con-47-homicidios-dolosos-en-el-ultimo-dia-del-ano-el-total-anual-llega-a-mas-de-16-mil-victimas/"),
+      src("Plaza de Armas — Cierra México 2026 con más de 16 mil homicidios", "https://plazadearmas.com.mx/cierra-mexico-2026-con-mas-de-16-mil-homicidios/"),
+      src("La Nigua — México cerró 2026 con 16 mil 625 víctimas; Sinaloa repuntó al final del año", "https://lanigua.com.mx/mexico-cerro-2026-con-16-mil-625-victimas-sinaloa-repunto-al-final-del-ano/"),
+      src("Debate — Sinaloa 2026: segundo lugar en homicidios y repunte en octubre", "https://www.debate.com.mx/estados/sinaloa-2026-segundo-lugar-en-homicidios-y-repunte-en-octubre-20261231-0190.html"),
+      src("Diario Puntual — Sheinbaum destaca disminución de 51% en homicidios dolosos", "https://diariopuntual.com/nacional/2026/12/09/14016/sheinbaum-destaca-disminucion-de-51-en-homicidios-dolosos"),
+    ],
+    authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", eventDate: "2026-12-31T16:00:00Z", slug: "mazatlan-marina-detiene-el-circo-presunto-jefe-regional-los-chapos-sur-sinaloa-homicidios", kind: "noticia",
+    title: "Detienen en Mazatlán a «El Circo», presunto jefe regional de Los Chapos",
+    subtitle: "La Marina lo vincula con la planeación de ataques recientes en el puerto. Está a disposición de la FGR y se presume inocente.",
+    category: "seguridad", regions: ["mexico"], countries: ["MEX"], tags: ["Mazatlán", "Sinaloa", "El Circo", "Los Chapos", "La Mayiza", "Marina", "FGR"],
+    summary: [
+      "Se trata de Pedro Arturo «N».",
+      "Se aseguraron armas y dosis de presunta droga.",
+      "La captura llega tras varios días de asesinatos en el puerto.",
+    ],
+    body: `[HECHO] La Secretaría de Marina detuvo en Mazatlán, Sinaloa, a Pedro Arturo «N», alias «El Circo», según La Jornada, Proceso y El Financiero. En el operativo participaron la Secretaría de Seguridad y la Fiscalía General de la República.
+
+[DECLARACIÓN: Secretaría de Marina] Las autoridades lo identifican como presunto jefe operativo regional de Los Chapos, también llamados Los Chapitos, en el sur de Sinaloa. Es una facción del Cártel de Sinaloa.
+
+[HECHO] El gobierno anunció la captura el 31 de diciembre. Los medios no coinciden en si ocurrió ese día o el 30.
+
+## Qué se investiga
+
+[HECHO] Se busca determinar si participó en la planeación de homicidios y ataques armados recientes en el puerto, según El Financiero y El Imparcial.
+
+[HECHO] Durante la detención se aseguraron armas y dosis de presuntos narcóticos, según Excélsior y Enfoque Noticias.
+
+[EN DESARROLLO] Una línea de investigación apunta a una venganza. El 29 de diciembre resultó herida una mujer identificada como su presunta pareja, y hubo tres detenidos por ese ataque, según Excélsior y El Universal. Las autoridades no han probado que eso explique los asesinatos.
+
+## El contexto
+
+[HECHO] El gobierno envió unos 3,000 elementos a Mazatlán el 29 de diciembre, después de dos días con más de una decena de homicidios cada uno, como informamos. Entre las víctimas hubo una familia con dos menores.
+
+[HECHO] Los Chapos y La Mayiza, las dos facciones del Cártel de Sinaloa, pelean por el control del estado desde septiembre de 2024.
+
+## Qué significa
+
+[ANÁLISIS] La detención permite al gobierno mostrar un resultado rápido tras una semana crítica. Pero sacar de la calle a un mando regional no siempre reduce la violencia. A veces abre una disputa por ocupar su lugar o provoca represalias.
+
+[ANÁLISIS] Además, casi todo lo publicado parte de un mismo comunicado oficial. Falta conocer las pruebas que presente la Fiscalía y la versión de la defensa.
+
+## Qué sigue
+
+[HECHO] La Fiscalía General de la República debe definir su situación jurídica. No encontramos reportes de una audiencia ante un juez.
+
+[ANÁLISIS] Los datos de las próximas semanas en Mazatlán, que se acerca a su temporada de Carnaval, mostrarán si el refuerzo y la captura cambian algo para quienes viven ahí.`,
+    context: "La disputa interna del Cártel de Sinaloa comenzó tras la captura en Estados Unidos de Ismael «El Mayo» Zambada, en julio de 2024.",
+    whyItMatters: "Mazatlán es el principal destino turístico de Sinaloa y fue el centro de la violencia del estado al cierre del año.",
+    consequences: "Puede debilitar por un tiempo a una de las facciones o desatar una pelea por el mando local.",
+    mexicoImpact: "Directo para los habitantes y visitantes del sur de Sinaloa.",
+    mapEvent: { lat: 23.2494, lng: -106.4111, kind: "evento", label: "Mazatlán, Sinaloa" },
+    sources: [
+      src("La Jornada — Detienen a «El Circo», jefe regional de «Los Chapos» en Mazatlán", "https://jornada.com.mx/noticia/2026/12/31/politica/el-circo-jefe-regional-de-los-chapos-fue-detenido-en-mazatlan-sinaloa"),
+      src("Proceso — ¿Quién es «El Circo»? Esto se sabe sobre el jefe regional de Los Chapos", "https://proceso.com.mx/nacional/2026/12/31/quien-es-el-circo-esto-se-sabe-sobre-el-jefe-regional-de-los-chapos-detenido-en-mazatlan-386462.html"),
+      src("El Financiero — Detienen a «El Circo»; planeaba y coordinaba homicidios en Mazatlán", "https://www.elfinanciero.com.mx/nacional/2026/12/31/detienen-a-el-circo-jefe-regional-de-los-chapos-planeaba-y-coordinaba-homicidios-en-mazatlan/"),
+      src("El Imparcial — Detienen a «El Circo», presunto jefe regional de Los Chapos en el sur de Sinaloa", "https://www.elimparcial.com/mexico/2026/12/31/detienen-a-el-circo-presunto-jefe-regional-de-los-chapos-en-mazatlan-por-su-posible-relacion-con-la-coordinacion-de-ataques-vinculados-con-homicidios-recientes/"),
+      src("Excélsior — Marina detiene en Mazatlán a «El Circo», operador de Los Chapos", "https://www.excelsior.com.mx/nacional/detienen-mazatlan-circo-operador-chapos-sinaloa"),
+      src("El Universal — «El Circo» habría lanzado ofensiva a «La Mayiza» en venganza por su novia", "https://www.eluniversal.com.mx/nacion/el-circo-senalado-por-ola-de-violencia-en-mazatlan-habria-lanzado-ofensiva-a-la-mayiza-en-venganza-por-su-novia/"),
+      src("Enfoque Noticias — Detienen en Mazatlán a «El Circo», presunto jefe operativo de Los Chapos", "https://enfoquenoticias.com.mx/noticias/detienen-en-mazatlan-a-el-circo-presunto-jefe-operativo-de-los-chapos"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Seguridad",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", eventDate: "2026-12-31T22:00:00Z", slug: "trump-revive-ley-control-comunista-1954-aliados-cuba-estados-unidos-dsa-codepink-libertad-expresion", kind: "noticia",
+    title: "Trump revive una ley anticomunista de 1954 contra supuestos aliados de Cuba dentro de Estados Unidos",
+    subtitle: "El memorando pide al Departamento de Justicia evaluar acciones legales. No nombra a nadie, pero ya recibe críticas por sus efectos en la libertad de expresión.",
+    category: "geopolitica", regions: ["estados-unidos-canada", "america-latina"], countries: ["USA", "CUB"], tags: ["Trump", "Cuba", "Ley de Control Comunista", "DSA", "CodePink", "Departamento de Justicia", "libertad de expresión"],
+    summary: [
+      "La orden es del 31 de diciembre, tres días después del ataque a La Habana.",
+      "Pide dar prioridad a una ley de la Guerra Fría.",
+      "No ordena arrestos ni declara comunista a ningún grupo.",
+    ],
+    body: `[HECHO] Donald Trump firmó el 31 de diciembre un memorando que pide al Departamento de Justicia dar prioridad a la Ley de Control Comunista de 1954 contra personas y organizaciones con supuestos vínculos con el gobierno de Cuba, según Fox News, Axios y Latin Times.
+
+[HECHO] El documento no menciona a ninguna persona ni agrupación, ni explica qué cuenta como vínculo, según los reportes consultados. El fiscal general, Todd Blanche, debe revisar si hay base legal para actuar.
+
+[DECLARACIÓN: Donald Trump] En su red social dijo que busca impedir que organizaciones «extremistas o sediciosas» conspiren con el régimen comunista de Cuba, según los medios que reprodujeron el mensaje.
+
+## Quién está en la mira
+
+[HECHO] La prensa estadounidense menciona a los Socialistas Democráticos de América (DSA). Politico informó primero que el gobierno estudiaba usar la ley contra ellos, según Axios; The Intercept también los señala como posible objetivo.
+
+[HECHO] Un informe del Departamento de Estado de julio ya había vinculado a DSA y a la organización pacifista CodePink con la influencia cubana. CodePink rechazó la acusación.
+
+## Las críticas
+
+[HECHO] Defensores de las libertades civiles cuestionan la orden por sus implicaciones para la Primera Enmienda, según The Intercept y Latin Times.
+
+[ANÁLISIS] La Primera Enmienda protege las ideas políticas, incluso las impopulares. Para castigar a alguien, el gobierno tendría que probar conductas concretas, no simpatías. Ese es un obstáculo alto en los tribunales.
+
+## Lo que la orden no hace
+
+[HECHO] No ordena detenciones, no declara comunista a ninguna agrupación ni presenta pruebas contra ellas.
+
+[ANÁLISIS] Aun así puede tener efecto. Una investigación federal cuesta dinero y asusta a donantes, universidades y voluntarios. El memorando puede enfriar la protesta contra la guerra sin llegar a un juicio.
+
+## Qué significa
+
+[ANÁLISIS] El conflicto con Cuba ya no es solo militar y diplomático. También se convierte en un asunto de política interna, justo cuando los demócratas asumen el control del Congreso y preparan una votación para frenar a Trump en la isla.
+
+## Qué sigue
+
+[ANÁLISIS] Lo importante será ver si el Departamento de Justicia abre casos concretos. Si lo hace, es probable que las organizaciones acudan de inmediato a los tribunales.`,
+    context: "La Ley de Control Comunista se aprobó en 1954, en los años del macartismo, para ilegalizar al Partido Comunista de Estados Unidos. Casi no se ha aplicado.",
+    whyItMatters: "Pone a prueba los límites de la libertad de expresión en Estados Unidos en medio de dos conflictos armados.",
+    consequences: "Puede derivar en investigaciones a grupos de izquierda y en una batalla judicial sobre una ley de hace más de 70 años.",
+    mexicoImpact: "Indirecto. Organizaciones mexicanas y de migrantes que trabajan con Cuba desde Estados Unidos deberían seguir de cerca cómo se aplica.",
+    mapEvent: { lat: 38.8977, lng: -77.0365, kind: "evento", label: "Casa Blanca, Washington (ubicación de referencia)" },
+    sources: [
+      src("Fox News — Trump directs DOJ to probe Cuba allies under Communist Control Act of 1954", "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"),
+      src("Axios — Trump revives a Red Scare law that sought to outlaw an American political party", "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"),
+      src("The Intercept — Trump Aims McCarthy-Era Law at America's Political Left", "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/"),
+      src("Latin Times — Trump's Cuba Confrontation Moves to the Justice Department", "https://www.latintimes.com/trump-revives-communist-control-act-after-cuba-strikes-603794"),
+      src("Seoul Economic Daily — Trump Revives 1954 Anti-Communist Law to Target Cuba Sympathizers", "https://en.sedaily.com/world/2027/01/01/trump-revives-1954-anti-communist-law-to-target-cuba"),
+      src("Voz — Trump Orders an Investigation and the Enforcement of the Communist Control Act", "https://voz.us/en/politics/270101/1001701/trump-orders-an-investigation-and-the-enforcement-of-the-communist-control-act-against-ind.html"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Geopolítica",
+  },
+  {
+    at: "2027-01-02T01:56:00Z", slug: "bitcoin-cae-47-mil-dolares-ataques-iran-mercados-cerrados-petroleo-que-vigilar-lunes-4-enero-2027", kind: "noticia",
+    title: "Bitcoin cae hacia 47,000 dólares tras los ataques a Irán; el petróleo tendrá su prueba al reabrir los mercados",
+    subtitle: "Las criptomonedas operan todos los días y fueron las primeras en reaccionar. Las bolsas estadounidenses estaban cerradas por el feriado.",
+    category: "trading", regions: ["estados-unidos-canada", "medio-oriente", "mexico"], countries: ["USA", "IRN", "MEX"], tags: ["bitcoin", "criptomonedas", "petróleo", "Brent", "Irán", "Ormuz", "peso mexicano"],
+    summary: [
+      "Bitcoin perdió cerca de 4% en el día.",
+      "Los datos de petróleo en plataformas de cripto son poco confiables.",
+      "El Brent había cerrado 2026 en 90.33 dólares.",
+    ],
+    body: `[HECHO] Bitcoin cayó alrededor de 4% el viernes 1 de enero, hasta la zona de 47,000 dólares, mientras se conocían los nuevos ataques de Estados Unidos e Israel contra Irán, según BeInCrypto, Bloomingbit y CryptoTicker.
+
+[HECHO] La caída borró el avance de Año Nuevo, según BeInCrypto y Bloomingbit.
+
+[EN DESARROLLO] El punto más bajo cambia según la plataforma y la hora. Algunos reportes hablan de unos 47,021 dólares y otros de menos de 47,000.
+
+## Por qué cripto se movió primero
+
+[HECHO] Los mercados tradicionales de Estados Unidos estaban cerrados por Año Nuevo. Las criptomonedas operan a toda hora, todos los días.
+
+[ANÁLISIS] Por eso suelen servir de primer termómetro cuando ocurre algo grave en fin de semana o día festivo. Es un termómetro imperfecto: con pocos participantes, los movimientos se exageran.
+
+[ANÁLISIS] La reacción también recuerda que Bitcoin no se comportó esta vez como refugio. En el primer golpe, muchos inversionistas vendieron lo que podían vender.
+
+## Y el petróleo
+
+[HECHO] Hubo alzas del crudo en plataformas de criptoderivados fuera de Estados Unidos, según los reportes especializados consultados.
+
+[ANÁLISIS] No damos un precio, porque esos contratos tienen poco volumen y las cifras publicadas son contradictorias. El dato útil llegará con la reapertura de los futuros.
+
+[HECHO] La última referencia firme es el cierre del 31 de diciembre: el Brent terminó en 90.33 dólares después de saltar 7% ese día, como informamos.
+
+## Qué puede pasar
+
+[ANÁLISIS] Hay dos escenarios. Si los ataques se limitan a objetivos militares y los barcos siguen cruzando Ormuz, el alza puede durar poco. Si hay daños a refinerías, puertos o barcos, el petróleo puede subir con fuerza y arrastrar a las bolsas.
+
+[ANÁLISIS] Un petróleo caro también complica a la Reserva Federal. Con más inflación es más difícil bajar tasas, y eso suele fortalecer al dólar.
+
+## Qué vigilar
+
+- La reapertura de los futuros de petróleo y de las bolsas.
+- El peso, que terminó 2026 en torno a 20 por dólar.
+- El oro, que perdió 17% en 2026 pese a las guerras.
+- Cualquier ataque a instalaciones de energía en el Golfo.
+
+${INVEST}`,
+    context: "El estrecho de Ormuz es el paso marítimo clave para el petróleo del golfo Pérsico. La guerra lo ha interrumpido varias veces desde febrero de 2026.",
+    whyItMatters: "Anticipa una apertura nerviosa en los mercados en la primera semana del año.",
+    consequences: "Posibles alzas en energía, presión sobre las bolsas y mayor demanda de dólares.",
+    mexicoImpact: "Un petróleo más caro eleva los ingresos por exportación de crudo, pero encarece los combustibles importados. El peso puede sentir la búsqueda de dólares.",
+    mapEvent: { lat: 26.5667, lng: 56.25, kind: "tension", label: "Estrecho de Ormuz" },
+    sources: [
+      src("BeInCrypto — US-Israel Strikes on Iran Wipe Out Bitcoin's New Year Recovery", "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"),
+      src("Bloomingbit — Bitcoin Slides After US Strikes on Iran, Putting $47,000 Level at Risk", "https://en.bloomingbit.io/feed/news/127854"),
+      src("CryptoTicker — Crypto news: Bitcoin falls below $47,000", "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/"),
+      src("CoinGape — Bitcoin Falls as U.S.-Iran War Resumes With Fresh U.S.-Israeli Strikes", "https://coingape.com/bitcoin-falls-as-u-s-iran-war-resumes-with-fresh-u-s-israeli-strikes/"),
+      src("GlobeVerge — Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran", "https://globeverge.com/business/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-o-fuaoj9"),
+    ],
+    developing: true, authorName: DESK, authorRole: "Mercados",
   },
 ];
 

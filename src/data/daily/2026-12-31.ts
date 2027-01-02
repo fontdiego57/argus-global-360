@@ -1019,7 +1019,7 @@ ${INVEST}`,
     authorName: DESK, authorRole: "Mercados",
   },
   {
-    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", updatedAt: "2027-01-01T12:55:00Z", slug: "iran-explosiones-bandar-abbas-qeshm-eu-niega-ataques-araghchi-listos-para-la-guerra-1-enero-2027", kind: "noticia", featured: true,
+    at: "2027-01-01T01:55:00Z", eventDate: "2026-12-31T21:00:00Z", updatedAt: "2027-01-02T01:56:00Z", slug: "iran-explosiones-bandar-abbas-qeshm-eu-niega-ataques-araghchi-listos-para-la-guerra-1-enero-2027", kind: "noticia", featured: true,
     title: "Reportan explosiones en el sur de Irán; Estados Unidos niega haber atacado",
     subtitle: "Se escucharon en Bandar Abbás y la isla de Qeshm, junto a Ormuz. El canciller iraní afirma que su país está «listo para la guerra».",
     category: "medio-oriente", regions: ["medio-oriente", "estados-unidos-canada"], countries: ["IRN", "USA"], tags: ["Irán", "Bandar Abbás", "Qeshm", "Ormuz", "CENTCOM", "Araghchi", "Trump"],
@@ -1028,7 +1028,9 @@ ${INVEST}`,
       "Autoridades iraníes también negaron un ataque aéreo.",
       "Cinco cancilleres de la región planean viajar a Teherán el domingo.",
     ],
-    body: `[HECHO] Medios iraníes reportaron explosiones en la ciudad de Bandar Abbás y en la isla de Qeshm, en el sur de Irán, entre la noche del jueves 31 de diciembre y la madrugada del viernes, hora local, según The Jerusalem Post e Iran International.
+    body: `[HECHO] Actualización de la noche del 1 de enero: Estados Unidos e Israel lanzaron el viernes una ofensiva a gran escala contra Irán, y Trump la confirmó, según The Washington Post y Proceso. Lo que sigue se escribió antes de los ataques. Publicamos la información nueva en una nota aparte.
+
+[HECHO] Medios iraníes reportaron explosiones en la ciudad de Bandar Abbás y en la isla de Qeshm, en el sur de Irán, entre la noche del jueves 31 de diciembre y la madrugada del viernes, hora local, según The Jerusalem Post e Iran International.
 
 [DECLARACIÓN: funcionarios de Estados Unidos] No hubo ataques estadounidenses en Irán esa noche, dijeron funcionarios del Comando Central a The Jerusalem Post. Otro funcionario hizo la misma negación, según The Times of Israel.
 
@@ -1067,6 +1069,8 @@ ${INVEST}`,
     mexicoImpact: "Indirecto: el petróleo ya cerró el año arriba de 90 dólares y otra escalada encarecería los combustibles importados.",
     mapEvent: { lat: 27.1832, lng: 56.2666, kind: "tension", label: "Bandar Abbás, Irán" },
     sources: [
+      src("The Washington Post — Live updates: U.S. and Israel hit Iran with fresh strikes", "https://www.washingtonpost.com/national-security/2027/01/01/live-updates-us-israel-hit-iran-with-fresh-strikes/"),
+      src("Proceso — Trump confirma nuevos bombardeos de EU e Israel contra Irán", "https://www.proceso.com.mx/internacional/2027/1/1/trump-confirma-nuevos-bombardeos-de-eu-e-israel-contra-iran-386535.html"),
       src("The Hill — Trump warns Iran is misbehaving despite saying nothing imminent planned", "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"),
       src("The National — «Nothing imminent»: Trump coy about renewed strikes", "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"),
       src("The Jerusalem Post — «No American strikes in Iran tonight,» CENTCOM officials tell Post", "https://www.jpost.com/middle-east/iran-news/article-920017"),
